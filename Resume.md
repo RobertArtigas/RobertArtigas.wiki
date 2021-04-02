@@ -1,7 +1,7 @@
 # Resume
 
-| Roberto Artigas | | Phone: 1-999-999-9999 |
 |:-----|:-----:|-----:|
+| Roberto Artigas | | Phone: 1-999-999-9999 |
 | roberto.artigas.dev@gmail.com | | Birmingham, AL |
 | | [LinkedIn](https://www.linkedin.com/in/artigas/) | |
 | | [GitHub](https://github.com/RobertArtigas) | |
@@ -10,6 +10,7 @@
 |:-----|:-----|
 | Analysis, Design, Development, Implementation | Customer Support Experience |
 | Architecture, Conversion, Automation, Systems | Attack and Conquer Challenges |
+
 | Experienced developer with a strong ability of solving business problems and supporting customers through technology. |
 |:-----|
 
