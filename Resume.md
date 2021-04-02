@@ -1,14 +1,15 @@
 # Resume
 
 | | | |
-| Roberto Artigas | | Phone: (999) 999-9999
+| Roberto Artigas | | Phone: (999) 999-9999 |
 | roberto.artigas.dev@gmail.com | | Birmingham, AL |
 | | [LinkedIn](https://www.linkedin.com/in/artigas/) | |
 | | [GitHub](https://github.com/RobertArtigas) | |
 | | | |
 |:-----|:-----:|-----:|
 | SKill Set | |
-! Analysis / Design / Development / Implementation | Customer Support Experience |
+
+\ Analysis / Design / Development / Implementation | Customer Support Experience |
 | Architecture / Conversion / Automation / Systems | Attack and Conquer Challenges |
 | Multiple Languages and Databases | Project Leadership Experiencet |
 |:-----|:-----|
