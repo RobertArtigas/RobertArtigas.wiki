@@ -27,9 +27,9 @@
 | |
 | Software Knowledge |
 | Win10, Win7, Vista, XP, Win2k, Win2012, Linux (Ubuntu). vmWare Player/Workstation. Btrieve, Xtrieve, N-GEN (C-Base), ODBC, MySQL, MSSQL, Firebird, FileMaker, PostgreSQL, SLQAnywhere, pgAdmin4, bash. MS C 5.1, 6.0, C/C++ 7.0, VC++ 1.5, MSVS C++ 5.0 thru C++ 7.0. QBasic, PowerBasic, Word, Excel, MapBasic, Crystal Reports. HTML, CCS, PHP. Borland C/C++ 3.1, 4.52, 5.0, CBuilder 1.0 – 4.0. Clarion Language C4 – C11. Clarion Template Language C4 – C11. SmartBear Test-Complete/Test-Execute with JScript. Worked with Noyantis, Capesoft, Handy Tools, SuperStuff, and Icetips templates. Created my own templates: DCT2SQL, RYB, DumpLoad, available in Github repositories. I have presented in ClarionLive and Clarioneros webinars. |
-| |
+
 | Languages |
-| CLARION, SQL, JSCRIPT, C, C++, FILEMAKER, POWERBASIC, MAPBASIC, PASCAL
+| CLARION, SQL, JSCRIPT, C, C++, FILEMAKER, POWERBASIC, MAPBASIC, PASCAL |
 | |
 | Industries / Applications |
 | USPS Mailing/Shipping. Wireless Data. Broadcasting Commercial Advertising and Customer Tracking. Government Housing Programs. International Banking and Credit Unions. Accounting – General, Trust, Construction, and Government. Manufacturing of Non-Metallics, Metal Buildings, Bubble Gum, and Construction. Hotel Inventory, Event Tracking and Management Reporting. |
