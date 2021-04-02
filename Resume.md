@@ -17,13 +17,13 @@
 
 | Accomplishments |
 |:-----|
-| Re-Architect and developed QA automation that streamlined multiple product testing with process auditing capability. &nbsp; &nbsp; |
+| Re-Architect and developed QA automation that streamlined multiple product testing with process auditing capability. &nbsp; &nbsp; &nbsp; &nbsp; |
 | Decreased data and mapping quarterly product releases and client processing times 90%.  |
 | Coordinated with different departments to increase auditing capabilities and data accuracy for products. |
 | Used publicly available data to improve validation in data gathering processes and internal databases. |
 | Process automation in product releases allowed us to gain more clients and decrease costs. |
 
-| Projects used different technologies and techniques, successfully improving business processes and automation. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; |
+| Projects used different technologies and techniques, successfully improving business processes and automation. &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; |
 |:-----|
 
 | Software Knowledge |
