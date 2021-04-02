@@ -12,9 +12,10 @@
 | Architecture, Conversion, Automation, Systems | Attack and Conquer Challenges |
 | Multiple Languages and Databases | Project Leadership Experience |
 |:-----|:-----|
-| |
-| experienced developer with a strong ability of solving business problems and supporting customers through technology. |
-| |
+
+| Experienced developer with a strong ability of solving business problems and supporting customers through technology. |
+!:-----|
+
 | Accomplishments |
 | * Re-Architect and developed QA automation that streamlined multiple product testing with process auditing capability. |
 | * Decreased data and mapping quarterly product releases and client processing times 90%.  |
