@@ -5,8 +5,9 @@
 | | [LinkedIn](https://www.linkedin.com/in/artigas/) | |
 | | [GitHub](https://github.com/RobertArtigas) | |
 |:-----|:-----:|-----:|
-| Skill Set | |
-
+| |
+| Skill Set | 
+|:-----|
 | Analysis // Design / Development / Implementation | Customer Support Experience |
 | Architecture / Conversion / Automation / Systems | Attack and Conquer Challenges |
 | Multiple Languages and Databases | Project Leadership Experience |
