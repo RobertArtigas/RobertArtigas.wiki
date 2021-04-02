@@ -24,7 +24,7 @@
 | Process automation in product releases allowed us to gain more clients and decrease costs. |
 
 | Projects used different technologies and techniques, successfully improving business processes and automation. |
-!:-----|
+|:-----|
 
 | Software Knowledge |
 |:-----|
