@@ -6,10 +6,10 @@
 | | [GitHub](https://github.com/RobertArtigas) | |
 |:-----|:-----:|-----:|
 
-Technical Skill Set | People Skill Set
-Analysis, Design, Development, Implementation | Customer Support Experience
-Architecture, Conversion, Automation, Systems | Attack and Conquer Challenges
-Multiple Languages and Databases | Project Leadership Experience
+| Technical Skill Set | People Skill Set |
+| Analysis, Design, Development, Implementation | Customer Support Experience |
+| Architecture, Conversion, Automation, Systems | Attack and Conquer Challenges |
+| Multiple Languages and Databases | Project Leadership Experience |
 
 
 | Experienced developer with a strong ability of solving business problems and supporting customers through technology. |
