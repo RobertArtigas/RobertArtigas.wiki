@@ -14,7 +14,7 @@
 |:-----|:-----|
 
 | Experienced developer with a strong ability of solving business problems and supporting customers through technology. |
-!:-----|
+|:-----|
 
 | Accomplishments |
 | * Re-Architect and developed QA automation that streamlined multiple product testing with process auditing capability. |
