@@ -44,7 +44,7 @@
 | 02/2018-Now | Breiner Co, Inc | Senior Programmer Developer | Remote |
 | 02/2012-02/2018 | Windowbook, Inc. | Testing / Programmer / Analyst | Remote |
 | 09/2010-01/2012 | Accelerated Design, Inc. | Analyst / Software Developer / DBA | Tucker, GA (Remote) |
-| 07/2003-08/2010 | Mosaik, Inc | Database Developer / Analyst / Programmer &nbsp; &nbsp; | Memphis, TN |
+| 07/2003-08/2010 | Mosaik, Inc | Database Developer / Analyst / Programmer &nbsp; &nbsp; &nbsp;| Memphis, TN |
 | | | | |
 | __Education__ | | | |
 | Certificate | Coursera | Python: Interactive (Part 2): HBDUG4QJ3G | Online |
