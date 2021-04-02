@@ -10,17 +10,17 @@
 | Analysis, Design, Development, Implementation | Customer Support Experience |
 | Architecture, Conversion, Automation, Systems | Attack and Conquer Challenges |
 | Multiple Languages and Databases | Project Leadership Experience |
-
+!-----|-----|
 
 | Experienced developer with a strong ability of solving business problems and supporting customers through technology. |
 |:-----|
 
 | Accomplishments |
-| * Re-Architect and developed QA automation that streamlined multiple product testing with process auditing capability. |
-| * Decreased data and mapping quarterly product releases and client processing times 90%.  |
-| * Coordinated with different departments to increase auditing capabilities and data accuracy for products. |
-| * Used publicly available data to improve validation in data gathering processes and internal databases. |
-| * Process automation in product releases allowed us to gain more clients and decrease costs. |
+| Re-Architect and developed QA automation that streamlined multiple product testing with process auditing capability. |
+| Decreased data and mapping quarterly product releases and client processing times 90%.  |
+| Coordinated with different departments to increase auditing capabilities and data accuracy for products. |
+| Used publicly available data to improve validation in data gathering processes and internal databases. |
+| Process automation in product releases allowed us to gain more clients and decrease costs. |
 | |
 | Projects used different technologies and techniques, successfully improving business processes and automation. |
 | |
