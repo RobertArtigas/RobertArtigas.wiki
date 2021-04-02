@@ -2,11 +2,10 @@
 
 | Roberto Artigas | | Phone: 1-999-999-9999 |
 | roberto.artigas.dev@gmail.com | | Birmingham, AL |
-|:-----|:-----:|-----:|
 | | [LinkedIn](https://www.linkedin.com/in/artigas/) | |
 | | [GitHub](https://github.com/RobertArtigas) | |
 |:-----|:-----:|-----:|
-| |
+
 | Skill Set | 
 |:-----|
 | Analysis, Design, Development, Implementation | Customer Support Experience |
@@ -14,7 +13,7 @@
 | Multiple Languages and Databases | Project Leadership Experience |
 |:-----|:-----|
 | |
-| Experienced developer with a strong ability of solving business problems and supporting customers through technology. |
+| experienced developer with a strong ability of solving business problems and supporting customers through technology. |
 | |
 | Accomplishments |
 | * Re-Architect and developed QA automation that streamlined multiple product testing with process auditing capability. |
