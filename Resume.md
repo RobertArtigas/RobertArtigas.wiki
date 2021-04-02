@@ -9,7 +9,7 @@
 |:-----|:-----:|-----:|
 | SKill Set | |
 
-\ Analysis / Design / Development / Implementation | Customer Support Experience |
+| Analysis / Design / Development / Implementation | Customer Support Experience |
 | Architecture / Conversion / Automation / Systems | Attack and Conquer Challenges |
 | Multiple Languages and Databases | Project Leadership Experiencet |
 |:-----|:-----|
