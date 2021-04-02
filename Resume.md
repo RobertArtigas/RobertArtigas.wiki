@@ -6,10 +6,10 @@
 | | [LinkedIn](https://www.linkedin.com/in/artigas/) | |
 | | [GitHub](https://github.com/RobertArtigas) | |
 
-| Technical Skill Set | People Skill Set |
+| Technical Skill Set | |
 |:-----|:-----|
-| Analysis, Design, Development, Implementation | Customer Support Experience |
-| Architecture, Conversion, Automation, Systems | Attack and Conquer Challenges |'
+| Analysis, Design, Development, Implementation | Architecture, Conversion, Automation, Systems |
+|Customer Support Experience  | Attack and Conquer Challenges |
 | Multiple Languages and Databases | Project Leadership Experience |
 
 | Experienced developer with a strong ability of solving business problems and supporting customers through technology. |
