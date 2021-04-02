@@ -1,6 +1,6 @@
 # Resume
 
-| Roberto Artigas | | Phone: (999) 999-9999 |
+| Roberto Artigas | | Phone: 1-999-999-9999 |
 | roberto.artigas.dev@gmail.com | | Birmingham, AL |
 |:-----|:-----:|-----:|
 | | [LinkedIn](https://www.linkedin.com/in/artigas/) | |
