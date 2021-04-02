@@ -10,30 +10,33 @@
 |:-----|:-----|
 | Analysis, Design, Development, Implementation | Customer Support Experience |
 | Architecture, Conversion, Automation, Systems | Attack and Conquer Challenges |
-
 | Experienced developer with a strong ability of solving business problems and supporting customers through technology. |
 |:-----|
 
 | Accomplishments |
+|:-----|
 | Re-Architect and developed QA automation that streamlined multiple product testing with process auditing capability. |
 | Decreased data and mapping quarterly product releases and client processing times 90%.  |
 | Coordinated with different departments to increase auditing capabilities and data accuracy for products. |
 | Used publicly available data to improve validation in data gathering processes and internal databases. |
 | Process automation in product releases allowed us to gain more clients and decrease costs. |
-| |
+
 | Projects used different technologies and techniques, successfully improving business processes and automation. |
-| |
+
 | Software Knowledge |
+|:-----|
 | Win10, Win7, Vista, XP, Win2k, Win2012, Linux (Ubuntu). vmWare Player/Workstation. Btrieve, Xtrieve, N-GEN (C-Base), ODBC, MySQL, MSSQL, Firebird, FileMaker, PostgreSQL, SLQAnywhere, pgAdmin4, bash. MS C 5.1, 6.0, C/C++ 7.0, VC++ 1.5, MSVS C++ 5.0 thru C++ 7.0. QBasic, PowerBasic, Word, Excel, MapBasic, Crystal Reports. HTML, CCS, PHP. Borland C/C++ 3.1, 4.52, 5.0, CBuilder 1.0 – 4.0. Clarion Language C4 – C11. Clarion Template Language C4 – C11. SmartBear Test-Complete/Test-Execute with JScript. Worked with Noyantis, Capesoft, Handy Tools, SuperStuff, and Icetips templates. Created my own templates: DCT2SQL, RYB, DumpLoad, available in Github repositories. I have presented in ClarionLive and Clarioneros webinars. |
 
 | Languages |
 | CLARION, SQL, JSCRIPT, C, C++, FILEMAKER, POWERBASIC, MAPBASIC, PASCAL |
-| |
+
 | Industries / Applications |
-| USPS Mailing/Shipping. Wireless Data. Broadcasting Commercial Advertising and Customer Tracking. Government Housing Programs. International Banking and Credit Unions. Accounting – General, Trust, Construction, and Government. Manufacturing of Non-Metallics, Metal Buildings, Bubble Gum, and Construction. Hotel Inventory, Event Tracking and Management Reporting. |
-| |
 |:-----|
+| USPS Mailing/Shipping. Wireless Data. Broadcasting Commercial Advertising and Customer Tracking. Government Housing Programs. International Banking and Credit Unions. Accounting – General, Trust, Construction, and Government. Manufacturing of Non-Metallics, Metal Buildings, Bubble Gum, and Construction. Hotel Inventory, Event Tracking and Management Reporting. |
+
+
 | Employment History | | | |
+|:-----|:-----|:-----|:-----|
 | 02/2018-Now | Breiner Co, Inc | Senior Programmer Developer | Remote |
 | 02/2012-02/2018 | Windowbook, Inc. | Testing / Programmer / Analyst | Remote |
 | 09/2010-01/2012 | Accelerated Design, Inc. | Analyst / Software Developer / DBA | Tucker, GA (Remote) |
@@ -47,5 +50,4 @@
 | Certificate | CompTIA | A+ Certificate: COMP10327103 | Memphis, TN |
 | Certificate | TopSpeed Corporation | Certified Clarion Developer: 0074 | Memphis, TN |
 | Certificate | NAHRO | Public Housing Manager | Washington, DC |
-|:-----|:-----|:-----|:-----|
 
