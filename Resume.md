@@ -54,4 +54,8 @@
 | Certificate | CompTIA | A+ Certificate: COMP10327103 | Memphis, TN |
 | Certificate | TopSpeed Corporation | Certified Clarion Developer: 0074 | Memphis, TN |
 | Certificate | NAHRO | Public Housing Manager | Washington, DC |
+| | | | |
+| __Books Read__ | | | |
+| __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
+| Read | Data Modeling | The Data Modeling Handbook | 0-4710-5290-6 |
 
