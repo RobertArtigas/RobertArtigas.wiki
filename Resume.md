@@ -54,10 +54,10 @@
 | Certificate | TopSpeed Corporation | Certified Clarion Developer: 0074 | Memphis, TN |
 | Certificate | NAHRO | Public Housing Manager | Washington, DC |
 | | | __Formal Education__ | |
-| College | Computer Systems | University of Tennessee | Knoxville |
-| College | A.A. of Computer<br>Information Science | State College of Florida | Manatee-Sarasota | 
-| College | A.S. of Computer<br>Programming & Analysis | State College of Florida | Manatee-Sarasota |
-| High School | Business Computer<br>Programming | County Technical Institute | Sarasota |
+| College | University of Tennessee | Computer Information Systems | Knoxville |
+| College | State College of Florida | A.A. of Computer Information Science | Manatee-Sarasota | 
+| College | State College of Florida | A.S. of Computer Programming and Analysis | Manatee-Sarasota |
+| High School | County Technical Institute | Business Computer Programming | Sarasota |
 | | | | |
 | | | __Books Read__ | (Work in Process) |
 | __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
