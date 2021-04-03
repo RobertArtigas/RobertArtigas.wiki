@@ -57,5 +57,6 @@
 | | | | |
 | | | __Books Read__ | |
 | __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
+| 2121/03/06 | Entrepreneurship | The Almanack of Naval Ravikant | 978-1-5445-1421-5 |
 | Read | Data Modeling | The Data Modeling Handbook | 0-4710-5290-6 |
 
