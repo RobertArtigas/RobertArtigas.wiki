@@ -39,14 +39,14 @@
 | USPS Mailing/Shipping. Wireless Data. Broadcasting Commercial Advertising and Customer Tracking. Government Housing Programs. International Banking and Credit Unions. Accounting – General, Trust, Construction, and Government. Manufacturing of Non-Metallics, Metal Buildings, Bubble Gum, and Construction. Hotel Inventory, Event Tracking and Management Reporting. |
 
 
-| Employment History | | | |
+| | | Employment History | |
 |:-----|:-----|:-----|:-----|
 | 02/2018-Now | Breiner Co, Inc | Senior Programmer Developer | Remote |
 | 02/2012-02/2018 | Windowbook, Inc. | Testing / Programmer / Analyst | Remote |
 | 09/2010-01/2012 | Accelerated Design, Inc. | Analyst / Software Developer / DBA | Tucker, GA (Remote) |
 | 07/2003-08/2010 | Mosaik, Inc | Database Developer / Analyst / Programmer &nbsp; &nbsp;&nbsp;| Memphis, TN |
 | | | | |
-| __Education__ | | | |
+| | | __Education__ | |
 | Certificate | Coursera | Python: Interactive (Part 2): HBDUG4QJ3G | Online |
 | Certificate | Coursera | Python: Interactive (Part 1): EQTSRH487M | Online |
 | Certificate | Coursera | Python: Programing: 2T26RZRUVG | Online |
@@ -55,7 +55,7 @@
 | Certificate | TopSpeed Corporation | Certified Clarion Developer: 0074 | Memphis, TN |
 | Certificate | NAHRO | Public Housing Manager | Washington, DC |
 | | | | |
-| __Books Read__ | | | |
+| | | __Books Read__ | |
 | __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
 | Read | Data Modeling | The Data Modeling Handbook | 0-4710-5290-6 |
 
