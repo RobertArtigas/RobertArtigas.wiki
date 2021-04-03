@@ -59,7 +59,7 @@
 | College | State College of Florida | A.S. of Computer Programming and Analysis | Manatee-Sarasota |
 | High School | Technical Institute | Business Computer Programming | Sarasota |
 | | | | |
-| | | __Books Read__ | (Work in Process) |
+| | | __Books Read__ | *(Work in Process)* |
 | __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
 | | Software Architecture | Cloud Strategy | 979-8-665-25304-6 |
 | | Software Architecture | The Software Architect Elevator | 978-1-492-07754-1 |
