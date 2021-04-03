@@ -59,7 +59,7 @@
 | __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
 | | Software Architecture | Cloud Strategy | 979-8-665-25304-6 |
 | | Software Architecture | The Software Architect Elevator | 978-1-492-07754-1 |
-| 2121/03/06 | Entrepreneurship | The Almanack of Naval Ravikant | 978-1-5445-1421-5 |
+| 03/06/2021 | Entrepreneurship | The Almanack of Naval Ravikant | 978-1-5445-1421-5 |
 | Read | Software Architecture | 37 Things One Architect Knows about IT<br>Transformation : A Chief Architect's Journey | 978-1-5370-8298-1 |
 | Read | Data Modeling | The Data Modeling Handbook | 0-4710-5290-6 |
 
