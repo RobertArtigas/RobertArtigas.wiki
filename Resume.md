@@ -2,8 +2,8 @@
 | | | |
 |:-----|:-----:|-----:|
 | Roberto Artigas | | &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Phone: 1-999-999-9999 |
-| roberto.artigas.dev@gmail.com &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| | Birmingham, AL |
-| | &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [LinkedIn](https://www.linkedin.com/in/artigas/)  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | |
+| roberto.artigas.dev@gmail.com &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | | Birmingham, AL |
+| | &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [LinkedIn](https://www.linkedin.com/in/artigas/)  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | |
 | | [GitHub](https://github.com/RobertArtigas) | |
 
 | Technical Skill Set | |
