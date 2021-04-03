@@ -55,7 +55,7 @@
 | Certificate | NAHRO | Public Housing Manager | Washington, DC |
 | College | Computer Systems<br>(Some College) | University of Tennessee | Knoxville |
 | College | A.A. of Computer<br>Information Science | State College of Florida | Manatee-Sarasota | 
-| College | A.S. of Computer><br>Programming & Analysis | State College of Florida | Manatee-Sarasota |
+| College | A.S. of Computer<br>Programming & Analysis | State College of Florida | Manatee-Sarasota |
 | High School | Business Computer<br>Programming | County Technical Institute | Sarasota |
 | | | | |
 | | | __Books Read__ | |
