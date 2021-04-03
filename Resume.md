@@ -45,7 +45,7 @@
 | 09/2010-01/2012 | Accelerated Design, Inc. | Analyst / Software Developer / DBA | Tucker, GA (Remote) |
 | 07/2003-08/2010 | Mosaik, Inc | Database Developer / Analyst / Programmer &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; | Memphis, TN |
 | | | | |
-| | | __Education__ | |
+| | | __Continuing Education__ | |
 | Certificate | Coursera | Python: Interactive (Part 2): HBDUG4QJ3G | Online |
 | Certificate | Coursera | Python: Interactive (Part 1): EQTSRH487M | Online |
 | Certificate | Coursera | Python: Programming: 2T26RZRUVG | Online |
@@ -53,7 +53,7 @@
 | Certificate | CompTIA | A+ Certificate: COMP10327103 | Memphis, TN |
 | Certificate | TopSpeed Corporation | Certified Clarion Developer: 0074 | Memphis, TN |
 | Certificate | NAHRO | Public Housing Manager | Washington, DC |
-| | | | 
+| | | __Formal Education__ | |
 | College | Computer Systems | University of Tennessee | Knoxville |
 | College | A.A. of Computer<br>Information Science | State College of Florida | Manatee-Sarasota | 
 | College | A.S. of Computer<br>Programming & Analysis | State College of Florida | Manatee-Sarasota |
