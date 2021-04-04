@@ -57,6 +57,7 @@
 | College | University of Tennessee | Computer Information Systems | Knoxville |
 | College | State College of Florida | A.A. of Computer Information Science | Manatee-Sarasota | 
 | College | State College of Florida | A.S. of Computer Programming and Analysis | Manatee-Sarasota |
+| High School | Technical Institute | Business Computer Programming | Sarasota |
 | | | | |
 | | | __Books Read__ | *(Work in Process)* |
 | __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
@@ -66,7 +67,10 @@
 | Read | Software Architecture | 37 Things One Architect Knows about IT<br>Transformation : A Chief Architect's Journey | 978-1-5370-8298-1 |
 | Read | Data Modeling | The Data Modeling Handbook | 0-4710-5290-6 |
 
+
+
 <!-- | High School | Technical Institute | Business Computer Programming | Sarasota | -->
+
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
