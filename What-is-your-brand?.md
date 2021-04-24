@@ -1,0 +1,12 @@
+# What is your Brand?
+
+• Product – What are your features?
+
+• Potential – What’s your track record?
+
+• Perception — What are you known for?
+
+• Positioning — What is your unique value?
+
+• Packaging — How do you present yourself?
+
