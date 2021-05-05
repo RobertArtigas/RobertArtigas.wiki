@@ -13,4 +13,4 @@ All computer languages have some very basic components that define them. Once yo
 
 ## Libraries, Packages, and Infrastructure
 
-## Audience and Deployment
+## Purpose, Audience, and Deployment
