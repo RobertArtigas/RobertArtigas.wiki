@@ -1,6 +1,9 @@
 # Welcome to Robert's GitHub home!
 
-Facts that you might find informative.
+Your level of success, will rarely exceed your level of personal development, because success is something you attract by the person you become.
+
+
+## Facts that you might find informative.
 
 * [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume)
 
