@@ -2,6 +2,11 @@
 
 Your level of success, will rarely exceed your level of personal development, because success is something you attract by the person you become.
 
+* What do you really want?
+* Why do you really want it?
+* Whom are you committed to being to create it?
+* What are you committed to doing to attain it?
+* How would you describe your commitment?
 
 ## Facts that you might find informative.
 
