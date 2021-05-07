@@ -1,7 +1,7 @@
 # Software Product Quality
 
 
-[ISO2500](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010)
+[ISO25000](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010)
 
 ### External and Internal Quality
 * #### Functional Suitability - This characteristic represents the degree to which a product or system provides functions that meet stated and implied needs when used under specified conditions. This characteristic is composed of the following sub-characteristics:
