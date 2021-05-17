@@ -1,6 +1,6 @@
 # Welcome to Robert's GitHub home!
 
-Your level of success, will rarely exceed your level of personal development, because success is something you attract by the person you become. And the key is to have no resistance to it.
+Your level of success, will rarely exceed your level of personal development, because success is something you attract by the person you become. And the key to that success, is to have no resistance to what you want to create, and no resistance to what you want to become.
 
 * What do you really want?
 * Why do you really want it?
