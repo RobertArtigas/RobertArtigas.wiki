@@ -12,8 +12,8 @@ Programming is an individual and collaborative endeavor. A balance should to be 
 There is no development coding vs maintenance coding. The moment you write a line of code down, it becomes a line of maintenance code. If you got the least experienced, the newest folks, fixing bugs right off the hiring line, without some form of mentorship, training, and code review, it will be the most costly code that the enterprise will ever create. And is the least experience person on the company business practices, the person you want fixing the production code that handles your customers?
 
 
-[Code](https://github.com/RobertArtigas/RYB) 
-[Wiki](https://github.com/RobertArtigas/RYB/wiki) 
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
