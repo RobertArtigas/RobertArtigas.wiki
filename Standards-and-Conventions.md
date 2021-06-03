@@ -9,7 +9,9 @@ Programming is an individual and collaborative endeavor. A balance should to be 
 
 ### Development vs Maintenance
 
-There is no development coding vs maintenance coding. The moment you write a line of code down, it becomes a line of maintenance code. If you got the least experienced, the newest folks, fixing bugs right off the hiring line, without some form of mentorship, training, paired development, and code review, it will be the most costly code that the enterprise will ever repair. _And is the least experience person on the company business practices, the person you want fixing the production code that handles your customers?_
+There is no development coding vs maintenance coding. The moment you write a line of code down, it becomes a line of maintenance code. If you got the least experienced, the newest folks, fixing bugs right off the hiring line, without some form of mentorship, training, paired development, and code review, it will be the most costly code that the enterprise will ever repair. 
+
+_Please ponder: Ss the least experience person on the company business practices, the person you want fixing the production code that handles your customers?_
 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
