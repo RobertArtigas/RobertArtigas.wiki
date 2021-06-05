@@ -3,7 +3,7 @@
 
 These are sample questions from numerous sources that the person being interviewed can use as possible questions **AFTER** doing their do diligence research on the company they want to join. The research should give guidance as questions are appropriate to ask. That also depends on what company qualities you are looking for in your employment.
 
-For the viewpoint of the employer, this gives you some guidance as to some questions you might need to prepare for and to have answers.
+For the viewpoint of the employer, this gives you some guidance as to some questions you might need to prepare for and have answers for. The level and quality of questions from the person interviewed, should also give you some indication as to the type 
 
 ## The Job
 
@@ -14,7 +14,7 @@ For the viewpoint of the employer, this gives you some guidance as to some quest
 * Can you show me examples of projects I'd be working on?
   * "What are the immediate projects you'd like me to work on the first 30, 60, 90 days?"
 * What are the skills and experiences you're looking for in an ideal candidate?
-* What attributes does someone need to have in order to be really successful in this position?
+* What attributes do someone need to have in order to be really successful in this position?
 * What types of skills is the team missing that you are looking to fill with a new hire?
 * What are the biggest challenges that someone in this position would face?
   * Is it a people, process, technology challenge or a combination? 
@@ -78,4 +78,12 @@ For the viewpoint of the employer, this gives you some guidance as to some quest
 
 
 
+
+
+
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
 
