@@ -4,7 +4,7 @@ These are the things that you consistently do to in your program that when other
 
 Programming is an individual and collaborative endeavor. A balance should to be reached. Get it working (solve the problem), test the solution outside of production (you prove that is working), clean up the code (refactor), and leave a trail of bread crumbs (documentation and comments) for the next programmer to follow. Who knows who will be looking at the code six months from now. It might even be you.
 
-**Write these standards down somewhere.** Make sure all programmers know where they are located. Make sure the standards are followed. Over time these standards will save a lot of programmer time in maintenance and training.
+**Write these standards down somewhere.** Make sure all programmers know where they are located. Make sure the standards are followed. Over time, these standards will save a lot of programmer effort in maintenance and training.
 
 
 ## Development vs Maintenance
@@ -12,6 +12,11 @@ Programming is an individual and collaborative endeavor. A balance should to be 
 There is no development coding vs maintenance coding. The moment you write a line of code down, it becomes a line of maintenance code. If you got the least experienced, the newest folks, fixing bugs right off the hiring line, without some form of mentorship, training, paired development, and code review, it will be the most costly code that your enterprise will ever repair. 
 
 _Please ponder what your choices are: Is the least experienced person on the company business practices, the person you want fixing the production code that handles your customers?_
+
+
+## Your code tells me who you are
+
+If you write code long enough, it does not matter what computer language you write in, your code will show me who you are, what you have learned, and how you have applied what you have learned. The statements "the code works" and "it does what was asked for", while they cannot be argued against, have been used as an explanation for a "minimum" level of effort and quality. Good code is not only understandable, it is also can be maintained by the next person that gets the responsibility for the code. Ultimately, you are not coding for yourself, you are coding for others. 
 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
