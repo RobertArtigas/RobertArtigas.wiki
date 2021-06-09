@@ -1,6 +1,6 @@
 # Stoicism
 
-The philosophy of Stoicism finds in roots in a school of Hellenistic philosophy founded in Athens in the early 3rd century BC. Its ‘’founding father’’ is considered to be (Zeno of Citium)[https://en.wikipedia.org/wiki/Zeno_of_Citium].
+The philosophy of Stoicism finds in roots in a school of Hellenistic philosophy founded in Athens in the early 3rd century BC. Its ‘’founding father’’ is considered to be [Zeno of Citium](https://en.wikipedia.org/wiki/Zeno_of_Citium).
 
 In short, Stoicism is a philosophy of **personal ethics** that enables the individuals who follow it to not be controlled by the desire for pleasure or fear of pain, by using their mind to understand the world and to do one's part in nature's plan, and by working together and treating others fairly and justly.
 
