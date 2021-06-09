@@ -14,7 +14,7 @@ There is no development coding vs maintenance coding. The moment you write a lin
 _Please ponder what your choices are: Is the least experienced person on the company business practices, the person you want fixing the production code that handles your customers?_
 
 
-## Your code tells me: Who are you?
+## The code tells me: Who are you?
 
 If you write code long enough, it does not matter what computer language you write in, your code will show me who you are, what you have learned, and how you have applied what you have learned. 
 
