@@ -20,7 +20,7 @@ If you write code long enough, it does not matter what computer language you wri
 
 Your code develops a style and eventually can be recognized as your code, even if your name is not anywhere near it. Think about that specific side effect when you are writing anything. 
 
-The statements "the code works" and "it does what was asked for", while they cannot be argued against, has been used as an explanation for a "minimum" level of effort and quality. And while we are all guilty under pressure for doing this, it should not be our default "standard". 
+The statements "the code works" and "it does what was asked for", while they cannot be argued against, has been used as an explanation for a "minimum" level of effort and quality. And while we are all occasionally guilty under pressure for doing this, it should not be our default "standard" of quality. 
 
 Good code is not only understandable, it is also can be maintained by the next person that gets the responsibility for the code. Ultimately, you are not coding for yourself, you are coding for others.
 
