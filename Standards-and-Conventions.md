@@ -16,7 +16,7 @@ _Please ponder what your choices are: Is the least experienced person on the com
 
 ## Your code tells me who you are
 
-If you write code long enough, it does not matter what computer language you write in, your code will show me who you are, what you have learned, and how you have applied what you have learned. Your code develops a style and eventually can be recognized as your code, even if your name is not anywhere near it. Think about that specific feature of your writing anything, including code. 
+If you write code long enough, it does not matter what computer language you write in, your code will show me who you are, what you have learned, and how you have applied what you have learned. Your code develops a style and eventually can be recognized as your code, even if your name is not anywhere near it. Think about that specific side effect when you are writing anything. 
 
 The statements "the code works" and "it does what was asked for", while they cannot be argued against, have been used as an explanation for a "minimum" level of effort and quality. 
 
