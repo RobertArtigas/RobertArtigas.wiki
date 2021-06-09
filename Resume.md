@@ -58,6 +58,8 @@
 | College | State College of Florida | A.A. of Computer Information Science | Manatee-Sarasota | 
 | College | State College of Florida | A.S. of Computer Programming and Analysis | Manatee-Sarasota |
 | High School | Technical Institute | Business Computer Programming | Sarasota |
+
+
 | | | | |
 | | | __Books Read__ | *(Work in Process)* |
 | __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
