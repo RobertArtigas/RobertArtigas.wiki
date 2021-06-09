@@ -7,7 +7,7 @@ The philosophy of Stoicism finds in roots in a school of Hellenistic philosophy 
 In short, Stoicism is a philosophy of personal ethics that enables the individuals who follow it to not be controlled by the desire for pleasure or fear of pain, by using their mind to understand the world and to do one's part in nature's plan, and by working together and treating others fairly and justly.
 
 
-10 BASIC PRINCIPLES TO GET YOU STARTED.
+BASIC PRINCIPLES TO GET YOU STARTED.
 
 1. Your mind is in your power. You have power over your mind – not outside events. Realize this, and you will find strength. – Marcus Aurelius
 
