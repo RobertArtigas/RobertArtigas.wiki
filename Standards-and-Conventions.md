@@ -16,7 +16,11 @@ _Please ponder what your choices are: Is the least experienced person on the com
 
 ## Your code tells me who you are
 
-If you write code long enough, it does not matter what computer language you write in, your code will show me who you are, what you have learned, and how you have applied what you have learned. The statements "the code works" and "it does what was asked for", while they cannot be argued against, have been used as an explanation for a "minimum" level of effort and quality. Good code is not only understandable, it is also can be maintained by the next person that gets the responsibility for the code. Ultimately, you are not coding for yourself, you are coding for others. 
+If you write code long enough, it does not matter what computer language you write in, your code will show me who you are, what you have learned, and how you have applied what you have learned. 
+
+The statements "the code works" and "it does what was asked for", while they cannot be argued against, have been used as an explanation for a "minimum" level of effort and quality. 
+
+Good code is not only understandable, it is also can be maintained by the next person that gets the responsibility for the code. Ultimately, you are not coding for yourself, you are coding for others. 
 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
