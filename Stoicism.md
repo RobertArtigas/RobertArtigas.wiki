@@ -29,3 +29,10 @@ In short, Stoicism is a philosophy of personal ethics that enables the individua
 9. Choose your own path. “What difference does it make, after all, what your position in life is if you dislike it yourself?” – Seneca.
 
 10. Apply what you learn. ‘’Don’t just say you have read books. Show that through them you have learned to think better, to be a more discriminating and reflective person. Books are the training weights of the mind. They are very helpful, but it would be a bad mistake to suppose that one has made progress simply by having internalized their contents.’’ – Epictetus
+
+
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
