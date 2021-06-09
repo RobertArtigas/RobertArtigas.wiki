@@ -22,7 +22,7 @@ Your code develops a style and eventually can be recognized as your code, even i
 
 The statements "the code works" and "it does what was asked for", while they cannot be argued against, have been used as an explanation for a "minimum" level of effort and quality. 
 
-Good code is not only understandable, it is also can be maintained by the next person that gets the responsibility for the code. Ultimately, you are not coding for yourself, you are coding for others. Your clients and your peers.
+Good code is not only understandable, it is also can be maintained by the next person that gets the responsibility for the code. Ultimately, you are not coding for yourself, you are coding for others.
 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
