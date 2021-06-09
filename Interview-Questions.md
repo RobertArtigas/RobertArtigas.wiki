@@ -1,9 +1,9 @@
 
 # Interview Questions
 
-These are sample questions from numerous sources that the person being interviewed can use as possible questions **AFTER** doing their do diligence research on the company they want to join. The research should give guidance as questions are appropriate to ask. That also depends on what company qualities you are looking for in your employment.
+These are sample questions from numerous sources that the _person being interviewed_ can use as possible questions **AFTER** doing their do diligence research on the company they want to join. The research should give guidance as questions are appropriate to ask. That also depends on what company qualities you are looking for in your employment.
 
-From the viewpoint of the employer, this gives you some guidance as to some questions you might need to prepare for and have answers for. The level and quality of questions from the person interviewed, should also give you some indication as to the type of individual interest on the job opening.
+From the _viewpoint of the employer_, this gives you some guidance as to some questions you might need to prepare for and have answers for. The level and quality of questions from the person interviewed, should also give you some indication as to the type of individual interest on the job opening.
 
 ## The Job
 
