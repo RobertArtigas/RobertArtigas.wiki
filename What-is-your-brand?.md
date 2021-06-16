@@ -10,7 +10,7 @@
 
 * Packaging: How do you present yourself?
 
-<p/>
+<br/>
 
 ### Reminder
 
