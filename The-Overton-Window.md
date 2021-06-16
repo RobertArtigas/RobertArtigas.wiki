@@ -2,12 +2,12 @@
 # The Overton Window
 
 
-![A](https://github.com/RobertArtigas/____rays____/blob/main/Images/overtonwindow_01_political.PNG)
+![A](https://taylorpearson.cdnoptimus.com/wp-content/uploads/2016/11/overtonwindow-1-632x1024.png)
 ![A](https://github.com/RobertArtigas/____rays____/Images/overtonwindow_01_political.PNG)
 
 
 
-
+https://taylorpearson.cdnoptimus.com/wp-content/uploads/2016/11/overtonwindow-1-632x1024.png
 
 
 
