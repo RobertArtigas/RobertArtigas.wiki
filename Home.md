@@ -5,7 +5,7 @@ Your level of success, will rarely exceed your level of personal development, be
 * What do you really want?
 * Why do you really want it?
 * How does it feel to already have what you really want?
-* Where is your memory of your identity now?
+* Where is your dormant memory of your identity now?
 * How do remove your resistance to the new identity?
 * What are you current choices preventing what you really want?
 * Whom are you committed to being to create what you really want?
