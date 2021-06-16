@@ -44,6 +44,7 @@
   * **Installability** - Degree of effectiveness and efficiency with which a product or system can be successfully installed and/or uninstalled in a specified environment.
   * **Replaceability** - Degree to which a product can replace another specified software product for the same purpose in the same environment.
 
+## 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
