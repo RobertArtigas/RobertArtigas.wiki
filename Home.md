@@ -7,8 +7,9 @@ Your level of success, will rarely exceed your level of personal development, be
 * How does it feel to have what you really want?
 * Where is your memory of your identity now?
 * How do remove your resistance to the new identity?
-* Whom are you committed to being to create it?
-* What are you committed to doing to attain it?
+* What are you current choices preventing what you really want?
+* Whom are you committed to being to create what you really want?
+* What are you committed to doing to attain what you really want?
 * How would you describe your commitment?
 
 ## Facts that you might find informative.
