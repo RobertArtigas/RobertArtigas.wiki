@@ -8,6 +8,13 @@ The window is “primarily defined not by what politicians prefer, but rather by
 That is, in order to be electable, a politician has to constrain himself to ideas within the Overton Window.
 
 ![A](https://taylorpearson.cdnoptimus.com/wp-content/uploads/2016/11/overtonwindow-1-632x1024.png)
+
+When it comes to business and careers, there is one tweak that needs to be made to the Overton Window chart. Policy becomes commodity.
+
+In the words of Harvard Professor Clayton Christensen, “The basis of product choice often evolves from functionality to reliability, then to convenience, and, ultimately, to price.”
+
+Over time, the margins of any industry or career erode.
+ 
 ![A](https://taylorpearson.cdnoptimus.com/wp-content/uploads/2016/11/overtonwindow2-1-768x557.png)
 
 
