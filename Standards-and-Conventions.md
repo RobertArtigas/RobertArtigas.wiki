@@ -25,6 +25,7 @@ The statements "the code works" and "it does what was asked for", while they can
 Good code is not only understandable, it is also can be maintained by the next person that gets the responsibility for the code. Ultimately, you are not coding for yourself, you are coding for others.
 
 ## 
+### How do I use the truest, highest expression of myself in service to the world?
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
