@@ -1,7 +1,7 @@
 
 # The Overton Window
 
-## What is Acceptable
+## What is Acceptable?
 
 The Overton Window is the range of ideas that the public will accept. It’s primarily used in politics and media.
 
@@ -11,7 +11,7 @@ That is, in order to be electable, a politician has to constrain himself to idea
 
 ![A](https://taylorpearson.cdnoptimus.com/wp-content/uploads/2016/11/overtonwindow-1-632x1024.png)
 
-## What is Successful
+## What is Successful?
 
 When it comes to business and careers, there is one tweak that needs to be made to the Overton Window chart. Policy becomes commodity.
 
