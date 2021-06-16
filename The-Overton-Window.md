@@ -17,6 +17,16 @@ Over time, the margins of any industry or career erode.
  
 ![A](https://taylorpearson.cdnoptimus.com/wp-content/uploads/2016/11/overtonwindow2-1-768x557.png)
 
+When it comes to your career, you want to try and live on the edge of the Overton Window, somewhere between radical and acceptable.
+
+If you pursue ideas and opportunities which are popular and sensible today, you are on the path to being commoditized. 
+
+In our quest for certainty, we guarantee failure.
+
+If we quest through uncertainty, we generate the possibility of success.
+
+If your business idea or career path is considered slightly radical, that’s a good sign you’re on the right track.
+
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
