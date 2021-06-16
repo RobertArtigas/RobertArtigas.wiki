@@ -3,6 +3,7 @@
 
 
 ![A](https://github.com/RobertArtigas/____rays____/blob/main/Images/overtonwindow_01_political.PNG)
+![A](https://github.com/RobertArtigas/____rays____/Images/overtonwindow_01_political.PNG)
 
 
 
