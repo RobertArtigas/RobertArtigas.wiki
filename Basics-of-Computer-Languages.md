@@ -18,6 +18,7 @@ All computer languages have some very basic components that define them. Once yo
 
 
 ## 
+### Determination can be defined by focus, commitment, and will.
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
