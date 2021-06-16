@@ -72,7 +72,7 @@
 
 ## 
 
-### What is the truest, highest expression of myself that I can be?<br/>And how do I use that highest expression of myself in service to the world?
+### What is the truest, highest expression of myself that I can be?
 
 <!-- | High School | Technical Institute | Business Computer Programming | Sarasota | -->
 
