@@ -5,7 +5,8 @@ Your level of success, will rarely exceed your level of personal development, be
 * What do you really want?
 * Why do you really want it?
 * How does it feel to have what you really want?
-* Where are you now?
+* Where is your identity now?
+* How do remove your resistance to the unknown identity?
 * Whom are you committed to being to create it?
 * What are you committed to doing to attain it?
 * How would you describe your commitment?
