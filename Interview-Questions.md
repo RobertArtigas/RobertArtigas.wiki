@@ -83,7 +83,7 @@ From the _viewpoint of the employer_, this gives you some guidance as to some qu
 
 ## 
 
-### How can I be of service with my knowledge and talent?
+### How can I provide the best service with my knowledge and talent?
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
