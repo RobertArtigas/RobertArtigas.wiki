@@ -27,6 +27,10 @@ If we quest through uncertainty, we generate the possibility of success.
 
 If your business idea or career path is considered slightly radical, that’s a good sign you’re on the right track.
 
+If you’re in unthinkable territory, you’re either completely wrong or too far ahead. For commercial purposes, the result is the same.
+
+You don’t want to get too far outside the window though if your goal is business success. There is an ideal amount of innovation for commercial success. I think the ratio is about 90% copy, 10% radical.
+
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
