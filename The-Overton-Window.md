@@ -37,9 +37,6 @@ You don’t want to get too far outside the window though if your goal is busine
 
 ## 
 
-**What will you ask yourself when you look yourself in the mirror tomorrow morning?**
-<br/>
-
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
