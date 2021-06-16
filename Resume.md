@@ -72,6 +72,8 @@
 
 ## 
 
+### What is the truest, highest expression of myself that I can be?
+
 <!-- | High School | Technical Institute | Business Computer Programming | Sarasota | -->
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
