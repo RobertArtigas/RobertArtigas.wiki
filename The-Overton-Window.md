@@ -35,6 +35,11 @@ If you’re in unthinkable territory, you’re either completely wrong or too fa
 
 You don’t want to get too far outside the window though if your goal is business success. There is an ideal amount of innovation for commercial success. I think the ratio is about 90% copy, 10% radical.
 
+<br/><br/><br/>
+## 
+
+**What will you ask yourself when you look yourself in the mirror tomorrow morning?**
+<br/>
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
