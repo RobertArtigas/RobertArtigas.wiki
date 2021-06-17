@@ -36,7 +36,7 @@ If you’re in unthinkable territory, you’re either completely wrong or too fa
 You don’t want to get too far outside the window though if your goal is business success. There is an ideal amount of innovation for commercial success. I think the ratio is about 90% copy, 10% radical.
 
 ## 
-### Success is not personal, success is structural! Be the identity you want to be!
+### Success is not personal, success is structural! Choose the identity you want to be!
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
