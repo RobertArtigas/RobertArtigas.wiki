@@ -45,7 +45,7 @@
   * **Replaceability** - Degree to which a product can replace another specified software product for the same purpose in the same environment.
 
 ## 
-### Money is a measurement system.<br/>It measures the value you have given to someone else in a way they want to pay for it!
+### Money is a measurement system. It is a way to exchange products and services.<br/>It measures the value you have given to someone else in a way they want to pay for it!
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
