@@ -1,7 +1,7 @@
 # Business Analyst
 
 ## How do you define a requirement?
-* A requirement is defined as a usable representation of a need.
+A requirement is defined as a usable representation of a need.
 ## 
 
 ## 
