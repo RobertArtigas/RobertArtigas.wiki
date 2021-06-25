@@ -21,7 +21,7 @@ It is a matrix used to trace requirements. It provides forward and backward trac
 **RANKING** is another used technique where you rank requirements on an ordinal scale, giving each one a different numerical value based on its importance.<br/>
 **KANO** analysis is a technique for prioritization of requirements, based on the satisfaction of the stakeholders (basic: dissatisfiers, performance: satisfiers, excitement: delighters). 
 ## What are the different documents that you have to capture the requirements?
-Business Requirement Document [BRD], (business requirements) Functional Requirement Document [FRD] (functional and non-functional requirements), Use Case Document [UCD] (use cases), Activity Diagrams Document [ADD] (flow of events), Wire Frame Documents [WFD] (mock ups), EPICs/User Stories Document [USD] (agile methodology),
+Business Requirement Document **[BRD]** (business requirements), Functional Requirement Document **[FRD]** (functional and non-functional requirements), Use Case Document **[UCD]** (use cases), Activity Diagrams Document **[ADD]** (flow of events), Wire Frame Documents **[WFD]** (mock ups), EPICs/User Stories Document **[USD]** (agile methodology),
 ## 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
