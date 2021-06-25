@@ -1,12 +1,27 @@
 # Business Analyst
 
-## How do you define a requirement?
+## How do you define a business requirement?
 A requirement is defined as a usable representation of a business need.
 ## What is the difference between a business and a functional requirement?
 Business requirements represent the business needs, goals, objectives, and outcomes. [What?]<br/>
 Functional requirements describes what the system must do to achieve the business requirements. [How?]
-
-
+## What is a non-functional requirement?
+A non-functional requirement is often used for quality measurements and constraints.
+## What is a business rule?
+A business rule is a specific, testable directive that is a criterion for guiding behavior, shaping judgements, or making decisions.
+## What are the requirement investigation techniques you have used in the past?
+Workshops (key personnel), interviews (individual and group), observation (passive and active), document analysis, process analysis, focus groups, brain storming, prototyping, survey or questionnaire. 
+## What is the difference between verification and validation of a requirement?
+Verification refers to ensuring the requirement meets the quality standards and is fit for purpose. Whether the requirement is clear, consistent, complete, testable, unambiguous, and understandable to the stakeholders.<br/>
+Validation refers to whether the requirement is aligned to the business need, goal, outcome and whether it supports the delivery of needed value.
+## What is RTM or requirement traceability matrix?
+It is a matrix used to trace requirements. It provides forward and backward traceability. It helps faster impact analysis and reliable assessment to ensure all the business requirements are covered.
+## What is the technique for requirement prioritization?
+MOSCOW is one of the most commonly used technique where requirements are classified as 1) MUST (mandatory), 2) SHOULD (of high priority), 3) COULD (preferred but not necessary), 4) WOULD (can be postponed and suggested for future execution).
+RANKING is another used technique where you rank requirements on an ordinal scale, giving each one a different numerical value based on its importance.
+KANO analysis is a technique for prioritization of requirements, based on the satisfaction of the stakeholders (basic: dissatisfiers, performance: satisfiers, excitement: delighters). 
+## What are the different documents that you have to capture the requirements?
+Business Requirement Document [BRD], (business requirements) Functional Requirement Document [FRD] (functional and non-functional requirements), Use Case Document [UCD] (use cases), Activity Diagrams Document [ADD] (flow of events), Wire Frame Documents [WFD] (mock ups), EPICs/User Stories Document [USD] (agile methodology),
 ## 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
