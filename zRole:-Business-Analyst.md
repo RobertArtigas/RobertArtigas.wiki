@@ -17,7 +17,7 @@ Validation refers to whether the requirement is aligned to the business need, go
 ## What is RTM or requirement traceability matrix?
 It is a matrix used to trace requirements. It provides forward and backward traceability. It helps faster impact analysis and reliable assessment to ensure all the business requirements are covered.
 ## What is the technique for requirement prioritization?
-**MOSCOW** is one of the most commonly used technique where requirements are classified as 1) MUST (mandatory), 2) SHOULD (of high priority), 3) COULD (preferred but not necessary), 4) WOULD (can be postponed and suggested for future execution).<br/>
+**MOSCOW** is one of the most commonly used technique where requirements are classified as 1) _MUST_ (mandatory), 2) _SHOULD_ (of high priority), 3) _COULD_ (preferred but not necessary), 4) _WOULD_ (can be postponed and suggested for future execution).<br/>
 **RANKING** is another used technique where you rank requirements on an ordinal scale, giving each one a different numerical value based on its importance.<br/>
 **KANO** analysis is a technique for prioritization of requirements, based on the satisfaction of the stakeholders (basic: dissatisfiers, performance: satisfiers, excitement: delighters). 
 ## What are the different documents that you have to capture the requirements?
