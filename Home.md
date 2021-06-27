@@ -15,7 +15,7 @@ Your level of success, will rarely exceed your level of personal development, be
 ## Facts that you might find informative.
 
 * [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume)
-* [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume)
+* [Interview Questions](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Questions)
 * [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume)
 
 ## 
