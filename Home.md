@@ -15,6 +15,8 @@ Your level of success, will rarely exceed your level of personal development, be
 ## Facts that you might find informative.
 
 * [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume)
+* [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume)
+* [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume)
 
 ## 
 “You are not a drop in the ocean. You are the entire ocean in a drop.”
