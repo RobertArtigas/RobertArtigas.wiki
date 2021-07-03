@@ -1,4 +1,4 @@
-# How to end a meeting
+# How to End a Meeting
 
 1) What did we decide here? (leadership)
 2) Who needs to know? (management)
