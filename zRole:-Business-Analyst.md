@@ -24,6 +24,8 @@ It is a matrix used to trace requirements. It provides forward and backward trac
 Business Requirement Document **[BRD]** (business requirements), Functional Requirement Document **[FRD]** (functional and non-functional requirements), Use Case Document **[UCD]** (use cases), Activity Diagrams Document **[ADD]** (flow of events), Wire Frame Documents **[WFD]** (mock ups), EPICs/User Stories Document **[USD]** (agile methodology).
 ## 
 
+### If it is to be, it is up to me.
+
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
