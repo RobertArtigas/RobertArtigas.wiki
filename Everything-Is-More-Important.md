@@ -2,7 +2,7 @@
 
 Everything Is More Important Than Everything Else (**EMITEE**) is better known in popular conversation as "multitasking", and there is plenty of evidence in both psychological and neuroscientific journals that categorically state that "human brains don't work that way".  
 
-I think that's the choice made by individuals, and the prime reason that anyone might have trouble focusing on any task for any period of time, not something that's external to who they are. The "multitasking" habit is acquired by the repetition of interruptions in sequential tasks. The "multitasking" habit can be reversed by the removal of interruptions in sequential tasks.
+I think that's the choice made by individuals, and the prime reason that anyone might have trouble focusing on any task for any period of time, not something that's external to who they are. The "multitasking" habit is acquired by the repetition of interruptions in sequential tasks. The "multitasking" habit can be reversed by the removal of interruptions in sequential tasks. Focusing only on one of those sequential tasks until you get to an appropriate stopping point.
 
 You "live" your habits every day, whether you are conscious of them or not.
 
