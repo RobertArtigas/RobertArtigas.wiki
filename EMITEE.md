@@ -1,0 +1,19 @@
+# EMITEE
+
+Everything Is More Important Than Everything Else (**EMITEE**) is better known in the common parlance as "multitasking", and there is plenty of evidence in both psychological and neuroscientific journals that categorically state that "humans don't work that way".  
+
+I think that's the choice made by individuals, and the prime reason that anyone might have trouble focusing on any task for any period of time, not something that's external to who they are. "Multitasking" is a habit acquired by repetition of interruptions in sequential tasks. The "multitasking" habit can be reversed by removing of interruptions in sequential tasks. You "live" your habits, whether you are conscious of them or not.
+
+We've done it to ourselves by our choices. We bought into an unscientific, unproven, lack of facts "statement" that sounded "productive". 
+
+Our employers have done it to us by their choice, by continuously repeating the "statement" without hesitation, because it sounds like they are getting more work from us as employees, per unit of time that they have to pay for as an exchange for the work they want completed.
+
+We all made choices here, we were all complicit in the actions we took. Something for nothing, (in the past, present, or future) will never work as a process. A substantial energy exchange is always required to achieve any effective, and meaningful result. 
+
+## 
+### 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
