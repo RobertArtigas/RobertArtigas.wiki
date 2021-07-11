@@ -10,6 +10,8 @@ Our employers have done it to us by their choice, by continuously repeating the 
 
 We all made choices here, we were all complicit in the actions we took. Something for nothing, (in the past, present, or future) will never work as a process. A substantial energy exchange is always required to achieve an effective and meaningful result. 
 
+Your move now.
+
 ## 
 ### 
 
