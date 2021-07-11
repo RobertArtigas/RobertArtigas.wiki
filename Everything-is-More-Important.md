@@ -6,7 +6,7 @@ I think that's the choice made by individuals, and the prime reason that anyone 
 
 You "live" your habits every day, whether you are conscious of them or not.
 
-We've done it to ourselves by our choice. We bought into an unscientific, unproven, lack of facts, popular "statement" that sounded "productive" in its face. 
+We've done it to ourselves as employees by our choice. We bought into an unscientific, unproven, lack of facts, popular "statement" that sounded "productive" in its face. 
 
 Our employers have done it to us by their choice, by continuously repeating the popular "statement" without proof, because it sounds like they are getting more work from us as employees, per unit of time that they have to pay for, as an exchange for the work they want completed.
 
