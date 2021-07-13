@@ -15,7 +15,7 @@ We all made choices here, we were all complicit in the actions we took. Somethin
 It is your move now. What action are you going to take?
 
 ## 
-### Motivation to accomplish your goal means: 1) Activation, 2) Persistence, and 3) Intensity.</br>If not now, then when?
+### Motivation to accomplish your goal means: 1) Activation, 2) Persistence, and 3) Intensity.<br/>If not now, then when?
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
