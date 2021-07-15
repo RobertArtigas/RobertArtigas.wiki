@@ -26,6 +26,10 @@ Business Requirement Document **[BRD]** (business requirements), Functional Requ
 
 ### If it is to be, it is up to me.
 
+### Non-duality is the great falsifier. If you can grok non-duality, you have the tool you need to dismantle the entire dream-state universe. But just having a conceptual grasp of non-duality means nothing in itself, you have to put it to work, and that work is the destruction of everything. Having the weapon that destroys the universe means nothing if you don’t pull the trigger.
+
+-Jedvaita: The Way the World Unfolds (2025)
+
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
