@@ -15,7 +15,7 @@ _Please ponder what your choices are: Is the least experienced person on the com
 
 ## Performance vs Clean Code
 
-Do not choose between 2 opposite approaches while excluding the middle. 1) Make it work, 2) make it beautiful (IE, readable, testable & maintainable),
+Do not choose between the two opposite approaches while excluding the middle. 1) Make it work, 2) make it beautiful (IE, readable, testable & maintainable),
 3) measure if and where exactly it actually goes too slow, and 4) optimize only those parts for speed, even if it has an impact on the beauty you got in step 2.
 
 In most modern programming (embedded, game programming, and such being exceptions), there is no need for premature optimizations. You only need to speed up the things that are measurably too slow.
