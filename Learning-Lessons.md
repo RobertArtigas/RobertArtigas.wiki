@@ -9,3 +9,6 @@
 7. Money is not everything. It's a means to your purpose.
 8. Look for the good in everything.
 
+## 
+
+### If it is to be, it is up to me.
