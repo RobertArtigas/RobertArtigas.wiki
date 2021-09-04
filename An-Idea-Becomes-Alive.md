@@ -22,12 +22,19 @@ There is an invested interest in the Status Quo. The energy, the thought, the en
 
 I just want to spend my energy in something that is a sure thing. To know that I am going to be right, no matter what. That way I impress other people and my ego is satisfied. That type of perspective and motivation seem to be driving forces for the "Status Quo". And my last check on the health of the "Status Quo", it seems to be thriving. 
 
-The, "you need to continuously learn new skills" and "earn your place every day", takes a backseat in some perspectives, due to the cost of admission into that mindset every day. And notice the words, the cost of admission, is just a choice. A choice into a mindset. Nothing more. You are the one making that choice and the additional choice of how much for your goal. You are also comparing the results to what your goals are. Nobody gets to tell you this, and you are responsible for those results.
+The, "you need to continuously learn new skills" and "earn your place every day", takes a backseat in some perspectives, due to the cost of admission into that mindset every day. And notice the words, the cost of admission, is just a choice. A choice into a mindset and perspective. Nothing more. You are the one making that choice and the additional choice of how much for your goal. You are also comparing the day-to-day results to what your goals are. Nobody gets to tell you this, and you are responsible for those choices and results.
 
-You are responsible. No one else is responsible.
+**You are responsible. No one else is responsible.**
 
-## It's alive
+## It's alive!
 
+Then your idea becomes alive. You never notice when the exact moment this happens. The realization just happens that it is alive. And that it was brought to life, by the though energy spent on it. The time, effort, and money you spend on it. So what did you and your surrounding folks "feed" your idea. The folks that surround you, those that are important to you, influence what you do. Consciously or subconsciously. Most of the time subconsciously. 
+
+You also realize that your idea has become part of you. That it has become part of your identity. Of whom and what you are. And then it will become very apparent of those who are "in" your tribe. They will recognize who you are. They will recognize what you want.
+
+## Who are you? What do you want?
+
+If you look at all good story telling, from classical to modern, those two questions persist. Even in the movie "V", the guy with the mask, asks those questions. Most movies as of late, even the "fantasy" ones by Marvel and DC seem to be examining those "character" questions hidden in the exploration of the individuals with some type "special" skill or ability, from the "natural" to the "mechanical". And you can tell by the box office results that those questions are important to most of us.
 
 
 
