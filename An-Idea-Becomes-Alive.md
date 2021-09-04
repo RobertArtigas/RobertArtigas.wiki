@@ -1,6 +1,10 @@
 # An Idea Becomes Alive
 
-Let's start with a quote
+First, they ignore you,</br>
+then they laugh at you,</br>
+then they fight you,</br>
+then you win.</br>
+-Mahatma Gandhi
 
 
 ## 
