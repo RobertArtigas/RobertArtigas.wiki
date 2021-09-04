@@ -6,7 +6,7 @@ then they fight you, <br/>
 then you win. <br/>
 _-Mahatma Gandhi_
 
-**Taking that above quote and applying it to any other endeavor, and specifically to computer technical maters, it becomes:**
+**Taking that above quote, paraphrasing it, and applying it to any other endeavor, and specifically to computer technical maters, it becomes:**
 
 First, they will ignore your idea, <br/>
 then they will laugh at your idea, <br/>
