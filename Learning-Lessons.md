@@ -10,8 +10,8 @@
 8. Look for the good in everything.
 
 ## 
-
-### If it is to be, it is up to me.
+### 
+If it is to be, it is up to me.
 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
