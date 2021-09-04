@@ -4,7 +4,7 @@ First, they ignore you, <br/>
 then they laugh at you, <br/>
 then they fight you, <br/>
 then you win. <br/>
--Mahatma Gandhi
+_-Mahatma Gandhi_
 
 **Taking that above quote and applying it to any other endeavor, and specifically to computer technical maters, it becomes:**
 
