@@ -20,7 +20,8 @@
   * Not to apply theory of engineering and best practices? When failing on that previous point
 
 ## 
-### The only true metric of success in software engineering is customer satisfaction using scientific principles, so it becomes repeatable.
+### 
+The only true metric of success in software engineering is customer satisfaction using scientific principles, so it becomes repeatable.
 
 
 
