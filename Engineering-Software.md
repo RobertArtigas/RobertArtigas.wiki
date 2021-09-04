@@ -22,6 +22,12 @@
 ## 
 ### The only true metric of success in software engineering is customer satisfaction using scientific principles, so it becomes repeatable.
 
+### First, they will ignore your idea,
+Then they will laugh at your idea,
+Then they will fight your idea,
+Finally, it will become their idea,
+And then you win.
+
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
