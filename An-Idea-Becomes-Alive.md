@@ -16,7 +16,13 @@ and then your idea wins. <br/>
 
 ## Status Quo
 
-The existing state of affairs never dies an easy death, it struggles to stay alive, like any living entity, without any regards to the actual state and accuracy of facts.
+The existing state of affairs never dies an easy death, it struggles to stay alive, like any living entity, without any regards to the actual truth and accuracy of facts. This might be specially true, in scientific endeavors of any kind.
+
+There is an invested interest in the Status Quo. The energy, the thought, the endless discussions, the money, the development, the reputation. Then, there is the simple observation, that most perspectives put a negative premium on being incorrect. 
+
+I just want to spend my energy in something that is a sure thing. To know that I am going to be right, no matter what. That way I impress other people and my ego is satisfied. That type of perspective and motivation seem to be driving forces for the "Status Quo". And my last check on the health of the "Status Quo" is that is seems to be thriving.
+
+
 
 ## 
 
