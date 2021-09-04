@@ -71,8 +71,8 @@
 
 
 ## 
-
-### What is the truest, highest expression of myself that I can be?
+### 
+What is the truest, highest expression of myself that I can be?
 
 <!-- | High School | Technical Institute | Business Computer Programming | Sarasota | -->
 
