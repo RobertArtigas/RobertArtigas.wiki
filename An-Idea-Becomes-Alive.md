@@ -13,6 +13,7 @@ then they will laugh at your idea, <br/>
 then they will fight your idea, <br/>
 finally, it will become their idea, <br/>
 and then your idea wins. <br/>
+_-Roberto Artigas y Soler_
 
 ## Status Quo
 
