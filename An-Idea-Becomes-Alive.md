@@ -39,7 +39,7 @@ If you look at all good story telling, from classical to modern, those two quest
 
 And the answers to those two questions will eventually define your character epitaph. And while you are still alive, you can change those answers. In the surrounding reality, how would you answer those two questions, for yourself and for the members of your tribe. What would you write for your character epitaph? Realizing that you will be your worst critic, as an exercise, write your own, and that of your closest tribe members. At the very least, you will provide perspective to yourself. At most, you will be providing yourself the actions to do to improve your epitaph.
 
-**Recall that it is all your choice. It will always be your choice.**
+**It is all your choice. It will always be your choice.**
 
 ## 
 
