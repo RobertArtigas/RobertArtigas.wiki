@@ -12,7 +12,8 @@
 10. Remember that you can do this!
 
 ## 
-### Above everything else, your passion always wins.
+### 
+Above everything else, your passion always wins.
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
