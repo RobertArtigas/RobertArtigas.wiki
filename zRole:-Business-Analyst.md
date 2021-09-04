@@ -23,10 +23,10 @@ It is a matrix used to trace requirements. It provides forward and backward trac
 ## What are the documents available to capture the business requirements?
 Business Requirement Document **[BRD]** (business requirements), Functional Requirement Document **[FRD]** (functional and non-functional requirements), Use Case Document **[UCD]** (use cases), Activity Diagrams Document **[ADD]** (flow of events), Wire Frame Documents **[WFD]** (mock ups), EPICs/User Stories Document **[USD]** (agile methodology).
 ## 
-
-### Non-duality is the great falsifier. If you can grok non-duality, you have the tool you need to dismantle the entire dream-state universe. But just having a conceptual grasp of non-duality means nothing in itself, you have to put it to work, and that work is the destruction of everything. <BR/>Having the weapon that destroys the universe means nothing if you don’t pull the trigger.
-
--Jedvaita: The Way the World Unfolds (2025)
+### 
+Non-duality is the great falsifier. If you can grok non-duality, you have the tool you need to dismantle the entire dream-state universe. But just having a conceptual grasp of non-duality means nothing in itself, you have to put it to work, and that work is the destruction of everything. <BR/>
+Having the weapon that destroys the universe means nothing if you don’t pull the trigger.
+_-Jedvaita: The Way the World Unfolds (2025)_
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
