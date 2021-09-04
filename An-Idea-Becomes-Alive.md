@@ -25,7 +25,7 @@ I just want to spend my energy in something that is a sure thing. To know that I
 
 The, "you need to continuously learn new skills" and "earn your place every day", takes a backseat in some perspectives, due to the cost of admission into that mindset every day. And notice the words, the cost of admission, is just a choice. A choice into a mindset and perspective. Nothing more. You are the one making that choice and the additional choice of how much for your goal. You are also comparing the day-to-day results to what your goals are. Nobody gets to tell you this, and you are responsible for those choices and results.
 
-**You are responsible. No one else is responsible.**
+**You are responsible. You will always be responsible.**
 
 ## It's alive!
 
