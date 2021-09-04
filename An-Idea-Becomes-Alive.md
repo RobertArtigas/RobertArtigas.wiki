@@ -31,7 +31,7 @@ The, "you need to continuously learn new skills" and "earn your place every day"
 
 Then your idea becomes alive. You never notice when the exact moment this happens. The realization just happens that it is alive. And that it was brought to life, by the though energy spent on it. The time, effort, and money you spend on it. So what did you and your surrounding folks "feed" your idea. The folks that surround you, those that are important to you, influence what you do. Consciously or subconsciously. Most of the time subconsciously. 
 
-You also realize that your idea has become part of you. That it has become part of your identity. Of whom and what you are. And then it will become very apparent of those who are "in" your tribe. They will recognize who you are. They will recognize what you want.
+You also realize that your idea has become part of you. That it has become part of your identity. Of whom and what you are. And then it will become very apparent of those who are in your tribe. They will recognize who you are. They will recognize what you want.
 
 ## Who are you? What do you want?
 
@@ -43,7 +43,9 @@ And the answers to those two questions will eventually define your character epi
 
 ## 
 
-### First they will ignore your idea, then they will laugh at your idea, then they will fight your idea, finally it will become their idea, and then your idea wins.
+### By design, ego is your stage-one operating system, like a safe-mode computer boot-up protocol designed to guide you safely through startup and upgrades, so you can transition to stage-two, a fully interactive OS on which you can run your own program and do your own thing. Transitioning to stage-two at this late date, after you’ve spent your life in safe-mode, means reformatting your drives and rebooting into a new, non-local, cloud-based OS. Only then can you find out who and what and where you really are, and run your own unique program.
+
+-Jedvaita: The Way the World Unfolds (2025)
 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
