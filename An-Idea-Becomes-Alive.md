@@ -31,7 +31,7 @@ The, "you need to continuously learn new skills" and "earn your place every day"
 
 Then your idea becomes alive. You never quite notice the exact moment this happens. The realization just happens after it is alive. That it was brought to life, by the though energy spent on it. The time, effort, and money you spend on it. So what did you and your surrounding folks "feed" your idea. The folks that surround you, those that are most important to you, influence what you do. Consciously or subconsciously. Most of the time subconsciously. 
 
-You also realize that your idea has become part of you. That it has become part of your identity. Of whom and what you are. And then it will become very apparent for those who are in your tribe. They will recognize who you are. They will recognize what you want.
+You also realize that your idea has become part of you. That it has become part of your identity. Of whom and what you are. And then it will become very apparent for those folks who are in your tribe. They will recognize who you are. They will recognize what you want.
 
 ## Who are you? What do you want?
 
