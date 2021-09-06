@@ -29,9 +29,17 @@ In short, Stoicism is **a philosophy of personal ethics** that enables the indiv
 10. _Apply what you learn._ ‘’Don’t just say you have read books. Show that through them you have learned to think better, to be a more discriminating and reflective person. Books are the training weights of the mind. They are very helpful, but it would be a bad mistake to suppose that one has made progress simply by having internalized their contents.’’ – Epictetus
 
 ## 
-
+###
 **What will you ask yourself when you look yourself in the mirror tomorrow morning?**
 <br/>
+
+"The time has come," the Walrus said, <br/>
+   "To talk of many things: <br/>
+Of shoes—and ships—and sealing-wax— <br/>
+   Of cabbages—and kings— <br/>
+And why the sea is boiling hot— <br/>
+   And whether pigs have wings." <br/>
+_Lewis Carroll - 1832-1898_
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
