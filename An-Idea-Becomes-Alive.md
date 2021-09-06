@@ -23,7 +23,7 @@ There is an invested interest in the Status Quo. The energy, the thought, the en
 
 I just want to spend my energy on something that is a sure thing. To know that I am going to be right, no matter what. That way I impress other people and my ego is satisfied. That type of perspective and motivation seem to be driving forces for the "Status Quo". And my last check on the health of the "Status Quo", it seems to be thriving. 
 
-The, "you need to continuously learn new skills" and "earn your place every day", takes a backseat in some perspectives, due to the cost of admission into that mindset every day. Notice the words, the cost of admission, is just a choice. A choice into a mindset and perspective. Nothing more. You are the one making that choice, and the additional choice of _how much_ for your goals. You are also comparing the day-to-day results to what your goals are. Nobody gets to tell you this, and you are responsible for those choices and results.
+The, "you need to continuously learn new skills" and "earn your place every day", takes a backseat in some perspectives, due to the cost of admission into that mindset every day. Notice the words, the cost of admission, is just a choice. A choice into a mindset and perspective. Nothing more. You are the one making that choice, and the additional choice of _how much_ for your goals. You are also comparing the day-to-day results of that choice to what your goals are. Nobody gets to tell you this, and you are responsible for those choices and results.
 
 **You are responsible. You will always be responsible.**
 
