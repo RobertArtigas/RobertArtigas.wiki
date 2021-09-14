@@ -10,7 +10,7 @@
 
 * Packaging: How do you present yourself?
 
-<br/><br/><br/>
+<br/><br/>
 ## 
 **If today were the last day of your life, would you want to be doing what you are doing right now?**
 <br/>
