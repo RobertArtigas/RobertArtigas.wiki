@@ -1,7 +1,7 @@
 # Politics
 
-It is better to be violent, if there is violence in our hearts, than to put on the cloak of nonviolence to cover impotence.
-Mahatma Gandhi
+It is better to be violent, if there is violence in our hearts, than to put on the cloak of nonviolence to cover impotence. </br>
+**Mahatma Gandhi**
 
 One of the penalties for refusing to participate in politics is that you end up being governed by your inferiors.
 Plato
