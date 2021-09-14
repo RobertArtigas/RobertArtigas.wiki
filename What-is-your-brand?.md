@@ -14,6 +14,7 @@
 ## 
 **If today were the last day of your life, would you want to be doing what you are doing right now?**
 <br/>
+https://www.brainyquote.com/topics/politics-quotes
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
