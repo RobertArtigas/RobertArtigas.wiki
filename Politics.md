@@ -3,6 +3,13 @@
 It is better to be violent, if there is violence in our hearts, than to put on the cloak of nonviolence to cover impotence. <br/>
 **Mahatma Gandhi**
 
+We may never be strong enough to be entirely nonviolent in thought, word and deed. But we must keep nonviolence as our goal and make strong progress towards it. <br/>
+**Mahatma Gandhi** 
+
+Nonviolence is the first article of my faith. It is also the last article of my creed. <br/>
+**Mahatma Gandhi**
+
+
 ##
 ### 
 
