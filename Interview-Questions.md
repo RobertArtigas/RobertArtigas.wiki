@@ -1,5 +1,5 @@
 
-# Interview Questions
+# Question Categories
 
 These are sample questions from numerous sources that the _person being interviewed_ can use as possible questions **AFTER** doing their due diligence research on the company they want to join. The research should give guidance as questions are appropriate to ask. That also depends on what company qualities you are looking for in your employment.
 
