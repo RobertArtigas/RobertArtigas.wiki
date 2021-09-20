@@ -1,4 +1,4 @@
-# Organizational Definition
+# Organizations
 
 * Why Do We Exist? 
 
