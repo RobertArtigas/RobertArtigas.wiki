@@ -14,11 +14,11 @@ An organization’s business definition.
 
 * Why Do We Do It?
 
-Why do we do what we do, the social mission?
+Why do we do what we do, what is the social mission?
 
 * How Will We Succeed? 
 
-Strategy – the collection of intentional decisions an organization makes to thrive.
+What are the collection of intentional strategic decisions an organization makes to thrive?
 
 * What is Most Important, Right Now?
 
