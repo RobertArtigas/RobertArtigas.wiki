@@ -4,7 +4,7 @@
 
 The underlying reason for being, the core purpose.
 
-* How Do We Behave? 
+### How Do We Behave? 
 
 The set of principles that guide our behaviors and decisions over time, preserving the essence of the organization
 
