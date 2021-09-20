@@ -8,23 +8,23 @@ The underlying reason for being, the core purpose.
 
 The set of principles that guide our behaviors and decisions over time, preserving the essence of the organization
 
-* What Do We Do?
+### What Do We Do?
 
 An organization’s business definition.
 
-* Why Do We Do It?
+### Why Do We Do It?
 
 Why do we do what we do, what is the social mission?
 
-* How Will We Succeed? 
+### How Will We Succeed? 
 
 What are the collection of intentional strategic decisions an organization makes to thrive?
 
-* What is Most Important, Right Now?
+### What is Most Important, Right Now?
 
 Every organization, if it wants to create a sense of alignment and focus, must have a single top priority within a given period of time.
 
-* Who Must Do What?
+### Who Must Do What?
 
 At some point, leaders need to clarify and unambiguously stipulate what their respective responsibilities are when they go back to work to do their jobs.
 
