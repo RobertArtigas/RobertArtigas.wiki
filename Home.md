@@ -12,7 +12,7 @@ Your level of success, will rarely exceed your level of personal development, be
 * What are you committed to doing to attain what you really want?
 * How would you describe your commitment?
 
-## Facts that you might find informative.
+## Informative Facts
 
 * [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume)
 * [Interview Questions](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Questions)
