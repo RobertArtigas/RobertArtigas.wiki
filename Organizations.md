@@ -30,9 +30,15 @@ At some point, leaders need to clarify and unambiguously stipulate what their re
 
 ## 
 ### 
+
+"Organizational health will one day surpass all other disciplines in
+ business as the greatest opportunity for improvement and competitive advantage."<br/>
+_**The Advantage**, by Patrick Lencioni_
+
+<!--
 “It would be an act of wisdom to depart immediately… but wisdom is itself the product of knowledge; and knowledge, unfortunately, is generally the product of foolish doings. So, to add to my own knowledge and to enhance my wisdom I shall remain another day, to see what occurs.” <br/>
 _― Roger Zelazny, quote from Creatures of Light and Darkness_
-
+-->
 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
