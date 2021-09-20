@@ -1,3 +1,5 @@
+# Organizational Definition
+
 * Why Do We Exist? 
 
 The underlying reason for being, the core purpose.
