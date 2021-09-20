@@ -1,4 +1,4 @@
-• Why Do We Exist? 
+  • Why Do We Exist? 
 
 The underlying reason for being, the core purpose.
 
