@@ -12,7 +12,7 @@ An organization’s business definition.
 
 * Why Do We Do It?
 
-Why do we do what we do -  Our Social Mission.
+Why do we do what we do, the social mission?
 
 * How Will We Succeed? 
 
