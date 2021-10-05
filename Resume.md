@@ -63,6 +63,7 @@
 | | | | |
 | | | __Books Read__ | *(Work in Process)* |
 | __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
+| | Programming | Automate the Boring Stuff with Python | 978-1-59327-9292-9 |
 | | Software Architecture | Cloud Strategy | 979-8-665-25304-6 |
 | | Software Architecture | The Software Architect Elevator | 978-1-492-07754-1 |
 | 03/06/2021 | Entrepreneurship | The Almanack of Naval Ravikant | 978-1-5445-1421-5 |
