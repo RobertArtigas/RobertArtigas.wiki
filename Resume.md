@@ -40,7 +40,7 @@
 
 | | | Employment History | |
 |:-----|:-----|:-----|:-----|
-| 06/2021-Now | [Merger] | Software Engineer II | Remote |
+| 06/2021-Now | <1099Pro|Sovos> | Software Engineer II | Remote |
 | 02/2018-Now | Breiner Co, Inc | Senior Programmer Developer | Remote |
 | 02/2012-02/2018 | Windowbook, Inc. | Testing / Programmer / Analyst | Remote |
 | 09/2010-01/2012 | Accelerated Design, Inc. | Analyst / Software Developer / DBA | Tucker, GA (Remote) |
