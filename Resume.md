@@ -62,7 +62,7 @@
 | | | | |
 | | | | |
 | | | | |
-| | | __Books Read__ | *(Work in Process)* |
+| | | __Books Read, Reading, To Be Read, Reference__ | *(Work in Process)* |
 | __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
 | | Code Generation | Practical Code Generation in .NET | 0-321-60678-7 |
 | | Code Generation | Code Generation in Microsoft .NET | 1-59059-137-2 |
