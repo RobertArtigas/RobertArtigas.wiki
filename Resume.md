@@ -71,7 +71,7 @@
 | | Software Architecture | The Software Architect Elevator | 978-1-492-07754-1 |
 | | Programming | Software Design X-Rays | 978-1-68050-272-5 |
 | | Programming | Your Code as a Crime Scene | 978-1-68050-038-7 |
-| | Programming | SQL Performance Explained | 978-1-9503078-2-5 |
+| | Programming | SQL Performance Explained | 978-3-9503078-2-5 |
 | | Patterns | SQL Antipatterns | 978-1-93435-655-5 |
 | | Patterns | Enterprise Solution Patterns Using Microsoft .NET | 0-7356-1839-9 |
 | | Patterns | Microservices Patterns | 978-1-61729-454-9 |
