@@ -69,6 +69,9 @@
 | | Programming | Automate the Boring Stuff with Python | 1-59327-9292-9 |
 | | Software Architecture | Cloud Strategy | 979-8-665-25304-6 |
 | | Software Architecture | The Software Architect Elevator | 978-1-492-07754-1 |
+| | Programming | Software Design X-Rays | 978-1-68050-272-5 |
+| | Programming | Your Code as a Crime Scene | 978-1-68050-038-7 |
+| | Patterns | Enterprise Solution Patterns Using Microsoft .NET | 0-7356-1839-9 |
 | 03/06/2021 | Entrepreneurship | The Almanack of Naval Ravikant | 978-1-5445-1421-5 |
 | Read | Software Architecture | 37 Things One Architect Knows about IT<br>Transformation : A Chief Architect's Journey | 978-1-5370-8298-1 |
 | Read | Data Modeling | The Data Modeling Handbook | 0-4710-5290-6 |
