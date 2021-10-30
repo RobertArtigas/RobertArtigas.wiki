@@ -63,10 +63,10 @@
 | | | | |
 | | | | |
 | | | __Books Read, Reading, To Be Read, Reference__ | *(Work in Process)* |
-| __Reading__ | __Reading Area__ | __Title__ | __ISBN__ |
+| __Status__ | __Reading Area__ | __Title__ | __ISBN__ |
 | | Programming | Developing Application Frameworks on .NET | 1-59059-288-3 |
 | | Code Generation | Practical Code Generation in .NET | 0-321-60678-7 |
-| | Code Generation | Code Generation in Microsoft .NET | 1-59059-137-2 |
+| Reading | Code Generation | Code Generation in Microsoft .NET | 1-59059-137-2 |
 | | Programming | Automate the Boring Stuff with Python | 1-59327-9292-9 |
 | | Software Architecture | Cloud Strategy | 979-8-665-25304-6 |
 | | Software Architecture | The Software Architect Elevator | 978-1-492-07754-1 |
