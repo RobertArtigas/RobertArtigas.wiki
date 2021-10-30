@@ -67,16 +67,16 @@
 | | Programming | [Developing Application Frameworks in .NET](https://github.com/Apress/developing-app-frameworks-in-.net) | 978-1-4302-0677-4 |
 | | Code Generation | [Practical Code Generation in .NET](https://www.phvis.com/) | 0-321-60678-7 |
 | Reading | Code Generation | [Code Generation in Microsoft .NET](https://github.com/Apress/code-generation-in-msft-.net) | 1-59059-137-2 |
-| | Programming | Automate the Boring Stuff with Python | 1-59327-9292-9 |
+| | Programming | [Automate the Boring Stuff with Python](https://github.com/ptambriz/Automate-the-Boring-Stuff-with-Python) | 1-59327-9292-9 |
 | | Software Architecture | Cloud Strategy | 979-8-665-25304-6 |
-| | Software Architecture | The Software Architect Elevator | 978-1-492-07754-1 |
-| | Programming | Software Design X-Rays | 978-1-68050-272-5 |
+| | Software Architecture | The Software Architect Elevator | 978-1-492-0754-1 |
+| | Programming | Software Design X-Rays | 978-1-68050-272-5 |7
 | | Programming | Your Code as a Crime Scene | 978-1-68050-038-7 |
 | | Programming | SQL Performance Explained | 978-3-9503078-2-5 |
 | | Patterns | SQL Antipatterns | 978-1-93435-655-5 |
 | | Patterns | Enterprise Integration Patterns | 0-321-20068-3 |
 | | Patterns | Enterprise Solution Patterns Using Microsoft .NET | 0-7356-1839-9 |
-| | Patterns | Microservices Patterns | 978-1-61729-454-9 |
+| | Patterns | Microservices Patterns | 978-1-61729-454-9 |[
 | | Microservices | Building Microservices | 978-1-449-95035-7 |
 | | Microservices | Designing Data-Intensive Applications | 978-1-449-37332-0 |
 | | Software Architecture | Become an Awesome Software Architect | 978-1-697-27106-5 |
