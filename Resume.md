@@ -64,6 +64,7 @@
 | | | | |
 | | | __Books Read, Reading, To Be Read, Reference__ | *(Work in Process)* |
 | __Status__ | __Reading Area__ | __Title__ | __ISBN__ |
+| | Programming | [Programming Language Pragmatics](https://github.com/intj-t/Programming-Language-Pragmatics) | 978-0-12410-409-9 |
 | | Patterns | [Language Implementation Patterns:<br/>Create Your Own Domain-Specific<BR/>and General Programming Languages](https://github.com/ghughal/software-development-ebooks) | 978-1-93435-645-6 |
 | | Reference | [The Definitive ANTLR 4 Reference](https://github.com/kun-song/the-definitive-antlr4-reference) | 978-1-93435-699-9 |
 | | Programming | [Developing Application Frameworks in .NET](https://github.com/Apress/developing-app-frameworks-in-.net) | 978-1-4302-0677-4 |
