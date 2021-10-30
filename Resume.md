@@ -65,7 +65,7 @@
 | | | __Books Read, Reading, To Be Read, Reference__ | *(Work in Process)* |
 | __Status__ | __Reading Area__ | __Title__ | __ISBN__ |
 | | Programming | [Developing Application Frameworks in .NET](https://github.com/Apress/developing-app-frameworks-in-.net) | 978-1-4302-0677-4 |
-| | Code Generation | Practical Code Generation in .NET | 0-321-60678-7 |
+| | Code Generation | [Practical Code Generation in .NET](https://www.phvis.com/) | 0-321-60678-7 |
 | Reading | Code Generation | [Code Generation in Microsoft .NET](https://github.com/Apress/code-generation-in-msft-.net) | 1-59059-137-2 |
 | | Programming | Automate the Boring Stuff with Python | 1-59327-9292-9 |
 | | Software Architecture | Cloud Strategy | 979-8-665-25304-6 |
