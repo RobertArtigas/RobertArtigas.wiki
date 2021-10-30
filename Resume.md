@@ -71,7 +71,7 @@
 | | Software Architecture | Cloud Strategy | 979-8-665-25304-6 |
 | | Software Architecture | The Software Architect Elevator | 978-1-492-0754-1 |
 | | Programming | Software Design X-Rays | 978-1-68050-272-5 |7
-| | Programming | Your Code as a Crime Scene | 978-1-68050-038-7 |
+| | Programming | [Your Code as a Crime Scene](https://github.com/kliph/your-code-as-a-crime-scene) | 978-1-68050-038-7 |
 | | Programming | [SQL Performance Explained](https://github.com/kymmt90/sql-performance-explained) | 978-3-9503078-2-5 |
 | | Patterns | [SQL Antipatterns](https://github.com/sql-anti-patterns/sql-anti-patterns.github.io) | 978-1-93435-655-5 |
 | | Patterns | [Enterprise Integration Patterns](https://github.com/vaquarkhan/vaquarkhan/blob/master/integration%20design%20pattern/Addison%20Wesley%20-%20Enterprise%20Integration%20Patterns%20-%20Designing%2C%20Building%20And%20Deploying%20Messaging%20Solutions%20-%20With%20Notes.pdf) | 0-321-20068-3 |
