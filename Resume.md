@@ -78,7 +78,7 @@
 | | Patterns | Enterprise Solution Patterns Using Microsoft .NET | 0-7356-1839-9 |
 | | Patterns | Microservices Patterns | 978-1-61729-454-9 |[
 | | Microservices | Building Microservices | 978-1-449-95035-7 |
-| | Microservices | Designing Data-Intensive Applications | 978-1-449-37332-0 |
+| | Microservices | [Designing Data-Intensive Applications](https://github.com/Yang-Yanxiang/Designing-Data-Intensive-Applications) | 978-1-449-37332-0 |
 | | Software Architecture | Become an Awesome Software Architect | 978-1-697-27106-5 |
 | 03/06/2021 | Entrepreneurship | The Almanack of Naval Ravikant | 978-1-5445-1421-5 |
 | Read | Software Architecture | 37 Things One Architect Knows about IT<br>Transformation : A Chief Architect's Journey | 978-1-5370-8298-1 |
