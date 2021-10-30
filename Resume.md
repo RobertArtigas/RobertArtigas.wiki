@@ -76,7 +76,7 @@
 | | Patterns | SQL Antipatterns | 978-1-93435-655-5 |
 | | Patterns | Enterprise Integration Patterns | 0-321-20068-3 |
 | | Patterns | Enterprise Solution Patterns Using Microsoft .NET | 0-7356-1839-9 |
-| | Patterns | Microservices Patterns | 978-1-61729-454-9 |[
+| | Patterns | [Microservices Patterns](https://github.com/microservices-patterns) | 978-1-61729-454-9 |[
 | | Microservices | [Building Microservices](https://github.com/nicholasjackson/building-microservices-youtube) | 978-1-449-95035-7 |
 | | Microservices | [Designing Data-Intensive Applications](https://github.com/Yang-Yanxiang/Designing-Data-Intensive-Applications) | 978-1-449-37332-0 |
 | | Software Architecture | Become an Awesome Software Architect | 978-1-697-27106-5 |
