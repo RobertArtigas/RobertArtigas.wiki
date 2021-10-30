@@ -74,7 +74,7 @@
 | | Programming | Your Code as a Crime Scene | 978-1-68050-038-7 |
 | | Programming | SQL Performance Explained | 978-3-9503078-2-5 |
 | | Patterns | SQL Antipatterns | 978-1-93435-655-5 |
-| | Patterns | Enterprise Integration Patterns | 0-321-20068-3 |
+| | Patterns | [Enterprise Integration Patterns](https://github.com/vaquarkhan/vaquarkhan/blob/master/integration%20design%20pattern/Addison%20Wesley%20-%20Enterprise%20Integration%20Patterns%20-%20Designing%2C%20Building%20And%20Deploying%20Messaging%20Solutions%20-%20With%20Notes.pdf) | 0-321-20068-3 |
 | | Patterns | Enterprise Solution Patterns Using Microsoft .NET | 0-7356-1839-9 |
 | | Patterns | [Microservices Patterns](https://github.com/microservices-patterns) | 978-1-61729-454-9 |[
 | | Microservices | [Building Microservices](https://github.com/nicholasjackson/building-microservices-youtube) | 978-1-449-95035-7 |
