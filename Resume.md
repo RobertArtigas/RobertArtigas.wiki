@@ -64,7 +64,7 @@
 | | | | |
 | | | __Books Read, Reading, To Be Read, Reference__ | *(Work in Process)* |
 | __Status__ | __Reading Area__ | __Title__ | __ISBN__ |
-| | Programming | Developing Application Frameworks in .NET | 978-1-4302-0677-4 |
+| | Programming | [Developing Application Frameworks in .NET](https://github.com/Apress/developing-app-frameworks-in-.net) | 978-1-4302-0677-4 |
 | | Code Generation | Practical Code Generation in .NET | 0-321-60678-7 |
 | Reading | Code Generation | Code Generation in Microsoft .NET | 1-59059-137-2 |
 | | Programming | Automate the Boring Stuff with Python | 1-59327-9292-9 |
