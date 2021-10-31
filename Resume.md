@@ -85,7 +85,7 @@
 | | Software Architecture | [Become an Awesome Software Architect](https://github.com/simskij/awesome-software-architecture) | 978-1-697-27106-5 |
 | 03/06/2021 | Entrepreneurship | [The Almanack of Naval Ravikant](https://acquirersmultiple.com/wp-content/uploads/2020/09/Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final-1.pdf) | 978-1-5445-1421-5 |
 | Read | Software Architecture | [37 Things One Architect Knows about IT<br>Transformation : A Chief Architect's Journey](https://github.com/ddneves/awesome-azure-learning/blob/master/topics/architecture.md) | 978-1-5370-8298-1 |
-| Read | [Data Modeling](http://www.databaseanswers.org/data_models/) | The Data Modeling Handbook | 0-4710-5290-6 |
+| Read | Data Modeling | [The Data Modeling Handbook](http://www.databaseanswers.org/data_models/) | 0-4710-5290-6 |
 
 
 ## 
