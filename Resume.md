@@ -98,7 +98,10 @@ _-Jedvaita: The Way the World Unfolds (2022)_ -->
 <!-- “It would be an act of wisdom to depart immediately… but wisdom is itself the product of knowledge; and knowledge, unfortunately, is generally the product of foolish doings. So, to add to my own knowledge and to enhance my wisdom I shall remain another day, to see what occurs.” <br/>
 _― Roger Zelazny, quote from Creatures of Light and Darkness_ -->
 
-What is the truest, highest expression of myself that I can be?
+<!-- What is the truest, highest expression of myself that I can be? -->
+
+“As to methods, there may be a million and then some, but principles are few. The man who grasps principles can successfully select his own methods. The man who tries methods, ignoring principles, is sure to have trouble.”<BR/>
+_― Harrington Emerson_
 
 <!-- | High School | Technical Institute | Business Computer Programming | Sarasota | -->
 
