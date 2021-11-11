@@ -100,7 +100,7 @@ _― Roger Zelazny, quote from Creatures of Light and Darkness_ -->
 
 <!-- What is the truest, highest expression of myself that I can be? -->
 
-“As to methods, there may be a million and then some, but principles are few. The man who grasps principles can successfully select his own methods. The man who tries methods, ignoring principles, is sure to have trouble.”<BR/>
+“Without ambition one starts nothing. Without work one finishes nothing. The prize will not be sent to you. You have to win it. The man who knows how will always have a job. The man who also knows why will always be his boss. As to methods there may be a million and then some, but principles are few. The man who grasps principles can successfully select his own methods. The man who tries methods, ignoring principles, is sure to have trouble.”<BR/>
 _― Harrington Emerson_
 
 <!-- | High School | Technical Institute | Business Computer Programming | Sarasota | -->
