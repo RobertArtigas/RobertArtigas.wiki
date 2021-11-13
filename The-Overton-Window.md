@@ -47,7 +47,7 @@ You can recall the New York major asking for COBOL programmers during the COVID-
 
 ## Process and Methods 
 
-So what does this mean to the normal employee programmer type person and their employer. 
+So what does this mean to the **_normal_** employee programmer type person and their **_normal_** employer type person. 
 
 There are always going to be new languages being created by programmers. A better, more efficient, shinier, and easier to deal language that will have a wonderfully more productive and less cost effect on the bottom line. And the programmer that are trained in this language will be few and more "expensive" than the normal programmers.
 
