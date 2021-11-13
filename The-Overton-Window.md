@@ -45,6 +45,8 @@ There are millions of code lines of COBOL programs, and the programmers to maint
 
 You can recall the New York major asking for COBOL programmers during the COVID-19 pandemic when their COBOL systems could not handle the additional "stress" and volume of individuals using their ancient systems. These systems were not designed, maintained, evolved, or tested over a large period of time. Maintenance programmers where "expensive" and not in the budget. And if they were put in the budget, there would be more taxes needed to pay for these programmer persons. So they saved money, and when they got a disaster, they did did the best they could with what they had. Choices and consequences. The government failed their motto of "Be prepared". But there was no way to "predict" that this would happen.
 
+## Process and Methods 
+
 So what does this mean to the normal employee programmer type person and their employer. 
 
 There are always going to be new languages being created by programmers. A better, more efficient, shinier, and easier to deal language that will have a wonderfully more productive and less cost effect on the bottom line. And the programmer that are trained in this language will be few and more "expensive" than the normal programmers.
@@ -52,8 +54,6 @@ There are always going to be new languages being created by programmers. A bette
 The business individuals will work on reducing their costs, so they will "ask" why the colleges and universities are not training these new language programmers. The learning institutions will respond. The number of these programmers for this new language will increase. The "expense" of these new programmers will decrease. The business folks will be happy. The amount of "ROI" for the programmers will decrease to a point that they will go to the next "better" language. 
 
 The cycle repeats. You can watch it happen over time. FORTRAN, COBOL, C, PASCAL, C++, and eventually C#, PYTHON. Look at the historical timeline of all languages that have existed. What has become popular and what has not become popular? 
-
-## Process and Methods 
 
 The process for code creation repeats (patterns), and the methods for code creation change (languages). Think about this principle. It is prevalent for everything you do and everything you are involved with.
 
