@@ -45,7 +45,7 @@ There are millions of code lines of COBOL programs, and the programmers to maint
 
 You can recall the New York major asking for COBOL programmers during the COVID-19 pandemic when their COBOL systems could not handle the additional "stress" and volume of individuals using their ancient systems. These systems were not designed, maintained, evolved, or tested over a large period of time. Maintenance programmers where "expensive" and not in the budget. And if they were put in the budget, there would be more taxes needed to pay for these programmer persons. So they saved money, and when they got a disaster, they did did the best they could with what they had. Choices and consequences. The government failed their motto of "Be prepared". But there was no way to "predict" that this would happen.
 
-## Process and Methods 
+## Processes and Methods 
 
 So what does this mean to the **_normal_** employee programmer type person and their **_normal_** employer type person. 
 
@@ -55,7 +55,7 @@ The business individuals will work on reducing their costs, so they will "ask" w
 
 The cycle repeats. You can watch it happen over time. FORTRAN, COBOL, C, PASCAL, C++, and eventually C#, PYTHON. Look at the historical timeline of all languages that have existed. What has become popular and what has not become popular? 
 
-The process for code creation repeats (patterns), and the methods for code creation change (languages). Think about this principle. It is prevalent for everything you do and everything you are involved with.
+The processes for code creation repeats (patterns), and the methods for code creation change (languages). Think about this principle. It is prevalent for everything you do and everything you are involved with.
 
 ## 
 ### 
