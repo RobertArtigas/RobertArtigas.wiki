@@ -53,13 +53,13 @@ And the favorite statement to explain these types of events, is that there was n
 
 So what does this mean to the **_normal_** employee programmer type person and their **_normal_** employer type person. 
 
-There are always going to be new languages being created by programmers. A better, more efficient, shinier, and easier to deal language that will have a wonderfully more productive and less cost effect on the bottom line. And the programmer that are trained in this language will be few and more "expensive" than the normal programmers.
+There are always going to be new languages being created by programmers. A better, more efficient, shinier, and easier to deal language that will have a wonderfully more productive and less cost effect on the bottom line. And the programmer that are trained in this language will be few and more _expensive_ than the normal programmers.
 
-The business individuals will work on reducing their costs, so they will "ask" why the colleges and universities are not training these new language programmers. The learning institutions will respond. The number of these programmers for this new language will increase. The "expense" of these new programmers will decrease. The business folks will be happy. The amount of "ROI" for the programmers will decrease to a point that they will go to the next "better" language. 
+The business individuals will work on reducing their costs, so they will _ask_ why the colleges and universities are not training these new language programmers. The learning institutions will respond. The number of these programmers for this new language will increase. The _expense_ of these new programmers will decrease. The business folks will be happy. The amount of **ROI** for the programmers will decrease to a point that they will go to the next _better_ language. 
 
 **_The cycle repeats._** You can watch it happen over time. FORTRAN, COBOL, C, PASCAL, C++, and eventually C#, PYTHON. Look at the historical timeline of all languages that have existed. What has become popular and what has not become popular? 
 
-The **processes** for code creation repeats (patterns), and the **methods** for code creation change (languages). Please take a small moment to think about this underlying principle. It is prevalent for everything you do and everything you are involved with.
+The **processes** for code creation repeats (**patterns**), and the **methods** for code creation change (**languages**). Please take a small moment to think about this underlying principle. It is prevalent for everything you do and everything you are involved with.
 
 ## 
 ### 
