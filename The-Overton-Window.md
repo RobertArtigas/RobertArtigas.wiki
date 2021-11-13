@@ -57,7 +57,7 @@ The business individuals will work on reducing their costs, so they will "ask" w
 
 The cycle repeats. You can watch it happen over time. FORTRAN, COBOL, C, PASCAL, C++, and eventually C#, PYTHON. Look at the historical timeline of all languages that have existed. What has become popular and what has not become popular? 
 
-The **processes** for code creation repeats (patterns), and the **methods** for code creation change (languages). Think about this principle. It is prevalent for everything you do and everything you are involved with.
+The **processes** for code creation repeats (patterns), and the **methods** for code creation change (languages). Please take a small moment to think about this underlying principle. It is prevalent for everything you do and everything you are involved with.
 
 ## 
 ### 
