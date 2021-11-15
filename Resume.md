@@ -60,7 +60,7 @@
 | College | State College of Florida | A.S. of Computer Programming and Analysis | Manatee-Sarasota |
 | High School | Technical Institute | Business Computer Programming | Sarasota |
 | | | | |
-| | | Being privileged to work hard for long hours <BR/>at something you think is worth doing is <BR/>the best kind of play.<BR/>_Robert A. Heinlein_ | |
+| | | Being privileged to work hard for long hours <BR/>at something you think is worth doing is the <BR/>best kind of play.<BR/>_Robert A. Heinlein_ | |
 | | | | |
 | | | __Books Read, Reading, To Be Read, Reference__ | *(Work in Process)* |
 | __Status__ | __Reading Area__ | __Title__ | __ISBN__ |
