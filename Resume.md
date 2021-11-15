@@ -68,7 +68,7 @@
 | | Software Architecture | [Model Driven Architecture](https://github.com/topics/model-driven-architecture) | 1-59059-31920-1 |
 | | Programming | [Programming Language Pragmatics](https://github.com/intj-t/Programming-Language-Pragmatics) | 978-0-12410-409-9 |
 | | Patterns | [Language Implementation Patterns:<br/>Create Your Own Domain-Specific and<BR/>General Programming Languages](https://github.com/ghughal/software-development-ebooks) | 978-1-93435-645-6 |
-| | Computer Languages | [The Definitive ANTLR 4 Reference](https://github.com/kun-song/the-definitive-antlr4-reference) | 978-1-93435-699-9 |
+| | Computer Languages | [The Definitive ANTLR 4 Reference](https://github.com/antlr) | 978-1-93435-699-9 |
 | | Programming | [Developing Application Frameworks in .NET](https://github.com/Apress/developing-app-frameworks-in-.net) | 978-1-4302-0677-4 |
 | | Code Generation | [Practical Code Generation in .NET](https://www.phvis.com/) | 0-321-60678-7 |
 | Reading | Code Generation | [Code Generation in Microsoft .NET](https://github.com/Apress/code-generation-in-msft-.net) | 1-59059-137-2 |
