@@ -57,7 +57,9 @@ There are always going to be new languages being created by programmers. A bette
 
 The business individuals will work on reducing their costs, so they will _ask_ why the colleges and universities are not training these new language programmers. The learning institutions will respond. The number of these programmers for this new language will increase. The _expense_ of these new programmers will decrease. The business folks will be happy. The amount of **ROI** for the programmers will decrease to a point that they will go to the next _better_ language. 
 
-**_The cycle repeats._** You can watch it happen over time. FORTRAN, COBOL, C, PASCAL, C++, and eventually C#, PYTHON. Look at the historical timeline of all languages that have existed. What has become popular and what has not become popular? How was each language born, how did it grow, how did it decay, and how did it finally die? Does this process make an "organic" system?
+**_The cycle repeats._** You can watch it happen over time. FORTRAN, COBOL, C, PASCAL, C++, and eventually C#, PYTHON. Look at the historical timeline of all languages that have existed. What has become popular and what has not become popular? 
+
+How was each language _born_, how did it _grow and mature_, how did it get _old_, and how did it finally _die_? Does this process make an "organic" system?
 
 The **processes** for code creation repeats (**patterns**), and the **methods** for code creation change (**languages**). Please take a small moment to think about this underlying principle. It is prevalent for everything you do and everything you are involved with.
 
