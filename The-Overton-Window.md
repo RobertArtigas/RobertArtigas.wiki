@@ -45,7 +45,7 @@ There are millions of code lines of COBOL programs, and the programmers to maint
 
 You can recall the New York major asking for COBOL programmers during the COVID-19 pandemic when their COBOL systems could not handle the additional **stress** and volume of individuals using their ancient systems. These systems were not designed, maintained, evolved, or tested over a large period of time. Maintenance programmers were **expensive** and not in the budget. And if they were put in the budget, there would be more **taxes** needed to pay for these programmer persons. 
 
-So they saved money, and when they got a disaster, they did did the best they could with what they had.<BR/>**_Choices, actions, and consequences._**<BR/>The government (that would be every individual in existence) failed their task of being prepared. 
+So they saved money, and when they got a disaster, they did did the best they could with what they had.<BR/>**_Choices, actions, and consequences._**<BR/>The government (_that would be every individual in existence_) failed their task of being prepared. 
 
 And the favorite statement to explain these types of events, is that there was no way, to predict that this unprecedented and unknown events would happen. Is this a rationalization, an excuse, or is it something else?
 
@@ -59,7 +59,7 @@ The business individuals will work on reducing their costs, so they will _ask_ w
 
 **_The cycle repeats._** You can watch it happen over time. FORTRAN, COBOL, C, PASCAL, C++, and eventually C#, PYTHON. Look at the historical timeline of all languages that have existed. What has become popular and what has not become popular? 
 
-How was each language _born_, how did it _grow and mature_, how did it get _old_, and how did it finally _die_? Does this process make an "organic" system?
+How was each language _born_, how did it _grow and mature_, how did it get _old_, and how did it finally _die_? Does this process make an "organic" like system?
 
 The **processes** for code creation repeats (**patterns**), and the **methods** for code creation change (**languages**). Please take a small moment to think about this underlying principle. It is prevalent for everything you do and everything you are involved with.
 
