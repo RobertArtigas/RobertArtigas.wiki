@@ -1,6 +1,6 @@
 Is **your idea** good? 
 
-We all have been approached, or been subjected to individuals that say: "This is my idea, what do you think?" The idea could be economic, political, religious, or any other subject. Then you are expected to come up with a response that is a _value_ judgement to their idea. This can leave you with an interesting choice, since _value_ judgements have a tendency to never match. The result normally is, a rather lengthy conversation whether you **are** or **are not** in agreement.
+We all have been approached, or been subjected to individuals that say: **"This is my idea, what do you think?"** The idea could be economic, political, religious, or any other subject. Then you are expected to come up with a response that is a _value_ judgement to their idea. This can leave you with an interesting choice, since _value_ judgements have a tendency to never match. The result normally is, a rather lengthy conversation whether you **are** or **are not** in agreement.
 
 If you **are not** in agreement, both individuals will tend to get defensive about their position, and the most conscious positive outcome you will get is an "Agreement to disagree!" Neither side is going to be convinced. One of the individuals will have thought about it more and will have a _better_ argument. So someone subconsciously will think they have _won_, and someone subconsciously will not be happy at having _lost_. 
 
