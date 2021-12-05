@@ -1,16 +1,24 @@
 Is your idea good? 
 
+We all have been approached, or been subjected to individuals that say: "This is my idea, what do you think?" The idea could be economic, political, religious, or any other subject. Then you are expected to come up with a response that is a "value" judgement to their idea. This can leave you with an interesting choice, since "value" judgements have a tendency to never match. The result normally is, a rather lengthy conversation whether you are or are not in agreement.
+
+If you are not in agreement, both individuals will tend to get defensive about their position, and the most conscious positive outcome you will get is an "Agreement to Disagree". Neither side is going to be convinced. Subconsciously, one of the individuals will have thought about it more and will have a better argument. So someone subconsciously will think they have "won", and someone subconsciously will not be happy at having "lost". 
+
+The reasons you are being asked are irrelevant. You have wasted a chunk of both individual's time without a meaningful outcome. 
+
+After this happening sporadically for a good chunk of my life, I now tend to resist giving a meaningless "opinion" or "value" judgement of any kind before doing some type of evaluation of what I am being asked about.
+
 ## Evaluation
 
-Here is how I will make the determination that **you think** your idea is good. 
+This is how I will make the determination that **you think** your idea is good. 
 
-_**Have you invested any time, effort, or money in your idea?**_ If you have, then I will believe that **you think** your idea is good. That does not mean that **I think** your idea is good, just that **you think** your idea is good. 
+_**Have you invested any time, effort, or money in your idea?**_ If you have, then I will believe that **you think** your idea is good. You have put **your idea** to the test of implementation. That does not mean that _**I think**_ your idea is good, just that _**you think**_ your idea is good. 
 
-After I make the determination of what you think of your idea, and it becomes apparent you value your idea (time, effort, or money), then will have a bunch of more questions about your idea.
+After I make the determination of what you think of your idea, and it becomes apparent you "value" your idea (time, effort, or money), then will have a bunch of more questions about your idea. What are the facts?
 
-What do you have to show for the implementation of your idea? How have you marketed your idea? How many individuals have you shown your idea in public? What were the responses to the public showings, blogs, webinars, and meet ups? Where is your market? What problem are you solving? How are you making your potential customer's life any easier? How does me, embracing this idea, make my life better?
+What do you have to show for the implementation of your idea? How have you marketed your idea? How many individuals have you shown your idea in public? What were the responses to the public showings, blogs, webinars, and meet ups? Where is your market? What problem are you solving? How are you making your potential customer's life any easier? How does me, embracing your idea idea, make my life better?
 
-If you have NOT spent any time, effort, or money on your idea, and your idea is not meaningful enough for you to attempt an implementation of it (there is no evidence of it), why should I believe you that even **you think** is a good idea?
+If you have NOT spent any time, effort, or money on **your idea**, and **your idea** is not meaningful enough for you to attempt an implementation of it (there is no evidence of it), do you even think that **your idea** a good idea? And if you do not believe in **your idea**, why should I believe in **your idea?**
 
 ## Implementation Wins
 
