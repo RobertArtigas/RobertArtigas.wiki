@@ -24,7 +24,7 @@ If you have NOT spent any time, effort, or money on **your idea**, and **your id
 
 **Your idea** by itself contains no value. Implementation of **your idea** might have value if there is a market for **your idea**.
 
-The _Patent Office_ and _Copyright Office_ will only give you their piece of paper on **your idea** for an implementation. The Patent Office generally goes with unique physical implementations of an idea. Normally some type of machinery. The Copyright Office goes with a unique, no prior art written implementation of an idea. Sometimes with a physical implementation. 
+The _Patent Office_ and _Copyright Office_ will only give you their piece of paper on **your idea** for an implementation. The Patent Office generally goes with unique physical implementations of an idea. Normally some type of machinery. The Copyright Office goes with a unique, no prior art, written implementation of an idea. Sometimes with a physical implementation. 
 
 The above statement is very generalized. But the requirement is normally an implementation of some kind for **your idea** for either office. 
 
