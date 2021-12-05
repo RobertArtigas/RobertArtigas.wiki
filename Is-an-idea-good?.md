@@ -1,5 +1,7 @@
 Is your idea good? 
 
+## Evaluation
+
 Here is how I will make the determination that **you think** your idea is good. 
 
 _**Have you invested any time, effort, or money in your idea?**_ If you have, then I will believe that **you think** your idea is good. That does not mean that **I think** your idea is good, just that **you think** your idea is good. 
