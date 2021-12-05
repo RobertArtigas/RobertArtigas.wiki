@@ -38,11 +38,11 @@ The ultimate arbitrator for **your idea** is the marketplace.
 
 ## Answer
 
-So next time that you say: "This is my idea, what do you think?" 
+So next time that you say: **"This is my idea, what do you think?"** 
 
 My answer will be, _**have you invested any time, effort, or money in your idea?**_
 
-**I am just going to deal with the _facts_.**
+_I am just going to deal with the facts!_
 
 ## 
 ### 
