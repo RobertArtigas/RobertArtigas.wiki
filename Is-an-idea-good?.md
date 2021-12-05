@@ -14,13 +14,28 @@ This is how I will make the determination that **you think** your idea is good.
 
 _**Have you invested any time, effort, or money in your idea?**_ If you have, then I will believe that **you think** your idea is good. You have put **your idea** to the test of implementation. That does not mean that _**I think**_ your idea is good, just that _**you think**_ your idea is good. 
 
-After I make the determination of what you think of **your idea**, and it becomes apparent you _value_ your idea (time, effort, or money), then will have a bunch of more questions about **your idea**. What are the _facts_?
+After I make the determination of what you think of **your idea**, and it becomes apparent you _value_ **your idea** (time, effort, or money), then will have a bunch of more questions about **your idea**. What are the _facts_?
 
 What do you have to show for the implementation of **your idea**? How have you marketed **your idea**? How many individuals have you shown **your idea** in public? What were the responses to **your idea** in the public showings, blogs, webinars, and meet ups? Where is your market for **your idea**? What problem are you solving with **your idea**? How is **your idea** making your potential customer's life any easier? How, does embracing **your idea**, make my life better?
 
 If you have NOT spent any time, effort, or money on **your idea**, and **your idea** is not meaningful enough for you to attempt an implementation of it (there is no evidence of it), do you even think that **your idea** is a good idea?  What are the _facts_? And if you do not believe in **your idea**, why should I believe in **your idea?**
 
-## Implementation Wins
+## Implementation
 
+**Your idea** by itself contains no value. Implementation of **your idea** might have value if there is a market for **your idea**.
+
+The _Patent Office_ and _Copyright Office_ will only give you their piece of paper on **your idea** for an implementation. The Patent Office generally goes with unique physical implementations of an idea. Normally some type of machinery. The Copyright Office goes with a unique, no prior art written implementation of an idea. Sometimes with a physical implementation. 
+
+The above statement is very generalized. But the requirement is normally an implementation of some kind for **your idea** for either office. 
+
+## Market Wins
+
+The ultimate arbitrator for **your idea** is the marketplace.
+
+## Answer
+
+So next time that you say: "This is my idea, what do you think?" 
+
+My answer will be, _**have you invested any time, effort, or money in your idea?**_
 
 
