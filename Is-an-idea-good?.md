@@ -39,3 +39,12 @@ So next time that you say: "This is my idea, what do you think?"
 My answer will be, _**have you invested any time, effort, or money in your idea?**_
 
 
+## 
+### 
+You always own the option of having no opinion. There is never any need to get worked up or to trouble your soul about things you can't control. These things are not asking to be judged by you. Leave them alone.
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
