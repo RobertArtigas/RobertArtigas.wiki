@@ -28,9 +28,13 @@ The _Patent Office_ and _Copyright Office_ will only give you their piece of pap
 
 The above statement is very generalized. But the requirement is normally an implementation of some kind for **your idea** for either office. 
 
+???
+
 ## The market wins
 
 The ultimate arbitrator for **your idea** is the marketplace.
+
+???
 
 ## Answer
 
