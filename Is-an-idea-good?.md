@@ -1,4 +1,4 @@
-Is your idea good? 
+Is **your idea** good? 
 
 We all have been approached, or been subjected to individuals that say: "This is my idea, what do you think?" The idea could be economic, political, religious, or any other subject. Then you are expected to come up with a response that is a _value_ judgement to their idea. This can leave you with an interesting choice, since _value_ judgements have a tendency to never match. The result normally is, a rather lengthy conversation whether you **are** or **are not** in agreement.
 
