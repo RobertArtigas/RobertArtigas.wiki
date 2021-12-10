@@ -14,14 +14,10 @@
 ##
 ### 
 
-"The time has come," the Walrus said, <br/>
- &nbsp; &nbsp; &nbsp; "To talk of many things: <br/>
-Of shoes—and ships—and sealing-wax— <br/>
- &nbsp; &nbsp; &nbsp; Of cabbages—and kings— <br/>
-And why the sea is boiling hot— <br/>
- &nbsp; &nbsp; &nbsp; And whether pigs have wings." <br/>
-_Lewis Carroll - 1832-1898_
-
+**Meditation is how you convince yourself** that you’re making a great journey while remaining safely in place. 
+It’s easier to braid our legs like pretzels than to brave uncharted waters. That’s the fraud we eagerly subscribe to, 
+and why we search within our comfort zone for what lies far beyond it.<br/>
+_-Jedvaita: The Way the World Unfolds_
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
