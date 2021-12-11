@@ -51,7 +51,7 @@ So next time that you say: **"This is my idea, what do you think?"**
 
 My answer will be, _**have you invested any time, effort, or money in your idea?**_
 
-_I am just going to deal with the facts!_
+_I am just going to deal with the facts in evidence!_
 
 ## 
 ### 
