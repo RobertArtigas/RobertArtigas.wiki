@@ -33,9 +33,8 @@ If there is _no implementation_ of **your idea**, I am going to believe that you
 since those are the _facts in evidence._ Any reason you give as to why the implementation of **your idea** does not exist, 
 will be at the best case a rationalization, at the worst case an excuse. 
 
-What about size? If **your idea** is too big to tackle, break it apart into smaller pieces for **your idea** and tackle the smaller 
-**your idea** pieces.
-
+What about size? If **your idea** is too big to tackle, break it apart into **your idea** smaller pieces. 
+Then tackle the smaller, **your idea** pieces.
 ???
 
 ## Market Wins
