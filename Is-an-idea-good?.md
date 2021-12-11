@@ -30,7 +30,7 @@ The above statement is very generalized. But the requirement is normally an impl
 
 ???
 
-## The market wins
+## Market Wins
 
 The ultimate arbitrator for **your idea** is the marketplace.
 
