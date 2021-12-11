@@ -41,7 +41,7 @@ network of related problems. All those individual, smaller **your idea** issues 
 
 ## Market Wins
 
-The ultimate arbitrator for **your idea** is the marketplace.
+The ultimate arbitrator for **your idea** being of value is the marketplace.
 
 ???
 
