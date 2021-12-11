@@ -29,7 +29,10 @@ The _Patent Office_ and _Copyright Office_ will only give you their piece of pap
 The above statement is very generalized. But the requirement is normally an implementation of some kind for **your idea** for either 
 the _Patent Office_ or _Copyright Office_. For those that are developing software, there are some default rules for copyright, so there is a minimal amount of effort. So there is protection for your implementation, however simple. 
 
-If there is _no implementation_ of **your idea**, I am going to believe that think **your idea** is not really worth implementing. 
+If there is _no implementation_ of **your idea**, I am going to believe that you think **your idea** is not really worth implementing,
+since those are the _facts in evidence._ Any reason you give as to why the implementation of **your idea** does not exist, 
+will be at the best case a rationalization, at the worst case an excuse. 
+
 What about size? If **your idea** is too big to tackle, break it apart into smaller pieces for **your idea** and tackle the smaller 
 **your idea** pieces.
 
