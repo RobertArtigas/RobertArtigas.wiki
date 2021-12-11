@@ -27,7 +27,7 @@ If you have NOT spent any time, effort, or money on **your idea**, and **your id
 The _Patent Office_ and _Copyright Office_ will only give you their piece of paper on **your idea** for an implementation. The Patent Office generally goes with unique physical implementations of an idea. Normally some type of machinery. The Copyright Office generally goes with a unique, no prior art, written implementation of an idea. Sometimes with a physical implementation. 
 
 The above statement is very generalized. But the requirement is normally an implementation of some kind for **your idea** for either 
-the _Patent Office_ or _Copyright Office_. For those that are developing software, there are some default rules for copyright, so there is a minimal amount of effort. So there is protection for your implementation, however simple. 
+the _Patent Office_ or _Copyright Office_. For those that are developing software, there are some default rules for copyright, so there is a minimal amount of effort. So there is protection for **your idea** implementation, however simple. 
 
 If there is _no implementation_ of **your idea**, I am going to believe that you think **your idea** is not really worth implementing,
 since those are the _facts in evidence._ Any reason you give as to why the implementation of **your idea** does not exist, 
