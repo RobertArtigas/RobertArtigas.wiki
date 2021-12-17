@@ -8,7 +8,7 @@ The reasons you are being asked are irrelevant, and the response tends to be mos
 
 After this occurring sporadically for a chunk of my life, I now tend to resist giving a meaningless _opinion_ or _value_ judgement of any kind before doing some type of evaluation of what I am being asked about.
 
-## The Evaluation
+## Evaluation
 
 This is how I will make the determination that **you think** your idea is good. 
 
