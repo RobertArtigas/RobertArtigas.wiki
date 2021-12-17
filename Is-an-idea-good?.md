@@ -48,7 +48,7 @@ The ultimate arbitrator for **your idea** being of value is the marketplace.
 * The price which a seller or insurer might reasonably expect to fetch for goods, services or securities on the open market.
 * The price at which buyers and sellers trade the item in an open marketplace.
 
-## Answer
+## The Answer
 
 So next time that you say to me: **"This is my idea, what do you think?"** 
 
