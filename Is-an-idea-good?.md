@@ -35,9 +35,8 @@ will be at the best case a rationalization, at the worst case an excuse.
 
 What about the size of **your idea?** If **your idea** is too big to tackle, break it apart into **your idea** smaller pieces. 
 Then tackle the smaller, **your idea** pieces. The _internet_ was one of those large **your idea** challenges. With literally a lot
-of network related issues. Pun intended. There was equipment, connections, communications, standards and a host of other issues. Over time
-with cooperation and coordination, we got to the point that we are today. 
-
+of network related issues. Pun intended. There was equipment, connections, communications, standards and a host of smaller **your idea** issues. 
+Over time, with cooperation and coordination, the smaller **your idea** parts _got_ solved, and we got to the point that we are today. 
 
 _For example:_ You can solve world hunger. That is just a symptom. 
 There is a host of smaller systemic and related issues. Those smaller scale concerns require the type of solutions that take all the standard
