@@ -33,7 +33,7 @@ If there is _no implementation_ of **your idea**, I am going to believe that you
 since those are the _facts in evidence._ Any reason you give as to why the implementation of **your idea** does not exist, 
 will be at the best case a rationalization, at the worst case an excuse. 
 
-What about size? If **your idea** is too big to tackle, break it apart into **your idea** smaller pieces. 
+What about the size of **your idea?** If **your idea** is too big to tackle, break it apart into **your idea** smaller pieces. 
 Then tackle the smaller, **your idea** pieces. _For example:_ You can solve world hunger. That is just a symptom. 
 There is a host of systemic and related issues. Those smaller scale concerns require the type of solutions that take all the standard
 approaches and in addition require a holistic value approach, cooperation and coordination. Break the original **your idea** apart and look at the 
