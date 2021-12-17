@@ -34,7 +34,12 @@ since those are the _facts in evidence._ Any reason you give as to why the imple
 will be at the best case a rationalization, at the worst case an excuse. 
 
 What about the size of **your idea?** If **your idea** is too big to tackle, break it apart into **your idea** smaller pieces. 
-Then tackle the smaller, **your idea** pieces. _For example:_ You can solve world hunger. That is just a symptom. 
+Then tackle the smaller, **your idea** pieces. The _internet_ was one of those large **your idea** challenges. With literally a lot
+of network related issues. Pun intended. There was equipment, connections, communications, standards and a host of other issues. Over time
+with cooperation and coordination, we got to the point that we are today. 
+
+
+_For example:_ You can solve world hunger. That is just a symptom. 
 There is a host of smaller systemic and related issues. Those smaller scale concerns require the type of solutions that take all the standard
 approaches and in addition require a holistic value approach, cooperation and coordination. Break the original **your idea** apart and look at the 
 network of related problems. All those individual, smaller **your idea** issues that _can_ be solved.
