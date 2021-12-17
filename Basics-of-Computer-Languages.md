@@ -1,6 +1,6 @@
-## Basic Language Functions
-
 All computer languages have some very basic components that define them. Once you understand these basic components, you should be able to take apart and understand any computer language. 
+
+## Basic Language Functions
 
 * Input and Output
 * Assignment
