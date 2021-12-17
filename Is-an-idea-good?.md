@@ -40,9 +40,10 @@ Over time, with cooperation and coordination, the smaller **your idea** parts _g
 The _internet_ marketplace that we have today, how much is that **your idea** worth? 
 
 _For example:_ You can solve world hunger. That is just a symptom. 
-There is a host of smaller systemic and related, **your idea** issues. Those smaller scale concerns require the **your idea**
-type of solutions that take all the standard approaches, and in addition require a holistic value approach, cooperation and coordination. Break the original **your idea** apart and look at the 
-network of related problems. All those individual, smaller **your idea** issues that _can_ be solved.
+There is a host of smaller systemic and related, **your idea** issues. Those smaller scale concerns require **your idea**
+type of solutions that take all the standard approaches, and in addition require a holistic value approach, cooperation and coordination. 
+Break the original **your idea** apart and look at the network of related problems. 
+All those individual, smaller **your idea** issues that _can_ be solved.
 
 ## Market Wins
 
