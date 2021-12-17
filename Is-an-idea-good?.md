@@ -37,7 +37,7 @@ What about size? If **your idea** is too big to tackle, break it apart into **yo
 Then tackle the smaller, **your idea** pieces. _For example:_ You can solve world hunger. That is just a symptom. 
 There is a host of systemic and related issues. Those smaller scale concerns require the type of solutions that take all the standard
 approaches and in addition require a holistic value approach, cooperation and coordination. Break the original **your idea** apart and look at the 
-network of related problems. All those individual, smaller **your idea** issues can be solved.
+network of related problems. All those individual, smaller **your idea** issues that _can_ be solved.
 
 ## Market Wins
 
