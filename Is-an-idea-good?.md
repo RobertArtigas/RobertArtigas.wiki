@@ -44,6 +44,9 @@ network of related problems. All those individual, smaller **your idea** issues 
 The ultimate arbitrator for **your idea** being of value is the marketplace.
 
 ???
+* The amount that a seller may expect to obtain for merchandise, services, or securities in the open market.
+* The price which a seller or insurer might reasonably expect to fetch for goods, services or securities on the open market.
+* The price at which buyers and sellers trade the item in an open marketplace.
 
 ## Answer
 
