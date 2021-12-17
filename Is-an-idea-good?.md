@@ -52,7 +52,7 @@ The ultimate arbitrator for **your idea** being of value is the marketplace.
 
 So next time that you say to me: **"This is my idea, what do you think?"** 
 
-My answer to you will be: _**"Have you invested any time, effort, or money in your idea?"**_
+The answer to you will be: _**"Have you invested any time, effort, or money in your idea?"**_
 
 _I am just going to deal with the facts in evidence!_
 
