@@ -60,7 +60,7 @@ So next time that you say to me: **"This is my idea, what do you think?"**
 
 The answer to you will be: _**"Have you invested any time, effort, or money in your idea?"**_
 
-_I am just going to deal with the facts in evidence!_
+_I am just going to deal with the facts in evidence!_ It is, after all, **your idea.**
 
 ## 
 ### 
