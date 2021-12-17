@@ -62,7 +62,7 @@ The answer to you will be: _**"Have you invested any time, effort, or money in y
 
 _I am just going to deal with the facts in evidence!_ 
 
-It is, after all is said and done, **your idea.**
+After _everything_ is said and done, it is **your idea.**
 
 ## 
 ### 
