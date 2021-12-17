@@ -1,7 +1,7 @@
 <!-- # Software Product Quality -->
 
-## ISO25000 Standards
-[ISO25000](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010)
+## ISO-25000 Standards
+[ISO-25000](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010)
 
 ## External and Internal Quality
 ### Functional Suitability
