@@ -68,6 +68,38 @@ After _everything_ is said and done, it is **your idea.** _How do you make it **
 ### 
 You always own the option of having no opinion. There is never any need to get worked up or to trouble your soul about things you can't control. These things are not asking to be judged by you. Leave them alone.
 
+<!--
+1. "We make a living by what we get, but we make a life by what we give.” -Winston Churchill
+
+2. “No one has ever become poor by giving.” Anne Frank
+
+3. “Giving is not just about making a donation. It is about making a difference.” -Kathy Calvin
+
+4. “Life is a boomerang. What you give, you get.” - Anonymous
+
+5. “We rise by lifting others.” - Robert Ingersoll
+
+6. “Only by giving are you able to receive more than you already have.” -Jim Rohn
+
+7. “Do come and good will come to you.”
+
+8. “When you learn, teach. When you get, give.” Maya Angelou
+
+9. “It’s not how much we give, but how much love we put into giving.” - Mother Teresa
+
+10. “I learned to give not because I have much, but because I know exactly how it feels to have nothing.”
+
+11. “Giving is the master key to success, in all applications of human life.” - Bryant McGill
+
+12. "Happiness doesn’t result from what we get, but from what we give.” - Ben Carson
+
+13. “Selfless giving is the art of living.” Frederick Lenz
+
+14. “He who serves the most reaps the most.” - Jim Rohn
+
+15. "Remember that the happiest people are not those getting more, but those giving more.” - Robin Sharma
+-->
+
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
