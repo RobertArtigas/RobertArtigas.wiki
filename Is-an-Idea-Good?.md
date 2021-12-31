@@ -47,12 +47,12 @@ All those individual, smaller **your idea** issues that _can_ be solved.
 
 ## Market Wins
 
-The ultimate arbitrator for **your idea** being of value is the marketplace.
+The ultimate arbitrator for **your idea** being of value is the marketplace. 
+That would be, the price at which buyers and sellers trade the item or service created by **your idea** in an open marketplace.
+And it is always easier to think about **your idea**, than to take **your idea** and turn it into **marketplace value.** 
+
 
 ???
-* The amount that a seller may expect to obtain for merchandise, services, or securities in the open market.
-* The price which a seller or insurer might reasonably expect to fetch for goods, services or securities on the open market.
-* The price at which buyers and sellers trade the item in an open marketplace.
 
 ## The Answer
 
