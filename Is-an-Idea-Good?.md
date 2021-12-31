@@ -16,7 +16,7 @@ _**Have you invested any time, effort, or money in your idea?**_ If you have, th
 
 After I make the determination of what _you think_ of **your idea**, and it becomes apparent you _value_ **your idea** (with time, effort, or money), then I will have a bunch of more questions about **your idea**. What are the _facts_?
 
-What do you have to show for the implementation of **your idea**? How have you marketed **your idea**? How many individuals have you shown **your idea** in public? What were the responses to **your idea** in the public showings, blogs, webinars, and meet ups? Where is your market for **your idea**? What problem are you solving with **your idea**? How is **your idea** making your potential customer's life any easier? How, does embracing **your idea**, make any life better?
+What do you have to show for the implementation of **your idea**? How have you marketed **your idea**? How many individuals have you shown **your idea** in public? What were the responses to **your idea** in the public showings, blogs, webinars, and meet ups? Where is your marketplace for **your idea**? What problem are you solving with **your idea**? How is **your idea** making your potential customer's life any easier? How, does embracing **your idea**, make any life better?
 
 If you have NOT spent any time, effort, or money on **your idea**, and **your idea** is not meaningful enough for you to attempt an implementation of it (there is no evidence of any implementation), do you even think that **your idea** is a good idea?  What are the _facts_? And if you do not believe in **your idea**, why should anyone believe in **your idea?**
 
