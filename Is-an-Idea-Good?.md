@@ -64,6 +64,10 @@ _I am just going to deal with the facts in evidence!_
 
 After _everything_ is said and done, it is **your idea.** _How do you make it **physically real?**_
 
+When **your idea** is _**physically real,**_ the marketplace will act as the _judge, jury, and executioner of_ **your idea**.
+
+<h3>You would not want your idea any other way.</h3>
+
 ## 
 ### 
 You always own the option of having no opinion. There is never any need to get worked up or to trouble your soul about things you can't control. These things are not asking to be judged by you. Leave them alone.
