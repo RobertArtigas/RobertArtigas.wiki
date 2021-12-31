@@ -60,13 +60,13 @@ So next time that you say to me: **"This is my idea, what do you think?"**
 
 The answer to you will be: _**"Have you invested any time, effort, or money in your idea?"**_
 
-<h3>I am just going to deal with the facts in evidence!</h3> 
+_I am just going to deal with the facts in evidence!_ 
 
 After _everything_ is said and done, it is **your idea.** _How do you make it **physically real?**_
 
 When **your idea** is _**physically real,**_ the marketplace will act as the _judge, jury, and executioner of_ **your idea**.
 
-<h3>You would not want your idea implemented in any other way.</h3>
+_You would not want your idea implemented in any other way!_
 
 ## 
 ### 
