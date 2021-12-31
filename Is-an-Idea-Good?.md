@@ -66,7 +66,7 @@ After _everything_ is said and done, it is **your idea.** _How do you make it **
 
 When **your idea** is _**physically real,**_ the marketplace will act as the _judge, jury, and executioner of_ **your idea**.
 
-<h3>You would not want your idea any other way.</h3>
+<h3>You would not want your idea implemented in any other way.</h3>
 
 ## 
 ### 
