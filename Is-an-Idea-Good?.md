@@ -60,7 +60,7 @@ So next time that you say to me: **"This is my idea, what do you think?"**
 
 The answer to you will be: _**"Have you invested any time, effort, or money in your idea?"**_
 
-_I am just going to deal with the facts in evidence!_ 
+<h3>I am just going to deal with the facts in evidence!</h3> 
 
 After _everything_ is said and done, it is **your idea.** _How do you make it **physically real?**_
 
