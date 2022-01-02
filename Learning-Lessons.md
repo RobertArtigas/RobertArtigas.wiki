@@ -11,7 +11,7 @@
 
 ## 
 ### 
-<!-- And I'm calling all angels, I'm calling all you angels<br/>
+<!-- And I'm calling all angels, I'm calling all you angels. And<br/>
 I won't give up if you don't give up, I won't give up if you don't give up<br/>
 I won't give up if you don't give up, I won't give up if you don't give up -->
 
