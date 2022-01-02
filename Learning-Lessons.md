@@ -1,4 +1,4 @@
-## Learning Lessons
+<!-- ## Learning Lessons -->
 
 1. Don’t worry about what other people think of you.
 2. Today is all that matters. If it matters now. Do it now.
