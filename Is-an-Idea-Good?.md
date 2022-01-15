@@ -51,8 +51,9 @@ The ultimate arbitrator for **your idea** being of value is the marketplace.
 That would be, the price at which buyers and sellers, trade the item or service created by **your idea** in an open marketplace.
 And it is always easier to think about **your idea**, than to take **your idea** and turn it into **marketplace value.** 
 
+There are some simple items that the market will use to make sure **your idea** is a continuing, valid, and lasting concern. Company size, profitability, market traction or growth rate, sustainable competitive advantage, and future growth potential. There is plenty of information available as to the different components in relation to **your idea.** And the percentages of the mix of these components will change as **your idea** matures and grows through the time **your idea** exists. Depending on the type of business **your idea** creates, there are different metrics used to value public and private companies.
 
-???
+The market will look at the steps you took to bring **your idea** into a product or service. From the ideation stage, through the _proof_ of concept, and finally to the _proof_ of the business model. A key word of that last sentence will be _proof_ with customer numbers and value of receivables. And we are now back to the implementation of **your idea**. The _proof_ of those numbers are what going to make the difference when **your idea** company comes up for sale. No matter what you believe, that should be your goal. Even if **your idea** is a legacy, a gift for your inheritors.
 
 ## The Answer
 
