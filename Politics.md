@@ -15,6 +15,9 @@ Happiness is when what you think, what you say, and what you do are in harmony. 
 Nobody can hurt me without my permission. <br/>
 **Mahatma Gandhi**
 
+You must be the change you wish to see in the world. <br/>
+**Mahatma Gandhi**
+
 
 ##
 ### 
