@@ -19,9 +19,9 @@ I won't give up if you don't give up, I won't give up if you don't give up -->
 
 “There, in the worlds of the Life and the Death,<br/>
 the worlds that she used to know.<br/>
-Now, some say her name is Mercy,<br/>
+Now, some say her name is Mercy, 
 and others say it's Lust.<br/>
-Her secret name is Isis.<br/>
+Her secret name is Isis. 
 Her secret soul is Dust.”<br/>
 _― Roger Zelazny, Creatures of Light and Darkness_
 
