@@ -9,6 +9,9 @@ We may never be strong enough to be entirely nonviolent in thought, word and dee
 Nonviolence is the first article of my faith. It is also the last article of my creed. <br/>
 **Mahatma Gandhi**
 
+Happiness is when what you think, what you say, and what you do are in harmony. <br/>
+**Mahatma Gandhi**
+
 
 ##
 ### 
