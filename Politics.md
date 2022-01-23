@@ -18,6 +18,8 @@ Nobody can hurt me without my permission. <br/>
 You must be the change you wish to see in the world. <br/>
 **Mahatma Gandhi**
 
+Faith... must be enforced by reason... when faith becomes blind it dies. <br/>
+**Mahatma Gandhi**
 
 ##
 ### 
