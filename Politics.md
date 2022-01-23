@@ -12,6 +12,9 @@ Nonviolence is the first article of my faith. It is also the last article of my 
 Happiness is when what you think, what you say, and what you do are in harmony. <br/>
 **Mahatma Gandhi**
 
+Nobody can hurt me without my permission. <br/>
+**Mahatma Gandhi**
+
 
 ##
 ### 
