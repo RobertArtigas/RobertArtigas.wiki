@@ -31,6 +31,7 @@ From the _viewpoint of the employer_, this gives you some guidance as to some qu
 
 * What are the most important things you'd like to see someone accomplish in the first 30, 60, and 90 days on the job?
 * What are the performance expectations of this position over the first 12 months?
+* If you were to fast-forward 12 months, what would have to happen for you to feel like this hire had been an overwhelming success?
 * What is the **_performance review process_** like here?
 * How often will I be formally reviewed?
 * What metrics or goals will my performance be evaluated against?
