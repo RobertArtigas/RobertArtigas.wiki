@@ -41,7 +41,7 @@
 | | | Employment History | |
 |:-----|:-----|:-----|:-----|
 | 06/2021-Now | <Sovos> | Software Engineer II | Remote |
-| 02/2018-Now | Breiner Co, Inc | Senior Programmer Developer | Remote |
+| 02/2018-02/2022 | Breiner Co, Inc | Senior Programmer Developer | Remote |
 | 02/2012-02/2018 | Windowbook, Inc. | Testing / Programmer / Analyst | Remote |
 | 09/2010-01/2012 | Accelerated Design, Inc. | Analyst / Software Developer / DBA | Tucker, GA (Remote) |
 | 07/2003-08/2010 | Mosaik, Inc | Database Developer / Analyst / Programmer &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; | Memphis, TN |
