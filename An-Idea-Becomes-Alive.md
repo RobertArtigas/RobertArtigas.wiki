@@ -1,4 +1,5 @@
-## An Idea Becomes Alive
+<!--
+## An Idea Becomes Alive -->
 
 First, they ignore you, <br/>
 then they laugh at you, <br/>
