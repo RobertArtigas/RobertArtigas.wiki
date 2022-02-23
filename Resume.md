@@ -108,6 +108,9 @@ _― Harrington Emerson_
 
 <!-- | High School | Technical Institute | Business Computer Programming | Sarasota | -->
 
+##
+###
+
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
