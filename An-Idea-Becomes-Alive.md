@@ -44,7 +44,7 @@ The answers to those two questions will eventually define your character epitaph
 ## 
 ### 
 By design, ego is your stage-one operating system, like a safe-mode computer boot-up protocol designed to guide you safely through startup and upgrades, so you can transition to stage-two, a fully interactive OS on which you can run your own program and do your own thing. Transitioning to stage-two at this late date, after you’ve spent your life in safe-mode, means reformatting your drives and rebooting into a new, non-local, cloud-based OS. Only then can you find out who and what and where you really are, and run your own unique program. <br/>
-_-Jedvaita: The Way the World Unfolds (2025)_
+_-Jedvaita: The Way the World Unfolds_
 
 ##
 ###
