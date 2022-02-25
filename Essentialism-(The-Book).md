@@ -1,8 +1,8 @@
 Essentialism
 The disciplined Pursuit of Less 
-by Greg McKeown
+by Greg McKeown<BR/>
 ISBN 978-0-8041-3740-0
-Business
+(Business)
 Essentialism.Com
 
 
