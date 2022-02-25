@@ -6,13 +6,14 @@
 
 ## Explore
 
-* ESCAPE: The Perks of Being Unavailable
-* LOOK: See What Really Matters
-* PLAY: Embrace the Wisdom of Your Inner Child
-* SLEEP: Protect the Asset
-* SELECT: The Power of Extreme Criterial 
+* **ESCAPE:** The Perks of Being Unavailable
+* **LOOK:** See What Really Matters
+* **PLAY:** Embrace the Wisdom of Your Inner Child
+* **SLEEP:** Protect the Asset
+* **SELECT:** The Power of Extreme Criteria 
 
 ## Eliminate
+
 
 
 ## Execute
