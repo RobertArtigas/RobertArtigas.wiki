@@ -1,7 +1,5 @@
 ## Essense
 
-### CHOOSE
-
-### DISCERN
-
-### TRADE-OFF
+* CHOOSE
+* DISCERN
+* TRADE-OFF
