@@ -3,7 +3,7 @@ The disciplined Pursuit of Less
 by Greg McKeown<BR/>
 [ISBN 978-0-8041-3740-0](https://www.amazon.com/Essentialism-Disciplined-Pursuit-Greg-McKeown/dp/0804137404/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=)
 (Business)
-Essentialism.Com
+https://essentialism.com/
 
 
 ## Essence
