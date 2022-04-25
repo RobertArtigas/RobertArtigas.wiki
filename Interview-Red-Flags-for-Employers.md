@@ -1,5 +1,3 @@
-You take a risk each time you set out to fill an opening with the perfect candidate. That’s why it’s critical to look out for interview red flags.
-
 Can you fully understand your candidate’s work style, attitude and personality (essentially, all the things that matter in an employee) from just a few documents, phone calls and meetings?
 
 Not likely.
