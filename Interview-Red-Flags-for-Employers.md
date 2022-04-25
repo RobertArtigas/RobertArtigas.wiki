@@ -6,11 +6,7 @@ Not likely.
 
 Most eager candidates are on their best behavior during an interview. They give you the answers you want to hear in an attempt to make it obvious that they’re the right person for the job.
 
-But there are ways to weed out the true prospects from the ones who don’t quite fit the bill.
-
-Knowing what interview red flags to watch out for can help save you the future costs of a bad hire. And who better to know the most common of these signals than those who meet with new candidates day-in and day-out?
-
-We talked to a few seasoned recruiters and gathered some telltale signs to look out for the next time you meet with prospective candidates.
+Here are some suggestions to weed out the true prospects from the ones who don’t quite fit the bill.
 
 ## Lack of eye contact
 “When candidates can’t maintain eye contact and consistently look down, it can indicate confidence issues, which could mean they won’t be able to drive processes, or they have something to hide.”
