@@ -45,101 +45,53 @@ We talked to a few seasoned recruiters and gathered some telltale signs to look 
 ## Up-front demands
 “Candidates that immediately start laying out demands (e.g. I can only work this schedule, I need paid parking, cell must be covered, I require X amount of vacation, etc.) during the first interview will most likely be high-maintenance employees.”
 
-Dani Baird | Sr. Recruiting & Outplacement Specialist
-Kingwood, Texas
-
-12. Missing home addresses
+## Missing home addresses
 “Candidates who fail to include an address on their resume may currently live out of the area. They’ll omit their address so that hiring managers don’t immediately rule them out. If hired, their start date could be delayed, as they probably won’t begin planning their move to the location until the position is confirmed.”
 
-Tony Lewis | Senior Recruiting Specialist | Twitter: @TonyLewis711
-Kingwood, Texas
-
-13. Overqualified
+## Overqualified
 “If candidates are used to making a lot more money or are overqualified, they may not stay in the position long term.”
 
-Becky Resendiz | Corporate Recruiting Specialist | Twitter: @BeckyResendiz
-Kingwood, Texas
-
-14. Poor listening skills
+## Poor listening skills
 “Candidates who unknowingly ask repetitive questions, reply with answers that are unrelated to the questions asked or appear lost during conversations may not have a genuine interest in the role or know how to show respect for others’ time.”
 
-Joe Flores | Director, Recruiting Services
-
-15. Missing interviews
+## Missing interviews
 “Candidates who continually reschedule or miss interviews may be unreliable and disorganized.”
 
-Dani Baird | Sr. Recruiting & Outplacement Specialist
-Kingwood, Texas
-
-16. Using “like” too much
+## Using “like” too much
 “Overusing the word ‘like’ in the interview conversation sounds very unprofessional and, if hired, could make the individual appear less credible in conversations with current or potential clients.”
 
-Tony Lewis | Senior Recruiting Specialist | Twitter: @TonyLewis711
-Kingwood, Texas
-
-17. Not asking questions
+## Not asking questions
 “Candidates who never ask questions may be less ambitious. They may be unwilling to dig deep to find solutions and take on new tasks. Or, they may be trying to hide a lack of understanding of the role in general.”
 
-Joe Flores | Director, Recruiting Services
-
-18. Background check issues
+## Background check issues
 “Discovering multiple small issues with candidates’ background checks, such as poor driving records or unsavory comments from former coworkers, sparks questions of how responsible they are.”
 
-Becky Resendiz | Corporate Recruiting Specialist | Twitter: @BeckyResendiz
-Kingwood, Texas
-
-19. Resume errors
+## Resume errors
 “Multiple errors in their resumes and email communications could imply that candidates lack attention to detail and rush things.”
 
-Dani Baird | Sr. Recruiting & Outplacement Specialist
-Kingwood, Texas
-
-20. Inappropriate language
+## Inappropriate language
 “Use of inappropriate language or cursing during the interview shows a lack of respect for the role, company and the interviewers.”
 
-Tony Lewis | Senior Recruiting Specialist | Twitter: @TonyLewis711
-Kingwood, Texas
-
-21. Rambling
+## Rambling
 “Talking too much or rambling during the interview can indicate that candidates aren’t good at organizing their thoughts.”
 
-Becky Resendiz | Corporate Recruiting Specialist | Twitter: @BeckyResendiz
-Kingwood, Texas
-
-22. Lack of factual support
+## Lack of factual support
 “When candidates can’t back facts on their resumes or answer direct questions, they may have something to hide or have over-inflated their skills to appear more qualified.”
 
-Rachel Shaw, | Manager, Corporate Recruiting | Twitter: @rachshaw2222
-
-23. Arrives unprepared
+## Arrives unprepared
 “Coming to the interview with no resume or additional documentation to support their potential as strong candidates may indicate that candidates are not serious about the job.”
 
-Tony Lewis | Senior Recruiting Specialist | Twitter: @TonyLewis711
-Kingwood, Texas
-
-24. Bragging
+## Bragging
 “Candidates who spend their interview talking all about themselves or bragging are most likely not team players.”
 
-Becky Resendiz | Corporate Recruiting Specialist | Twitter: @BeckyResendiz
-Kingwood, Texas
-
-25. Inconsistent transportation
+## Inconsistent transportation
 “It’s important to understand your candidates’ transportation ability. Whether they have a car or take public transportation, their method for getting to and from work needs to be consistent and reliable.”
 
-Cari Quinn | Recruiting Specialist | Twitter: @CariQ7
-
-26. Unprofessional appearance
+## Unprofessional appearance
 “When candidates come to the interview with a sloppy appearance or dressed unprofessionally, it may mean they are lazy and don’t care.”
 
-Becky Resendiz | Corporate Recruiting Specialist | Twitter: @BeckyResendiz
-Kingwood, Texas
+## Final thoughts
 
-Final thoughts
 So while you might not be able to determine whether candidates are perfect fits by handshakes and hurried conversations, little cues in how they handle the interview process may be more telling.
 
-And with these 26 interview red flags in mind, you’re better equipped to make the right decision.
-
-Interested in additional information to help you improve your hiring process?
-
-Read our latest guide, 10 Interview Questions to Get the Right Person in the Right Job, to discover useful tips for attracting the right candidates and effective strategies for organizing your workforce.
-
+And with these interview red flags in mind, you’re better equipped to make the right decision.
