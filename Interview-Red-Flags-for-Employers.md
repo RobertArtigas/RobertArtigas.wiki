@@ -12,62 +12,37 @@ Knowing what interview red flags to watch out for can help save you the future c
 
 We talked to a few seasoned recruiters and gathered some telltale signs to look out for the next time you meet with prospective candidates.
 
-## 01. Lack of eye contact
-“When candidates can’t maintain eye contact and consistently look down, it can indicate confidence issues, which could mean they won’t be able to drive processes or they have something to hide.”
+## Lack of eye contact
+“When candidates can’t maintain eye contact and consistently look down, it can indicate confidence issues, which could mean they won’t be able to drive processes, or they have something to hide.”
 
-Kim Castro | Director, Recruiting Services
-Kingwood, Texas
-
-2. Suspicious work history
+## Suspicious work history
 “The best prediction of future behavior is past behavior. Employers should always ask candidates to walk through their work history and why they left each position.”
 
-Angi Lewis | Senior Recruiting Specialist
-
-3. Inconsistent career path
+## Inconsistent career path
 “If candidates’ resumes show multiple career path changes, it could mean they get bored quickly and will grow tired of the routine aspects of the job.”
 
-Joe Flores | Director, Recruiting Services
-
-4. Lack of specific work examples
+## Lack of specific work examples
 “The inability to use specific examples to answer technical and behavioral interview questions brings up concerns regarding candidates’ experience. They may not have an example for all questions, but they should have real world, working answers for most of them.”
 
-Michele Anderson | Recruiting Specialist, Accounting & Finance | Twitter: @Ander_Michele1L
-Kingwood, Texas
-
-5. Leaving jobs due to disagreements
+## Leaving jobs due to disagreements
 “Candidates who have a history of leaving companies because they don’t agree with their managers or company directives tend to carry this behavior into future roles.”
 
-Angi Lewis | Senior Recruiting Specialist
-
-6. Job “hopping” from one location to another
+## Job “hopping” from one location to another
 “Constantly relocating for new jobs never allows candidates to get established in one place or position long enough to gain seniority or follow through with major projects.”
 
-Tony Lewis | Senior Recruiting Specialist | Twitter: @TonyLewis711
-Kingwood, Texas
-
-7. Gaps in employment
+## Gaps in employment
 “Unexplained employment gaps may imply that your candidates have trouble obtaining or keeping jobs due to performance or personality issues.”
 
-Joe Flores | Director, Recruiting Services
-
-8. Gossiping about former managers or employers
+## Gossiping about former managers or employers
 “We don’t expect candidates to like all of their previous companies or managers, but they should keep the complaints to a minimum and keep it professional while interviewing.”
 
-Dani Baird | Sr. Recruiting & Outplacement Specialist
-Kingwood, Texas
-
-9. Missing or outdated email addresses
+## Missing or outdated email addresses
 “If candidates don’t provide email addresses on their resumes or their email address is anything@aol.com, it could indicate that they lack the technological knowledge or electronic communication skills necessary for certain roles.”
 
-Tony Lewis | Senior Recruiting Specialist | Twitter: @TonyLewis711
-Kingwood, Texas
-
-10. Arriving late
+## Arriving late
 “If candidates are late to the interview, it could mean they have trouble managing their time and struggle to keep a schedule.”
 
-Joe Flores | Director, Recruiting Services
-
-11. Up-front demands
+## Up-front demands
 “Candidates that immediately start laying out demands (e.g. I can only work this schedule, I need paid parking, cell must be covered, I require X amount of vacation, etc.) during the first interview will most likely be high-maintenance employees.”
 
 Dani Baird | Sr. Recruiting & Outplacement Specialist
