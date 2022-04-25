@@ -20,19 +20,19 @@ Here are some suggestions to weed out the true prospects from the ones who don�
 ## Lack of specific work examples
 “The inability to use specific examples to answer technical and behavioral interview questions brings up concerns regarding candidates’ experience. They may not have an example for all questions, but they should have real world, working answers for most of them.”
 
-## Leaving jobs due to disagreements
+## Disagreements and Leaving
 “Candidates who have a history of leaving companies because they don’t agree with their managers or company directives tend to carry this behavior into future roles.”
 
-## Job “hopping” from one location to another
+## Recurring Job “hopping”
 “Constantly relocating for new jobs never allows candidates to get established in one place or position long enough to gain seniority or follow through with major projects.”
 
 ## Gaps in employment
 “Unexplained employment gaps may imply that your candidates have trouble obtaining or keeping jobs due to performance or personality issues.”
 
-## Gossiping about former managers or employers
+## Gossiping of any type
 “We don’t expect candidates to like all of their previous companies or managers, but they should keep the complaints to a minimum and keep it professional while interviewing.”
 
-## Missing or outdated email addresses
+## Missing or outdated email
 “If candidates don’t provide email addresses on their resumes or their email address is anything@aol.com, it could indicate that they lack the technological knowledge or electronic communication skills necessary for certain roles.”
 
 ## Arriving late
