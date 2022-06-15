@@ -4,7 +4,7 @@
 ## 04. Discipline
 ## 05. The Fair Deal
 ## 06. Reliable, Immediate and Accurate Records
-## 07. Planning and Despatching
+## 07. Planning and Dispatching
 ## 08. Standards and Schedules
 ## 09. Standardized Conditions
 ## 10. Standardized Operations
