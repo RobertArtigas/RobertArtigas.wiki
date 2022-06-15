@@ -28,6 +28,13 @@ Every organization, if it wants to create a sense of alignment and focus, must h
 
 At some point, leaders need to clarify and unambiguously stipulate what their respective responsibilities are when they go back to work to do their jobs.
 
+##
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
 ## 
 ### 
 
@@ -40,8 +47,3 @@ _- **The Advantage**, by Patrick Lencioni_
 _― Roger Zelazny, quote from Creatures of Light and Darkness_
 -->
 
-
-<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
-[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
