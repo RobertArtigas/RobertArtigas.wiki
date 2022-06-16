@@ -10,7 +10,6 @@
 
 * Packaging: How do you present yourself?
 
-<br/><br/>
 ## 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
