@@ -45,13 +45,16 @@ The answers to those two questions will eventually define your character epitaph
 ## 
 ### 
 
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+
 **I can definitely see why self-inquiry** would not work if it was just you asking yourself questions, silently or aloud, as a matter of self-dialog. That’s just going to reinforce illusions, not set them ablaze. I could see where people would start using **Who am I?** as a mantra, as if it were a meditation, or as an affirmation, as if it invoked the power of positive thinking, or as an incantation, as if it had a mystical power of its own, but what it really is, understood rightly, is a tool of methodical demolition, a weapon of self-destruction.<BR/>
 _Jedvaita: The Way the World Unfolds_
 
 ##
 ###
-
-<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
-[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
