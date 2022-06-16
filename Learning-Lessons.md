@@ -19,6 +19,14 @@ I won't give up if you don't give up, I won't give up if you don't give up -->
 
 ##
 
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+
 “There, in the worlds of the Life and the Death,<br/>
 the worlds that she used to know.<br/>
 Now, some say her name is Mercy, 
@@ -28,8 +36,3 @@ Her secret soul is Dust.”<br/>
 _― Roger Zelazny, Creatures of Light and Darkness_
 
 ##
-
-<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
-[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
