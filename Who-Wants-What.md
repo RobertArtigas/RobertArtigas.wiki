@@ -18,3 +18,19 @@ Since you are in charge of running your business, what will be your pattern of c
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+The path of the righteous man is beset on all sides <br/>
+By the inequities of the selfish and the tyranny of evil men <br/>
+Blessed is he who, in the name of charity and good will <br/>
+Shepherds the weak through the valley of darkness <br/>
+For he is truly his brother's keeper and the finder of lost children <br/>
+And I will strike down upon thee <br/>
+With great vengeance and furious anger <br/>
+Those who attempt to poison and destroy my brothers <br/>
+And you will know my name is the Lord <br/>
+When I lay my vengeance upon thee <br/>
+_Ezekiel 25:17_
+
+##
