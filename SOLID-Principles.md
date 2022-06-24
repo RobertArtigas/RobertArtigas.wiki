@@ -1,6 +1,6 @@
-SOLID is an acronym for a group of five good principles (rules) in computer programming. SOLID allows programmers to write code that is easier to understand and change later on. Solid is often used with systems that use an object-oriented design.
+**SOLID** is an acronym for a group of five good principles (rules) in computer programming. SOLID allows programmers to write code that is easier to understand and change later on. Solid is often used with systems that use an object-oriented design.
 
-SOLID was promoted by Robert C. Martin, but the name itself was created by Michael Feathers.
+**SOLID** was promoted by Robert C. Martin, but the name itself was created by Michael Feathers.
 
 
 ## Single responsibility principle
@@ -14,3 +14,9 @@ When classes promise each other something, they should separate these promises (
 ## Dependency inversion principle
 When classes talk to each other in a very specific way, they both depend on each other to never change. Instead, classes should use promises (interfaces, parents), so classes can change as long as they keep the promise.
 
+##
+
+
+##
+
+##
