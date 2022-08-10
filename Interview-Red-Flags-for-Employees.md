@@ -27,7 +27,7 @@ More and more top candidates consider paid time-off benefits an important decidi
 It only takes one sick employee to infect many more. When this happens, it spells productivity troubles for the company. Therefore, paid sick leave is a must to attract the best talent—especially in the current environment.
 
 ## No mention of remote work options
-This red flag goes along with the no mention of paid time off or paid sick leave. While there are some jobs that require taking care of customers face to face, if this is not a requirement, and there is scheduling flexibility, you might want to look somewhere else.
+This red flag goes along with the no mention of paid time off or paid sick leave. While there are some jobs that require taking care of customers face to face, if this is not a requirement, and there is no scheduling flexibility, you might want to look somewhere else.
 
 ## Mention of occasional work on weekends
 Workplace culture is everything. If family is your number one priority and the job posting is already mentioning work on the weekends, it could be a big red flag.
