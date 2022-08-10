@@ -3,7 +3,7 @@ When companies create a job posting, they hope to attract the best talent. Howev
 Let’s look at what most applicants considered to be some top job posting red flags and how they impact the application process.
 
 ## No salary range specified
-Compensation is one of the most important aspects of a job—especially now. So, it's unsurprising that not including a salary range was the top red flag for jobseekers (65%). For many candidates, omitting that information implies that perhaps the salary range is low. Not including a salary and using the phrase “gain experience” could also signal that the company expects you to work for free.
+Compensation is one of the most important aspects of a job—especially now. So, it's unsurprising that not including a salary range was the top red flag for jobseekers. For many candidates, omitting that information implies that perhaps the salary range is low. Not including a salary and using the phrase “gain experience” could also signal that the company expects you to work for free.
 
 ## Low base salary
 Second to not including a range at all was listing a low base salary. Sometimes, a great benefits package can make up for a salary that's a little lower than you want to accept. But if the pay is much less than you know you’re worth and there aren’t other benefits to compensate for it, it may not be worth considering.
