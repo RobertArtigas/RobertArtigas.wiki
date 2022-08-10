@@ -80,14 +80,17 @@ From the _viewpoint of the employer_, this gives you some guidance as to some qu
 
 
 
-
-
 ## 
 ### 
-How can I provide the best of service with my knowledge and talent?
+
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+## 
+### 
+How can I provide the best of service with my knowledge and talent?
+
 
