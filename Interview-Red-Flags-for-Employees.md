@@ -33,7 +33,7 @@ Workplace culture is everything. If family is your number one priority and the j
 ## Too many interview rounds
 In the survey, most respondents considered anything more than two rounds of interviews excessive. Ideally, the interview process should be organized and efficient. When the process drags on, it could indicate that the team is indecisive or overly consensus driven.
 
-## Conclusion
+## Final Thoughts
 A job posting is one of your first encounters with a potential employer. The last thing you want to do is accept an offer of employment only to find out later that the position isn’t what you thought it was. By keeping an eye out for these subtle clues, you’ll soon find the role that’s right for you.
 
 ## 
