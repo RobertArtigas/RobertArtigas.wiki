@@ -23,3 +23,8 @@ Lower your costs by cutting down on unnecessary features or automating processes
 ## Create Leverage. 
 Use your product to drive traffic to other business areas, or use existing assets to create a new revenue stream.
 
+## 
+### 
+The only true metric of success in software engineering is customer satisfaction using scientific principles, so it becomes repeatable.
+
+##
