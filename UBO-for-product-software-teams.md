@@ -15,7 +15,7 @@ Make sure your product can handle increased usage.
 Find new markets or use cases for your product.
 ## Recurring Revenue. 
 Encourage customers to subscribe and keep using your product with new features or plans.
-## Support price increase. 
+## Support Price Increase. 
 Add new features, or increase the value of existing features to support a price increase.
 ## Improve LTV. 
 Increase customer lifetime value, e.g. by encouraging upsells and repeat purchases.
