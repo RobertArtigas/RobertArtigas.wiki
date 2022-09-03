@@ -7,9 +7,9 @@ However, no more than 5 should be used per quarter. It is recommended that 1-2 b
 Make sure your product helps customers achieve their goals.
 ## Create Differentiator/Moat. 
 This could be in the form of unique features, network effects, or a better user experience.
-## Increase customer acquisition. 
+## Increase Customer Acquisition. 
 Increase the visibility of your product to potential customers.
-## Increase capacity. 
+## Increase Capacity. 
 Make sure your product can handle increased usage.
 ## Market Expansion. 
 Find new markets or use cases for your product.
