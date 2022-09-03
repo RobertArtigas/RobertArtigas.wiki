@@ -1,6 +1,8 @@
 Universal Business Objectives for software product teams ave useful to focus product development for the customer perspective. 
 However, no more than 5 should be used per quarter. It is recommended that 1-2 be chosen per quarter, and other objectives can be selected for the following quarter. 
 
+The **software** orientation is an emphasis for the developers that are working on your digital products or your business automation. Remove the software out of the heading, and the steps might apply to any product or service you are creating.
+
 
 ## Deliver Core Value.
 Make sure your product helps customers achieve their goals.
@@ -30,7 +32,8 @@ Use your product to drive traffic to other business areas, or use existing asset
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ## 
-### 
-The only true metric of success in software engineering is customer satisfaction using scientific principles, so it becomes repeatable.
-
+###
+ 
+**It is necessary to the success** of the dramatic dreamstate that we are both able-minded and unthinking -- meaning we _can_ think but don’t -- which is exactly the situation we find ourselves in. Anyone who does any actual thinking will instantly surpass all the philosophers, scientists, academics and sages who are firmly stuck in the dreamstate. Simply grasping/grokking the concept of nonduality at its simplest level beheads all the brainy-ass folk in a single stroke. How is this possible? Hell if I know. The only thing I can point to is the human cocktail.<BR/>
+`The Human Cocktail - Jed McKenna`
 ##
