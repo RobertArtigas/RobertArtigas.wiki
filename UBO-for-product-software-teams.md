@@ -1,5 +1,5 @@
 Universal Business Objectives for software product teams ave useful to focus product development for the customer perspective. 
-However, no more than 5 should be used per quarter. It is recommended that 1-2 be chosen, and other objectives can be selected for the next quarter. 
+However, no more than 5 should be used per quarter. It is recommended that 1-2 be chosen per quarter, and other objectives can be selected for the following quarter. 
 
 
 ## Deliver Core Value.
