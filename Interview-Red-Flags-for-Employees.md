@@ -78,5 +78,26 @@ A job posting is one of your first encounters with a potential employer. Job int
 ## 
 ### 
 
+We are the legions of Hellwell, damned <BR/>
+The banished ones of fallen flame <BR/>
+We are the race undone by man <BR/>
+So man we curse-forget his name! <BR/>
+
+This world was ours before the gods <BR/>
+In days before the race of men <BR/>
+And when the men and gods have gone <BR/>
+This world will then be ours again! <BR/>
+
+The mountains fall, the seas dry out <BR/>
+The moons will vanish from the sky <BR/>
+The Bridge of Gold will one day fall <BR/>
+And all that breathes must one day die! <BR/>
+
+But we of Hellwell will prevail <BR/>
+When fail the gods, when fail the men <BR/>
+The legions of the damned die not <BR/>
+We wait, we wait, to rise again! <BR/>
+
+_- Roger Zelazny, Lord of Light._
 
 ##
