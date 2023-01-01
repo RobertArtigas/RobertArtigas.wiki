@@ -1,6 +1,6 @@
 # What is your Brand?
 
-A very good question. _What do I really want to do?_ I want to use the Clarion environment process flow (not just in Clarion) to generate code in Clarion or any other language of choice. That would be my "passion" of development. Using code to generate code. I have done this for quite a while, even before Clarion. Clarion has provided the best process automated mechanism I have found to do this task. Their "template" system and generation, merging, and embed source hand code (preserved modifications) is the most complete that I have seen. This is not to say there are better systems that I do not know about. It is just the most complete I have found yet.
+A very good question. _What do I really want to do?_ I want to use the Clarion environment process flow (not just in Clarion) to generate code in Clarion or any other language of choice. That would be my "passion" of development. Using code to generate code. I have done this for quite a while, even before Clarion. Clarion has provided the best process automated mechanism I have found to do this task. Their "template" system, generation, merging, and embed source hand code (preserved modifications) is the most complete that I have seen. This is not to say there are better systems that I do not know about. It is just the most complete I have found yet.
 
 So I could say that my brand is: **I am a code generation system and application developer.** I write code that generates code whenever possible.
 
