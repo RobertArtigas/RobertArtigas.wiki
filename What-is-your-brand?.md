@@ -8,15 +8,20 @@ How well do I do this? There is a **[GitHub](https://github.com/RobertArtigas)**
 
 You can also provide your own implementations of what you did to solve the problem. I will look forward to your actual idea [HA]() implemented feedback.
 
-## Product: What are your features?
+## Product 
+What are your features?
 
-## Potential: What’s your track record?
+## Potential
+What’s your track record?
 
-## Perception: What are you known for?
+## Perception
+What are you known for?
 
-## Positioning: What is your unique value?
+## Positioning
+What is your unique value?
 
-## Packaging: How do you present yourself?
+## Packaging
+How do you present yourself?
 
 ## 
 
