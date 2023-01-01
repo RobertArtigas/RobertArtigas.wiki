@@ -104,9 +104,6 @@ _You would not want **your idea** implemented in any other way!_
 15. "Remember that the happiest people are not those getting more, but those giving more.” - Robin Sharma
 -->
 
-##
-###
-
 You always own the option of having no opinion. There is never any need to get worked up or to trouble your soul about things you can't control. These things are not asking to be judged by you. Leave them alone.
 
 ##
