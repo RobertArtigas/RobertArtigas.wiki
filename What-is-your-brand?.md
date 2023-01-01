@@ -6,7 +6,7 @@ I perform this task, by doing the specific type of development that I have been 
 
 How well do I do this? There is a **[GitHub](https://github.com/RobertArtigas)** repository with samples of my work. Make your own choice as to the quality of the code. Download some of the MIT licensed Clarion templates, and try out what is being used day-to-day in my development of the Clarion computer language. **Transparency is a joy.** You can see the good, the bad, and the ugly. And there is some early learning ugly. The type of stuff that makes you say, "I used to code like that?".
 
-You can also provide your own implementations of what you did to solve the problem. I will look forward to your actual idea implemented feedback, [Is My Idea Good?](https://github.com/RobertArtigas/RobertArtigas/wiki/Is-My-Idea-Good%3F).
+You can also provide your own implementations of what you did to solve the problem. I will look forward to your actual idea implemented feedback [Is My Idea Good?](https://github.com/RobertArtigas/RobertArtigas/wiki/Is-My-Idea-Good%3F).
 
 ## Product 
 What are your features?
