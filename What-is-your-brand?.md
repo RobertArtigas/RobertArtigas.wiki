@@ -4,10 +4,11 @@ A very good question. _What do I really want to do?_ I want to use the Clarion e
 
 So I could say that my brand is: **I am a code generation system and application developer.** I write code that generates code whenever possible.
 
-I do this, by doing the specific type of development that I have been asked to do a few times, seeing the patterns, and then figuring how to generate the code from a metadata repository and archive tool. In Clarion, the metadata would be the dictionary. The easiest example of the process that many people will have implemented, is the CRUD system of table maintenance.
+I perform this task, by doing the specific type of development that I have been asked to do a few times, seeing the patterns, and then figuring how to generate the code from a metadata repository and archive tool (RAT). In Clarion, the metadata would be the dictionary. The easiest example of the process that people will have implemented, is the CRUD system of table maintenance.
 
-How well do I do this? There is a **[GitHub](https://github.com/RobertArtigas)** repository with samples of my work. Make your own choice as to the quality. Download some of the MIT licensed Clarion templates, and try out what is being used day-to-day in my development in Clarion. Transparency is a joy. You can see the good, the bad, and the ugly. And you can also provide your own implementations of what you did to solve the problem. I will look forward to your actual idea implemented feedback.
+How well do I do this? There is a **[GitHub](https://github.com/RobertArtigas)** repository with samples of my work. Make your own choice as to the quality. Download some of the MIT licensed Clarion templates, and try out what is being used day-to-day in my development in Clarion. Transparency is a joy. You can see the good, the bad, and the ugly. And there is some early learning ugly. The stuff that makes you say, "I used to code like that?".
 
+You can also provide your own implementations of what you did to solve the problem. I will look forward to your actual idea implemented feedback.
 
 * Product: What are your features?
 
