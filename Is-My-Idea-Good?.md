@@ -71,7 +71,6 @@ _You would not want **your idea** implemented in any other way!_
 
 ## 
 ### 
-You always own the option of having no opinion. There is never any need to get worked up or to trouble your soul about things you can't control. These things are not asking to be judged by you. Leave them alone.
 
 <!--
 1. "We make a living by what we get, but we make a life by what we give.” -Winston Churchill
@@ -108,6 +107,10 @@ You always own the option of having no opinion. There is never any need to get w
 ##
 ###
 
+You always own the option of having no opinion. There is never any need to get worked up or to trouble your soul about things you can't control. These things are not asking to be judged by you. Leave them alone.
+
+##
+###
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
