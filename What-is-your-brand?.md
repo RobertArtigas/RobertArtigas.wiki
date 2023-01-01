@@ -1,5 +1,3 @@
-# What is your Brand?
-
 A very good question. _What do I really want to do?_ I want to use the Clarion environment process flow (not just in Clarion) to generate code in Clarion or any other language of choice. That would be my "passion" of development. Using code to generate code. I have done this for quite a while, even before Clarion. Clarion has provided the best process automated mechanism I have found to do this task. Their "template" system, generation, merging, and embed source hand code (preserved modifications) is the most complete that I have seen. This is not to say there are better systems that I do not know about. It is just the most complete I have found yet.
 
 So I could say that my brand is: **I am a code generation system and application developer.** I write code that generates code whenever possible.
@@ -10,15 +8,15 @@ How well do I do this? There is a **[GitHub](https://github.com/RobertArtigas)**
 
 You can also provide your own implementations of what you did to solve the problem. I will look forward to your actual idea [HA]() implemented feedback.
 
-* Product: What are your features?
+## Product: What are your features?
 
-* Potential: What’s your track record?
+## Potential: What’s your track record?
 
-* Perception: What are you known for?
+## Perception: What are you known for?
 
-* Positioning: What is your unique value?
+## Positioning: What is your unique value?
 
-* Packaging: How do you present yourself?
+## Packaging: How do you present yourself?
 
 ## 
 
