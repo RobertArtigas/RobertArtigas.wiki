@@ -9,7 +9,7 @@ How well do I do this? There is a **[GitHub](https://github.com/RobertArtigas)**
 You can also provide your own implementations of what you did to solve the problem. I will look forward to your actual idea implemented feedback. [Is My Idea Good?](https://github.com/RobertArtigas/RobertArtigas/wiki/Is-My-Idea-Good%3F)
 
 ## Product 
-What are your features?
+What are your features? Let's think about that question. What are my product features as a person? 
 
 ## Potential
 What’s your track record?
