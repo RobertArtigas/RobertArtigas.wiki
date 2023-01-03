@@ -5,6 +5,12 @@ These are sample questions from numerous sources that the _person being intervie
 
 From the _viewpoint of the employer_, this gives you some guidance as to some questions you might need to prepare for and have answers for. The level and quality of questions from the person interviewed, should also give you some indication as to the type of individual interest on the job opening.
 
+<!--
+
+Questions I recommend my clients ask during an interview to determine a good culture fit are:
+Why is culture fit important in the workplace? How would you describe the work environment? What is your management style? What are your company values? What does work/life balance look like at your company? I also suggest they ask how does the company reward its most efficient employees? How do you managers re-motivate employees when objectives have not been achieved? What makes you proud to work at this company? Is risk taking encouraged, and what happens when people fail? What role do company values play in hiring and performance reviews? And I’ve always liked, what’s one thing you would change about the company if you could?
+-->
+
 ## The Job
 
 * Is this a new role that has been created and why?
