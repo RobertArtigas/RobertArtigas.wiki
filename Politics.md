@@ -40,6 +40,10 @@ _Lewis Carroll - 1832-1898_
 
 ##
 ###
+Tear me down, take a swing, don't mean a thing<br>
+You can't hurt me any more <br>
+You ain't the first, won't be the last <br>
+My heart is like shattered glass, laying on the floor <br>
 Take a piece, you can keep it as a token <br/>
-But you can't break, what's already broken<br>
+But you can't break, what's already broken <br>
 _Bryan Martin_
