@@ -38,3 +38,23 @@ How do you present yourself?
 **If today were the last day of your life, would you want to be doing what you are doing right now?**
 ##
 
+Go on, go on
+Go bravely on <br>
+Into the blackest night <br>
+Hold my breath <br>
+'Til your return <br>
+My love will never die <br>
+ <br>
+My heart, my heart <br>
+My drowning heart <br>
+Oh all the tears I've cried <br>
+Oh I may weep forevermore <br>
+My love will never die <br>
+ <br>
+My love, my love <br>
+My fearless love <br>
+I will not say goodbye <br>
+Sea may rise <br>
+Sky may fall <br>
+My love will never die <br>
+##
