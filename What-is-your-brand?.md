@@ -38,7 +38,7 @@ How do you present yourself?
 **If today were the last day of your life, would you want to be doing what you are doing right now?**
 ##
 
-Go on, go on
+Go on, go on <br>
 Go bravely on <br>
 Into the blackest night <br>
 Hold my breath <br>
