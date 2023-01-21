@@ -57,4 +57,5 @@ I will not say goodbye <br>
 Sea may rise <br>
 Sky may fall <br>
 My love will never die <br>
+_Claire Wyndham_
 ##
