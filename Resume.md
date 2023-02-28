@@ -77,7 +77,22 @@
 | | Course | VAT (Value Added Tax) Training | Online |
 | | Course | 3 ways to be a better workplace ally | Online |
 | | Course | A Motivators Tool Kit | Online |
-| | | | |
+| | Course | A New Way to Train Employees | Online |
+| | Course | A Safe Workplace: OSHA and Right-to-Know Laws | Online |
+| | Course | A Tactical Guide to SEO and PPC | Online |
+| | Course | Accomodiations for Employees with Psychiatric Disabilities | Online |
+| | Course | Administration of a Collective Barganing Agreement | Online |
+| | Course | Advanced Spelling - Suffixes and Capitalization | Online |
+| | Course | Advanced Uses of the Comma | Online |
+| | Course | Agenda Setting | Online |
+| | Course | Always Be Closing | Online |
+| | Course | Analise Finacial Health wih Ratios | Online |
+| | Course | Applying Management Styles i and Organization | Online |
+| | Course | Asking Questions | Online |
+| | Course | Assess and Learn: Equality and Diversity | Online |
+| | Course | Barriers to Communication Success: Part One | Online |
+| | Course | Barriers to Communication Success: Part Two | Online |
+| | Course | Budget Like a Boss | Online |
 | | | | |
 | | | **Being privileged to work hard for long hours <BR/>at something you think is worth doing is the <BR/>best kind of play.<BR/>_Robert A. Heinlein_** | |
 | | | | |
