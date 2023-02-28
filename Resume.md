@@ -80,14 +80,14 @@
 | | Course | A New Way to Train Employees | Online |
 | | Course | A Safe Workplace: OSHA and Right-to-Know Laws | Online |
 | | Course | A Tactical Guide to SEO and PPC | Online |
-| | Course | Accomodiations for Employees with Psychiatric Disabilities | Online |
-| | Course | Administration of a Collective Barganing Agreement | Online |
+| | Course | Accomodiations for Employees with<br>Psychiatric Disabilities | Online |
+| | Course | Administration of a Collective<br>Barganing Agreement | Online |
 | | Course | Advanced Spelling - Suffixes and Capitalization | Online |
 | | Course | Advanced Uses of the Comma | Online |
 | | Course | Agenda Setting | Online |
 | | Course | Always Be Closing | Online |
 | | Course | Analise Finacial Health wih Ratios | Online |
-| | Course | Applying Management Styles i and Organization | Online |
+| | Course | Applying Management Styles in<br>an Organization | Online |
 | | Course | Asking Questions | Online |
 | | Course | Assess and Learn: Equality and Diversity | Online |
 | | Course | Barriers to Communication Success: Part One | Online |
