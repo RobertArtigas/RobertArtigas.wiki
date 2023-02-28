@@ -65,7 +65,8 @@
 | 02/07/2023 | PluralSight | Introduction to AWS Security Token Services | Online |
 | 01/06/2023 | PluralSight | Understanding AWS Core Services | Online |
 | 12/02/2022 | PluralSight | Fundamental Cloud Concepts for AWS | Online |
-| | | __Odds and Ends Courses__ | |
+| | | __Odds and Ends Courseware__ | |
+| | | | |
 | | | | |
 | | | **Being privileged to work hard for long hours <BR/>at something you think is worth doing is the <BR/>best kind of play.<BR/>_Robert A. Heinlein_** | |
 | | | | |
