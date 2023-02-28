@@ -66,6 +66,17 @@
 | 01/06/2023 | PluralSight | Understanding AWS Core Services | Online |
 | 12/02/2022 | PluralSight | Fundamental Cloud Concepts for AWS | Online |
 | | | __Odds and Ends Courseware__ | |
+| | Course | Allyship: Being an Ally| Online |
+| | Course | Communication and Relationship Management| Online |
+| | Course | Communication Skills | Online |
+| | Course | Effective Leadership and Management Skills | Online |
+| | Course | myCareer: Goal Setting for Managers| Online |
+| | Course | myCarrer: Goal Setting Best Practices | Online |
+| | Course | Negotiating and Conflict Management | Online |
+| | Course | Uncouncious Bias Training | Online |
+| | Course | VAT (Value Added Tax) Training | Online |
+| | Course | 3 ways to be a better workplace ally | Online |
+| | Course | A Motivators Tool Kit | Online |
 | | | | |
 | | | | |
 | | | **Being privileged to work hard for long hours <BR/>at something you think is worth doing is the <BR/>best kind of play.<BR/>_Robert A. Heinlein_** | |
