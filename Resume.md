@@ -59,7 +59,8 @@
 | College | State College of Florida | A.A. of Computer Information Science | Manatee-Sarasota | 
 | College | State College of Florida | A.S. of Computer Programming and Analysis | Manatee-Sarasota |
 | High School | Technical Institute | Business Computer Programming | Sarasota |
-| | | | |
+| | | __Additional Education__ | |
+| 12/02/2022 | PluralSight | Fundamental Cloud Concepts for AWS | Online |
 | | | | |
 | | | **Being privileged to work hard for long hours <BR/>at something you think is worth doing is the <BR/>best kind of play.<BR/>_Robert A. Heinlein_** | |
 | | | | |
