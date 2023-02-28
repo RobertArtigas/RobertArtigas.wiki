@@ -60,7 +60,12 @@
 | College | State College of Florida | A.S. of Computer Programming and Analysis | Manatee-Sarasota |
 | High School | Technical Institute | Business Computer Programming | Sarasota |
 | | | __Additional Education__ | |
+| 02/16/2023 | PluralSight | Identity and Access Management on AWS: Roles and Groups | Online |
+| 02/15/2023 | PluralSight | AWS Foundations: Getting Started wiht the AWS Clound Essentials| Online |
+| 02/07/2023 | PluralSight | Introduction to AWS Security Token Services (STS) | Online |
+| 01/06/2023 | PluralSight | Understanding AWS Core Services | Online |
 | 12/02/2022 | PluralSight | Fundamental Cloud Concepts for AWS | Online |
+| | | __Odds and Ends Courses__ | |
 | | | | |
 | | | **Being privileged to work hard for long hours <BR/>at something you think is worth doing is the <BR/>best kind of play.<BR/>_Robert A. Heinlein_** | |
 | | | | |
