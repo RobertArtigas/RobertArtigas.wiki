@@ -36,3 +36,16 @@ Her secret soul is Dust.”<br/>
 _― Roger Zelazny, Creatures of Light and Darkness_
 
 ##
+
+**Pain** <br/>
+You break me down, You build me up <br>
+Believer, Believer <br/>
+**Pain** <br/>
+Let the bullets fly, oh let them rain <br>
+My life, my love, my drive, it came from <br/>
+**Pain** <br/>
+You made me a, You made me a <br>
+Believer, Believer <br/>
+_- Imagine Dragons - Believer_
+
+##
