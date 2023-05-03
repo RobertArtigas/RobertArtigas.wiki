@@ -18,7 +18,8 @@ Your level of success, will rarely exceed your level of personal development, be
 * [Interview Questions](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Questions)
 * [Business Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst)
 
-## 
+##
+###
 “You are not a drop in the ocean. You are the entire ocean in a drop.”
 ― Rumi
 
@@ -26,3 +27,20 @@ Your level of success, will rarely exceed your level of personal development, be
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+###
+
+A promise that I keep, I'll never share, I'll never speak. <br/>
+To my grave the secret goes. <br/>
+The beating heart, the beating heart, <br/>
+Of the mystic creatures wandered far. <br/> 
+Through these veins a Wolfblood flows. <br/>
+ <br/>
+A change will come I know, behold my future. <br/> 
+As sure as day returns to night. <br/>
+The passion of my clan, to be at one with them, <br/> 
+and hidden from the world outside. <br/>
+Through these veins a Wolfblood flows! <br/>
+ <br/>
+_A promise that I keep - Lisa Knapp_
