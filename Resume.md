@@ -60,6 +60,7 @@
 | College | State College of Florida | A.S. of Computer Programming and Analysis | Manatee-Sarasota |
 | High School | Technical Institute | Business Computer Programming | Sarasota |
 | | | __Additional Education__ | |
+| 05/18/2023 | PluralSight | Identity and Access Management on AWS:<br>Design and Implement an AWS Organization | Online |
 | 05/12/2023 | PluralSight | Identity and Access Management on AWS:<br>Policies and Permissions | Online |
 | 03/02/2023 | PluralSight | Identity and Access Management on AWS:<br>Users | Online |
 | 02/16/2023 | PluralSight | Identity and Access Management on AWS:<br>Roles and Groups | Online |
