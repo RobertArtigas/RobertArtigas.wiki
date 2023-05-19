@@ -156,6 +156,5 @@ _― Harrington Emerson_
 ##
 
 When the power of love is greater than the love of power, there will be peace. <br/>
-<br/>
 _— Jimi Hendrix_
 ##
