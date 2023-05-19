@@ -152,3 +152,10 @@ _― Harrington Emerson_
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+When the power of love is greater than the love of power, there will be peace. <br/>
+<br/>
+_— Jimi Hendrix_
+##
