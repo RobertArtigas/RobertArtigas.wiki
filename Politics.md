@@ -40,10 +40,15 @@ _Lewis Carroll - 1832-1898_
 
 ##
 ###
+
+One wants to be loved, if not loved, then admired, if not admired, then feared, if not feared, then loathed and despised. You want to give people some kind of feeling. The soul trembles at the void and wants contact at any cost. <BR/>
+_Hjalmar Soderberg, Doctor Glas_
+
+<!--
 Tear me down, take a swing, don't mean a thing<br>
 You can't hurt me any more <br>
 You ain't the first, won't be the last <br>
 My heart is like shattered glass, laying on the floor <br>
 Take a piece, you can keep it as a token <br/>
 But you can't break, what's already broken <br>
-_Bryan Martin_
+_Bryan Martin_ -->
