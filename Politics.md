@@ -41,7 +41,12 @@ _Lewis Carroll - 1832-1898_
 ##
 ###
 
-One wants to be loved, if not loved, then admired, if not admired, then feared, if not feared, then loathed and despised. You want to give people some kind of feeling. The soul trembles at the void and wants contact at any cost. <BR/>
+One wants to be loved,  <BR/>
+if not loved, then admired,  <BR/>
+if not admired, then feared,  <BR/>
+if not feared, then loathed and despised.  <BR/>
+You want to give people some kind of feeling.  <BR/>
+The soul trembles at the void and wants contact at any cost. <BR/>
 _Hjalmar Soderberg, Doctor Glas_
 
 <!--
