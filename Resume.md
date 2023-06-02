@@ -35,12 +35,12 @@
 
 | Industries / Applications |
 |:-----|
-| USPS Mailing/Shipping. Wireless Data. Broadcasting Commercial Advertising and Customer Tracking. Government Housing Programs. International Banking and Credit Unions. Accounting – General, Trust, Construction, and Government. Manufacturing of Non-Metallics, Metal Buildings, Bubble Gum, and Construction. Hotel Inventory, Event Tracking and Management Reporting. |
+| Tax Software. USPS Mailing/Shipping. Wireless Data. Broadcasting Commercial Advertising and Customer Tracking. Government Housing Programs. International Banking and Credit Unions. Accounting – General, Trust, Construction, and Government. Manufacturing of Non-Metallics, Metal Buildings, Bubble Gum, and Construction. Hotel Inventory, Event Tracking and Management Reporting. |
 
 
 | | | Employment History | |
 |:-----|:-----|:-----|:-----|
-| 06/2021-Now | <Sovos> | Software Engineer II | Remote |
+| 06/2021-06/2023 | Sovos | Software Engineer II | Remote |
 | 02/2018-02/2022 | Breiner Co, Inc | Senior Programmer Developer | Remote |
 | 02/2012-02/2018 | Windowbook, Inc. | Testing / Programmer / Analyst | Remote |
 | 09/2010-01/2012 | Accelerated Design, Inc. | Analyst / Software Developer / DBA | Tucker, GA (Remote) |
