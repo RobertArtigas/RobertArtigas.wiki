@@ -11,7 +11,7 @@
 | Architecture / Conversion / Automation / Systems &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Attack and Conquer Challenges &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 | Multiple Languages and Databases | Project Leadership Experience |
 
-| Experienced developer with a strong ability of solving business problems and supporting customers with technology. |
+| Experienced developer with a strong ability of solving business problems and supporting customers with technology. &nbsp; &nbsp;|
 |:-----|
 
 | Accomplishments |
