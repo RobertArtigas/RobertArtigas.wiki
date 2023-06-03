@@ -134,7 +134,7 @@
 ### 
 
 <!-- **For our purposes**, guilt and innocence refer to states of misalignment and alignment. As soon as one makes the transition from misalignment to alignment, guilt is resolved and innocence is restored. Total and instant absolution. There is no moral component and there is no residual memory of misalignment. When asked, “What is ignorance?” Yudhishthira responds, “A forgotten way.”<br/>
-_-Jedvaita: The Way the World Unfolds (2022)_ -->
+_-Jedvaita: The Way the World Unfolds_ -->
 
 <!-- “It would be an act of wisdom to depart immediately… but wisdom is itself the product of knowledge; and knowledge, unfortunately, is generally the product of foolish doings. So, to add to my own knowledge and to enhance my wisdom I shall remain another day, to see what occurs.” <br/>
 _― Roger Zelazny, quote from Creatures of Light and Darkness_ -->
