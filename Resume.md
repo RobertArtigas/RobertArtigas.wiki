@@ -11,7 +11,7 @@
 | Architecture / Conversion / Automation / Systems &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Attack and Conquer Challenges &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 | Multiple Languages and Databases | Project Leadership Experience |
 
-| Experienced developer with a strong ability of solving business problems and supporting customers with technology. &nbsp; &nbsp;|
+| Experienced developer with a strong ability of solving business problems and supporting customers with technology. &nbsp; &nbsp;&nbsp;|
 |:-----|
 
 | Accomplishments |
@@ -22,7 +22,7 @@
 | Used publicly available data to improve validation in data gathering processes and internal databases. |
 | Process automation in product releases allowed us to gain more clients and decrease costs. |
 
-| Projects used different technologies and techniques, successfully improving business processes and automation. &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+| Projects used different technologies and techniques, successfully improving business processes and automation. &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; |
 |:-----|
 
 | Software Knowledge |
@@ -31,7 +31,7 @@
 
 | Languages |
 |:-----|
-| CLARION, SQL, JSCRIPT, C, C++, FILEMAKER, POWERBASIC, MAPBASIC, PASCAL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+| CLARION, SQL, JSCRIPT, C, C++, FILEMAKER, POWERBASIC, MAPBASIC, PASCAL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp; |
 
 | Industries / Applications |
 |:-----|
