@@ -40,11 +40,12 @@
 
 | | | Employment History | |
 |:-----|:-----|:-----|:-----|
-| 06/2021-06/2023 | Sovos | Software Engineer II | Remote |
-| 02/2018-02/2022 | Breiner Co, Inc | Senior Programmer Developer | Remote |
+| 06/2021-06/2023 | Sovos Compliance, LLC. | Software Engineer II | Remote |
+| 02/2018-02/2022 | Breiner Co, Inc. | Senior Programmer Developer | Remote |
 | 02/2012-02/2018 | Windowbook, Inc. | Testing / Programmer / Analyst | Remote |
 | 09/2010-01/2012 | Accelerated Design, Inc. | Analyst / Software Developer / DBA | Tucker, GA (Hybrid) |
 | 07/2003-08/2010 | Mosaik, Inc | Database Developer / Analyst / Programmer &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; | Memphis, TN |
+| 03/1998-Current | Roberto Artigas y Soler | Clarion Software Developer | On-Demand |
 | | | | |
 | | | __Continuing Education__ | |
 | Certificate | Coursera | Python: Interactive (Part 2): HBDUG4QJ3G | Online |
