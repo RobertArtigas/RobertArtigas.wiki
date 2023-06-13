@@ -76,7 +76,7 @@
 | | Course | Communication Skills | Online |
 | | Course | Effective Leadership and Management Skills | Online |
 | | Course | myCareer: Goal Setting for Managers| Online |
-| | Course | myCarrer: Goal Setting Best Practices | Online |
+| | Course | myCareer: Goal Setting Best Practices | Online |
 | | Course | Negotiating and Conflict Management | Online |
 | | Course | Uncouncious Bias Training | Online |
 | | Course | VAT (Value Added Tax) Training | Online |
