@@ -40,6 +40,7 @@
 
 | | | Employment History | |
 |:-----|:-----|:-----|:-----|
+| 07/2023-Current | &nbsp;&nbsp; | Senior Programmer Developer | Remote |
 | 06/2021-06/2023 | Sovos Compliance, LLC. | Software Engineer II | Remote |
 | 02/2018-02/2022 | Breiner Co, Inc. | Senior Programmer Developer | Remote |
 | 02/2012-02/2018 | Windowbook, Inc. | Testing / Programmer / Analyst | Remote |
