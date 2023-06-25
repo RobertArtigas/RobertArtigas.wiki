@@ -158,11 +158,14 @@ _― Harrington Emerson_
 
 ##
 
-**The only thing that is truly ours is our own mind.** We cannot control what happens to us, but we can control how we react to it.
+**The only thing that is truly ours is our own mind.** <br/>
+We cannot control what happens to us, but we can control how we react to it.<br/>
 <br/>
-**The best way to deal with suffering is to accept it and learn from it.** Suffering is a part of life, but it does not have to define us.
+**The best way to deal with suffering is to accept it and learn from it.** <br/>
+Suffering is a part of life, but it does not have to define us. <br/>
 <br/>
-**We should live in the present moment and not dwell on the past or worry about the future.** The past is gone and the future is uncertain. The only thing we can control is the present moment.
+**We should live in the present moment and not dwell on the past or worry about the future.** <br/>
+The past is gone and the future is uncertain. The only thing we can control is the present moment. <br/>
 <br/>
 _Meditations by Marcus Aurelius_
 
