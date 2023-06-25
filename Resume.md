@@ -157,6 +157,15 @@ _― Harrington Emerson_
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+**The only thing that is truly ours is our own mind.** We cannot control what happens to us, but we can control how we react to it.
+<br/>
+**The best way to deal with suffering is to accept it and learn from it.** Suffering is a part of life, but it does not have to define us.
+<br/>
+**We should live in the present moment and not dwell on the past or worry about the future.** The past is gone and the future is uncertain. The only thing we can control is the present moment.
+<br/>
+_Meditations by Marcus Aurelius_
+
 <!--
 When the power of love is greater than the love of power, there will be peace. <br/>
 _— Jimi Hendrix_
