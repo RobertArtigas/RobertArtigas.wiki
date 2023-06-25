@@ -167,7 +167,7 @@ Suffering is a part of life, but it does not have to define us. <br/>
 **We should live in the present moment and not dwell on the past or worry about the future.** <br/>
 The past is gone and the future is uncertain. The only thing we can control is the present moment. <br/>
 <br/>
-_Meditations by Marcus Aurelius_
+_Meditations - Marcus Aurelius_
 
 <!--
 When the power of love is greater than the love of power, there will be peace. <br/>
