@@ -11,6 +11,11 @@
 ## 11. Written Standard-and-Practice Instructions
 ## 12. Efficiency Reward 
 
+
+The Twelve Principles of Efficiency by Harrington Emerson
+ISBN-10 ‏ : ‎ 0341825328
+ISBN-13 ‏ : ‎ 978-0341825326
+[Amazon](https://www.amazon.com/Twelve-Principles-Efficiency-Harrington-Emerson/dp/0341825328)
 ##
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
