@@ -102,4 +102,22 @@ And with these interview red flags in mind, you’re better equipped to make the
 ## 
 ### 
 
+I'm a bitch, I'm a lover <br/>
+I'm a child, I'm a mother <br/>
+I'm a sinner, I'm a saint <br/>
+I do not feel ashamed <br/>
+I'm your hell, I'm your dream <br/>
+I'm nothing in between <br/>
+You know you wouldn't want it any other way <br/>
+ <br/>
+I'm a bitch. I'm a tease <br/>
+I'm a goddess on my knees <br/>
+When you hurt, When you suffer <br/>
+I'm your angel undercover <br/>
+I've been numb. I'm revived <br/>
+Can't say I'm not alive <br/>
+You know I wouldn't want it any other way <br/>
+ <br/>
+_Bitch - Meredith Brooks_
 
+##
