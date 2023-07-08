@@ -98,6 +98,6 @@ When fail the gods, when fail the men <BR/>
 The legions of the damned die not <BR/>
 We wait, we wait, to rise again! <BR/>
 
-_- Roger Zelazny, Lord of Light._
+_Rākshasas - Roger Zelazny, Lord of Light._
 
 ##
