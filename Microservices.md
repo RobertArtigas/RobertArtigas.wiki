@@ -1,4 +1,4 @@
-When we develop microservices, we need to follow the following best practices:
+Creating microservices, follow the following best practices:
 
 1. Use separate data storage for each microservice.
 2. Keep code at a similar level of maturity.
