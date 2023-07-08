@@ -12,15 +12,16 @@
 ## 12. Efficiency Reward 
 
 ##
-### 
-
-**Meditation is how you convince yourself** that you’re making a great journey while remaining safely in place. 
-It’s easier to braid our legs like pretzels than to brave uncharted waters. That’s the fraud we eagerly subscribe to, 
-and why we search within our comfort zone for what lies far beyond it.<br/>
-_-Jedvaita: The Way the World Unfolds_
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+**Meditation is how you convince yourself** that you’re making a great journey while remaining safely in place. 
+It’s easier to braid our legs like pretzels than to brave uncharted waters. That’s the fraud we eagerly subscribe to, 
+and why we search within our comfort zone for what lies far beyond it.<br/>
+_-Jedvaita: The Way the World Unfolds_
 
