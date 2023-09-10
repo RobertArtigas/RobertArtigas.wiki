@@ -25,7 +25,7 @@ In most modern programming (embedded, game programming, and such other areas bei
 
 If you write code long enough, it does not matter what computer language you write in, your code will show me who you are, what you have learned, and how you have applied what you have learned. 
 
-Your code develops a style and eventually can be recognized as your code, even if your name is not anywhere near it. Think about that specific side effect when you are writing anything. 
+Your code develops a style and eventually can be recognized as your code, even if your name is not anywhere near it. Think about that specific side effect when you are writing or coding anything. 
 
 The statements "the code works" and "it does what was asked for", while they cannot be argued against, has been used as an explanation for a "minimum" level of effort and quality. And while we are all occasionally guilty under pressure for doing this, it should not be our default "standard" of quality. 
 
