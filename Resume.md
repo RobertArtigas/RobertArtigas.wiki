@@ -166,6 +166,25 @@ Suffering is a part of life, but it does not have to define us. <br/>
 The past is gone and the future is uncertain. The only thing we can control is the present moment. <br/>
 _Meditations - Marcus Aurelius_
 
+##
+
+Most people live life <br/>
+on the path we set for them. <br/>
+Too afraid <br/>
+to explore any other. <br/>
+But once in a while, <br/>
+people like you come along <br/>
+who knock down all the obstacles <br/>
+we put in your way. <br/>
+People who realize free will is a gift <br/>
+you'll never know how to use <br/>
+until you fight for it. <br/>
+I think that's the <br/>
+Chairman's real plan <br/>
+that maybe one day <br/>
+we won't write the plan. <br/>
+You will. <br/>
+
 <!--
 When the power of love is greater than the love of power, there will be peace. <br/>
 _— Jimi Hendrix_
