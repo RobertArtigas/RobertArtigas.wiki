@@ -168,6 +168,8 @@ _Meditations - Marcus Aurelius_
 
 ##
 
+<!--
+
 Most people live life <br/>
 on the path we set for them. <br/>
 Too afraid <br/>
@@ -185,7 +187,8 @@ that maybe one day <br/>
 we won't write the plan. <br/>
 You will. <br/>
  _Harry - The Adjustment Bureau_ <br/>
-<!--
+
+
 When the power of love is greater than the love of power, there will be peace. <br/>
 _— Jimi Hendrix_
 ##
