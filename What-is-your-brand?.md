@@ -35,6 +35,7 @@ Who is your target customer? <br/>
 What problem does your product solve for your customer? <br/>
 What differentiates you from competitors? <br/>
 <br/>
+If you get this answer in under 8 seconds, you will in good shape to follow up your elevator or brand statement about what you do.
 
 ##
 
