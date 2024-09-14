@@ -25,7 +25,15 @@ What is your unique value?
 ## Packaging
 How do you present yourself?
 
-## 
+## Your value proposition in under 8 seconds. 
+
+𝗜𝘁 𝗺𝗶𝗴𝗵𝘁 𝗵𝗲𝗹𝗽 𝘁𝗼 𝗮𝗻𝘀𝘄𝗲𝗿 𝘁𝗵𝗲𝘀𝗲 𝗾𝘂𝗲𝘀𝘁𝗶𝗼𝗻𝘀:
+What do you do better than anyone else?
+What are you known for?
+What product or service do you offer? 
+Who is your target customer? 
+What problem does your product solve for your customer? 
+What differentiates you from competitors?
 
 ##
 
