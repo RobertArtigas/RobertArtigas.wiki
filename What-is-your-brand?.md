@@ -14,16 +14,16 @@ You can also provide your own implementations, of what you did to solve the same
 What are your features? Let's think about that question. What are my product features as a person? 
 
 ## Potential
-What’s your track record?
+What’s your track record? What do you do better than anyone else?
 
 ## Perception
 What are you known for?
 
 ## Positioning
-What is your unique value?
+What is your unique value? What product or service do you offer? Who is your target customer?
 
 ## Packaging
-How do you present yourself?
+How do you present yourself? What problem does your product solve for your customer? What differentiates you from competitors?
 
 ## Your unique value proposition in under 8 seconds. 
 
