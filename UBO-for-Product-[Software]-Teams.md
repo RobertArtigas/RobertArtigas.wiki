@@ -1,4 +1,4 @@
-Universal Business Objectives for software product teams ave useful to focus product development for the customer perspective. 
+**U**niversal **B**usiness **O**bjectives for software product teams are useful to focus product development for the customer perspective. 
 However, no more than 5 should be used per quarter. It is recommended that 1-2 be chosen per quarter, and other objectives can be selected for the following quarter. 
 
 The **software** orientation is an emphasis for the developers that are working on your digital products or your business automation. Remove the software out of the heading, and the steps might apply to any product or service you are creating.
