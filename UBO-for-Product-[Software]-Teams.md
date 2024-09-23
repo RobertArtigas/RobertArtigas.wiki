@@ -19,7 +19,7 @@ Encourage customers to subscribe and keep using your product with new features o
 ## Support Price Increase. 
 Add new features, or increase the value of existing features to support a price increase.
 ## Improve LTV. 
-Increase customer lifetime value, e.g. by encouraging upsells and repeat purchases.
+Increase customer **L**ife **T**ime **V**alue, e.g. by encouraging upsells and repeat purchases.
 ## Reduce Costs. 
 Lower your costs by cutting down on unnecessary features or automating processes.
 ## Create Leverage. 
