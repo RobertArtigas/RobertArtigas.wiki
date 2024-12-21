@@ -130,6 +130,7 @@
 | Read | Software Architecture | [37 Things One Architect Knows about IT<br>Transformation : A Chief Architect's Journey](https://github.com/ddneves/awesome-azure-learning/blob/master/topics/architecture.md) | 978-1-5370-8298-1 |
 | Read | Data Modeling | [The Data Modeling Handbook](http://www.databaseanswers.org/data_models/) | 0-4710-5290-6 |
 | Read | Personal Growth | Simple Self Healing by Emile Coue | 978-1-54523272-9 |
+| 12/21/2024 | Personal Growth | The Programmer's Brain by Felienne Hermans | 978-1-61729-867-7 |
 
 
 ## 
