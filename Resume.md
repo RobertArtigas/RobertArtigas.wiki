@@ -131,6 +131,7 @@
 | Read | Data Modeling | [The Data Modeling Handbook](http://www.databaseanswers.org/data_models/) | 0-4710-5290-6 |
 | Read | Personal Growth | [Simple Self Healing](https://www.amazon.com/Simple-Self-Healing-Autosuggestion-Emile-Coue/dp/1545232725/ref=sr_1_1?crid=EXH5B6T3L0X2&dib=eyJ2IjoiMSJ9.lka30NyM03XUTElMJ6YpHN67-A55V7PyDDbgVWqmtAWquEKualL_XYOhLoWERm1dpPmIxJulLQuoxw2JyyUzqpiVn6s0R0tHP5klRWKVt7c.phcmwvgkp3DCnww4R1dg0s1pjoeg4xSd4hbJppWa2VI&dib_tag=se&keywords=Simple+Self+Healing+by+Emile&qid=1734807403&sprefix=simple+self+healing+by+emile%2Caps%2C141&sr=8-1) by Emile Coue | 978-1-54523272-9 |
 | 12/21/2024 | Personal Growth | [The Programmer's Brain](https://www.manning.com/books/the-programmers-brain) by Felienne Hermans | 978-1-61729-867-7 |
+| ??/??/2025 | Personal Growth | Six Thinking Hats by Edward de Bone | 978-0-14029-666-2 |
 
 
 ## 
