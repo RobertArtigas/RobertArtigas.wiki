@@ -129,7 +129,7 @@
 | 03/06/2021 | Entrepreneurship | [The Almanack of Naval Ravikant](https://acquirersmultiple.com/wp-content/uploads/2020/09/Eric-Jorgenson_The-Almanack-of-Naval-Ravikant_Final-1.pdf) | 978-1-5445-1421-5 |
 | Read | Software Architecture | [37 Things One Architect Knows about IT<br>Transformation : A Chief Architect's Journey](https://github.com/ddneves/awesome-azure-learning/blob/master/topics/architecture.md) | 978-1-5370-8298-1 |
 | Read | Data Modeling | [The Data Modeling Handbook](http://www.databaseanswers.org/data_models/) | 0-4710-5290-6 |
-| Read | Personal Growth | [Simple Self Healing](https://www.amazon.com/Simple-Self-Healing-Autosuggestion-Emile-Coue/dp/1545232725/ref=sr_1_1?crid=EXH5B6T3L0X2&dib=eyJ2IjoiMSJ9.lka30NyM03XUTElMJ6YpHN67-A55V7PyDDbgVWqmtAWquEKualL_XYOhLoWERm1dpPmIxJulLQuoxw2JyyUzqpiVn6s0R0tHP5klRWKVt7c.phcmwvgkp3DCnww4R1dg0s1pjoeg4xSd4hbJppWa2VI&dib_tag=se&keywords=Simple+Self+Healing+by+Emile&qid=1734807403&sprefix=simple+self+healing+by+emile%2Caps%2C141&sr=8-1) by Emile Coue | 978-1-54523272-9 |
+| Read | Personal Growth | [Simple Self Healing](https://www.amazon.com/Simple-Self-Healing-Autosuggestion-Emile-Coue/dp/1545232725/ref=sr_1_1?crid=EXH5B6T3L0X2&dib=eyJ2IjoiMSJ9.lka30NyM03XUTElMJ6YpHN67-A55V7PyDDbgVWqmtAWquEKualL_XYOhLoWERm1dpPmIxJulLQuoxw2JyyUzqpiVn6s0R0tHP5klRWKVt7c.phcmwvgkp3DCnww4R1dg0s1pjoeg4xSd4hbJppWa2VI&dib_tag=se&keywords=Simple+Self+Healing+by+Emile&qid=1734807403&sprefix=simple+self+healing+by+emile%2Caps%2C141&sr=8-1) by Emile Coue | 978-1-54523-272-9 |
 | 12/21/2024 | Personal Growth | [The Programmer's Brain](https://www.manning.com/books/the-programmers-brain) by Felienne Hermans | 978-1-61729-867-7 |
 | ??/??/2025 | Personal Growth | Six Thinking Hats by Edward de Bone | 978-0-14029-666-2 |
 
