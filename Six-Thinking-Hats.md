@@ -10,8 +10,6 @@
 
 ## Blue ()
 
-##
-
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
