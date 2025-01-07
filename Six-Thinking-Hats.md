@@ -20,11 +20,29 @@
   * The Problem of Overuse
 
 ## The Yellow Hat
+* Speculative-Positive
+  * The Positive Spectrum
+  * Reasons and Logical Support
+  * Constructive Thinking
+  * Speculation
+  * Relation to Creativity
 
 ## The Green Hat
+* Creative Thinking
+  * Lateral Thinking
+  * Movement Instead of Judgement
+  * The Need for Provocation
+  * Alternatives
+  * Personality and Skill
+  * What Happens to the Ideas?
 
 ## The Blue Hat
-
+* Control of Thinking
+  * Focus
+  * Program Design
+  * Summaries and Conclusions
+  * Control and Monitoring
+  
 ##
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
