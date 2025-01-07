@@ -1,8 +1,12 @@
 ## The White Hat
 * Facts and Figures
   * Whose Fact Is It?
+  * Japanese-Style Input
+  * Fact, Truth and Philosophers
+  * Who Puts on the Hat?
 
-## Red ()
+## The Red Hat
+  
 
 ## Black ()
 
