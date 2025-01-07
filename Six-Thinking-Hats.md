@@ -6,7 +6,7 @@ Behavior can be changed, permanently or temporarily, per choice and is related t
 
 <!-- There are individuals, that due to their default behavior, you rather not deal with. That is a given. And you can make the choice ... /-->
 
-Most individuals in technical matters, will default to what they already know from a perspective they understand, since that is what they have learned and is easier than the alternatives. MORE HERE...
+Most individuals in technical matters, will default to what they already know, from a perspective they understand, since that is what they have learned and is easier than the alternatives. MORE HERE...
 
 
 ## The White Hat
