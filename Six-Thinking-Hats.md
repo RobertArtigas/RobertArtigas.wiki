@@ -1,4 +1,4 @@
-
+[Six Thinking Hats](https://www.amazon.com/Six-Thinking-Hats-Edward-Bono/dp/B00777TRUS/ref=sr_1_2?crid=4T09L6YBZFG6&dib=eyJ2IjoiMSJ9.W0NmxZWPJmzvy-sG-SAfJGempJNKhX3Mq6r4qVfgxIOOKrUn2hXA2nm5shtrhlSHLZ6r3-TNCAPRBk82Eb4zT8jz2TpHdramPzwBL7Sw51qgW0cAunp_Ha_9y18d49018O0wAbie_2Dr7KpJqEM0CTp6ceZJqG4lFJErRaC595fGA45UmMlwTyIjIXCR5L1QB7nMinOLSfFxmOb7BsSzHfehNhq3-a_9nAfwM3Td2WM.P5rJEJNR5ykJov74I4NXaxogV8Dhe16Mjj7xlNSsb48&dib_tag=se&keywords=six+thinking+hats+by+edward+de+bono&qid=1735258708&sprefix=Six+Thinking%2Caps%2C135&sr=8-2) by Edward de Bono, ISBN: 978-0-14029-666-2
 
 The colored hats are not descriptions. They are modes of behavior. 
 
