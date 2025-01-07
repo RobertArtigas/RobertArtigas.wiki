@@ -4,7 +4,7 @@ The colored hats are not description categories. They are modes of behavior towa
 
 Behavior can be changed, permanently or temporarily, per choice and is related to character and habits. Character and habits are based on beliefs and experience. So while an individual can have a default set of characteristics, defined by the situation, individuals are flexible. You can categorize someone, but over time, they are going to surprise you. Expect it. The specific goals of the individual, will determine, what they will do in most situations.
 
-Most individuals in technical matters will default to what they already know, since that is what they have learned and is easier than the alternatives. MORE HERE...
+Most individuals in technical matters, will default to what they already know from a perspective they understand, since that is what they have learned and is easier than the alternatives. MORE HERE...
 
 
 ## The White Hat
