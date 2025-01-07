@@ -1,4 +1,5 @@
-## White ()
+## The White Hat
+* Facts and Figures
 
 ## Red ()
 
