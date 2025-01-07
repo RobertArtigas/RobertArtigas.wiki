@@ -2,7 +2,9 @@ These are my comments related to the book [Six Thinking Hats](https://www.amazon
 
 The colored hats are not description categories. They are modes of behavior towards a challenge. 
 
-Behavior can be changed, permanently or temporarily, per choice and is related to character and habits. Character and habits are based on beliefs and experience. So while an individual can have a default set of characteristics, defined by the situation, individuals are flexible. You can categorize someone, but over time, they are going to surprise you. Expect it. The specific goals of the individual, will determine, what they will do in most situations. Individuals are not their behavior. Context matters.
+Behavior can be changed, permanently or temporarily, per choice and is related to character and habits. Character and habits are based on beliefs and experience. So while an individual can have a default set of characteristics, defined by the situation, individuals are flexible. You can categorize someone, but over time, they are going to surprise you. Expect it. The specific goals of the individual, will determine, what they will do in most situations. 
+
+Individuals are not their behavior. Context matters.
 
 <!-- There are individuals, that due to their default behavior, you rather not deal with. That is a given. And you can make the choice ... /-->
 
