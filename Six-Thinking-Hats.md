@@ -10,7 +10,7 @@ Individuals are not their behavior. Context matters.
 
 Most individuals in technical matters, will default to what they already know, from a perspective they understand, since that is what they have learned and is easier to default than the alternatives. MORE HERE...
 
-The Six Thinking Hats allows you to change your perspective from "what is" to "what can be". It allows you to move forward to resolving which ever challenge you are working to resolve.
+The Six Thinking Hats allows you to change your perspective from "what is" to "what can be". It allows you to move forward to resolving which ever challenge you are working to resolve. Individuals can choose to look in multiple directions.
 
 ## The White Hat
 * Facts and Figures
