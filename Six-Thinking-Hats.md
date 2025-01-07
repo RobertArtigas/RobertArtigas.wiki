@@ -4,7 +4,7 @@ The colored hats are not description categories. They are directions of thinking
 
 Behavior can be changed, permanently or temporarily, per choice and is related to character and habits. Character and habits are based on beliefs and experience. So while an individual can have a default set of characteristics, defined by the situation, individuals are flexible. You can categorize someone, but over time, they are going to surprise you. **Expect a surprise.** The specific goals of the individual, in context will determine, what directions they will choose in most situations. Those directions can differ radically based on choice.
 
-Individuals are not their behavior. Context matters.
+Individuals (being) are not their behavior (doing). Context matters.
 
 <!-- There are individuals, that due to their default behavior, you rather not deal with. That is a given. And you can make the choice ... /-->
 
