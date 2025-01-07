@@ -1,15 +1,16 @@
 These are my comments related to the book [Six Thinking Hats](https://www.amazon.com/Six-Thinking-Hats-Edward-Bono/dp/B00777TRUS/ref=sr_1_2?crid=4T09L6YBZFG6&dib=eyJ2IjoiMSJ9.W0NmxZWPJmzvy-sG-SAfJGempJNKhX3Mq6r4qVfgxIOOKrUn2hXA2nm5shtrhlSHLZ6r3-TNCAPRBk82Eb4zT8jz2TpHdramPzwBL7Sw51qgW0cAunp_Ha_9y18d49018O0wAbie_2Dr7KpJqEM0CTp6ceZJqG4lFJErRaC595fGA45UmMlwTyIjIXCR5L1QB7nMinOLSfFxmOb7BsSzHfehNhq3-a_9nAfwM3Td2WM.P5rJEJNR5ykJov74I4NXaxogV8Dhe16Mjj7xlNSsb48&dib_tag=se&keywords=six+thinking+hats+by+edward+de+bono&qid=1735258708&sprefix=Six+Thinking%2Caps%2C135&sr=8-2) by Edward de Bono, ISBN: 978-0-14029-666-2
 
-The colored hats are not description categories. They are modes of behavior towards a challenge. 
+The colored hats are not description categories. They are directions of thinking. They are modes of behavior towards a challenge.
 
-Behavior can be changed, permanently or temporarily, per choice and is related to character and habits. Character and habits are based on beliefs and experience. So while an individual can have a default set of characteristics, defined by the situation, individuals are flexible. You can categorize someone, but over time, they are going to surprise you. Expect it. The specific goals of the individual, will determine, what they will do in most situations. 
+Behavior can be changed, permanently or temporarily, per choice and is related to character and habits. Character and habits are based on beliefs and experience. So while an individual can have a default set of characteristics, defined by the situation, individuals are flexible. You can categorize someone, but over time, they are going to surprise you. **Expect it.** The specific goals of the individual, will determine, what directions they will choose in most situations. Those directions can differ based on choice.
 
 Individuals are not their behavior. Context matters.
 
 <!-- There are individuals, that due to their default behavior, you rather not deal with. That is a given. And you can make the choice ... /-->
 
-Most individuals in technical matters, will default to what they already know, from a perspective they understand, since that is what they have learned and is easier than the alternatives. MORE HERE...
+Most individuals in technical matters, will default to what they already know, from a perspective they understand, since that is what they have learned and is easier to default than the alternatives. MORE HERE...
 
+The Six Thinking Hats allows you to change your perspective from "what is" to "what can be". It allows you to move forward to resolving which ever challenge you are working to resolve.
 
 ## The White Hat
 * Facts and Figures
