@@ -6,15 +6,24 @@
   * Who Puts on the Hat?
 
 ## The Red Hat
-  
+* Emotions and Feelings
+  * The Place of Emotions in Thinking
+  * Intuition and Hunches
+  * Moment to Moment
+  * The Use of Emotions
+  * The Language of Emotions
 
-## Black ()
+## The Black Hat
+* Cautious and Careful
+  * Content and Process
+  * The Past and the Future
+  * The Problem of Overuse
 
-## Yellow ()
+## The Yellow Hat
 
-## Green ()
+## The Green Hat
 
-## Blue ()
+## The Blue Hat
 
 ##
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
