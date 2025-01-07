@@ -1,0 +1,2 @@
+# Six Thinking Hats
+
