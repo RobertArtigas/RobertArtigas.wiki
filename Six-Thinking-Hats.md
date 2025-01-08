@@ -97,7 +97,6 @@ If the Army and the Navy <BR/>
 Ever look on Heaven's scenes;​ <BR/>
 They will find the streets are guarded <BR/>
 By United States Marines.​ <BR/>
- <BR/>
 
 ##
 ###
