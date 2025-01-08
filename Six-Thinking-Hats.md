@@ -66,6 +66,39 @@ The Six Thinking Hats allows you to change your perspective from "what is" to "w
 ##
 ###
 
+**Marines’ Hymn** <BR/>
+ <BR/>
+[Verse 1] <BR/>
+From the Halls of Montezuma <BR/>
+To the shores of Tripoli;​ <BR/>
+We fight our country's battles <BR/>
+In the air, on land, and sea;​ <BR/>
+First to fight for right and freedom <BR/>
+And to keep our honor clean;​ <BR/>
+We are proud to claim the title <BR/>
+Of United States Marine.​ <BR/>
+ <BR/>
+[Verse 2] <BR/>
+Our flag's unfurled to every breeze <BR/>
+From dawn to setting sun;​ <BR/>
+We have fought in ev'ry clime and place <BR/>
+Where we could take a gun;​ <BR/>
+In the snow of far-off Northern lands <BR/>
+And in sunny tropic scenes;​ <BR/>
+You will find us always on the job <BR/>
+The United States Marines.​ <BR/>
+ <BR/>
+[Verse 3] <BR/>
+Here's health to you and to our Corps <BR/>
+Which we are proud to serve;​ <BR/>
+In many a strife we've fought for life <BR/>
+And never lost our nerve;​ <BR/>
+If the Army and the Navy <BR/>
+Ever look on Heaven's scenes;​ <BR/>
+They will find the streets are guarded <BR/>
+By United States Marines.​ <BR/>
+ <BR/>
+
 ##
 ###
 
