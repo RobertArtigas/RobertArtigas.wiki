@@ -108,8 +108,7 @@
 | | Code Generation | [Metaprogramming in .NET](https://github.com/akimboyko/MetaProgramming) | [1-6172901-26-2](https://github.com/shanecelis/MetaDotNetBook) |
 | | Software Architecture | [Model Driven Architecture](https://github.com/topics/model-driven-architecture) | 1-59059-31920-1 |
 | | Programming | [Programming Language Pragmatics](https://github.com/intj-t/Programming-Language-Pragmatics) | 978-0-12410-409-9 |
-<!--| | Patterns | [Language Implementation Patterns:<br/>Create Your Own Domain-Specific and<BR/>General Programming Languages](https://github.com/ghughal/software-development-ebooks) | 978-1-93435-645-6 | --/>
-| | Patterns | Language Implementation Patterns:<br/>Create Your Own Domain-Specific and<BR/>General Programming Languages | 978-1-93435-645-6 |
+| | Patterns | [Language Implementation Patterns:<br/>Create Your Own Domain-Specific and<BR/>General Programming Languages](https://www.amazon.com/Language-Implementation-Patterns-Domain-Specific-Programming/dp/193435645X/ref=sr_1_1?crid=2V91IBHBKD2VD&dib=eyJ2IjoiMSJ9.hljuLTsh4xOPxna2oFnrNVgsrUnDfuvwb25upAOlGSyVlPKs1czNGocCpl8yobhptXkFfukpoEhsR46bFChnmTR5i-JAvKot8l7EFKjOQpCblx-bCudKu9-FyOhvyRauw_uqXeM-yGzBWXRR11PIiWP72m414IyBgeNKax9cXRW4oL9zg9Ihzm6qjOBla5aVf4JcPRheM4PRveZBd7K7abvvHq8mntlXPqBewAi_Ni8.dtp7nm_6zsqAJhFQUQqznoMKBbToTXRNCbu_R13rzIw&dib_tag=se&keywords=language+implementation+patterns&qid=1737415946&sprefix=language+implementation+patterns%2Caps%2C140&sr=8-1) | 978-1-93435-645-6 |
 | | Computer Languages | [The Definitive ANTLR 4 Reference](https://github.com/antlr) | 978-1-93435-699-9 |
 | | Programming | [Developing Application Frameworks in .NET](https://github.com/Apress/developing-app-frameworks-in-.net) | 978-1-4302-0677-4 |
 | | Code Generation | [Practical Code Generation in .NET](https://www.phvis.com/) | 0-321-60678-7 |
