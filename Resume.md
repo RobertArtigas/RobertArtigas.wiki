@@ -117,7 +117,7 @@
 | | Software Architecture | [Cloud Strategy](https://github.com/faisalrazzak/strategy-mim-devops-cloud) | 979-8-665-25304-6 |
 | | Software Architecture | [The Software Architect Elevator](https://github.com/mhadidg/software-architecture-books) | 978-1-492-0754-1 |
 | | Programming | [Software Design X-Rays](https://github.com/SoftwareDesignXRays) | 978-1-68050-272-5 |7
-| | Programming | [Your Code as a Crime Scene](http://infinity.wecabrio.com/1680500384-your-code-as-a-crime-scene-use-forensic-technique.pdf) | 978-1-68050-038-7 |
+| | Programming | [Your Code as a Crime Scene](https://www.amazon.com/Your-Code-Crime-Scene-Bottlenecks/dp/1680500384/ref=sr_1_2?crid=E2E1R4EL7D7K&dib=eyJ2IjoiMSJ9.M3w7fGJigxqotrGvSvi63EJlE8Y7A9tavQR69P1sjiack2PcFZm8UMWjR8r1K30PrCLYUaxfMXkjAyop9XkAiHfklHJlEQImpjh_9Nn_Kc4.7gEyKzENHPF4-OqwuxpW4tuu1PB-44VYTlmIveaW2bM&dib_tag=se&keywords=your+code+as+a+crime+scene%2C+second+edition&qid=1737416371&sprefix=your+code+a%2Caps%2C151&sr=8-2) | 978-1-68050-038-7 |
 | | Programming | [SQL Performance Explained](https://github.com/kymmt90/sql-performance-explained) | 978-3-9503078-2-5 |
 | | Patterns | [SQL Antipatterns](https://github.com/sql-anti-patterns/sql-anti-patterns.github.io) | 978-1-93435-655-5 |
 | | Patterns | [Enterprise Integration Patterns](https://github.com/vaquarkhan/vaquarkhan/blob/master/integration%20design%20pattern/Addison%20Wesley%20-%20Enterprise%20Integration%20Patterns%20-%20Designing%2C%20Building%20And%20Deploying%20Messaging%20Solutions%20-%20With%20Notes.pdf) | 0-321-20068-3 |
