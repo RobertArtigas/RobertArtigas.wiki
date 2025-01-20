@@ -132,7 +132,7 @@
 | Read | Personal Growth | [Simple Self Healing](https://www.amazon.com/Simple-Self-Healing-Autosuggestion-Emile-Coue/dp/1545232725/ref=sr_1_1?crid=EXH5B6T3L0X2&dib=eyJ2IjoiMSJ9.lka30NyM03XUTElMJ6YpHN67-A55V7PyDDbgVWqmtAWquEKualL_XYOhLoWERm1dpPmIxJulLQuoxw2JyyUzqpiVn6s0R0tHP5klRWKVt7c.phcmwvgkp3DCnww4R1dg0s1pjoeg4xSd4hbJppWa2VI&dib_tag=se&keywords=Simple+Self+Healing+by+Emile&qid=1734807403&sprefix=simple+self+healing+by+emile%2Caps%2C141&sr=8-1) by Emile Coue | 978-1-54523-272-9 |
 | 12/21/2024 | Personal Growth | [The Programmer's Brain](https://www.manning.com/books/the-programmers-brain) by Felienne Hermans | 978-1-61729-867-7 |
 | 01/19/2025 | Personal Growth | [Six Thinking Hats](https://www.amazon.com/Six-Thinking-Hats-Edward-Bono/dp/B00777TRUS/ref=sr_1_2?crid=4T09L6YBZFG6&dib=eyJ2IjoiMSJ9.W0NmxZWPJmzvy-sG-SAfJGempJNKhX3Mq6r4qVfgxIOOKrUn2hXA2nm5shtrhlSHLZ6r3-TNCAPRBk82Eb4zT8jz2TpHdramPzwBL7Sw51qgW0cAunp_Ha_9y18d49018O0wAbie_2Dr7KpJqEM0CTp6ceZJqG4lFJErRaC595fGA45UmMlwTyIjIXCR5L1QB7nMinOLSfFxmOb7BsSzHfehNhq3-a_9nAfwM3Td2WM.P5rJEJNR5ykJov74I4NXaxogV8Dhe16Mjj7xlNSsb48&dib_tag=se&keywords=six+thinking+hats+by+edward+de+bono&qid=1735258708&sprefix=Six+Thinking%2Caps%2C135&sr=8-2) by Edward de Bono | 978-0-14029-666-2 |
-| ??/??/2025 | Programming | [Practices of the Python Pro](https://www.manning.com/books/practices-of-the-python-pro) | 978-1-61729-608-6 |
+| ??/??/2025 | Programming | [Practices of the Python Pro](https://www.manning.com/books/practices-of-the-python-pro) by Dane Hillard | 978-1-61729-608-6 |
 
 
 ## 
