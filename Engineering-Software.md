@@ -31,3 +31,10 @@
 The only true metric of success in software engineering is customer satisfaction using scientific principles, so it becomes repeatable.
 
 ##
+###
+"Today is Victory Over Yourself of Yesterday." <BR/>
+_- The Book of Five Rings <BR/>
+Miyamoto Musashi <BR/>
+1584 - 1645 <BR/>_
+
+##
