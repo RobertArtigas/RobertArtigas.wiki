@@ -24,4 +24,15 @@ Above everything else, your passion always wins.
 
 ##
 
+Come to me my sweetest friend <BR/>
+Can you feel my heart again <BR/>
+I'll take you back where you belong <BR/>
+And this will be our favorite song <BR/>
+Come to me with secrets bare <BR/>
+I'll love you more so don't be scared <BR/>
+When we're old and near the end <BR/>
+We'll go home and start again <BR/>
+Start again <BR/>
+<BR/>
+_"Come To Me" - Goo Goo Dolls_
 ##
