@@ -33,6 +33,5 @@ I'll love you more so don't be scared <BR/>
 When we're old and near the end <BR/>
 We'll go home and start again <BR/>
 Start again <BR/>
-<BR/>
 _"Come To Me" - Goo Goo Dolls_
 ##
