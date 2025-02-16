@@ -8,7 +8,9 @@ Behavior can be changed, permanently or temporarily, per choice and is related t
 
 <!-- There are individuals, that due to their default behavior, you rather not deal with. That is a given. And you can make the choice ... /-->
 
-Most individuals in technical matters, will default to what they already know, from a perspective they understand, since that is what they have learned and is easier to default than the alternatives. MORE HERE...
+Most individuals in technical matters, will default to what they already know, from a perspective they understand, since that is what they have learned and is easier to default their behavior than the alternatives. The alternatives being, to take time and energy to learn something new, practice it, and achieve some proficiency with any subject. To whatever degree that the individual finds necessary to solve their current problem.
+
+Different colored hats become useful to change a group perspective. You can provide additional understanding and approaches to otherwise individual perspectives. Specially, if final decisions are deferred until all the hats have been tried in context to the problem. This becomes very transformative to group dynamics and cooperation. The hats, in some cases, force thinking from a previously untried unified location. It can apply to not only group thinking, but individual thinking.
 
 The Six Thinking Hats allows you to change your perspective from "what is" to "what can be". It allows you to move forward to complete which ever challenge you are working to resolve. Individuals can choose to look in multiple directions.
 
