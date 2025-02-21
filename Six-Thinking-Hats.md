@@ -83,7 +83,7 @@ Of United States Marine.​ <BR/>
 [Verse 2] <BR/>
 Our flag's unfurled to every breeze <BR/>
 From dawn to setting sun;​ <BR/>
-We have fought in ev'ry clime and place <BR/>
+We have fought in every clime and place <BR/>
 Where we could take a gun;​ <BR/>
 In the snow of far-off Northern lands <BR/>
 And in sunny tropic scenes;​ <BR/>
