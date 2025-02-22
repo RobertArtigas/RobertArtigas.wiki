@@ -103,6 +103,7 @@ By United States Marines.​ <BR/>
 ##
 ###
 
+<!--
 We don't rise to the standards we have when others are watching. <br/>
 We fall to the standards we have when no one is watching. <br/>
 The only work that really matters is the work that no one sees. <br/>
@@ -112,6 +113,7 @@ _Alex Hormozi_
 
 ##
 ###
+-->
 
 
 
