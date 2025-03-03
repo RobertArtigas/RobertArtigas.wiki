@@ -7,13 +7,10 @@ table.
 
 ## The Possibilities
 
-### Flight Risk
-
-### Salary Demands
-
-### Authority Challenges
-
-### Lack of Engagement
+* Flight Risk
+* Salary Demands
+* Authority Challenges
+* Lack of Engagement
 
 
 
