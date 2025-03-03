@@ -12,7 +12,7 @@ I am going to address the employer possibilities from the less than positive per
 * Factual: Employee at will
 ## Salary Demands
 * Employer: You'll expect (or eventually demand) more money.
-* Employee: Provide value, and over time your salary will increase.
+* Employee: Provide value, and over time your salary will (maybe) increase.
 * Factual: Balance and truth, return on investment.
 ## Authority Challenges
 * Employer: You'll be difficult to manage or resist direction.
