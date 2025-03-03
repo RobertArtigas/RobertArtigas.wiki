@@ -14,7 +14,10 @@ table.
 
 
 
-🔴 Flight risk: You'll get bored and leave quickly.
-🔴 Salary demands: You'll expect (or eventually demand) more money.
-🔴 Authority challenges: You'll be difficult to manage or resist direction.
-🔴 Lack of engagement
+Flight risk: You'll get bored and leave quickly.
+
+Salary demands: You'll expect (or eventually demand) more money.
+
+Authority challenges: You'll be difficult to manage or resist direction.
+ 
+Lack of engagement
