@@ -18,7 +18,7 @@ The marketplace decides whether we thrive or not thrive if we applied what we le
 * Employee: You're overstaffed, and will be laying off.
 * Factual: Employee at will
 
-You might be assuming a specific dynamic. Just ask the potential employee if they are going to be bored? See the response that will get you as an employer. That will tell you about the character of the employee, and it will say a lot about your culture as an employer, if you were willing to ask the question.
+You might be assuming a specific dynamic. Just ask the potential employee if they are going to be bored? See the response that will get you as an employer. That will tell you about the character of the employee, and it will say a lot about your culture as an employer. If you were willing to ask the question.
 
 Personally, I have never been bored at any job that I ever had. First there is the trial period in which we both get to know each other. After that there is the minimum of 2 years to get to know your business and processes. And after that, I can ask for more responsibility. 
 
