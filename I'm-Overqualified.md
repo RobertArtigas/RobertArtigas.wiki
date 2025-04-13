@@ -22,7 +22,7 @@ You might be assuming a specific dynamic. Just ask the potential employee if the
 
 Personally, I have never been bored at any job that I ever had. First there is the trial period in which we both get to know each other. After that there is the minimum of 2 years to get to know your business and processes. And after that, I can ask for more responsibility. 
 
-My tendency is to be the detailed computer cog based on the work I am assigned, and to look at the big computer picture based person based on how the company operates.
+My tendency is to be the detailed computer cog based on the work I am hired for and assigned, and to look at the big computer picture based person based on how the company operates.
 
 The minimum of 2 years has been the most frequent response from most corporate suite level officers, presidents, vice-presidents, and managers that I have had the privilege of getting a response from asking: _**How long will it take me to learn your business?**_ The largest was 3-1/2 years. 
 
