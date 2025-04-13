@@ -8,7 +8,10 @@ I am going to address the employer possibilities from the less than positive per
 
 It always exists, so let's address the elephant in the room. We might be both looking at this from the **competition** perspective rather than the **cooperation** perspective in our proposed relationship, for however the length of our proposed relationship. 
 
-Any combination of perspectives that individually each of us has besides the **cooperation (employer) and cooperation (employee)** is going less effective. So we can start with that perspective and then address our individual concerns.
+Any combination of perspectives that individually each of us has besides the **cooperation (employer) and cooperation (employee)** is going to be less effective in achieving shared goals in your company. So we can start there, with that perspective and then address our individual concerns.
+
+The marketplace decides whether we thrive or not thrive if we applied what we learned the lessons from our previous relationships as employer and employee. We also need to acknowledge that we have less than perfect control, and that unplanned events occur.
+
 
 ## Flight Risk
 * Employer: You'll get bored and leave quickly.
