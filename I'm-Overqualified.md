@@ -20,11 +20,15 @@ The marketplace decides whether we thrive or not thrive if we applied what we le
 
 You might be assuming a specific dynamic. Just ask the potential employee if they are going to be bored? See the response that will get you as an employer. That you tell you about the character of the individual, and it will say a lot about your culture as an employer, if you were willing to ask the question.
 
-Personally, I have never been bored at any job that I ever had. First there is the trial period in which we both get to know each other. After that there is the minimum of two years to get to know your business and processes. And after that, I can ask for more responsibility. My tendency is to be the detailed computer cog based on the work I am assigned, and to look at the big computer picture based person based on how the company operates.
+Personally, I have never been bored at any job that I ever had. First there is the trial period in which we both get to know each other. After that there is the minimum of two years to get to know your business and processes. And after that, I can ask for more responsibility. 
+
+My tendency is to be the detailed computer cog based on the work I am assigned, and to look at the big computer picture based person based on how the company operates.
 
 The minimum of 2 years has been the most frequent response from most suite level officers, presidents, vice-presidents, and managers that I have had the privilege of getting a response from asking: _**How long will it take me to learn your business?**_ The largest was 3-1/2 years. That is just for a business overview. For the business specific details of a business, it will either take years or a lifetime.
 
-Whether I ask for more responsibility or not, will depend on your company culture. If you are still looking at me as a detailed cog or as a contributing member of your company no matter what my role. Make no mistake, that will be obvious by your managing style. Most employees, by the time they have done their trial period, have work out your culture environment.
+Whether I ask for more responsibility or not, will depend on your company culture. If you are still looking at me as a detailed cog or as a contributing member of your company no matter what my role. Make no mistake, that will be obvious by your managing style. 
+
+Most employees, by the time they have done their trial period, have worked out your culture environment.
 
 
 ## Salary Demands
