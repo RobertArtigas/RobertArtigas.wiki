@@ -10,7 +10,7 @@ It always exists, so let's address the elephant in the room. We might be both lo
 
 Any combination of perspectives that individually each of us has besides the **cooperation (employer) and cooperation (employee)** is going to be less effective in achieving shared goals in your company. So we can start there, with that perspective and then address our individual concerns.
 
-The marketplace decides whether we thrive or not thrive if we applied what we learned the lessons from our previous relationships as employer and employee. We also need to acknowledge that we have less than perfect control, and that unplanned events occur.
+The marketplace decides whether we thrive or not thrive if we applied what we learned the lessons from our previous relationships as employer and employee. We also need to acknowledge that we have less than perfect control, and that unplanned events do occur.
 
 
 ## Flight Risk
