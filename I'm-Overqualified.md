@@ -4,7 +4,7 @@ Interesting observation on your part. **I do not seem to fit the exact working g
 
 I can only address the responses to this subject from my personal perspective, since that is what I bring to this employer-employee relationship. Let's keep in mind, that the work is very technical computer type of work, and by its very nature, somewhat complex. Even the simplest type of this work, requires some communication and research with your work peers.
 
-I am going to address the employer possibilities from the less than positive perspective, since most individuals can describe what they do not want. Then address the responses from a bit more of a positive perspective, since I can give you answers for your concerns, since I have applied for a specific role in your company.
+I am going to address the employer possibilities from the less than positive perspective, since most individuals can describe what they do not want. Then address the responses from a bit more of a positive perspective, since I can give you answers for your concerns, because I have applied for this specific type of role in your company and others.
 
 It always exists, so let's address the elephant in the room. We might be both looking at this from the **competition** perspective rather than the **cooperation** perspective in our proposed relationship, for however the length of our proposed relationship. 
 
