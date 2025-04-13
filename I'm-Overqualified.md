@@ -24,7 +24,9 @@ Personally, I have never been bored at any job that I ever had. First there is t
 
 My tendency is to be the detailed computer cog based on the work I am assigned, and to look at the big computer picture based person based on how the company operates.
 
-The minimum of 2 years has been the most frequent response from most suite level officers, presidents, vice-presidents, and managers that I have had the privilege of getting a response from asking: _**How long will it take me to learn your business?**_ The largest was 3-1/2 years. That is just for a business overview. For the business specific details of a business, it will either take years or a lifetime.
+The minimum of 2 years has been the most frequent response from most suite level officers, presidents, vice-presidents, and managers that I have had the privilege of getting a response from asking: _**How long will it take me to learn your business?**_ The largest was 3-1/2 years. 
+
+That is just for a business overview. For the business specific details of a business, it will either take years or a lifetime.
 
 Whether I ask for more responsibility or not, will depend on your company culture. If you are still looking at me as a detailed cog or as a contributing member of your company no matter what my role. Make no mistake, that will be obvious by your managing style. 
 
