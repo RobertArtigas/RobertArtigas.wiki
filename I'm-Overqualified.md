@@ -39,7 +39,7 @@ Most employees, by the time they have done their trial period, will have worked 
 * Factual: Balance and truth, return on investment.
 
 This seems to be the most common measurement of success. Follow the money. The more money, the greater chance of survival and betterment.
-Want a better environment than just money? Create the better environment. Not is charge, improve the environment.
+Want a better environment than just money? Create the better environment. Not in charge of the environment, improve the environment.
 
 Look at the complete employer-employee relationship as transactional (short term) or organic (long term). Different goals and outcomes. 
 We are going to go with both employer and employee want an outcome of an organic long term relationship.
