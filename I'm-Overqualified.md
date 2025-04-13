@@ -50,7 +50,7 @@ Enough money to take care of daily living was necessary. At times working 2 to 3
 
 It was very useful, that I was taught to value education, life-long learning, enjoyed reading, and evaluation of new ideas.
 
-Everyone is got budgets. Both employer and employee. If you include, replacement, training, and experience costs to replace an employee you will find it will cost you more to hire a new employee, than to periodically give an employee a raise, even if that raise better than the cost of living and inflation. That type of analysis is done by every employee. Too much salary compression happens, and you will find your institutional experience walking out the door.
+Everyone is got budgets. Both employer and employee. If you include, replacement, training, and experience costs to replace an employee you will find it will cost you more to hire a new employee, than to periodically give an employee a raise, even if that raise better than the cost of living and inflation. That type of analysis is done by every employee. Too much salary compression happens, and you will find your institutional knowledge and experience walking out the door.
 
 I only had extreme salary compression happen one time. Other times, mergers or acquisitions occurred. Earlier in my career, when the light bulb went on telling me that the time was done, learning everything that could be learned from an employer business, the search for a new employer started. With all those reasons listed, even the extreme salary compression, the reason left was not the money. 
 
