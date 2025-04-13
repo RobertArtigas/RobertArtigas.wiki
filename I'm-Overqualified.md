@@ -20,7 +20,7 @@ The marketplace decides whether we thrive or not thrive if we applied what we le
 
 You might be assuming a specific dynamic. Just ask the potential employee if they are going to be bored? See the response that will get you as an employer. That you tell you about the character of the individual, and it will say a lot about your culture as an employer, if you were willing to ask the question.
 
-Personally, I have never been bored at any job that I ever had. First there is the trial period in which we both get to know each other. After that there is the minimum of two years to get to know your business and processes. And after that, I can ask for more responsibility. 
+Personally, I have never been bored at any job that I ever had. First there is the trial period in which we both get to know each other. After that there is the minimum of 2 years to get to know your business and processes. And after that, I can ask for more responsibility. 
 
 My tendency is to be the detailed computer cog based on the work I am assigned, and to look at the big computer picture based person based on how the company operates.
 
