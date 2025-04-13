@@ -26,7 +26,7 @@ My tendency is to be the detailed computer cog based on the work I am assigned, 
 
 The minimum of 2 years has been the most frequent response from most corporate suite level officers, presidents, vice-presidents, and managers that I have had the privilege of getting a response from asking: _**How long will it take me to learn your business?**_ The largest was 3-1/2 years. 
 
-That is just for a simple business overview. For the specific details of a business, it can either take years or a lifetime.
+That is just for a simple business overview. For the specific details of a business, it can either take more years or a lifetime.
 
 Whether I ask for more responsibility or not, will depend on your company culture. If you are still looking at me as a detailed cog or as a contributing member of your company no matter what my role. Make no mistake, that will be obvious by observation of your company management. 
 
@@ -37,6 +37,20 @@ Most employees, by the time they have done their trial period, will have worked 
 * Employer: You'll expect (or eventually demand) more money.
 * Employee: Provide value, and over time my salary will (maybe) increase.
 * Factual: Balance and truth, return on investment.
+
+This seems to be the most common measurement of success. Follow the money. The more money, the greater chance of survival and betterment.
+Want a better environment than just money? Create the better environment. Not is charge, improve the environment.
+
+Look at the complete employer-employee relationship as transactional (short term) or organic (long term). Different goals and outcomes. 
+We are going to go with both employer and employee want an outcome of an organic long term relationship.
+
+This is my default position. It makes it easier to think about, process the conversation, and evaluate the possible outcomes. Over my employee lifetime, this strategy has served me extremely well. Most of the outcomes have been very positive. At the time, I might have not known that the market rate was higher (gotten better at finding out the ranges) and could have gotten paid better for the services I provided. However, having a definite end-goal on what I wanted to achieve, and how to get there, provided the feedback necessary to improve the outcomes as the process advanced.
+
+Enough money to take care of daily living was necessary. At times working 2 to 3 jobs was necessary to make ends meet was necessary. Part of what my generation had to do. The rest was education and experience. Things that you can learn, self-teach, and try out. Those require time rather than money. I paid for my education as I went along. So I did not wind up owing someone else money. That was my choice early. It was very useful, that I was taught to value education, life-long learning, and enjoyed reading, and evaluation of new ideas.
+
+Everyone is got budgets. Both employer and employee. If you include, replacement, training, and experience costs to replace an employee you will find it will cost you more to hire a new employee, than to periodically give an employee a raise, even if that raise better than the cost of living and inflation. That type of analysis is done by every employee. Too much salary compression happens, and you will find your institutional experience walking out the door.
+
+I only had extreme salary compression happen one time. Other times, mergers or acquisitions occurred. Earlier in my career, when the light bulb went on telling me that the time was done learning everything that could be learned from an employer business, the search for a new employer started.
 
 ## Authority Challenges
 * Employer: You'll be difficult to manage or resist direction.
