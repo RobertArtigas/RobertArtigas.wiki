@@ -46,11 +46,15 @@ We are going to go with both employer and employee want an outcome of an organic
 
 This is my default position. It makes it easier to think about, process the conversation, and evaluate the possible outcomes. Over my employee lifetime, this strategy has served me extremely well. Most of the outcomes have been very positive. At the time, I might have not known that the market rate was higher (gotten better at finding out the ranges) and could have gotten paid better for the services I provided. However, having a definite end-goal on what I wanted to achieve, and how to get there, provided the feedback necessary to improve the outcomes as the process advanced.
 
-Enough money to take care of daily living was necessary. At times working 2 to 3 jobs was necessary to make ends meet was necessary. Part of what my generation had to do. The rest was education and experience. Things that you can learn, self-teach, and try out. Those require time rather than money. I paid for my education as I went along. So I did not wind up owing someone else money. That was my choice early. It was very useful, that I was taught to value education, life-long learning, enjoyed reading, and evaluation of new ideas.
+Enough money to take care of daily living was necessary. At times working 2 to 3 jobs was necessary to make ends meet was necessary. Part of what my generation had to do. The rest was education and experience. Things that you can learn, self-teach, and try out. Those require time rather than money. I paid for my education as I went along. So I did not wind up owing someone else money. That was my choice early. 
+
+It was very useful, that I was taught to value education, life-long learning, enjoyed reading, and evaluation of new ideas.
 
 Everyone is got budgets. Both employer and employee. If you include, replacement, training, and experience costs to replace an employee you will find it will cost you more to hire a new employee, than to periodically give an employee a raise, even if that raise better than the cost of living and inflation. That type of analysis is done by every employee. Too much salary compression happens, and you will find your institutional experience walking out the door.
 
-I only had extreme salary compression happen one time. Other times, mergers or acquisitions occurred. Earlier in my career, when the light bulb went on telling me that the time was done, learning everything that could be learned from an employer business, the search for a new employer started. With all those reasons listed, even the extreme salary compression, the reason left was not the money. The reason left was for a better opportunity to learn and grow in my chosen skillset.
+I only had extreme salary compression happen one time. Other times, mergers or acquisitions occurred. Earlier in my career, when the light bulb went on telling me that the time was done, learning everything that could be learned from an employer business, the search for a new employer started. With all those reasons listed, even the extreme salary compression, the reason left was not the money. 
+
+The reason left was for a better opportunity to learn and grow in my chosen skill set.
 
 ## Authority Challenges
 * Employer: You'll be difficult to manage or resist direction.
