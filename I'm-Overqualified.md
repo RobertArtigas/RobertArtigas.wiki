@@ -46,7 +46,7 @@ We are going to go with both employer and employee want an outcome of an organic
 
 This is my default position. It makes it easier to think about, process the conversation, and evaluate the possible outcomes. Over my employee lifetime, this strategy has served me extremely well. Most of the outcomes have been very positive. At the time, I might have not known that the market rate was higher (gotten better at finding out the ranges) and could have gotten paid better for the services I provided. However, having a definite end-goal on what I wanted to achieve, and how to get there, provided the feedback necessary to improve the outcomes as the process advanced.
 
-Enough money to take care of daily living was necessary. At times working 2 to 3 jobs was necessary to make ends meet was necessary. Part of what my generation had to do. The rest was education and experience. Things that you can learn, self-teach, and try out. Those require time rather than money. I paid for my education as I went along. So I did not wind up owing someone else money. That was my choice early. 
+Enough money to take care of daily living was necessary. At times working 2 to 3 jobs was necessary to make ends meet. Part of what my generation had to do. The rest of the equation was education and experience. Things that you can learn, self-teach, and try out. Those require time rather than money. I paid for my education as I went along. So I did not wind up owing someone else money. That was my choice early. 
 
 It was very useful, that I was taught to value education, life-long learning, enjoyed reading, and evaluation of new ideas.
 
