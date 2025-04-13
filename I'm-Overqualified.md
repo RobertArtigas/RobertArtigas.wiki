@@ -28,7 +28,7 @@ The minimum of 2 years has been the most frequent response from most suite level
 
 That is just for a business overview. For the business specific details of a business, it will either take years or a lifetime.
 
-Whether I ask for more responsibility or not, will depend on your company culture. If you are still looking at me as a detailed cog or as a contributing member of your company no matter what my role. Make no mistake, that will be obvious by your company wide managing style. 
+Whether I ask for more responsibility or not, will depend on your company culture. If you are still looking at me as a detailed cog or as a contributing member of your company no matter what my role. Make no mistake, that will be obvious by your company-wide managing style. 
 
 Most employees, by the time they have done their trial period, have worked out your company culture environment and management style.
 
