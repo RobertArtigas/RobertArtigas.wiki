@@ -65,7 +65,7 @@ Interesting category specific generalization. The conversations with employers a
 
 The flip side of that coin also seems to be true. When department employees mentioned a manager that is a micromanager and ignore their contributions, that generalized comparison comes across the managers in an organization. But the statements are about an individual specific manager. There might something else to consider involved in the interaction.
 
-Let's consider personal style, communication, and alignment to company goals. All those characteristics affect the difficulties in getting tasks accomplished. Which is what we are talking about here in context. Accomplishing the company goals. 
+Let's consider personal style, communication, and alignment to company goals. Those mentioned relationship characteristics that can affect the clarity and ease in getting tasks done. Which is what we are talking about here in context. Accomplishing the company goals. 
 
 An employee can affect a few tasks. A manager can affect a whole department level set of tasks.
 
