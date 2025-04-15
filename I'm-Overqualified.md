@@ -59,7 +59,17 @@ The reason left was for a better opportunity to learn and grow in my chosen skil
 ## Authority Challenges
 * Employer: You'll be difficult to manage or resist direction.
 * Employee: You are a micromanager, ignore positive contributions.
-* Factual: Personal styles, communication and alignment.
+* Factual: Personal styles, communication and alignment to goals.
+
+Interesting category specific generalization. The conversations with employers about employees being difficult to manage or resisting direction, has never in my conversation experience, been limited to only the employee that is overqualified. The managers convey, that they have come across all levels of employees. Normally, the statements happen at the individual level, about a specific employee. 
+
+The flip side of that coin also seems to be true. When department employees mentioned a manager that is a micromanager and ignore their contributions, that comparison comes across all the managers in an organization. But the statements are about an individual specific manager. There might something else to consider involved in the interaction.
+
+Let's consider personal style, communication, and alignment to company goals. All those characteristics affect the difficulties in getting tasks accomplished. Which is what we are talking about here in context. Accomplishing the company goals. An employee can affect a few tasks. A manager can affect a whole department level set of tasks.
+
+
+
+
 
 ## Lack of Engagement
 * Employer: Lack of interest in the work.
