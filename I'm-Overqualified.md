@@ -67,9 +67,9 @@ The flip side of that coin also seems to be true. When department employees ment
 
 Let's consider personal style, communication, and alignment to company goals. Those mentioned relationship characteristics that can affect the clarity and ease in getting tasks done. Which is what we are talking about here in context. Accomplishing the company goals. 
 
-An employee can affect a few goals. A manager can affect a whole department level set of goals.
+An employee can affect a few company goals. A manager can affect a whole department level set of company goals.
 
-
+The interview process is supposed to explore the unknowns with questions. And there seem to be a lot of unknowns with an overqualified applicant. 
 
 
 
