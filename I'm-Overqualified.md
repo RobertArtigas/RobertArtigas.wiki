@@ -69,7 +69,7 @@ Let's consider personal style, communication, and alignment to company goals. Th
 
 An employee can affect a few company goals. A manager can affect a whole department level set of company goals. The interview process is supposed to explore the unknowns with questions. And there seem to be a few more unknowns with an overqualified applicant.
 
-You just got hired me even though I am overqualified. 
+You just hired me even though I am overqualified. 
 
 
 
