@@ -69,7 +69,9 @@ Let's consider personal style, communication, and alignment to company goals. Th
 
 An employee can affect a few company goals. A manager can affect a whole department level set of company goals. The interview process is supposed to explore the unknowns with questions. And there seem to be a few more unknowns with an overqualified applicant.
 
-You just hired me even though I am overqualified. 
+You just hired me even though I am overqualified. You got past your reservations. I am grateful for the opportunity. What purpose will it serve to challenge anybody's authority, knowledge, or experience of anyone who has been currently a longer employee in your organization?
+
+You hired me for a specific job role. My sole concern is to do that job, to the best of my knowledge, ability, and experience. This also means establishing the positive relationships and network inside your organization to accomplish the shared company goals and serve our customers. 
 
 
 
