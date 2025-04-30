@@ -73,6 +73,8 @@ You just hired me even though I am overqualified. You got past your reservations
 
 You hired me for a specific job role. My sole concern is to do that job, to the best of my knowledge, ability, and experience. This also means establishing the positive relationships and network inside your organization to accomplish the shared company goals and serve our customers. 
 
+The only upside to the employer-employee relationship is for me to accomplish the company goals. The way to accomplish those tasks is to take my overqualification and put them to that specific use. So this is where the additional knowledge and experience comes in as a positive. I can take your instructions, my knowledge and experience, and with explicit communication, and additional questions, those goals get accomplished a bit quicker.
+
 
 
 ## Lack of Engagement
