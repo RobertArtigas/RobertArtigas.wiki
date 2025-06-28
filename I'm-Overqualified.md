@@ -65,6 +65,10 @@ Interesting category specific generalization. The conversations with employers a
 
 The flip side of that coin also seems to be true. When department employees mentioned a manager that is a micromanager and ignore their contributions, that generalized comparison comes across the managers in an organization. But the statements are about an individual specific manager. There might something else to consider involved in the interaction.
 
+While the comments seem to be the generalization of a category, that generalization is about a very few indivituals, many times one or two. 
+
+Leaves the "interesting" question as to the why we can so easily describe what we _do not_ want, with so few examples and why we have dificulty describing what we _do_ want, with some many examples.
+
 Let's consider personal style, communication, and alignment to company goals. Those mentioned relationship characteristics that can affect the clarity and ease in getting tasks done. Which is what we are talking about here in context. Accomplishing the company goals. 
 
 An employee can affect a few company goals. A manager can affect a whole department level set of company goals. The interview process is supposed to explore the unknowns with questions. And there seem to be a few more unknowns with an overqualified applicant.
