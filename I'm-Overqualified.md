@@ -94,12 +94,7 @@ With an overqualified possible employee, you do not have the "role" overselling 
 
 From my perspective, I have been interested in the work that every job has offered and I have accepted. Internal goals first, external goals second. What can be learned from this job? What can be learned from this employer and industry? How does this moves me towards my long term vision? Those are mostly internal goals. The external goals are centered around what can I contribute with my level of knowledge, experience, and effort. Am I providing a good ROI in completing the company's tasks and goals?
 
-Getting clear goals and expectation from both sides will increase my engagement. There is also company culture. How the interaction between employer and employee happens. Specifically, how the employee gets managed when the good, the bad, or the ugly happens. How those "life" events happen say more about and company cultural environment than anything else. Some of the more useful ...
-
-[Situational Leadership 2](https://www.youtube.com/watch?v=tjiO8wiUIXM) of Kenneth Blanchard and Paul Hersey
-
-[The Job Characteristics Model](https://www.youtube.com/watch?v=B8nKuA0x9Fo) of Hackman and Oldham
-
+Getting clear goals and expectation from both sides will increase mengagement. There is also company culture. How the interaction between employer and employee happens. Specifically, how the employee gets managed when the good, the bad, or the ugly happens. How those "life" events happen say more about and company cultural environment than anything else. Some of the more useful concepts for engagement from the management side, from my perspective, are [Situational Leadership 2](https://www.youtube.com/watch?v=tjiO8wiUIXM) of Kenneth Blanchard and Paul Hersey and [The Job Characteristics Model](https://www.youtube.com/watch?v=B8nKuA0x9Fo) of Hackman and Oldham. 
 
 ## Conclusion
 
