@@ -80,7 +80,7 @@ The role for me to fulfill in this employer-employee relationship is for me to a
 ## Lack of Engagement
 * Employer: Lack of interest in the work.
 * Employee: Lack of accurate description of the work.
-* Factual: Self-doubt and expectations.
+* Factual: Goals, and expectations.
 
 The statement from the employer side, seems be a reflection of what the employer's concept of the worth or value of the "role" being offered to the employee. It does not reflect what the employee considers the worth or value of the "role" being offered. Interest is a value judgement. At best the employer is engaging in mind-reading as to what is interesting to a future employee. At worst they are shooting themselves in the foot, by internally describing their "role" as not interesting to themselves. 
 
