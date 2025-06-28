@@ -80,19 +80,21 @@ The role for me to fulfill in this employer-employee relationship is for me to a
 ## Lack of Engagement
 * Employer: Lack of interest in the work.
 * Employee: Lack of accurate description of the work.
-* Factual: Goals, and expectations.
+* Factual: Culture, goals, and expectations.
 
 The statement from the employer side, seems be a reflection of what the employer's concept of the worth or value of the "role" being offered to the employee. It does not reflect what the employee considers the worth or value of the "role" being offered. Interest is a value judgement. At best the employer is engaging in mind-reading as to what is interesting to a future employee. At worst they are shooting themselves in the foot, by internally describing their "role" as not interesting to themselves. 
 
 You are assigning a "self worth" to a "role". This employer's self-doubt will show up when you get to a face-to-face interview with a future employee. The same as the employee's self-doubt will show up about being able to handle the "role" that you want that perspective "cog" employee to fill. However, with someone who is overqualified, that self-doubt on the employee side might not exist, so the posible connection between individuals, might be less stronger. This might in turn, make the hunt for a prospective employee harder than it needs to be.
 
-This "self worth" to a "role" assignment, leads to the employee side of the relationship. Getting a lack of accurate description of the "role" being offered. When an employer gets to an offering, by that point, he company needs someone for that "role" now. The "company needs this employee now", colors the description of the job for both the written advertisement and face-to-face conversation. Most individuals, can spot a effort to make a "role" seem better than it actually is. 
+This "self worth" to a "role" assignment, leads to the employee side of the relationship. Getting a lack of accurate description of the "role" being offered. When an employer gets to an offering, by that point, he company needs someone for that "role" now. The "company needs this employee now", colors the description of the job for both the written advertisement and face-to-face conversation. That type of action, will come back to haunt you, in very unexpected ways. Most individuals, can spot a effort to make a "role" seem better than it actually is.
 
 There is only so many ways an employer can make, "You are going to be cleaning and servicing septic tanks." exciting. Cleaning "septic tanks", might just be, a first step to owning a multi-million construction company that specializes on building, maintaining, and repairs in the waste disposal industry. That industry, that also creates sewers, has been somewhat important since the the creation of densely populated cities in Roman Empire times.
 
 With an overqualified possible employee, you do not have the "role" overselling option. They have been there, done that, and know what the "role" task's are. At best you are missleading yourself, at worst you are missleading them. Once again shooting yourself in the foot and making things harder for yourself as an employer. If you make everything as accurate as possible, you have a better chance of a matching employee, even if they are overqualified. There is a lot involved in a relationship that involves goals and expectations from both sides of the participants. 
 
-From my perspective, 
+From my perspective, I have been interested in the work that every job has offered and I have accepted. Internal goals first, external goals second. What can be learned from this job? What can be learned from this employer and industry? How does this moves me towards my long term vision? Those are mostly internal goals. The external goals are centered around what can I contribute with my level of knowledge, experience, and effort. Am I providing a good ROI in completing the company's tasks and goals?
+
+Getting clear goals and expectation from both sides ... 
 
 ## Conclusion
 
