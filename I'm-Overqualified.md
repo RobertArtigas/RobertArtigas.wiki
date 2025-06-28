@@ -99,7 +99,7 @@ The Vorlon question: **Who are you?** <BR/>
 The Shadow question: **What do you want?** <BR/>
 The Centauri/Narn question: **Where did you come from?** <BR/>
 The Minbari question: **Why are you here?** <BR/>
-The Human question: **Where are you going? **<BR/>
+The Human question: **Where are you going?** <BR/>
 _- Babylon Five._ <BR/>
 
 ##
