@@ -85,3 +85,35 @@ The role for me to fulfill in this employer-employee relationship is for me to a
 ## Conclusion
 
 
+## 
+### 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+## 
+### 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+The Vorlon question: Who are you? <BR/>
+The Shadow question: What do you want? <BR/>
+The Centauri/Narn question: Where did you come from? <BR/>
+The Minbari question: Why are you here? <BR/>
+The Human question: Where are you going? <BR/>
+_ - Babylon Five._ <BR/>
+
+##
+###
+
+##
+###
