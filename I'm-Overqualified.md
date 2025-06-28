@@ -80,7 +80,13 @@ The role for me to fulfill in this employer-employee relationship is for me to a
 ## Lack of Engagement
 * Employer: Lack of interest in the work.
 * Employee: Lack of accurate description of the work.
-* Factual: Culture and expectations.
+* Factual: Self-doubt and expectations.
+
+The statement from the employer side, seems be a reflection of what the employer's concept of the worth or value of the "role" being offered to the employee. It does not reflect what the employee considers the worth or value of the "role" being offered. Interest is a value judgement. At best the employer is engaging in mind-reading as to what is interesting to a future employee. At worst they are shooting themselves in the foot, by internally describing their "role" as not interesting to themselves. 
+
+You are assigning a "self worth" to a "role". This employer's self-doubt will show up when you get to a face-to-face interview with a future employee. The same as the employee's self-doubt will show up about being able to handle the "role" that you want that perspective "cog" employee to fill. However, with someone who is overqualified, that self-doubt on the employee side might not exist, so the posible connection between individuals, might be less stronger. This might in turn, make the hunt for a prospective employee harder than it needs to be.
+
+This "self worth" to a "role" assignment, leads to the employee side of the relationship. Getting a lack of accurate description of the "role" being offered. When an employer gets to an offering, by that point, he company needs someone for that "role" now. The "company needs this employee now", colors the description of the job for both the written advertisement and face-to-face conversation. Most individuals, can spot a effort to make a "role" seem better than it actually is. There is only so many ways an employer you can make, "You are going to be servicing septic tanks." exciting. Futhermore, with an overqualified posible employee, you do not have the option. They have been there, done that, and know what the role task's are. 
 
 
 
