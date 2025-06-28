@@ -103,12 +103,12 @@ Getting clear goals and expectation from both sides will increase my engagement.
 
 ## Conclusion
 
+
+##
+
 At FlixAbout you get small video clips with basic knowledge of theories and models in the disciplines of management, innovation, communication and sales / marketing. Each video lasts between 4 and 15 minutes.
 
 We have targeted the videos to people who study a "[Bachelor of Commerce degree](https://www.flixabout.com/)" or similar education. Or if you just have an interest in the topics.
-
-"[Bachelor of Commerce degree](https://www.flixabout.com/)"
-
 
 ## 
 ### 
