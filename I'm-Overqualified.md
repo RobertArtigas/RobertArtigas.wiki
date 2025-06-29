@@ -94,12 +94,17 @@ With an overqualified possible employee, you do not have the "role" overselling 
 
 From my perspective, I have been interested in the work that every job has offered and I have accepted. Internal goals first, external goals second. What can be learned from this job? What can be learned from this employer and industry? How does this move me towards my long term vision? Those are mostly internal goals. The external goals are centered around what can I contribute with my level of knowledge, experience, and effort. Am I providing a good ROI in completing the company's tasks and goals? Being overqualified helps the external goals.
 
-Getting clear goals and expectations from both sides will increase engagement. There is also company culture. How the interaction between employer and employee happens. Specifically, how the actual situation gets managed when the good, the bad, or the ugly happens. How those "life" events happen say more about and company cultural environment than anything else. Some of the more useful concepts for engagement from the management side, from my perspective, are [Situational Leadership 2](https://www.youtube.com/watch?v=tjiO8wiUIXM) of Blanchard and Hersey, and [The Job Characteristics Model](https://www.youtube.com/watch?v=B8nKuA0x9Fo) of Hackman and Oldham. 
+Getting clear goals and expectations from both sides will increase engagement. There is also company culture. How the interaction between employer and employee happens. Specifically, how the actual situation gets managed by the employer when the good, the bad, or the ugly happens. How those "life" events happen say more about and company cultural environment than anything else. Some of the more useful concepts for engagement from the management side, from my perspective, are [Situational Leadership 2](https://www.youtube.com/watch?v=tjiO8wiUIXM) of Blanchard and Hersey, and [The Job Characteristics Model](https://www.youtube.com/watch?v=B8nKuA0x9Fo) of Hackman and Oldham. 
 
 ## Conclusion
 
-Something is got to go here...
+This article started with simple assummptions from the employer and employee sides. Hopefully, a reframing from the perspective of communication, goals, expectations, and relationships changed the transaction from a divisive to a unifying conversation about the employer and employee complex dynamic. Changing the process from who has at the current moment the upper hand, to how over the long term, a balance can be achieved, to complete the goals of both sides. The goals at the individual, group, cultural, and global levels. 
 
+It went from the lose-lose perspective, to more of a win-win perspective. From the short term divisive options, to a more long term inclusive balanced options. No solution is permanent for all time, solutions fluctuate over time. And you are required to learn, grow, and evolve through whatever time frame you are contemplating, short or long. 
+
+As of yesterday, I am overqualified. You have thought or stated so. In the future, I might be underqualified. And in the meantime for today, I might be the solution that you were not expecting, for the problem you did not know you wanted to solve, because it did not exist yet.
+
+Good luck with the decisions you need to make as an employer. Someone might be waiting to hear from you.
 
 ##
 
