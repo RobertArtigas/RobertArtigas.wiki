@@ -15,11 +15,12 @@ These seem to be increasing levels of warning about the same type of events. Fac
 
 ## World Order
 
-How countries deal with each other.
-
-Nature affects this. Floods, droughts, pandemics. And how a country deals with its emergencies.
-
-Technology affects this. Education, research, knowledge. And how a country invests in itself and its values.
-
 ## Conclusion
 
+Communication affects this. Laws, war, trade, culture. How countries deal with each other.
+
+Nature affects this. Floods, droughts, pandemics. How a country deals with its emergencies.
+
+Technology affects this. Education, research, knowledge. How a country invests in itself.
+
+Values affects this. Safety nets, health, workers, less able. How a country deals with its population.
