@@ -17,13 +17,13 @@ These seem to be increasing levels of warning about the same type of events. Fac
 
 ## Conclusion
 
-Communication affects this. Laws, wars, trade, culture, politeness. **How countries deal with each other.**
+**Communication affects this.** Laws, wars, trade, culture, politeness. **How countries deal with each other.**
 
-Nature affects this. Floods, droughts, fires, hurricanes, pandemics. **How a country deals with its emergencies.**
+**Nature affects this.** Floods, droughts, fires, hurricanes, pandemics. **How a country deals with its emergencies.**
 
-Technology affects this. Education, research, knowledge, statistics. **How a country invests in itself.**
+**Technology affects this.** Education, research, knowledge, statistics. **How a country invests in itself.**
 
-Values affects this. Safety nets, health, workers, less able individuals. **How a country deals with its population.**
+**Values affects this.** Safety nets, health, workers, less able individuals. **How a country deals with its population.**
 
 ## 
 ### 
