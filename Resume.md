@@ -21,6 +21,7 @@
 | Coordinated with different departments to increase auditing capabilities and data accuracy for products. |
 | Used publicly available data to improve validation in data gathering processes and internal databases. |
 | Process automation in product releases allowed us to gain more clients and decrease costs. |
+| Trained developers in techniques to improve tracing, debugging, and problem resolution. |
 
 | Projects used different technologies and techniques, successfully improving business processes and automation. &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; |
 |:-----|
