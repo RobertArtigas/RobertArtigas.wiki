@@ -36,7 +36,7 @@
 
 | Industries / Applications |
 |:-----|
-| Tax Software. USPS Mailing/Shipping. Wireless Data. Broadcasting Commercial Advertising and Customer Tracking. Government Housing Programs. International Banking and Credit Unions. Accounting – General, Trust, Construction, and Government. Manufacturing of Non-Metallics, Metal Buildings, Bubble Gum, and Construction. Hotel Inventory, Event Tracking and Management Reporting. |
+| Engineering Software. Tax Software. USPS Mailing/Shipping. Wireless Data. Broadcasting Commercial Advertising and Customer Tracking. Government Housing Programs. International Banking and Credit Unions. Accounting – General, Trust, Construction, and Government. Manufacturing of Non-Metallics, Metal Buildings, Bubble Gum, and Construction. Hotel Inventory, Event Tracking and Management Reporting. |
 
 
 | | | Employment History | |
