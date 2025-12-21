@@ -24,7 +24,7 @@
 
 ##
 
-_[**Valhalla Calling**](https://video.search.yahoo.com/search/video?fr=mcafee&p=valhalla+calling+me&type=E210US105G0#id=0&vid=fc31f7f36d93da41c764c709b4512463&action=view) - Miracle of Sound_ <br/>
+_[**Valhalla Calling**](https://www.youtube.com/watch?v=jxptIpCYAJA&list=RDMM) - Miracle of Sound_ <br/>
  <br/>
 [Verse 1] <br/>
 Ships on vigor of the waves are skimming <br/>
