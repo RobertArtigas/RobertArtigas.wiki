@@ -68,7 +68,7 @@ The Six Thinking Hats allows you to change your perspective from "what is" to "w
 ##
 ###
 
-**The Marines' Hymn - USMC hymn** <BR/>
+**[The Marines' Hymn](https://www.youtube.com/watch?v=Qqv6tzeJ9R4) - USMC hymn** <BR/>
  <BR/>
 [Verse 1] <BR/>
 From the Halls of Montezuma <BR/>
