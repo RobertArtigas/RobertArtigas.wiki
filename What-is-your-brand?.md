@@ -70,5 +70,5 @@ Sea may rise <br>
 Sky may fall <br>
 My love will never die <br>
  <br/>
-_My love will never die - Claire Wyndham_
+_[**My love will never die**](https://www.youtube.com/watch?v=1SvBXEqgu6k) - Claire Wyndham_
 ##
