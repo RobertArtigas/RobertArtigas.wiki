@@ -131,3 +131,15 @@ These factors intensify or activate all four domains.
 
 ## Key Insight
 Most purchases are emotionally and spiritually motivated, mentally justified, and physically executed.
+
+
+## 
+### 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
