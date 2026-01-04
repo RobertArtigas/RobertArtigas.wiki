@@ -1,6 +1,10 @@
 
 # Factors Influencing an Individual Buying Decision
 
+Here’s a structured, comprehensive list of factors that influence an individual’s buying decision, grouped into physical, emotional, mental (cognitive), and spiritual factors. Together, these form the full decision ecosystem behind most purchases—from everyday items to life-changing investments.
+
+---
+
 ## 1. Physical Factors (Body & Sensory Experience)
 These relate to the buyer’s physical state and direct sensory input.
 
