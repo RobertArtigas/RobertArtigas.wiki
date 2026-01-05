@@ -114,6 +114,11 @@ _You would not want **your idea** implemented in any other way!_
 
 ##
 
+An idea not coupled with action will never get any bigger than the brain cell it occupied. <br/>
+_Arnold H. Glasow_ <br/>
+
+##
+
 You always own the option of having no opinion. There is never any need to get worked up or to trouble your soul about things you can't control. These things are not asking to be judged by you. Leave them alone.
 
 ##
