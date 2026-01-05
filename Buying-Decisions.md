@@ -147,4 +147,58 @@ Most purchases are emotionally and spiritually motivated, mentally justified, an
 
 ##
 
+Happiness is when what you think, what you say, and what you do are in harmony. <br/>
+**Mahatma Gandhi**
+
 ##
+
+[**More**](https://www.youtube.com/watch?v=qdaw6vOLluw) <br/>
+Colm R. McGuinness <br/>
+WarHammer40K <br/>
+ <br/>
+Honey you should let me in <br/>
+Shining lights and pretty sins <br/>
+Hear the song beneath your skin <br/>
+ <br/>
+Darlin' you should let 'em go <br/>
+A seat of gold and petty souls <br/>
+I'll be here just let me go <br/>
+ <br/>
+You'd look so good in indigo <br/>
+Are you afraid of letting go <br/>
+You'll come to find <br/>
+They'll say you're perfect as you are <br/>
+ <br/>
+But what's a little more <br/>
+Just a little more <br/>
+Oh <br/>
+Just a little more <br/>
+ <br/>
+Maybe you should hear me out <br/>
+Let 'em sow their seeds of doubt <br/>
+But don't you wait for them to sprout <br/>
+ <br/>
+A hollow king, imprisoned minds <br/>
+You'd be safe if you were mine <br/>
+I just wanna see you shine <br/>
+ <br/>
+Can you hear the music now <br/>
+Stay with me just settle down <br/>
+You know I think that you're just <br/>
+Perfect as you are <br/>
+ <br/>
+What's a little more <br/>
+Just a little more <br/>
+Oh <br/>
+Just a little more <br/>
+ <br/>
+You know there's so much more to you <br/>
+They don't know you like I do <br/>
+They'd only try to keep you down <br/>
+I know you could be so much <br/>
+ <br/>
+More <br/>
+Just a little more <br/>
+You could be so much more <br/>
+Just a little more <br/>
+ <br/>
