@@ -148,7 +148,12 @@ Most purchases are emotionally and spiritually motivated, mentally justified, an
 ##
 
 Happiness is when what you think, what you say, and what you do are in harmony. <br/>
-**Mahatma Gandhi**
+_Mahatma Gandhi_
+
+###
+
+It does not matter how slowly you go as long as you do not stop. <Br/>
+_Confucius_
 
 ##
 
