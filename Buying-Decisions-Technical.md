@@ -141,5 +141,59 @@ Technical buying decisions prioritize risk reduction, compliance, and long-term 
 
 ##
 
+Nobody can hurt me without my permission. <br/>
+**Mahatma Gandhi**
+
+##
+
+[**The Phantom’s Theme (Beauty and the Beast)**](https://www.youtube.com/watch?v=KwCryq5qtyk) <br/>
+Paul Williams <br/>
+Phantom in Paradise <br/>
+ <br/>
+Half asleep I hear a voice <br/>
+Is it only in my mind <br/>
+Or is it someone calling me <br/>
+Someone I failed and left behind <br/>
+ <br/>
+[Chorus] <br/>
+To work it out I let them in <br/>
+All the good guys and the bad guys that I've been <br/>
+All the devils that disturbed me <br/>
+And the angels that defeated them somehow <br/>
+Come together in me now <br/>
+ <br/>
+[Verse 2] <br/>
+Face to face I greet the cast <br/>
+Set in silence we begin <br/>
+Companions in an empty room <br/>
+I taste their victory and sin <br/>
+ <br/>
+[Chorus] <br/>
+To work it out I let them in <br/>
+All the good guys and the bad guys that I've been <br/>
+All the devils that disturbed me <br/>
+And the angels that defeated them somehow <br/>
+Come together in me now <br/>
+See upcoming pop shows <br/>
+ <br/>
+[Bridge] <br/>
+A tale of Beauty and the Beast <br/>
+I defend my soul from those who would accuse me <br/>
+I share the famine and the feast <br/>
+I have been the world and I felt it turning <br/>
+Seen the jester yearning to amuse me <br/>
+ <br/>
+[Verse 3] <br/>
+Like a circus on parade <br/>
+Seldom close enough to see <br/>
+I wander through an angry crowd <br/>
+And wonder what's become of me <br/>
+ <br/>
+[Chorus] <br/>
+To work it out I let them in <br/>
+All the good guys and the bad guys that I've been <br/>
+All the devils that disturbed me <br/>
+And the angels that defeated them somehow <br/>
+Come together in me now <br/>
 
 ##
