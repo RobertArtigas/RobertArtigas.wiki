@@ -142,7 +142,13 @@ Technical buying decisions prioritize risk reduction, compliance, and long-term 
 ##
 
 Nobody can hurt me without my permission. <br/>
-**Mahatma Gandhi**
+_Mahatma Gandhi_
+
+###
+
+Your talent is God's gift to you. What you do with it is your gift back to God. <br/>
+_Leo Buscaglia_
+
 
 ##
 
