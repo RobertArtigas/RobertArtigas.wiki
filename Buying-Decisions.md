@@ -162,7 +162,7 @@ Hear the song beneath your skin <br/>
  <br/>
 Darlin' you should let 'em go <br/>
 A seat of gold and petty souls <br/>
-I'll be here just let me go <br/>
+I'll be here just let me know <br/>
  <br/>
 You'd look so good in indigo <br/>
 Are you afraid of letting go <br/>
