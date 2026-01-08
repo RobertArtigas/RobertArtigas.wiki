@@ -156,6 +156,7 @@ _Leo Buscaglia_
 Paul Williams <br/>
 Phantom in Paradise <br/>
  <br/>
+[Verse 1] <br/>
 Half asleep I hear a voice <br/>
 Is it only in my mind <br/>
 Or is it someone calling me <br/>
