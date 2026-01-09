@@ -30,10 +30,35 @@ In short, Stoicism is **a philosophy of personal ethics** that enables the indiv
 
 ## 
 
-**What will you ask yourself when you look yourself in the mirror tomorrow morning?**
-<br/>
-
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+**What will you ask yourself when you look yourself in the mirror tomorrow morning?**
+ <br/>
+
+##
+
+_The Serenity Prayer – Full Version (composed in 1940s)_ <br/>
+_Reinhold Neibuhr (1892-1971)._ <br/>
+ <br/>
+God grant me the serenity <br/>
+To accept the things I cannot change; <br/>
+Courage to change the things I can; <br/>
+And wisdom to know the difference. <br/>
+Living one day at a time; <br/>
+Enjoying one moment at a time; <br/>
+Accepting hardships as the pathway to peace; <br/>
+Taking, as He did, this sinful world <br/>
+As it is, not as I would have it; <br/>
+Trusting that He will make things right <br/>
+If I surrender to His Will; <br/>
+So that I may be reasonably happy in this life <br/>
+And supremely happy with Him <br/>
+Forever and ever in the next. <br/>
+Amen. <br/>
+ <br/>
+##
