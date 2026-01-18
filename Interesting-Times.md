@@ -132,4 +132,90 @@ _- Babylon Five._ <BR/>
 ##
 ###
 
+It is better to be violent, if there is violence in our hearts, than to put on the cloak of nonviolence to cover impotence. <br/>
+_Mahatma Gandhi_ <br/>
+
+##
+
+[Paid in Full](https://www.youtube.com/watch?v=kc9_TeiLZ-8) <br/>
+Colm R. McGuinness <br/>
+Warhammer40K <br/>
+ <br/>
+[Intro] <br/>
+Well, you're brothers in arms now <br/>
+On your shoulders you pull <br/>
+All humanity forward <br/>
+'Till your time is paid in full <br/>
+ <br/>
+[Verse 1] <br/>
+There, humanity's finest <br/>
+Young Imperium son <br/>
+Show them all where the line is <br/>
+Now until the day is won <br/>
+ <br/>
+Hold your head up now, soldier <br/>
+'Till your oath is fulfilled <br/>
+Keep our enemy back <br/>
+No matter how much blood is spilled <br/>
+ <br/>
+[Pre-Chorus] <br/>
+Stand your post and keep your oath <br/>
+To those upon a throne of gold <br/>
+ <br/>
+[Chorus] <br/>
+Well, you're brothers in arms now <br/>
+On your shoulders you pull <br/>
+All humanity forward <br/>
+'Till your time is paid in full <br/>
+Quell heretical monsters <br/>
+Young Imperium son <br/>
+Hold the line with your life, young man <br/>
+Until your time has come <br/>
+ <br/>
+[Verse 2] <br/>
+By the emperor's gracе, you <br/>
+Hold the torch in your hands <br/>
+Of the light of our future <br/>
+Tеll me, do you understand? <br/>
+ <br/>
+By the sweat of your brow and <br/>
+By the steel in your hands <br/>
+Slay them all in the name of <br/>
+The Imperium of Man <br/>
+ <br/>
+[Pre-Chorus] <br/>
+Stand your post and keep your oath <br/>
+To those upon a throne of gold <br/>
+ <br/>
+[Chorus] <br/>
+Well, you're brothers in arms now <br/>
+On your shoulders you pull <br/>
+All humanity forward <br/>
+'Till your time is paid in full <br/>
+Quell heretical monsters <br/>
+Young Imperium son <br/>
+Hold the line with your life, young man <br/>
+Until your time has come <br/>
+ <br/>
+[Bridge] <br/>
+Stay diligent, soldier <br/>
+For as long as you live <br/>
+Just remember now, you are <br/>
+One of many lives to give <br/>
+ <br/>
+[Chorus] <br/>
+Well, you're brothers in arms now <br/>
+On your shoulders you pull <br/>
+All humanity forward <br/>
+'Till your time is paid in full <br/>
+Quell heretical monsters <br/>
+Young Imperium son <br/>
+Hold the line with your life, young man <br/>
+Until your time has come <br/>
+ <br/>
+[Outro] <br/>
+Hold the line with your life, young man <br/>
+Until your time has come <br/>
+ <br/>
+
 ##
