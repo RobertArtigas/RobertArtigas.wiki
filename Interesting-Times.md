@@ -10,9 +10,9 @@ Let's start with three simple statements.
 
 These phrases are often treated as sayings or curses, but they point to increasing levels of warning about the same underlying phenomenon: change within ordered systems.
 
-They describe moments when the familiar rules no longer fully apply—when societies face the unknown, and when there is growing disparity between different groups, institutions, or values within the same system.
+They describe moments when the familiar rules no longer fully apply. When societies face the unknown, and when there is growing disparity between different groups, institutions, or values within the same system.
 
-“Interesting times” are not defined by chaos alone, but by transitions—when existing orders are strained, questioned, or replaced.
+“Interesting times” are not defined by chaos alone, but by transitions. When existing orders are strained, questioned, or replaced.
 
 ---
 
