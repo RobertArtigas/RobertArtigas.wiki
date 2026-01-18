@@ -125,7 +125,7 @@ We have targeted the videos to people who study a "[Bachelor of Commerce degree]
 "Tell my mother I died for my country, I did what I thought was best." <br/>
 _John Wilkes Booth_ <br/>
 _April 12, 1865_ <br/> 
---/>
+/-->
 
 To know your enemy, you must become your enemy. <br/>
 _Sun Tzu_  <br/>
