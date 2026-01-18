@@ -1,5 +1,3 @@
-# Interesting Times
-
 ## Introduction
 
 Let's start with three simple statements.
