@@ -1,6 +1,6 @@
 # Basic Definition of Computer Languages
 
-All computer languages share a common set of fundamental components that define how they work. Once you understand these components, you can analyze, compare, and learn any computer language more effectively—regardless of its syntax or domain.
+All computer languages share a common set of fundamental components that define how they work. Once you understand these components, you can analyze, compare, and learn any computer language more effectively, regardless of its syntax or domain.
 
 ---
 
