@@ -9,6 +9,14 @@
 7. Money is not everything. It's a means to your purpose.
 8. Look for the good in everything.
 
+
+##
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
 ## 
 ### 
 <!-- And I'm calling all angels, I'm calling all you angels. And<br/>
@@ -18,14 +26,6 @@ I won't give up if you don't give up, I won't give up if you don't give up -->
 **If it is to be, it is up to me.**
 
 ##
-
-<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
-[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
-
-##
-
 
 “There, in the worlds of the Life and the Death,<br/>
 the worlds that she used to know.<br/>
