@@ -142,14 +142,15 @@ You get more of what you reward.
 
 ##
 
-[Amazon](https://www.amazon.com/Twelve-Principles-Efficiency-Harrington-Emerson/dp/0341825328)
-The Twelve Principles of Efficiency by Harrington Emerson
-##
-
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+[Amazon](https://www.amazon.com/Twelve-Principles-Efficiency-Harrington-Emerson/dp/0341825328)
+The Twelve Principles of Efficiency by Harrington Emerson
 
 ##
 
