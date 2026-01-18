@@ -1,32 +1,120 @@
 <!--# Organizations-->
+# Executive Offsite Framework
+### Aligning Purpose, Strategy, and Execution
 
-### Why do we exist? 
+This framework is designed to guide executive offsites toward clear alignment and decisive outcomes. Each section is intended to produce commitments—not just discussion.
 
-The underlying reason for being, the core purpose.
+---
 
-### How do we behave? 
+## 1. Why Do We Exist?
+### Purpose Alignment
 
-The set of principles that guide our behaviors and decisions over time, preserving the essence of the organization
+**Objective:** Reaffirm or refine the organization’s core purpose.
 
-### What do we do?
+**Key Questions**
+- Why does this organization exist beyond financial results?
+- What meaningful problem would remain unsolved if we disappeared?
+- Is our stated purpose still true today?
 
-An organization’s business definition.
+**Outcome**
+- A shared, clearly articulated purpose that guides long-term decisions.
 
-### Why do we do it?
+---
 
-Why do we do what we do, what is the social mission?
+## 2. How Do We Behave?
+### Values in Practice
 
-### How will we succeed? 
+**Objective:** Define the behaviors expected of leaders, especially under pressure.
 
-What are the collection of intentional strategic decisions an organization makes to thrive?
+**Key Questions**
+- What behaviors do we consistently reward?
+- Which behaviors do we tolerate that undermine trust or performance?
+- How should leaders act when values conflict with short-term results?
 
-### What is most important, right now?
+**Outcome**
+- A small set of non-negotiable behavioral principles, supported by real examples.
 
-Every organization, if it wants to create a sense of alignment and focus, must have a single top priority within a given period of time.
+---
 
-### Who must do what?
+## 3. What Do We Do?
+### Business Clarity
 
-At some point, leaders need to clarify and unambiguously stipulate what their respective responsibilities are when they go back to work to do their jobs.
+**Objective:** Eliminate ambiguity about the organization’s core business.
+
+**Key Questions**
+- What problems do we solve, and for whom?
+- What do we do exceptionally well?
+- What activities distract from our core purpose?
+
+**Outcome**
+- A concise business definition that leaders can communicate consistently.
+
+---
+
+## 4. Why Do We Do It?
+### Social and Stakeholder Impact
+
+**Objective:** Clarify the organization’s broader responsibilities.
+
+**Key Questions**
+- Who benefits from our success beyond shareholders?
+- What obligations do we have to employees, customers, and communities?
+- What tradeoffs are we unwilling to make?
+
+**Outcome**
+- A clear articulation of the organization’s social mission and boundaries.
+
+---
+
+## 5. How Will We Succeed?
+### Strategic Choices
+
+**Objective:** Make deliberate, focused strategic decisions.
+
+**Key Questions**
+- Where will we concentrate resources to win?
+- What will we explicitly stop doing?
+- What capabilities must we strengthen or build?
+
+**Outcome**
+- A limited set of strategic commitments that guide investment and execution.
+
+---
+
+## 6. What Is Most Important Right Now?
+### Single Overriding Priority
+
+**Objective:** Create focus for the next execution cycle.
+
+**Key Questions**
+- If only one thing could succeed in the next 6–12 months, what would it be?
+- What problem, if solved, would make everything else easier?
+- What must wait?
+
+**Outcome**
+- One clearly defined top priority understood across leadership.
+
+---
+
+## 7. Who Must Do What?
+### Accountability and Ownership
+
+**Objective:** Translate strategy into execution.
+
+**Key Questions**
+- Who owns each strategic and operational commitment?
+- Where is accountability unclear or overlapping?
+- What decisions belong to whom?
+
+**Outcome**
+- Explicit ownership, clear expectations, and aligned leadership roles.
+
+---
+
+## Closing Principle
+
+> **An executive offsite succeeds when clarity replaces assumption,  
+> and commitment replaces consensus.**
 
 ##
 
