@@ -232,4 +232,13 @@ Higher leverage points change *possibilities*.
 
 Lasting change in monetary, political, and world orders occurs not by tuning numbers, but by rethinking goals, paradigms, and the assumptions that define what is possible.
 
----
+## 
+### 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
