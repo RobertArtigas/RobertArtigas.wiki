@@ -2,7 +2,7 @@
 <!-- # Executive Offsite Framework /-->
 ### Aligning Purpose, Strategy, and Execution
 
-This framework is designed to guide executive offsites toward clear alignment and decisive outcomes. Each section is intended to produce commitments—not just discussion.
+This framework is designed to guide executive offsites toward clear alignment and decisive outcomes. Each section is intended to produce commitment, not just discussion.
 
 ---
 
