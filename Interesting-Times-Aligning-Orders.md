@@ -283,7 +283,7 @@ Tell the boys that their father tried <br/>
 Coming home when this war was over <br/>
 Writing this, thinking I'd survive <br/>
  <br/>
-Stand tall when the world's on fire
+Stand tall when the world's on fire <br/>
 Plant your feet and hold the line <br/>
 I know you can, yeah, I ain't no liar <br/>
 Hope my death just buys some time <br/>
