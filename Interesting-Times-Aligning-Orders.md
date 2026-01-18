@@ -250,3 +250,68 @@ _Winston Churchill_ <br/>
 
 ##
 
+[Before the Guard Did](https://www.youtube.com/watch?v=z4Mr66sClCI) <br/>
+Colm R. McGuinness <br/>
+Warhammer40K <br/>
+ <br/>
+[Instrumental Intro] <br/>
+ <br/>
+[Verse 1] <br/>
+Head down and flak plate covered <br/>
+How steady's that aim there, guardsmen? <br/>
+Stand fast, hold the line now, brother <br/>
+Good as any day to die <br/>
+ <br/>
+Held down, ten to one outnumbered <br/>
+Stand still, let the storm pass through <br/>
+Chaos raining down like thunder <br/>
+Send them running through that eye <br/>
+ <br/>
+[Chorus] <br/>
+Uh, said I'd write you letters when things getting better, well <br/>
+Ah, that was 'fore this all done started <br/>
+Ah, yeah, it's in our bones, I ain't coming home <br/>
+Them boys wouldn't have it, I heard thе planet <br/>
+Done broke bеfore the Guard did <br/>
+ <br/>
+[Post-Chorus] <br/>
+Done broke before the Guard did <br/>
+ <br/>
+[Verse 2] <br/>
+Hope this letter gives you closure <br/>
+Tell the boys that their father tried <br/>
+Coming home when this war was over <br/>
+Writing this, thinking I'd survive <br/>
+ <br/>
+Stand tall when the world's on fire
+Plant your feet and hold the line <br/>
+I know you can, yeah, I ain't no liar <br/>
+Hope my death just buys some time <br/>
+ <br/>
+[Chorus] <br/>
+Uh, said I'd write you letters when things getting better, well <br/>
+Ah, that was 'fore this all done started <br/>
+Ah, yeah, it's in our bones, I ain't coming home <br/>
+Them boys wouldn't have it, I heard the planet <br/>
+Done broke before the Guard did <br/>
+ <br/>
+[Post-Chorus] <br/>
+Done broke before the Guard did <br/>
+ <br/>
+[Bridge] <br/>
+It's in your bones, war's been our home <br/>
+Long 'fore this all done started <br/>
+It's my gift to you, you see it through <br/>
+Long after I'm departed <br/>
+ <br/>
+[Chorus] <br/>
+Uh, said I'd write you letters when things getting better, well <br/>
+Ah, that was 'fore this all done started <br/>
+Ah, yeah, it's in our bones, I ain't coming home <br/>
+Them boys wouldn't have it, I heard the planet <br/>
+Done broke before the Guard did <br/>
+ <br/>
+[Post-Chorus] <br/>
+Done broke before the Guard did <br/>
+
+##
