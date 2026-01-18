@@ -1,4 +1,4 @@
-# Aligning Leverage Points with Monetary, Political, and World Orders
+<!-- # Aligning Leverage Points with Monetary, Political, and World Orders />
 
 This document maps the **Leverage Points for Intervening in Systems** to three major societal orders:
 - **Monetary Order**
