@@ -87,10 +87,60 @@ While computer languages may look very different on the surface, they are built 
 ##
 
 Determination can be defined by focus, commitment, and will. The items that complete goals. <br/>
-_Roberto Artigas y Soler <br/>
+_Roberto Artigas y Soler_ <br/>
 
 Your enemies cannot make you hate them, define you, or make you obsessively think about them,
 only you can do that. <br/>
 _Steward Strafford_ <br/>
+
+##
+
+[The Undying](https://www.youtube.com/watch?v=Ib25Xpx3a1w) <br/>
+Colm R. McGuinness <br/>
+Warhammer40K <br/>
+ <br/>
+[Verse 1] <br/>
+Beneath the toxic Sun, a radiant sky <br/>
+Cursed to degrade, made frail and weak by design <br/>
+Defenseless, unshielded <br/>
+Under a silent king, we're unyielding <br/>
+ <br/>
+We reach for power beyond our fleeting breath <br/>
+A fragile chance to cheat the grasp of death <br/>
+Redemption, salvation <br/>
+Gift from the Star Gods, our liberation <br/>
+ <br/>
+[Chorus] <br/>
+Do you see it? <br/>
+A future for us to believe in <br/>
+A promise of life never ending <br/>
+If we are to survive <br/>
+There's a deal that must be made <br/>
+So we can break this curse to stay alive <br/>
+ <br/>
+[Verse 2] <br/>
+We reach for faces memories cannot find <br/>
+Just fractured particles, a ghost in our minds <br/>
+Where there was beating, sits a hum in our chests <br/>
+An Undying, unending life without rest <br/>
+ <br/>
+[Instrumental Break] <br/>
+ <br/>
+[Verse 3] <br/>
+Bound to the Star Gods, burdened by their design <br/>
+Just empty shells marching, erased and confined <br/>
+Awake the Tomb Worlds to reclaim what was lost <br/>
+Take back our empire now, whatever the cost <br/>
+ <br/>
+[Chorus] <br/>
+Do you hear it? <br/>
+The sound of eternity breaking <br/>
+Fractured, our memories fading <br/>
+There's a void inside my chest <br/>
+'Cause the air has left my lungs <br/>
+And I'm choking on whatever's left <br/>
+ <br/>
+[Instrumental Outro] <br/>
+ <br/>
 
 ##
