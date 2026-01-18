@@ -28,8 +28,6 @@ The question 'Who am I?' is not really meant to get an answer. <BR/>
 The question, 'Who am I?' is meant to dissolve the questioner. <BR/>
 _Ramana Maharshi_
 
-<!--
-“It would be an act of wisdom to depart immediately… but wisdom is itself the product of knowledge; and knowledge, unfortunately, is generally the product of foolish doings. So, to add to my own knowledge and to enhance my wisdom I shall remain another day, to see what occurs.” <br/>
 ##
 
 [Let It Go - (from "Frozen" soundtrack)](https://www.youtube.com/watch?v=YVVTZgwYwVo) <br/>
