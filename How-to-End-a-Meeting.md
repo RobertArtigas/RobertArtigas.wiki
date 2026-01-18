@@ -1,4 +1,4 @@
-# How to End a Meeting
+<!-- # How to End a Meeting /-->
 
 A meeting is only successful if it produces shared understanding and clear action. End every meeting by explicitly answering these questions.
 
