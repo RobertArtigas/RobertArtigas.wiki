@@ -198,3 +198,11 @@ This framework outlines the necessary elements that define a country in a clear,
 
 > **A country is a sovereign system that organizes people, territory, authority, value, and identity in a way that sustains legitimacy, security, and continuity over time, both internally and among other countries.**
 
+## 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
