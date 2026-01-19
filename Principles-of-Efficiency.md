@@ -137,7 +137,7 @@ You get more of what you reward.
 
 ## Closing Insight
 
-> Efficient software teams optimize for clarity, flow, and trust—not just speed.  
+> Efficient software teams optimize for clarity, flow, and trust, not just speed.  
 > Sustainable efficiency is designed, not demanded.
 
 ##
