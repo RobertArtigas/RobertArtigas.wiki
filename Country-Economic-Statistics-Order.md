@@ -1,4 +1,4 @@
-# Mapping Economic Statistics to Monetary, Political, and World Orders
+<!-- # Mapping Economic Statistics to Monetary, Political, and World Orders -->
 
 This document maps core **economic statistics** to the three systemic orders that define how a country functions:
 
