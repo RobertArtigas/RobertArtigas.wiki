@@ -196,5 +196,5 @@ This framework outlines the necessary elements that define a country in a clear,
 
 ## One-Sentence Definition
 
-> **A country is a sovereign system that organizes people, territory, authority, value, and identity in a way that sustains legitimacy, security, and continuity over time—both internally and among other countries.**
+> **A country is a sovereign system that organizes people, territory, authority, value, and identity in a way that sustains legitimacy, security, and continuity over time, both internally and among other countries.**
 
