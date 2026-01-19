@@ -129,7 +129,7 @@ Fixing them without higher‑level alignment produces temporary relief only.
 
 ## Closing Insight
 
-Data does not merely describe reality—it reveals **where intervention still matters**.
+Data does not merely describe reality, it reveals **where intervention still matters**.
 
 The earlier a system responds to high‑leverage signals, the less painful the correction.
 
