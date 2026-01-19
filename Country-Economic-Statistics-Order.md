@@ -171,7 +171,7 @@ Healthy governance requires monitoring:
 - **Political Order** for legitimacy  
 - **World Order** for resilience  
 
-—and acting before imbalance becomes crisis.
+It also requires acting before imbalance becomes crisis.
 
 ## 
 
