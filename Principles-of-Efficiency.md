@@ -1,6 +1,6 @@
 <!-- # Principles of Efficiency for Software Teams -->
 
-Efficiency in software teams is not about writing code faster—it is about aligning purpose, decision-making, systems, and incentives so that effort consistently produces high-quality outcomes. These principles form a practical, end-to-end framework for sustainable software delivery.
+Efficiency in software teams is not about writing code faster, it is about aligning purpose, decision-making, systems, and incentives so that effort consistently produces high-quality outcomes. These principles form a practical, end-to-end framework for sustainable software delivery.
 
 ---
 
