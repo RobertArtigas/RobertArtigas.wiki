@@ -133,3 +133,11 @@ Data does not merely describe reality—it reveals **where intervention still ma
 
 The earlier a system responds to high‑leverage signals, the less painful the correction.
 
+## 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
