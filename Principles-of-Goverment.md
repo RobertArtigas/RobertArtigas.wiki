@@ -1,4 +1,4 @@
-<!-- # Principles of Efficiency Applied to Governing Systems --?
+<!-- # Principles of Efficiency Applied to Governing Systems -->
 ## Mapping Efficiency to Monetary, Political, and World Orders
 
 This document maps the **Principles of Efficiency** to three interdependent systems that define how a country functions:
