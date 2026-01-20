@@ -213,71 +213,70 @@ _Robert A. Heinlein_ <br/>
 
 ##
 
-
-[Change](https://www.youtube.com/watch?v=8sq4RFDuVpI) <br/>
+[Blood for the Blood God](https://www.youtube.com/watch?v=P9E0MeyK76M) <br/>
 Colm R. McGuinness <br/>
 Warhammer40K <br/>
  <br/>
 [Verse 1] <br/>
-Hey, I think we're the same <br/>
-They'll say I'm deranged, I just don't like things all staying the same <br/>
-Wait, we're on the same page <br/>
-We both know that destiny is a web instead of a chain <br/>
+I see they're keeping you tame <br/>
+On your knees for a golden fool <br/>
+You know he's gilded his cage <br/>
+I'm the only thing saving you <br/>
  <br/>
-Hell, I'm taking the reigns <br/>
-Erasing the rut they're keeping you in, it's full of snakes <br/>
-Well, now don't be ashamed <br/>
-'Cause you and I know that one thing that makes them afraid <br/>
- <br/>
-[Chorus] <br/>
-Change, in time you'll see fate <br/>
-Will keep you in chains <br/>
-Why would you cling to something so strange? <br/>
-Things shouldn't stay the same <br/>
-It's not how we're made <br/>
-Deep down, you know I'll steer you right <br/>
-But for now, it's just too much to explain <br/>
- <br/>
-[Verse 2] <br/>
-Tame a stagnant flame <br/>
-He'd keep you bound to DNA, it's a disgrace <br/>
-Say, you're asking my name <br/>
-Well, it's a long introduction, but you can call me <br/>
- <br/>
-[Chorus] <br/>
-Change, in time you'll see fate <br/>
-Will keep you in chains <br/>
-Why would you cling to something so strange? <br/>
-Things shouldn't stay the same <br/>
-It's not how we're made <br/>
-Deep down, you know I'll steer you right <br/>
-But for now, it's just too much to explain <br/>
- <br/>
-[Bridge] <br/>
-Child, you know it's true <br/>
-Well, I see them tighten your noose <br/>
-They'd have you clad in gold and blue <br/>
-I think you'd be fetching in iridescent hues <br/>
- <br/>
-They say knowledge is a curse <br/>
-Well, I can't picture anything much worse <br/>
-Than seeing the truth, but never learning the trade <br/>
-When it was all just clay meant to be remade <br/>
+I swear there's freedom in rage <br/>
+When did strength mean having heart? <br/>
+They'd only make you a slave, woah <br/>
  <br/>
 [Pre-Chorus] <br/>
-Hey, I'm not tempting fate <br/>
-I'm tearing it down, we're being held back, and he's to blame <br/>
-Wait, I see you're afraid <br/>
-Well, I got one thing that might do the trick and it's <br/>
+Well, I won't offer comfort, but I offer escape from <br/>
+The ones who scorned you 'cause I know that you been wronged <br/>
+Don't let them tell you that your mercy makes you strong <br/>
+And I won't judge you, kid, there's just one thing I want <br/>
  <br/>
 [Chorus] <br/>
-Change, in time you'll see fate <br/>
-Will keep you in chains <br/>
-Why would you cling to something so strange? <br/>
-Things shouldn't stay the same <br/>
-It's not how we're made <br/>
-Deep down, you know I'll steer you right <br/>
-But for now, it's just too much to explain <br/>
-
+Your faith alone, woah, woah <br/>
+Skulls for the throne, woah, woah <br/>
+Blood for the blood God, woah <br/>
+Woah, woah <br/>
+ <br/>
+[Verse 2] <br/>
+I see the people who've hurt <br/>
+You more than I could ever have <br/>
+They say I'm making it worse <br/>
+When all I did was understand <br/>
+ <br/>
+I see you feel like you can't <br/>
+Bear the weight of anything <br/>
+Well, I swear that with me, you can, woah <br/>
+ <br/>
+[Pre-Chorus] <br/>
+Well, I won't offer comfort, but I offer escape from <br/>
+The ones who scorned you 'cause I know that you been wronged <br/>
+Don't let them tell you that your mercy makes you strong <br/>
+And I won't judge you, kid, there's just one thing I want <br/>
+ <br/>
+[Chorus] <br/>
+Your faith alone, woah, woah <br/>
+Skulls for the throne, woah, woah <br/>
+Blood for the blood God, woah <br/>
+Woah, woah <br/>
+ <br/>
+[Bridge] <br/>
+And I'm not preaching from the fire <br/>
+I know it's courage you desire <br/>
+I'm the only reason you survived <br/>
+All I ever did was make you feel alive <br/>
+ <br/>
+[Pre-Chorus] <br/>
+Well, I won't offer comfort, but I offer escape from <br/>
+The ones who scorned you 'cause I know that you been wronged <br/>
+Don't let them tell you that your mercy makes you strong <br/>
+And I won't love you, but I got just what you want <br/>
+ <br/>
+[Chorus] <br/>
+Your strength alone, woah, woah <br/>
+Skulls for the throne, woah <br/>
+Blood for the blood God, woah <br/>
+Woah, woah <br/>
 
 ##
