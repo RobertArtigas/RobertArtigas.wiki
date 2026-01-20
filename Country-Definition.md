@@ -206,3 +206,78 @@ This framework outlines the necessary elements that define a country in a clear,
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+
+One man's "magic" is another man's engineering. "Supernatural" is a null word. <br/>
+_Robert A. Heinlein_ <br/>
+
+##
+
+
+[Change](https://www.youtube.com/watch?v=8sq4RFDuVpI) <br/>
+Colm R. McGuinness <br/>
+Warhammer40K <br/>
+ <br/>
+[Verse 1] <br/>
+Hey, I think we're the same <br/>
+They'll say I'm deranged, I just don't like things all staying the same <br/>
+Wait, we're on the same page <br/>
+We both know that destiny is a web instead of a chain <br/>
+ <br/>
+Hell, I'm taking the reigns <br/>
+Erasing the rut they're keeping you in, it's full of snakes <br/>
+Well, now don't be ashamed <br/>
+'Cause you and I know that one thing that makes them afraid <br/>
+ <br/>
+[Chorus] <br/>
+Change, in time you'll see fate <br/>
+Will keep you in chains <br/>
+Why would you cling to something so strange? <br/>
+Things shouldn't stay the same <br/>
+It's not how we're made <br/>
+Deep down, you know I'll steer you right <br/>
+But for now, it's just too much to explain <br/>
+ <br/>
+[Verse 2] <br/>
+Tame a stagnant flame <br/>
+He'd keep you bound to DNA, it's a disgrace <br/>
+Say, you're asking my name <br/>
+Well, it's a long introduction, but you can call me <br/>
+ <br/>
+[Chorus] <br/>
+Change, in time you'll see fate <br/>
+Will keep you in chains <br/>
+Why would you cling to something so strange? <br/>
+Things shouldn't stay the same <br/>
+It's not how we're made <br/>
+Deep down, you know I'll steer you right <br/>
+But for now, it's just too much to explain <br/>
+ <br/>
+[Bridge] <br/>
+Child, you know it's true <br/>
+Well, I see them tighten your noose <br/>
+They'd have you clad in gold and blue <br/>
+I think you'd be fetching in iridescent hues <br/>
+ <br/>
+They say knowledge is a curse <br/>
+Well, I can't picture anything much worse <br/>
+Than seeing the truth, but never learning the trade <br/>
+When it was all just clay meant to be remade <br/>
+ <br/>
+[Pre-Chorus] <br/>
+Hey, I'm not tempting fate <br/>
+I'm tearing it down, we're being held back, and he's to blame <br/>
+Wait, I see you're afraid <br/>
+Well, I got one thing that might do the trick and it's <br/>
+ <br/>
+[Chorus] <br/>
+Change, in time you'll see fate <br/>
+Will keep you in chains <br/>
+Why would you cling to something so strange? <br/>
+Things shouldn't stay the same <br/>
+It's not how we're made <br/>
+Deep down, you know I'll steer you right <br/>
+But for now, it's just too much to explain <br/>
+
+
+##
