@@ -306,6 +306,7 @@ Don't worry now, I wouldn't steer you wrong <br/>
 Stay with me, there's no need to hide <br/>
 So come on now and let the rot inside, oh <br/>
 Let the rot inside <br/>
+Let the rot inside <br/>
  <br/>
 [Chorus] <br/>
 Grandfather provides <br/>
