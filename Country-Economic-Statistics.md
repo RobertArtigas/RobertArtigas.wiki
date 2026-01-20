@@ -306,17 +306,17 @@ Don't worry now, I wouldn't steer you wrong <br/>
 Stay with me, there's no need to hide <br/>
 So come on now and let the rot inside, oh <br/>
 Let the rot inside <br/>
-
-[Chorus]
-Grandfather provides
-Through pestilence, you'll never die
-Oh, let it all consume
-For eternity, you'll ever bloom
-You're where you belong
-Don't worry now, I wouldn't steer you wrong
-Stay with me, there's no need to hide
-So come on now and let the rot inside
-Let the rot inside
-Let the rot inside
+ <br/>
+[Chorus] <br/>
+Grandfather provides <br/>
+Through pestilence, you'll never die <br/>
+Oh, let it all consume <br/>
+For eternity, you'll ever bloom <br/>
+You're where you belong <br/>
+Don't worry now, I wouldn't steer you wrong <br/>
+Stay with me, there's no need to hide <br/>
+So come on now and let the rot inside <br/>
+Let the rot inside <br/>
+Let the rot inside <br/>
 
 ##
