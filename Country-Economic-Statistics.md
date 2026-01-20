@@ -253,3 +253,70 @@ A country should ensure:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Crazy — a nonscientific term meaning that the person to whom one applies that label has a world picture differing from the accepted one. <br/>
+_Robert A. Heinlein_
+
+##
+
+[Rot](https://www.youtube.com/watch?v=_neKF4_1SvM) <br/>
+Colm R. McGuinness <br/>
+Warhammer40K <br/>
+ <br/>
+[Verse 1] <br/>
+Little thing, bet you heard of me <br/>
+Bet they tell you that I'm nothing else but disease <br/>
+Well, you should know that these roots run deep <br/>
+Come on, child, lay your burdens at my feet, yeah <br/>
+ <br/>
+Little thing, let the rot inside <br/>
+Let me tell you "all things must wither and die" <br/>
+You will learn that decay is sweet <br/>
+Weep not for the flesh, it wasn't yours to keep, now <br/>
+ <br/>
+[Chorus] <br/>
+Grandfather provides <br/>
+Through pestilence, you'll never die <br/>
+Oh, let it all consume <br/>
+For eternity, you'll еver bloom <br/>
+You're wherе you belong <br/>
+Don't worry now, I wouldn't steer you wrong <br/>
+Stay with me, there's no need to hide <br/>
+So come on now and let the rot inside <br/>
+Let the rot inside <br/>
+ <br/>
+[Verse 2] <br/>
+Every cough is a hymn to sing <br/>
+Every sore is a sacred offering, yeah <br/>
+"Let it fester, let it spread" <br/>
+Fret not, for "decay is not the end", oh <br/>
+ <br/>
+Don't be scared, I mean no harm <br/>
+Let me in, by the end, you'll be oozing charm <br/>
+Papa's love will set you free <br/>
+Come rot with me for eternity, child <br/>
+ <br/>
+[Chorus] <br/>
+Grandfather provides <br/>
+Through pestilence, you'll never die <br/>
+Oh, let it all consume <br/>
+For eternity, you'll ever bloom <br/>
+You're where you belong <br/>
+Don't worry now, I wouldn't steer you wrong <br/>
+Stay with me, there's no need to hide <br/>
+So come on now and let the rot inside, oh <br/>
+Let the rot inside <br/>
+
+[Chorus]
+Grandfather provides
+Through pestilence, you'll never die
+Oh, let it all consume
+For eternity, you'll ever bloom
+You're where you belong
+Don't worry now, I wouldn't steer you wrong
+Stay with me, there's no need to hide
+So come on now and let the rot inside
+Let the rot inside
+Let the rot inside
+
+##
