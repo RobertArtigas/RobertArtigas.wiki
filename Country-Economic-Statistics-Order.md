@@ -181,3 +181,8 @@ It also requires acting before imbalance becomes crisis.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+One man's "magic" is another man's engineering. "Supernatural" is a null word. <br/>
+_Robert A. Heinlein_
+
+##
