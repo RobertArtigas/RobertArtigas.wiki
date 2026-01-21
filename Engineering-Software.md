@@ -93,7 +93,7 @@ Engineering judgment determines the right balance.
 - When applying theory or best practices does **not** produce measurable value  
 - When it slows delivery without improving outcomes
 
-Engineering discipline exists to serve results—not the other way around.
+Engineering discipline exists to serve results, not the other way around.
 
 ---
 
