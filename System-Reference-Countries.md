@@ -164,3 +164,11 @@
 - ISO2 codes are **ISO 3166-1 alpha-2** where defined.
 - Some entities (e.g., **Kosovo**) are often represented using widely used codes in software and data systems (e.g., **XK**) even if not officially assigned in ISO 3166-1.
 
+## 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
