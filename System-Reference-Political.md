@@ -258,3 +258,12 @@ Governance by technical experts.
 > **Most real-world governments are hybrids.**  
 They combine structural forms (federal/unitary), power sources (democratic/authoritarian), and legitimacy bases (legal, religious, ideological).
 
+## 
+### 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
