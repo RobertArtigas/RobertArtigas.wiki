@@ -159,3 +159,18 @@ Applied correctly, SOLID:
 SOLID is not about inheritance or objects.  
 It is about **designing systems that remain understandable and adaptable as they grow**.
 
+##
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+## 
+### 
+
+In the sweetness of friendship let there be laughter, and sharing of pleasures. For in the dew of little things the heart finds its morning and is refreshed. <br/>
+_Khalil Gibran_  <br/>
+
+##
+
