@@ -251,7 +251,7 @@ Well, I got one thing that might do the trick and it's <br/>
 Change, in time you'll see fate <br/>
 Will keep you in chains <br/>
 Why would you cling to something so strange? <br/>
-Things shouldn't stay the samev
+Things shouldn't stay the same <br/>
 It's not how we're made <br/>
 Deep down, you know I'll steer you right <br/>
 But for now, it's just too much to explain <br/>
