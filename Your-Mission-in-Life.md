@@ -1,6 +1,6 @@
 <!-- Your Mission in Life -->
 
-A mission in life provides direction, meaning, and consistency. It is not just an aspiration—it is a practical framework for how you choose, act, and grow over time.
+A mission in life provides direction, meaning, and consistency. It is not just an aspiration, it is a practical framework for how you choose, act, and grow over time.
 
 ---
 
@@ -123,7 +123,11 @@ Your mission is not achieved all at once. It is built, step by step.
 
 ## 
 ### 
-Above everything else, your passion always wins.
+
+Above everything else, your passion always wins. <br/>
+_Roberto Artigas y Soler_
+
+
 
 ##
 
