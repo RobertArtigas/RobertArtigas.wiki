@@ -182,9 +182,6 @@ It also requires acting before imbalance becomes crisis.
 
 ##
 
-One man's "magic" is another man's engineering. "Supernatural" is a null word. <br/>
-_Robert A. Heinlein_ <br/>
-
 Take care of the cojones and the frijoles will take care of themselves. Try to have getaway money - but don't be fanatic about it. <br/>
 _Robert A. Heinlein_ <br/>
 
