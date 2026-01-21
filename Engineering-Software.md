@@ -1,23 +1,106 @@
 # The most important aspects of engineering software
+# Engineering Software
 
-* **Why**
-  * Does the customer need software? That is how they earn money - so deliver faster
-  * Do we build software? Because that is how we earn money - so deliver faster
-* **How**
-  * We use program generators - faster - Clarion and programming language additional tools
-  * We build programs by hand - slower - programming language additional tools
-* **What**
-  * We do? Build software for business
-  * We want? Customer Satisfaction
-* **Who**
-  * Wants the software? Customer and Business
-  * Builds the Software ? Developers like us
-* **When**
-  * Does the customer want the software? The fastest possible way
-  * Do we think the software is ready? When the problem is solved
-* **Where**
-  * To apply theory of engineering and best practices? When there is a significant ROI measured in numbers
-  * Not to apply theory of engineering and best practices? When failing on that previous point
+
+Engineering software is about delivering business value efficiently, reliably, and at speed. This document outlines the most important aspects of engineering software, framed around **Why, How, What, Who, When, and Where**.
+
+---
+
+## Why
+
+### Why does the customer need software?
+- Software enables the customer to operate, compete, and earn revenue.
+- Faster delivery creates competitive advantage.
+- Delays translate directly into lost opportunity and cost.
+
+**Conclusion:** Deliver value as quickly as possible without compromising outcomes.
+
+---
+
+### Why do we build software?
+- Building software is how we create value for customers.
+- It is also how we earn revenue as a business.
+- Sustainable success depends on repeatable, efficient delivery.
+
+**Conclusion:** Speed matters because value matters.
+
+---
+
+## How
+
+### How do we build software efficiently?
+- Use **program generators** where appropriate to accelerate delivery  
+  - Example: Clarion and other code-generation tools  
+- Leverage programming languages and tooling to reduce manual effort  
+
+### How do we build software when automation is insufficient?
+- Build programs by hand when customization or complexity requires it  
+- Use programming languages and frameworks deliberately  
+
+**Tradeoff:**  
+- Automation = faster  
+- Manual development = more control, slower  
+
+Engineering judgment determines the right balance.
+
+---
+
+## What
+
+### What do we do?
+- Build software that supports real business operations
+- Solve concrete problems with measurable outcomes
+
+### What do we want?
+- Customer satisfaction
+- Software that works, is maintainable, and delivers value
+
+---
+
+## Who
+
+### Who wants the software?
+- Customers who depend on it for their business
+- Our own business, which depends on successful delivery
+
+### Who builds the software?
+- Developers and engineers like us
+- Teams responsible for quality, performance, and outcomes
+
+---
+
+## When
+
+### When does the customer want the software?
+- As fast as possible
+- In usable increments that solve real problems
+
+### When is the software ready?
+- When the defined problem is solved
+- When it meets agreed requirements and delivers value
+
+“Done” is defined by outcomes, not perfection.
+
+---
+
+## Where
+
+### Where do we apply engineering theory and best practices?
+- When there is a **significant return on investment (ROI)**  
+- When benefits can be measured in cost, time, risk, or quality
+
+### Where do we avoid unnecessary complexity?
+- When applying theory or best practices does **not** produce measurable value  
+- When it slows delivery without improving outcomes
+
+Engineering discipline exists to serve results—not the other way around.
+
+---
+
+## Guiding Principle
+
+> **Engineering software is the disciplined pursuit of faster value delivery, guided by judgment, measurement, and customer impact.**
+
 
 ##
 
