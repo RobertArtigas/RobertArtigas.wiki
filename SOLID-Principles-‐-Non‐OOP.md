@@ -174,3 +174,70 @@ _Khalil Gibran_  <br/>
 
 ##
 
+[To Serve is to Die](https://www.youtube.com/watch?v=3AlmB8MOL-s) <br/>
+Colm R. McGuinness <br/>
+Warhammer40K <br/>
+ <br/>
+[Verse 1] <br/>
+No glory waits for dust <br/>
+No banners fly where we descend <br/>
+We die because we must <br/>
+And march where others meet their end <br/>
+ <br/>
+No graves for us are known <br/>
+We lie where duty claims its due <br/>
+Our flesh is not our own <br/>
+It feeds the Earth we march anew <br/>
+ <br/>
+In death we must atone <br/>
+Restore our honor once again <br/>
+Make right our father's oaths <br/>
+To serve, to all be better men <br/>
+ <br/>
+We'rе born beneath the stonе <br/>
+No sky to see, no sun to feel <br/>
+In fumes, we stand alone <br/>
+Just oath and mask, a gun and steel <br/>
+ <br/>
+[Chorus] <br/>
+To serve is to die <br/>
+To die is to serve <br/>
+It's nothing more <br/>
+Than what we deserve <br/>
+Freedom to redeem <br/>
+And permission to die <br/>
+No retreat on Krieg <br/>
+We must pay their fine <br/>
+ <br/>
+[Verse 2] <br/>
+The past we can't forget <br/>
+Each breath, a penance we endure <br/>
+We bleed to pay the debt <br/>
+Ancestral woes we make obscure <br/>
+ <br/>
+The trench, our mother's arms <br/>
+Our cradle carved in shattered stone <br/>
+We're raised by the alarms <br/>
+And die to hold the line alone <br/>
+ <br/>
+The dead are all we know <br/>
+Their whispers guide us through the haze <br/>
+We follow far below <br/>
+Unseen beneath the cannon's blaze <br/>
+ <br/>
+No victor wears our mark <br/>
+No songs are sung, no horn will sound <br/>
+We hold the dark with dark <br/>
+And hold this sacred, poisoned ground <br/>
+ <br/>
+[Chorus] <br/>
+To serve is to die <br/>
+To die is to serve <br/>
+It's nothing more <br/>
+Than what we deserve <br/>
+Freedom to redeem <br/>
+And permission to die <br/>
+No retreat on Krieg <br/>
+We must pay their fine <br/>
+
+##
