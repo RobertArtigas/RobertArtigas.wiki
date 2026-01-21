@@ -24,10 +24,10 @@ It is your move now. What action are you going to take?
 ##
 ### 
 
-Motivation to accomplish your goal means: 1) Activation, 2) Persistence, and 3) Intensity.<br/>If not right now, then when? <br/>
-
+Motivation to accomplish your goal means: 1) Activation, 2) Persistence, and 3) Intensity. <br/>
+If not right now, then when? <br/>
+_Roberto Artigas y Soler_ <br/>
 
 Love is friendship that has caught fire. It is quiet understanding, mutual confidence, sharing and forgiving. It is loyalty through good and bad times. It settles for less than perfection and makes allowances for human weaknesses. <br/>
-
 _Ann Landers_  <br/>
 ##
