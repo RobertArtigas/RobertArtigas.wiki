@@ -207,9 +207,13 @@ This framework outlines the necessary elements that define a country in a clear,
 
 ##
 
-
 One man's "magic" is another man's engineering. "Supernatural" is a null word. <br/>
 _Robert A. Heinlein_ <br/>
+
+
+Let us not seek the Republican answer or the Democratic answer, but the right answer. Let us not seek to fix the blame for the past. Let us accept our own responsibility for the future. <br/>
+_John F. Kennedy_ <br/>
+
 
 ##
 
