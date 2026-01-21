@@ -1,4 +1,5 @@
-# Global Reference: Countries by Political and Economic Systems
+<!-- # Global Reference: Countries by Political and Economic Systems -->
+
 ## ISO2 Codes, Regions, and Confidence/Volatility Scores (Hybrid Systems Included)
 
 **What this is**
