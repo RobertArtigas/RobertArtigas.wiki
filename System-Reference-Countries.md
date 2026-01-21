@@ -13,7 +13,6 @@
 **Important limitations**
 - These labels are **descriptive** and **high-level**; most countries are hybrids.
 - Scores are **heuristic** (useful for triage and comparison, not precision measurement).
-- This table currently contains the same country set as the prior reference you requested (major states + selected partials). If you want the full exhaustive list (all UN members + partials), I can generate that as a larger file.
 
 ---
 
