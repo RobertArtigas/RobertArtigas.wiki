@@ -97,16 +97,16 @@ Changes in world order are gradual but profound, often reshaping decades of assu
 Several forces continuously shape and disrupt these orders.
 
 **Communication affects this.**  
-Laws, wars, trade, culture, politeness. How countries deal with each other.
+Laws, wars, trade, culture, politeness. **How countries deal with each other.**
 
 **Nature affects this.**  
-Floods, droughts, fires, hurricanes, pandemics. How a country deals with its emergencies.
+Floods, droughts, fires, hurricanes, pandemics. **How a country deals with its emergencies.**
 
 **Technology affects this.**  
-Education, research, knowledge, statistics. How a country invests in itself.
+Education, research, knowledge, statistics. **How a country invests in itself.**
 
 **Values affect this.**  
-Safety nets, health, workers, less able individuals. How a country deals with its population.
+Safety nets, health, workers, less able individuals. **How a country deals with its population.**
 
 Interesting times arise when these forces change faster than the systems built to manage them, forcing societies to confront what must adapt and what must endure.
 
