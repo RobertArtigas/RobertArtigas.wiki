@@ -1,6 +1,7 @@
 <!-- # Reference Guide: Economic Systems -->
 
 This document provides a concise reference of **named economic systems**, including their **descriptions** and the **specific criteria** that define them.  
+
 Economic systems are classified by how resources are owned, how decisions are made, and how goods and services are produced and distributed.
 
 ---
