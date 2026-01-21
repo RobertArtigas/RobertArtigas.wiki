@@ -149,6 +149,10 @@ _Robert A. Heinlein_ <br/>
 Perseverance is the hard work you do after you get tired of doing the hard work you already did. <br/>
 _Newt Gingrich_ <br/>
 
+
+Pray as though everything depended on God. Work as though everything depended on you. <br/>
+_Saint Augustine_ <br/>
+
 ##
 
 [For the Guard](https://www.youtube.com/watch?v=ctYFjwA8pf8) <br/>
