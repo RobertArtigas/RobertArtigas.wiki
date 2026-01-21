@@ -109,3 +109,12 @@ Unfinished code accumulates drag; shipped code creates clarity.
 
 The goal is not perfect code—it is *working software that can evolve safely*.
 
+
+##
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+## 
