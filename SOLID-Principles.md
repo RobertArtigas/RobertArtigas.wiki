@@ -135,7 +135,7 @@ Violations of SOLID often feel productive in the short term—but create exponen
 
 > **SOLID violations trade short-term speed for long-term pain.**
 
-The goal of SOLID is not abstraction for its own sake—but **designing systems where change is safe, local, and predictable**.
+The goal of SOLID is not abstraction for its own sake, but **designing systems where change is safe, local, and predictable**.
 
 
 ##
