@@ -204,7 +204,7 @@ FRI = 45.5 + 21 = 66.5 → **High risk**
 ## Closing Insight
 
 > **Most national failures are not single-cause.**  
-They occur when **political legitimacy**, **economic coordination**, and **monetary trust** weaken at the same time — or become dangerously misaligned.
+They occur when **political legitimacy**, **economic coordination**, and **monetary trust** weaken at the same time, or become dangerously misaligned.
 
 PEM-Risk is a compact way to measure that combined fragility.
 
