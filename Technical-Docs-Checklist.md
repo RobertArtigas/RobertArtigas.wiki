@@ -101,5 +101,12 @@ Use it as a pre-publication review or as a guide during writing.
 > **Perfect documentation is never finished.  
 > Useful documentation is finished and improved over time.**
 
-Publish early, revise often, and optimize for reader success.
+Publish early, often revise, and optimize for reader success.
 
+##
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+## 
