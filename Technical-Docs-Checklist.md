@@ -1,6 +1,7 @@
 # Technical Documentation Checklist
 
-This checklist is designed to help technical writers, engineers, and teams produce **clear, useful, and maintainable documentation**.  
+This checklist is designed to help technical writers, engineers, and teams produce **clear, useful, and maintainable documentation**. 
+ 
 Use it as a pre-publication review or as a guide during writing.
 
 ---
