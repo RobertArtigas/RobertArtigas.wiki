@@ -281,3 +281,8 @@ They combine multiple systems, policies, and institutional arrangements rather t
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+We are the architects of our situation. <br/>
+_Simon Sinek_ <br/>
+
+##
