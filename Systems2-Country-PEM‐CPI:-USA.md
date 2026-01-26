@@ -1,10 +1,10 @@
 
-# Worked Example — United States (PEM+C)
+# Worked Example — United States (PEM+CPI)
 
 Profile date: **2026-01-22**  
 ISO2: **US** | Region: **Americas** | Subregion: **Northern America**
 
-> This is a **worked example** of the PEM+C framework, showing how the scoring can be applied using publicly available indicators.  
+> This is a **worked example** of the PEM+CPI framework, showing how the scoring can be applied using publicly available indicators.  
 > Scores are **illustrative** (to demonstrate method) and should be recalculated if you change weights, add indicators, or update data.
 
 ---
@@ -21,7 +21,7 @@ ISO2: **US** | Region: **Americas** | Subregion: **Northern America**
 
 ---
 
-## 2. Module scores (PEM+C)
+## 2. Module scores (PEM+CPI)
 
 ### 2.1 Political System (PSS)
 
@@ -148,7 +148,7 @@ Illustrative (example) penalties:
 
 ---
 
-## 4. PEM+C Summary Profile (One Line)
+## 4. PEM+CPI Summary Profile (One Line)
 
 **Electoral Democracy / Mixed Market Economy / High-Credibility Fiat Monetary Regime | CPI: High | IFRI: Elevated**  
 (Key qualifiers: high polarization, money-in-politics pressure, high wealth concentration, still-strong monetary credibility)
