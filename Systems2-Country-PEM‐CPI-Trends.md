@@ -1,8 +1,8 @@
-# Time-Series Change Model for PEM+C
+# Time-Series Change Model for PEM+CPI
 
 ## Trend Risk, Acceleration Warnings, and Early-Detection Signals
 
-This document defines a **time-series change model** for monitoring countries using the **PEM+C framework** and the **PEM+C Risk Index**.
+This document defines a **time-series change model** for monitoring countries using the **PEM+CPI framework** and the **PEM+CPI Risk Index**.
 
 It focuses on:
 - trend risk (direction and persistence),
@@ -36,7 +36,7 @@ At each time point *t* (e.g., monthly or quarterly), record:
 - ESS(t) 0–10
 - MOS(t) 0–10
 - CPI(t) 0–100
-- PEM+C Risk Index IFRI(t) 0–100
+- PEM+CPI Risk Index IFRI(t) 0–100
 
 ### Key subscores for early warnings (recommended)
 - Political: RoL(t), CCSS(t), MF(t)
