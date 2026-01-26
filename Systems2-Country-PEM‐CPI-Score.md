@@ -2,7 +2,7 @@
 
 ## A Pattern Library for Political–Economic–Monetary Transitions Under Elite Capture
 
-This document maps **PEM+C** scores to common **historical transition patterns**, explicitly incorporating **CPI (Concentrated Power Index)** as a driver of how transitions unfold.
+This document maps **PEM+CPI** scores to common **historical transition patterns**, explicitly incorporating **CPI (Concentrated Power Index)** as a driver of how transitions unfold.
 
 It helps analysts answer:
 - *What kinds of transitions does this score-shape resemble?*
@@ -51,10 +51,10 @@ CPI does not just add risk; it changes the **type** of transition likely.
 
 ---
 
-## 3. Pattern Library (PEM+C Archetypes)
+## 3. Pattern Library (PEM+CPI Archetypes)
 
 Each archetype includes:
-- PEM+C score signature,
+- PEM+CPI score signature,
 - key tripwires,
 - likely transition direction,
 - CPI-specific modifiers.
@@ -278,7 +278,7 @@ Historical transitions are best understood as the interaction of both:
 - performance failures (money, economy, legitimacy), and
 - access control (elite capture).
 
-This mapping turns PEM+C profiles into historically grounded transition narratives.
+This mapping turns PEM+CPI profiles into historically grounded transition narratives.
 
 ## 
 
