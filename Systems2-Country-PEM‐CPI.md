@@ -1,4 +1,4 @@
-# Country Profile Framework (PEM+C)
+# Country Profile Framework (PEM+CPI)
 
 ## Integrated Political, Economic, Monetary, and Concentrated Power Analysis
 
@@ -20,7 +20,7 @@ For any country and profile date, the framework produces:
 3. **Monetary Order Score (MOS)** (0–10) + classification + qualifiers  
 4. **Concentrated Power Index (CPI)** (0–100) + control-type flags  
 5. **Integrated Failure-Risk Index (IFRI)** (0–100)  
-6. **PEM+C Summary Profile** (one-line classification)
+6. **PEM+CPI Summary Profile** (one-line classification)
 
 ---
 
@@ -149,7 +149,7 @@ For any country and profile date, the framework produces:
 
 ---
 
-## 8. PEM+C Summary Profile (One-Line)
+## 8. PEM+CPI Summary Profile (One-Line)
 
 **Format**  
 `[Political] / [Economic] / [Monetary] | CPI: [Level] | IFRI: [Band] (Key qualifiers)`
@@ -193,7 +193,7 @@ Always track:
 ## Closing Insight
 
 > **Countries are governed not only by institutions, but by who can access them.**  
-The PEM+C framework makes political legitimacy, economic coordination, monetary trust, and elite concentration visible in a single profile.
+The PEM+CPI framework makes political legitimacy, economic coordination, monetary trust, and elite concentration visible in a single profile.
 
 
 ## 
