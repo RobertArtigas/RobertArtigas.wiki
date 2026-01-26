@@ -1,8 +1,8 @@
-# Policy Lever Mapping for PEM+C
+# Policy Lever Mapping for PEM+CPI
 
 ## What Improves Which Scores Fastest (and at What Cost)
 
-This document maps **policy levers** to the **PEM+C framework** so an analyst can answer:
+This document maps **policy levers** to the **PEM+CPI framework**, so an analyst can answer:
 - *What actions move the scores?*
 - *Which levers are fastest vs. slowest?*
 - *Which improvements are high leverage vs. cosmetic?*
@@ -13,7 +13,7 @@ It is designed to be used with:
 - ESS (Economic System Score)
 - MOS (Monetary Order Score)
 - CPI (Concentrated Power Index)
-- IFRI (PEM+C Risk Index)
+- IFRI (PEM+CPI Risk Index)
 
 ---
 
@@ -188,7 +188,7 @@ It is designed to be used with:
 
 ---
 
-## 4. Cross-Domain “Best Buys” (High Leverage Across PEM+C)
+## 4. Cross-Domain “Best Buys” (High Leverage Across PEM+CPI)
 
 These levers move multiple scores at once:
 
