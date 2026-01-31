@@ -1,6 +1,6 @@
 <!-- # Economic Statistics, Leverage Points, and Systemic Failure -->
 
-Reference: [**System Places to Intervene**](https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene)
+**Reference:** [**System Places to Intervene**](https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene)
 
 ## Using Data to Detect High‑Leverage Failures in Monetary, Political, and World Orders
 
