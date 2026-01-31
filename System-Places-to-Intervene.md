@@ -155,7 +155,7 @@ Most effort is spent adjusting numbers, while real change comes from rethinking 
 
 ## [The Donella Meadows Project](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/)
 
-By Donella Meadows~ Folks who do systems analysis have a great belief in “leverage points.” These are places within a complex system (a corporation, an economy, a living body, a city, an ecosystem) where a small shift in one thing can produce big changes in everything. This idea is not unique to systems analysis.
+By Donella Meadows~ Folks who do systems analysis have a great belief in “leverage points.” These are places within a complex system (a corporation, an economy, a living body, a city, an ecosystem) where a small shift in one thing can produce big changes in everything. This idea is not unique to systems analysis, it’s embedded in legend.
 
 [The Donella Meadows Project](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/)
 
