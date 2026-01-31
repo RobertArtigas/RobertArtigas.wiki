@@ -227,8 +227,3 @@ Misalignment between these orders is the root cause of instability, distrust, an
 The Twelve Principles of Efficiency by Harrington Emerson
 
 ##
-
-[Amazon](https://www.amazon.com/Twelve-Principles-Efficiency-Harrington-Emerson/dp/0341825328)
-The Twelve Principles of Efficiency by Harrington Emerson
-
-##
