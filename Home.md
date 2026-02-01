@@ -20,7 +20,7 @@ Your level of success, will rarely exceed your level of personal development, be
 >  
 > The key to success is having no resistance to what you want to create and no resistance to who you choose to become.  
 >  
-> There is nothing to fix. There is only an identity to embrace—and to live from.
+> There is nothing to fix. There is only an identity to embrace and to live from.
 
 ---
 
