@@ -24,7 +24,7 @@ Your level of success, will rarely exceed your level of personal development, be
 
 ---
 
-## Core Reflection
+### Core Reflection
 
 Success is not an external achievement.  
 It is the natural byproduct of alignment between identity, intention, and action.
@@ -33,7 +33,7 @@ This document is a guide for removing resistance, remembering identity, and comm
 
 ---
 
-## 1. What Do I Really Want?
+### 1. What Do I Really Want?
 
 *Write the uncensored truth—not the safe or socially acceptable answer.*
 
@@ -42,7 +42,7 @@ This document is a guide for removing resistance, remembering identity, and comm
 
 ---
 
-## 2. Why Do I Really Want It?
+### 2. Why Do I Really Want It?
 
 *Go beneath surface motivations.*
 
@@ -51,7 +51,7 @@ This document is a guide for removing resistance, remembering identity, and comm
 
 ---
 
-## 3. How Does It Feel to Already Have What I Want?
+### 3. How Does It Feel to Already Have What I Want?
 
 *This is about emotional alignment, not visualization hype.*
 
@@ -61,7 +61,7 @@ This document is a guide for removing resistance, remembering identity, and comm
 
 ---
 
-## 4. Where Is My Dormant Identity Memory Now?
+### 4. Where Is My Dormant Identity Memory Now?
 
 *Identity is remembered, not created.*
 
@@ -71,7 +71,7 @@ This document is a guide for removing resistance, remembering identity, and comm
 
 ---
 
-## 5. How Do I Remove Resistance to My New Identity?
+### 5. How Do I Remove Resistance to My New Identity?
 
 *Resistance is attachment to the old self.*
 
@@ -81,7 +81,7 @@ This document is a guide for removing resistance, remembering identity, and comm
 
 ---
 
-## 6. What Assumptions Are Preventing What I Want?
+### 6. What Assumptions Are Preventing What I Want?
 
 *Assumptions are invisible commitments.*
 
@@ -94,7 +94,7 @@ Then question them.
 
 ---
 
-## 7. Who Am I Committed to Being?
+### 7. Who Am I Committed to Being?
 
 *This is an identity decision.*
 
@@ -103,7 +103,7 @@ Then question them.
 
 ---
 
-## 8. What Am I Committed to Doing?
+### 8. What Am I Committed to Doing?
 
 *Identity is proven through repetition.*
 
@@ -113,7 +113,7 @@ Then question them.
 
 ---
 
-## 9. How Do I Describe My Commitment?
+### 9. How Do I Describe My Commitment?
 
 *True commitment is calm and inevitable.*
 
@@ -123,10 +123,10 @@ Complete the sentence:
 
 ---
 
-## Closing
+### Closing
 
 There is nothing to fix.  
-There is only a decision to remember who you are, and to live accordingly.
+There is only a decision to remember who you are and to live accordingly.
 
 Alignment creates momentum.  
 Identity creates success.
