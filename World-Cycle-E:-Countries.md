@@ -30,8 +30,6 @@
 5. Debt, inequality, and internal conflict  
 6. Decline and replacement  
 
-In this table it appears **after Volatility**.
-
 Values below are **proxy estimates** for the period **2005–2024**, derived from the PEM+CPI scoring logic using available classification signals (especially Volatility and system type).
 
 ---
