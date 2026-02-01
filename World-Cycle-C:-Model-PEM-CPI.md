@@ -20,7 +20,7 @@ This is designed for real-world monitoring using public statistics.
 
 ## 1) Model Philosophy
 
-> **Cycle phase is a pattern of monetary credibility, productive strength, institutional legitimacy, and global position — modified by elite capture (CPI).**
+> **Cycle phase is a pattern of monetary credibility, productive strength, institutional legitimacy, and global position. Modified by elite capture (CPI).**
 
 The model uses:
 - **Direct metrics** (inflation, debt, reserves, growth, inequality)
