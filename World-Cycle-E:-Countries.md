@@ -63,8 +63,9 @@ A reference table of countries and ISO-coded territories/SARs with:
 
 - These labels are descriptive and high-level; most countries are hybrids.
 - Scores are heuristic (useful for triage and comparison, not precision measurement).
--->
+
 # Systems Define Countries
+-->
 
 ## Africa
 
