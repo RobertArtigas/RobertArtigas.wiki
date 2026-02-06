@@ -1,6 +1,6 @@
 <!-- # Global Reference: Countries by Political and Economic Systems -->
 
-<!-- # Systems Define Countries — ISO 3166-1 alpha-2 (Option A) -->>
+<!-- # Systems Define Countries — ISO 3166-1 alpha-2 (Option A) -->
 
 All entries are ISO 3166-1 alpha-2 official codes. Political and economic systems are assigned using the provided **Systems Define Political** and **Systems Define Economic** definitions.
 
