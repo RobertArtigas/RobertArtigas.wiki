@@ -358,6 +358,7 @@ A reference table of countries and ISO-coded territories/SARs with:
 ---
 
 
+<!--
 ## Scoring Guide
 
 ### Classification Confidence (H/M/L)
@@ -366,13 +367,14 @@ A reference table of countries and ISO-coded territories/SARs with:
 - **L (Low):** Active transition, fragmentation, contested governance, or rapid change makes labels uncertain.
 
 ### Volatility (1–5)
-1: Very stable institutions and policy continuity
-2: Generally stable with manageable political/economic swings
-3: Meaningful instability or strong cyclical stress; watch closely
-4: High instability, elevated risk of disruption, or fast policy shifts
-5: Crisis / conflict / fragmentation / acute instability
+- 1: Very stable institutions and policy continuity
+- 2: Generally stable with manageable political/economic swings
+- 3: Meaningful instability or strong cyclical stress; watch closely
+- 4: High instability, elevated risk of disruption, or fast policy shifts
+- 5: Crisis / conflict / fragmentation / acute instability
 
 ---
+-->
 
 ## Scoring Guide
 
