@@ -27,14 +27,6 @@ All entries are ISO 3166-1 alpha-2 official codes. Political and economic system
 - **SAR**: Special Administrative Region with a high degree of autonomy under a sovereign state.
 
 ### Power Cycle (1–6) legend
-1. Emergence from disorder
-2. Productivity and trade expansion
-3. Financial center / reserve dominance
-4. Peak power and overreach
-5. Debt, inequality, and internal conflict
-6. Decline and replacement
-
-### Power Cycle Column
 
 **Power Cycle** is a compact code (Phase **1–6**) indicating the country’s current position in the **National Power Cycle** model:
 
@@ -47,7 +39,7 @@ All entries are ISO 3166-1 alpha-2 official codes. Political and economic system
 
 Values below are **proxy estimates** for the period **2005–2024**, derived from the PEM+CPI scoring logic using available classification signals (especially Volatility and system type).
 
-### Classification Confidence (H/M/L)
+### Classification Confidence (H/M/L) Legend
 - **H (High):** System labels are widely agreed and stable.
 - **M (Medium):** Labels are broadly accurate, but there are meaningful disputes, recent shifts, or strong regional variation.
 - **L (Low):** Active transition, fragmentation, contested governance, or rapid change makes labels uncertain.
