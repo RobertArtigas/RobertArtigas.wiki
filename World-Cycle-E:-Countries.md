@@ -1,5 +1,7 @@
 ## Systems Define Countries
 
+**Release:** v1.0 · **Date:** 2026-02-06
+
 All entries are ISO 3166-1 alpha-2 official codes. Political and economic systems are assigned using the provided **Systems Define Political** and **Systems Define Economic** definitions.
 
 ### ISO2 Codes, Regions, and Confidence/Volatility Scores (Hybrid Systems Included)
@@ -24,6 +26,14 @@ All entries are ISO 3166-1 alpha-2 official codes. Political and economic system
 - **Territory**: Non-sovereign territory administered by another state.
 - **SAR**: Special Administrative Region with a high degree of autonomy under a sovereign state.
 
+### Power Cycle (1–6) legend
+1. Emergence from disorder
+2. Productivity and trade expansion
+3. Financial center / reserve dominance
+4. Peak power and overreach
+5. Debt, inequality, and internal conflict
+6. Decline and replacement
+
 ### Power Cycle Column
 
 **Power Cycle** is a compact code (Phase **1–6**) indicating the country’s current position in the **National Power Cycle** model:
@@ -36,6 +46,19 @@ All entries are ISO 3166-1 alpha-2 official codes. Political and economic system
 6. Decline and replacement  
 
 Values below are **proxy estimates** for the period **2005–2024**, derived from the PEM+CPI scoring logic using available classification signals (especially Volatility and system type).
+
+### Classification Confidence (H/M/L)
+- **H (High):** System labels are widely agreed and stable.
+- **M (Medium):** Labels are broadly accurate, but there are meaningful disputes, recent shifts, or strong regional variation.
+- **L (Low):** Active transition, fragmentation, contested governance, or rapid change makes labels uncertain.
+
+
+### Volatility (1–5) legend
+1. Very stable institutions and policy continuity
+2. Generally stable with manageable political/economic swings
+3. Meaningful instability or strong cyclical stress; watch closely
+4. High instability, elevated risk of disruption, or fast policy shifts
+5. Crisis / conflict / fragmentation / acute instability
 
 ---
 
@@ -375,7 +398,7 @@ A reference table of countries and ISO-coded territories/SARs with:
 - 5: Crisis / conflict / fragmentation / acute instability
 
 ---
--->
+
 
 ## Scoring Guide
 
@@ -396,6 +419,7 @@ A reference table of countries and ISO-coded territories/SARs with:
 ## Notes on ISO2 Codes
 - ISO2 codes are **ISO 3166-1 alpha-2** where defined.
 - Some entities (e.g., **Kosovo**) are often represented using widely used codes in software and data systems (e.g., **XK**) even if not officially assigned in ISO 3166-1.
+-->
 
 ---
 
