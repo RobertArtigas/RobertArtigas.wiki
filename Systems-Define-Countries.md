@@ -1,11 +1,16 @@
 <!-- # Global Reference: Countries by Political and Economic Systems -->
 
+<!-- # Systems Define Countries — ISO 3166-1 alpha-2 (Option A) -->>
+
+All entries are ISO 3166-1 alpha-2 official codes. Political and economic systems are assigned using the provided **Systems Define Political** and **Systems Define Economic** definitions.
+
 ## ISO2 Codes, Regions, and Confidence/Volatility Scores (Hybrid Systems Included)
 
 **What this is**
 - A reference table of **countries and widely recognized partially recognized states** with:
   - **ISO 3166-1 alpha-2 code** (or widely used code where applicable)
-  - **Region category**
+  - **Country/Area**
+  - **Autonomy Flag**
   - **Political system(s)** (multi-label)
   - **Economic system(s)** (multi-label)
   - **Classification confidence**: **H/M/L** (how confident the labels match reality and are not rapidly shifting)
@@ -16,10 +21,6 @@
 - Scores are **heuristic** (useful for triage and comparison, not precision measurement).
 
 ---
-
-# Systems Define Countries — ISO 3166-1 alpha-2 (Option A)
-
-All entries are ISO 3166-1 alpha-2 official codes. Political and economic systems are assigned using the provided **Systems Define Political** and **Systems Define Economic** definitions.
 
 ## Africa
 
@@ -317,7 +318,6 @@ All entries are ISO 3166-1 alpha-2 official codes. Political and economic system
 | UY     | Uruguay                           | Sovereign | Democracy, Republic, Parliamentary System | Mixed Economy, Capitalism | M            |                  2 |
 | VE     | Venezuela, Bolivarian Republic of | Sovereign | Democracy, Republic, Parliamentary System | Mixed Economy, Capitalism | M            |                  2 |
 
-
 ---
 
 ## Scoring Guide
@@ -335,10 +335,6 @@ All entries are ISO 3166-1 alpha-2 official codes. Political and economic system
 - **5:** Crisis / conflict / fragmentation / acute instability
 
 ---
-
-## Notes on ISO2 Codes
-- ISO2 codes are **ISO 3166-1 alpha-2** where defined.
-- Some entities (e.g., **Kosovo**) are often represented using widely used codes in software and data systems (e.g., **XK**) even if not officially assigned in ISO 3166-1.
 
 ## 
 
