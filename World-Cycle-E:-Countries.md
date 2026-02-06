@@ -411,10 +411,9 @@ A reference table of countries and ISO-coded territories/SARs with:
 ## Notes on ISO2 Codes
 - ISO2 codes are **ISO 3166-1 alpha-2** where defined.
 - Some entities (e.g., **Kosovo**) are often represented using widely used codes in software and data systems (e.g., **XK**) even if not officially assigned in ISO 3166-1.
--->
 
 ---
-
+-->
 ## Scoring Notes (Proxy Method)
 
 Because this file is meant as a *global reference* and not a live data dashboard, the **Power Cycle** values are **estimated** using a transparent rule set aligned to the PEM+CPI model:
