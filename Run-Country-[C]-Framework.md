@@ -230,7 +230,7 @@ Its success is measured not by ideology, but by whether it:
 
 ## One-Sentence Definition (Constitutional Design Lens)
 
-A constitution is the foundational governance system that allocates authority, constrains power, and enforces accountability to protect a nation’s long-term balance sheet—tangible, human, institutional, and social—across generations.
+A constitution is the foundational governance system that allocates authority, constrains power, and enforces accountability to protect a nation’s long-term balance sheet of **tangible, human, institutional, and social assets** across generations.
 
 
 
