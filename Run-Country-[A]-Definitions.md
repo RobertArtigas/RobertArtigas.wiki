@@ -221,3 +221,11 @@ This document applies **business and management concepts** to the provided count
 
 A country is a sovereign, self-governing enterprise that allocates authority, resources, and trust to create long-term legitimacy, stability, and collective value for its stakeholders, both domestically and globally.
 
+## 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
