@@ -144,7 +144,7 @@ These bodies function like **internal audit, risk, and compliance units**.
 ### Constitutional Mechanism
 - Mandatory public reporting
 - Threshold breaches trigger review or corrective processes
-- No automatic policy—only forced transparency and accountability
+- No automatic policy, only forced transparency and accountability
 
 ---
 
