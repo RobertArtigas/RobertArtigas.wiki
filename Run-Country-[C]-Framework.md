@@ -233,6 +233,20 @@ Its success is measured not by ideology, but by whether it:
 A constitution is the foundational governance system that allocates authority, constrains power, and enforces accountability to protect a nation’s long-term balance sheet of **tangible, human, institutional, and social assets** across generations.
 
 
+# Model Constitutional Preamble (Template)
+
+We, the People of **[NAME OF POLITY]**, united in our dignity and equal liberty, and acknowledging our shared responsibility to one another and to future generations, do hereby establish this Constitution in order to:
+
+- **Secure self-government** by deriving all public authority from the consent of the governed;
+- **Protect fundamental rights** and the equal protection of the laws for every person;
+- **Limit and divide power** through accountable institutions, checks and balances, and the rule of law;
+- **Promote the common good** by providing for public safety, health, education, and the conditions for opportunity;
+- **Ensure justice** through fair procedures, impartial courts, and remedies for wrongdoing;
+- **Preserve peace and cooperation** at home and with the wider world, consistent with human rights and lawful obligations;
+- **Safeguard the natural environment** and steward the resources of the land and waters for those who come after us; and
+- **Maintain this constitutional order** through transparent governance, civic participation, and orderly amendment.
+
+Therefore, with humility and resolve, we ordain and establish this Constitution as the supreme expression of our democratic will.
 
 
 ## 
