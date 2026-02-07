@@ -119,14 +119,362 @@ This model Chart of Accounts (CoA) is designed for a sovereign state and aligns 
 
 ---
 
-*This chart is intended as a constitutional or statute-level reference framework and may be extended for budgetary, accrual, or program-based accounting systems.*
+# Appendix A: Accounting System Legends
+
+This appendix explains how the Chart of Accounts supports multiple public-sector accounting systems simultaneously.
+
+---
+
+## A1. Budgetary Accounting System
+
+**Purpose**  
+To control and report on the legal authorization to collect revenue and incur expenditures.
+
+**Core Logic**  
+Tracks appropriations approved by the legislature and monitors commitments, obligations, and payments against those authorizations.
+
+**Key Characteristics**
+- Time-bound, typically annual  
+- Focused on legal compliance and fiscal discipline  
+- Cash-based or modified cash-based  
+
+**Primary Users**
+- Legislature  
+- Treasury and budget authorities  
+- Supreme audit institutions  
+
+---
+
+## A2. Accrual Accounting System
+
+**Purpose**  
+To measure the full financial position and operating performance of the state.
+
+**Core Logic**  
+Records economic events when they occur, recognizing assets, liabilities, revenues, and expenses regardless of cash timing.
+
+**Key Characteristics**
+- Produces balance sheets and operating statements  
+- Recognizes depreciation and long-term obligations  
+- Aligns with IPSAS and international standards  
+
+**Primary Users**
+- Ministries of finance  
+- Creditors and investors  
+- Audit institutions  
+
+---
+
+## A3. Program-Based (Performance) Accounting System
+
+**Purpose**  
+To link public spending to policy objectives, outputs, and outcomes.
+
+**Core Logic**  
+Organizes expenditures by programs and results rather than only by institutions or inputs.
+
+**Key Characteristics**
+- Outcome-oriented  
+- Uses performance indicators  
+- Cross-ministerial in application  
+
+**Primary Users**
+- Executive leadership  
+- Legislatures  
+- Citizens and civil society  
+
+---
+
+## Integrated Use
+
+- **Budgetary accounting** ensures legal compliance  
+- **Accrual accounting** ensures financial completeness  
+- **Program-based accounting** ensures policy effectiveness  
 
 
-## 
 
-<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
-[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
+# Appendix B: Fiscal Structure Definitions
 
-##
+This appendix defines the principal fiscal structures used by sovereign states. These definitions clarify how fiscal authority is allocated across levels of government and how public financial management systems are organized.
+
+---
+
+## B1. Federal Fiscal Structure
+
+**Definition**  
+A **federal fiscal structure** is one in which fiscal authority is constitutionally divided between a central government and constituent subnational governments, each possessing autonomous revenue and expenditure powers.
+
+**Core Features**
+- Subnational governments possess own-source taxation authority  
+- Expenditure responsibilities are constitutionally allocated  
+- Intergovernmental transfers are rule-based rather than discretionary  
+- Subnational borrowing may be permitted under defined constraints  
+
+**Fiscal Logic**
+- Revenue authority and spending responsibility are shared but distinct  
+- The central government typically manages macroeconomic stabilization and redistribution  
+- Subnational governments manage localized public services  
+
+**Legal Character**
+- The division of fiscal powers is entrenched in the constitution  
+- Central authorities cannot unilaterally revoke subnational fiscal autonomy  
+
+---
+
+## B2. Unitary Fiscal Structure
+
+**Definition**  
+A **unitary fiscal structure** is one in which ultimate fiscal authority resides in the central government, with subnational entities exercising only those fiscal powers that are delegated by statute or regulation.
+
+**Core Features**
+- Central government controls major taxation powers  
+- Subnational revenues are primarily transfers or shared taxes  
+- Budget authority is centralized  
+- Subnational borrowing is tightly controlled or prohibited  
+
+**Fiscal Logic**
+- Strong central coordination of fiscal policy  
+- Emphasis on national equity and administrative efficiency  
+- Decentralization is administrative rather than sovereign  
+
+**Legal Character**
+- Subnational fiscal powers are revocable or alterable by central law  
+- No constitutional guarantee of fiscal autonomy  
+
+---
+
+## B3. Confederal Fiscal Structure
+
+**Definition**  
+A **confederal fiscal structure** is one in which fiscal authority remains primarily with sovereign member states, and the central body possesses only limited, delegated, or consent-based fiscal powers.
+
+**Core Features**
+- Member states retain primary taxing authority  
+- Central revenues derive mainly from member contributions or shared levies  
+- Central expenditure authority is narrow and purpose-specific  
+- No independent central power to tax without member consent  
+
+**Fiscal Logic**
+- Emphasis on state sovereignty and voluntary cooperation  
+- Central budget is small relative to member states  
+- Fiscal coordination relies on agreements rather than command  
+
+**Legal Character**
+- Central authority is established by treaties or compacts  
+- Member states retain veto rights or rights of withdrawal  
+
+---
+
+## Implications for Public Financial Management
+
+- **Federal systems** require segmented Charts of Accounts by level of government  
+- **Unitary systems** emphasize consolidation and centralized fiscal control  
+- **Confederal systems** rely on harmonized but legally separate accounting frameworks
+
+# Appendix C: Intergovernmental Transfer Mechanisms
+
+This appendix describes the principal mechanisms through which financial resources are transferred between levels of government in multi-level fiscal systems.
+
+---
+
+## C1. General (Unconditional) Transfers
+
+**Definition**  
+Transfers allocated without restrictions on use, intended to support overall fiscal capacity.
+
+**Purpose**
+- Address vertical fiscal imbalances  
+- Support subnational autonomy  
+
+**Examples**
+- Revenue-sharing formulas  
+- Equalization grants  
+
+---
+
+## C2. Conditional (Earmarked) Transfers
+
+**Definition**  
+Transfers provided for specific purposes or sectors, subject to conditions or reporting requirements.
+
+**Purpose**
+- Ensure minimum national service standards  
+- Promote policy coordination  
+
+**Examples**
+- Education or health grants  
+- Infrastructure co-financing  
+
+---
+
+## C3. Equalization Mechanisms
+
+**Definition**  
+Transfers designed to reduce disparities in fiscal capacity or service provision across regions.
+
+**Key Features**
+- Formula-based allocation  
+- Objective indicators (population, income, needs)  
+
+---
+
+## C4. Ad Hoc and Emergency Transfers
+
+**Definition**  
+Non-routine transfers provided in response to extraordinary events.
+
+**Examples**
+- Disaster relief  
+- Economic stabilization assistance  
+
+---
+
+# Appendix D: Consolidation and Reporting Rules
+
+This appendix sets out principles for consolidating public accounts and reporting fiscal information.
+
+---
+
+## D1. Consolidation Scope
+
+- Central government  
+- Subnational governments  
+- Social security funds  
+- Extrabudgetary entities  
+
+---
+
+## D2. Elimination of Intra-Governmental Transactions
+
+- Reciprocal revenues and expenditures are eliminated  
+- Intra-governmental assets and liabilities are netted  
+
+---
+
+## D3. Reporting Frequency and Standards
+
+- Annual audited financial statements  
+- Interim fiscal reports  
+- Compliance with IPSAS, GFSM, or national standards  
+
+---
+
+## D4. Transparency and Disclosure
+
+- Publication of budgets and accounts  
+- Disclosure of contingent liabilities  
+- Citizen-accessible fiscal information  
+
+---
+
+# Appendix E: Sample Constitutional or Statutory Clauses
+
+This appendix provides illustrative clauses that may be adapted to constitutional or statutory texts.
+
+---
+
+## E1. Fiscal Authority Clause
+
+> All public revenues and expenditures shall be authorized by law and recorded in accordance with a unified national Chart of Accounts.
+
+---
+
+## E2. Budgetary Discipline Clause
+
+> No public authority shall incur obligations or expenditures in excess of appropriations duly approved by the legislature.
+
+---
+
+## E3. Accounting and Reporting Clause
+
+> The State shall maintain accrual-based financial accounts and shall publish consolidated financial statements at least annually.
+
+---
+
+## E4. Intergovernmental Finance Clause
+
+> Transfers between levels of government shall be governed by law, based on transparent and objective criteria, and subject to public reporting.
+
+# Preamble
+
+We, the People, acting through our constitutional institutions, establish this fiscal and financial framework to secure democratic accountability, economic stability, intergenerational equity, and the transparent stewardship of public resources. This framework binds all public authorities, ensures the rule of law in public finance, and promotes the common good through responsible governance.
+
+---
+
+# Enabling Statute: Public Financial Management Framework Act
+
+## Article 1. Purpose
+This Act establishes a unified national framework for budgeting, accounting, reporting, and fiscal oversight, including a National Chart of Accounts and associated appendices.
+
+## Article 2. Scope
+This framework applies to all public entities, including central government, subnational governments, social security institutions, and extrabudgetary bodies, as defined by law.
+
+## Article 3. Legal Authority
+All public revenues, expenditures, assets, liabilities, and commitments shall be managed and reported in accordance with this framework.
+
+---
+
+# Appendix F: Debt, Borrowing, and Fiscal Responsibility Rules
+
+This appendix sets out principles governing public debt and fiscal sustainability.
+
+## F1. Borrowing Authority
+- Public borrowing shall be authorized by law  
+- Subnational borrowing shall comply with statutory limits  
+
+## F2. Debt Limits
+- Statutory or constitutional ceilings on public debt  
+- Medium-term debt sustainability objectives  
+
+## F3. Fiscal Rules
+- Deficit limits  
+- Expenditure growth rules  
+- Medium-term fiscal frameworks  
+
+## F4. Transparency and Disclosure
+- Full disclosure of debt instruments  
+- Reporting of guarantees and contingent liabilities  
+
+---
+
+# Appendix G: Audit, Oversight, and Supreme Audit Institution Powers
+
+This appendix defines mechanisms for independent oversight of public finances.
+
+## G1. Supreme Audit Institution
+- Constitutional or statutory independence  
+- Mandate to audit all public entities  
+
+## G2. Audit Scope
+- Financial audits  
+- Compliance audits  
+- Performance audits  
+
+## G3. Reporting and Follow-Up
+- Public audit reports  
+- Mandatory executive responses  
+- Legislative oversight hearings  
+
+---
+
+# Appendix H: Emergency Powers and Fiscal Stabilization Mechanisms
+
+This appendix governs fiscal actions during extraordinary circumstances.
+
+## H1. Declaration of Fiscal Emergency
+- Conditions and authority for declaration  
+- Temporal limitations  
+
+## H2. Extraordinary Fiscal Measures
+- Temporary reallocation of appropriations  
+- Emergency borrowing authority  
+
+## H3. Stabilization Instruments
+- Contingency reserves  
+- Automatic stabilizers  
+- Countercyclical fiscal policy tools  
+
+## H4. Safeguards
+- Legislative oversight  
+- Sunset clauses  
+- Post-emergency audits
