@@ -11,7 +11,7 @@ This document extends the **Country-as-an-Enterprise** framework by introducing:
 1. **Key Performance Indicators (KPIs)** analogous to financial ratios  
 2. A **National Balance Sheet** concept to assess long-term national health  
 
-The goal is not to reduce a country to profit metrics, but to enable **structured, comparable, and corrective governance**.
+The goal is not to reduce a country to profit metrics but to enable **structured, comparable, and corrective governance**.
 
 ---
 
@@ -64,7 +64,7 @@ Represents:
 - Intergenerational fairness
 - Strategic optionality
 
-A country can run short-term “deficits” while still increasing national equity—*if assets grow faster than liabilities*.
+A country can run short-term “deficits” while still increasing national equity *if assets grow faster than liabilities*.
 
 ---
 
@@ -180,7 +180,7 @@ Managing a country responsibly means:
 
 ## One-Sentence Definition (KPI & Balance Sheet Lens)
 
-A country is a sovereign system whose long-term success depends on maintaining a strong national balance sheet—tangible, human, institutional, and social—while managing liabilities, risks, and trust through disciplined measurement and governance.
+A country is a sovereign system whose long-term success depends on maintaining a strong national balance sheet that includes tangible, human, institutional, and social assets while managing liabilities, risks, and trust through disciplined measurement and governance.
 
 
 ## 
