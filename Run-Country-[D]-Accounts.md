@@ -271,6 +271,8 @@ A **confederal fiscal structure** is one in which fiscal authority remains prima
 - **Unitary systems** emphasize consolidation and centralized fiscal control  
 - **Confederal systems** rely on harmonized but legally separate accounting frameworks
 
+---
+
 # Appendix C: Intergovernmental Transfer Mechanisms
 
 This appendix describes the principal mechanisms through which financial resources are transferred between levels of government in multi-level fiscal systems.
@@ -395,6 +397,8 @@ This appendix provides illustrative clauses that may be adapted to constitutiona
 
 > Transfers between levels of government shall be governed by law, based on transparent and objective criteria, and subject to public reporting.
 
+---
+
 # Preamble
 
 We, the People, acting through our constitutional institutions, establish this fiscal and financial framework to secure democratic accountability, economic stability, intergenerational equity, and the transparent stewardship of public resources. This framework binds all public authorities, ensures the rule of law in public finance, and promotes the common good through responsible governance.
@@ -478,3 +482,15 @@ This appendix governs fiscal actions during extraordinary circumstances.
 - Legislative oversight  
 - Sunset clauses  
 - Post-emergency audits
+
+---
+
+## 
+### 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
