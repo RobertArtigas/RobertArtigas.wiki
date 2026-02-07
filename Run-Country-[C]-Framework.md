@@ -232,6 +232,8 @@ Its success is measured not by ideology, but by whether it:
 
 A constitution is the foundational governance system that allocates authority, constrains power, and enforces accountability to protect a nation’s long-term balance sheet of **tangible, human, institutional, and social assets** across generations.
 
+---
+##
 
 # Model Constitutional Preamble (Template)
 
@@ -248,6 +250,7 @@ We, the People of **[NAME OF POLITY]**, united in our dignity and equal liberty,
 
 Therefore, with humility and resolve, we ordain and establish this Constitution as the supreme expression of our democratic will.
 
+---
 
 ## 
 
