@@ -242,7 +242,7 @@ We, the People of **[NAME OF POLITY]**, united in our dignity and equal liberty,
 - **Secure self-government** by deriving all public authority from the consent of the governed;
 - **Protect fundamental rights** and the equal protection of the laws for every person;
 - **Limit and divide power** through accountable institutions, checks and balances, and the rule of law;
-- **Promote the common good** by providing for public safety, health, education, and the conditions for opportunity;
+- **Promote the common good** by providing for public safety, education, health, and the conditions for opportunity;
 - **Ensure justice** through fair procedures, impartial courts, and remedies for wrongdoing;
 - **Preserve peace and cooperation** at home and with the wider world, consistent with human rights and lawful obligations;
 - **Safeguard the natural environment** and steward the resources of the land and waters for those who come after us; and
