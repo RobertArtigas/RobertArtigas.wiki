@@ -229,3 +229,13 @@ A country is a sovereign, self-governing enterprise that allocates authority, re
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+_Zeriath_ <br/>
+In this flame, I see you. <br/>
+In this life and all lives to come, <br/>
+I choose you. <br/>
+My soul to yours together, <br/>
+Across all stars and eternities. <br/>
+We are bound; we are one. <br/>
+ <br/>
+##
