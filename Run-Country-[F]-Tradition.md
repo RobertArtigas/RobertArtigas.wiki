@@ -160,7 +160,7 @@ Public borrowing must be controlled to ensure sustainability.
 ## Example 3: Supreme Audit Institution
 
 ### Policy Intent
-Ensure independent audit of all public finances.
+Ensure an independent audit of all public finances.
 
 ---
 
@@ -205,7 +205,7 @@ Ensure independent audit of all public finances.
 Before finalizing a legal text, consider:
 - Who interprets this rule (courts vs. administrators)?  
 - How much discretion is acceptable?  
-- Is this constitutional text, statute, or regulation?  
+- Is this a constitutional text, statute, or regulation?  
 
 Selecting the appropriate legal tradition ensures legitimacy, clarity, and effective enforcement.
 
