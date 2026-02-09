@@ -193,8 +193,6 @@ A country is a sovereign system whose long-term success depends on maintaining a
 ##
 
 
-##
-
 [Strike Me Down](https://www.youtube.com/watch?v=LEVQlJ6CzNg) <br/>
 Colm R. McGuinness <br/>
  <br/>
