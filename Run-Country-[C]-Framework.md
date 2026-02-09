@@ -260,3 +260,77 @@ Therefore, with humility and resolve, we ordain and establish this Constitution 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+[One of the Martyrs](https://www.youtube.com/watch?v=prw4OBPqO6I) <br/>
+Colm R. McGuinness <br/>
+Warhammer40K <br/>
+
+ <br/>
+[Intro] <br/>
+Keep your pace up, steady no- <br/>
+We interrupt this broadcast to let you know that rations have been halved in this sector until further notice <br/>
+Stay vigilant. Emperor protects. Cadia Stands <br/>
+
+ <br/>
+[Verse 1] <br/>
+Keep your pace up, steady now <br/>
+There's a long road out ahead <br/>
+Carapace will slow you down <br/>
+Left behind you're good as dead <br/>
+
+ <br/>
+Cadia Stands s'long as we <br/>
+Are the shield and fight as one <br/>
+Yeah, we're not enhanced, but we pledge all hands to the cause <br/>
+Any questions, son? <br/>
+
+ <br/>
+[Chorus] <br/>
+Tell me, does your blood run cold? <br/>
+Tell me, do the scars get old? <br/>
+Tell me, how does it feel to be cannon fodder? <br/>
+Tell me, do you ever feel numb? <br/>
+Tell 'em who you serve now, son <br/>
+Tell me, do you feel unsung or like one of the martyrs? <br/>
+
+ <br/>
+[Verse 2] <br/>
+Lace 'em up now, ready son <br/>
+Boots on the ground before the dawn <br/>
+Vox Caster sayin' "everyone <br/>
+Brace for the force that chaos spawns" <br/>
+
+ <br/>
+Through fire and blood, we stand <br/>
+For whatever he demands <br/>
+Yeah, we're not enhanced, but we're Cadia's men <br/>
+All for the Imperium <br/>
+
+ <br/>
+[Chorus] <br/>
+Tell me, does your blood run cold? <br/>
+Tell me, do the scars get old? <br/>
+Tell me, how does it feel to be cannon fodder? <br/>
+Tell me, do you ever feel numb? <br/>
+Tell 'em who you serve now, son <br/>
+Tell me, do you feel unsung or like one of the martyrs? <br/>
+
+ <br/>
+[Bridge] <br/>
+No retreat, no surrender <br/>
+To the death, to the last man <br/>
+Give your life to defend her <br/>
+All will know that Cadia Stands <br/>
+
+ <br/>
+[Chorus] <br/>
+Tell me, does your blood run cold? <br/>
+Tell me, do the scars get old? <br/>
+Tell me, how does it feel to be cannon fodder? <br/>
+Tell me, do you ever feel numb? <br/>
+Tell 'em who you serve now, son <br/>
+Tell me, do you feel unsung or like one of the martyrs? <br/>
+ <br/>
+
+##
+##
