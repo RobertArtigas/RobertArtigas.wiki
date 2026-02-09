@@ -139,8 +139,6 @@ They may be amended only in accordance with the constitutional amendment procedu
 *This Chapter is designed to integrate seamlessly with the institutional and accounting framework set out elsewhere in the Model Constitution.*
 
 
-
-
 ## 
 ### 
 
