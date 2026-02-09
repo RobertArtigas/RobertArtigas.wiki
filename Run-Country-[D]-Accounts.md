@@ -552,7 +552,7 @@ Then know that I won't die alone <br/>
 I won't die alone <br/>
  <br/>
 [Instrumental Break] <br/>
-v
+ <br/>
 [Chorus] <br/>
 Why? As I dig your grave with Power Claws and <br/>
 I won't bow to a Golden Throne <br/>
