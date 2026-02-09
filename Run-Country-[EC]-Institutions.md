@@ -250,7 +250,7 @@ All institutions established under this Schedule shall operate in accordance wit
 
 ---
 
-*This schedule is intended to be directly incorporable into a constitution or enacted as a constitutional statute.*
+*This Schedule is intended to be directly incorporable into a constitution or enacted as a constitutional statute.*
 
 
 
