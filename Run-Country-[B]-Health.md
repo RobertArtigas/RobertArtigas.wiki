@@ -191,3 +191,68 @@ A country is a sovereign system whose long-term success depends on maintaining a
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+
+##
+
+[Strike Me Down](https://www.youtube.com/watch?v=LEVQlJ6CzNg) <br/>
+Colm R. McGuinness <br/>
+ <br/>
+[Verse 1] <br/>
+Didn't wanna make this into a scene <br/>
+Didn't wanna make this your final dance <br/>
+Didn't have to give you the option to leave <br/>
+But now you can't <br/>
+Didn't have to be such a thorn in my side <br/>
+Couldn't just leave better off alone <br/>
+There was a time where I'd spare your lives <br/>
+But that time has gone <br/>
+ <br/>
+[Pre-Chorus] <br/>
+I'd hate to make this your journey's end <br/>
+But you're all in way over your heads now <br/>
+ <br/>
+[Chorus] <br/>
+Why could you all not just walk away? <br/>
+What king's ransom brought you out this way? <br/>
+Who told you that those vestiges could strike me down? <br/>
+Why could you all not just step aside? <br/>
+No one else here even had to die <br/>
+Let me show you all why I still have this crown <br/>
+ <br/>
+[Verse 2] <br/>
+Didn't it sink in when you broke through these wards? <br/>
+When I didn't blink when you shattered that seal? <br/>
+That you're only here 'cause I opened the door <br/>
+Just to bring you to kneel <br/>
+Tell me why you think I'm in the wrong <br/>
+Why should one bloodline lead for so long? <br/>
+Where is that king who sent you to my home? <br/>
+Will he mourn when you're gone? <br/>
+ <br/>
+[Pre-Chorus] <br/>
+I found it amusing when you started out <br/>
+But someone has to put you down <br/>
+ <br/>
+[Chorus] <br/>
+Why could you all not just walk away? <br/>
+What king's ransom brought you out this way? <br/>
+Who told you that those vestiges could strike me down? <br/>
+Why could you all not just step aside? <br/>
+No one else here even had to die <br/>
+Let me show you all why I still have this crown <br/>
+ <br/>
+[Bridge] <br/>
+I wish we had time for you all to see things my way <br/>
+But you crossed a line and there's a debt that must be paid <br/>
+ <br/>
+[Chorus] <br/>
+Why could you all not just walk away? <br/>
+What king's ransom brought you out this way? <br/>
+Who told you that those vestiges could strike me down? <br/>
+Why could you all not just step aside? <br/>
+No one else here even had to die <br/>
+Let me show you all why I still hold this crown <br/>
+ <br/>
+
+##
