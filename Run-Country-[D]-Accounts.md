@@ -494,3 +494,72 @@ This appendix governs fiscal actions during extraordinary circumstances.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+[To the Eye We Shall Return](https://www.youtube.com/watch?v=3c01zTbEgt0) <br/>
+Colm R. McGuinness <br/>
+Warhammer40K <br/>
+ <br/>
+[Verse 1] <br/>
+You say I sold my soul <br/>
+But tell me, how many souls you delivered? <br/>
+We'll go and cast your stones <br/>
+Since you see the devil in me <br/>
+ <br/>
+You preach your God-King's light <br/>
+But it fades and it falls on deaf ears, brother <br/>
+'Cause I've seen the gods of night <br/>
+And now, I can finally see <br/>
+ <br/>
+[Pre-Chorus] <br/>
+From the Eye we come <br/>
+To the Eye we shall return <br/>
+We're the end of all things <br/>
+The Imperium shall burn <br/>
+As they ask me <br/>
+ <br/>
+[Chorus] <br/>
+Why? As I dig your grave with Power Claws and <br/>
+I won't bow to a Golden Throne <br/>
+I have bled for this in a thousand wars <br/>
+But if I should fall today <br/>
+Then know that I won't diе alone <br/>
+I won't die alone <br/>
+ <br/>
+[Verse 2] <br/>
+You kneel likе a lifeless stone <br/>
+To a corpse on a throne who ignores your prayers <br/>
+Go chant your empty hymns <br/>
+And mask your heresy <br/>
+ <br/>
+You call us lost and damned <br/>
+But you follow commands from a gilded liar <br/>
+We find embrace in the blood, the rot <br/>
+The change and ecstasy <br/>
+ <br/>
+[Pre-Chorus] <br/>
+From the Eye we come <br/>
+To the Eye we shall return <br/>
+We're the end of all things <br/>
+The Imperium shall burn <br/>
+And they ask us <br/>
+ <br/>
+[Chorus] <br/>
+Why? As I dig your grave with Power Claws and <br/>
+I won't bow to a Golden Throne <br/>
+I have bled for this in a thousand wars <br/>
+But if I should fall today <br/>
+Then know that I won't die alone <br/>
+I won't die alone <br/>
+ <br/>
+[Instrumental Break] <br/>
+v
+[Chorus] <br/>
+Why? As I dig your grave with Power Claws and <br/>
+I won't bow to a Golden Throne <br/>
+I have bled for this in a thousand wars <br/>
+But if I should fall today <br/>
+Then know that I won't die alone <br/>
+I won't die alone <br/>
+ <br/>
+
+##
