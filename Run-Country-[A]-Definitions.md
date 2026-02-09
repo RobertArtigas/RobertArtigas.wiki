@@ -239,3 +239,72 @@ Across all stars and eternities. <br/>
 We are bound; we are one. <br/>
  <br/>
 ##
+
+[Saving Throw](https://www.youtube.com/watch?v=IQuqPegljEI) <br/>
+Colm R. McGuinness <br/>
+ <br/>
+[Verse 1] <br/>
+So you rolled the dice and landed on my name <br/>
+Sorry love, I wasn't aware of your game <br/> <br/>
+Wouldn't have painted you a paladin <br/>
+But you laid your hands on me all the same <br/>
+ <br/>
+Thought I put up walls surrounding my heart <br/>
+But there you charged right in through the dark <br/>
+Wild hair and battle-scarred <br/>
+Well, don't you know how to make a start <br/>
+ <br/>
+[Pre-Chorus] <br/>
+If the road should take its toll <br/>
+You're my saving throw <br/>
+ <br/>
+[Chorus] <br/>
+I've got a fate to change <br/>
+But I need you here at my side <br/>
+And all the mistakes that I've made <br/>
+On this path 'till yours crossed mine <br/>
+I don't want the weight of the world <br/>
+In my hands, just yours in mine <br/>
+And if we don't see thе morning <br/>
+Well darling, you look lovely tonight <br/>
+ <br/>
+[Verse 2] <br/>
+Well, you swеpt the feet from me like a rogue <br/>
+But you kept them planted here on the road <br/>
+I couldn't want for lootin' anything <br/>
+'Cause love, you're worth, your weight in gold <br/>
+ <br/>
+When the cold winds have battered my soul <br/>
+Far out here in the wilds on our own <br/>
+More divine than any cleric <br/>
+Your voice is where I call home <br/>
+ <br/>
+[Pre-Chorus] <br/>
+If this strength check starts to fold <br/>
+You still keep me whole <br/>
+ <br/>
+[Chorus] <br/>
+I've got a fate to change <br/>
+But I need you here at my side <br/>
+And all the mistakes that I've made <br/>
+On this path 'till yours crossed mine <br/>
+I don't want the weight of the world <br/>
+In my hands, just yours in mine <br/>
+And if we don't see the morning <br/>
+Well darling, you look lovely tonight <br/>
+ <br/>
+[Bridge] <br/>
+And if the road should take its toll <br/>
+You're my saving throw <br/>
+ <br/>
+[Chorus] <br/>
+I've got a fate to change <br/>
+But I need you here at my side <br/>
+And all the mistakes that I've made <br/>
+On this path 'till yours crossed mine <br/>
+I don't want the weight of the world
+In my hands, just yours in mine <br/>
+And if we don't see the morning <br/>
+Well darling, you look lovely tonight <br/>
+ <br/>
+##
