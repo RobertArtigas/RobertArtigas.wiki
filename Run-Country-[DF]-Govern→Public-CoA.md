@@ -1,5 +1,5 @@
 
-# Appendix — Conversion from Government Chart of Accounts (CoA)  
+# Appendix — Conversion from Government CoA 
 ## To a Standard Business / Corporate CoA Using Numeric Account Ranges
 
 Version: v1.3  
