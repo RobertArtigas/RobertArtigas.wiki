@@ -27,12 +27,12 @@ This section connects four commonly-confused anchors:
 
 | Step | Concept | CoA Ref | Amount (USD mm) |
 |---:|---|---:|---:|
-| 1 | Net operating cost (accrual; IPSAS surplus/deficit analogue) | 5999 | -2,425,000.00 |
-| 2 | Add: components of net operating cost not in budget deficit | 32xx/33xx | 665,500.00 |
-| 3 | Add: components of budget deficit not in net operating cost | 11xx/15xx | -77,100.00 |
-| 4 | Add: adjustments to beginning net position | 3293 | 20,400.00 |
-| 5 | Add: other reconciling items (incl. SDR allocations) | 7xxx | -16,600.00 |
-|  | **Unified budget deficit (cash-based)** |  | **-1,832,800.00** |
+| 1 | Net operating cost (accrual; IPSAS surplus/deficit analogue) | 5999 | -2,425,000 |
+| 2 | Add: components of net operating cost not in budget deficit | 32xx/33xx | 665,500 |
+| 3 | Add: components of budget deficit not in net operating cost | 11xx/15xx | -77,100 |
+| 4 | Add: adjustments to beginning net position | 3293 | 20,400 |
+| 5 | Add: other reconciling items (incl. SDR allocations) | 7xxx | -16,600 |
+|  | **Unified budget deficit (cash-based)** |  | **-1,832,800** |
 
 ### A.2 Detailed bridge: what drives the accrual↔cash difference (selected components)
 
@@ -40,34 +40,34 @@ This section connects four commonly-confused anchors:
 
 | Category | CoA Ref | Amount (USD mm) |
 |---|---:|---:|
-| Pension and accrued benefits (federal employee & veteran benefits payable) | 32xx/33xx | 324,500.00 |
-| Veterans compensation and burial benefits | 32xx/33xx | 113,600.00 |
-| Post-retirement health and accrued benefits | 32xx/33xx | 219,000.00 |
+| Pension and accrued benefits (federal employee & veteran benefits payable) | 32xx/33xx | 324,500 |
+| Veterans compensation and burial benefits | 32xx/33xx | 113,600 |
+| Post-retirement health and accrued benefits | 32xx/33xx | 219,000 |
 | Other benefits | 32xx/33xx | 28,700.00 |
-| Insurance and guarantee program liabilities | 32xx/33xx | 6,700.00 |
-| Environmental and disposal liabilities | 32xx/33xx | 20,700.00 |
-| Accounts payable | 32xx/33xx | 10,000.00 |
-| Benefits due and payable | 32xx/33xx | -5,900.00 |
-| Advances from others and deferred revenue | 32xx/33xx | 7,800.00 |
-| Other liabilities | 32xx/33xx | -108,000.00 |
-| Property, plant, and equipment depreciation expense | 32xx/33xx | 70,600.00 |
-| Property, plant, and equipment disposals and revaluations | 32xx/33xx | 2,000.00 |
-| Accounts receivable, net | 32xx/33xx | -2,500.00 |
-| Taxes receivable, net | 32xx/33xx | 43,700.00 |
-| Investments in government-sponsored enterprises | 32xx/33xx | -65,400.00 |
-| **Subtotal (per Financial Report table)** |  | **665,500.00** |
+| Insurance and guarantee program liabilities | 32xx/33xx | 6,700 |
+| Environmental and disposal liabilities | 32xx/33xx | 20,700 |
+| Accounts payable | 32xx/33xx | 10,0000 |
+| Benefits due and payable | 32xx/33xx | -5,900 |
+| Advances from others and deferred revenue | 32xx/33xx | 7,800 |
+| Other liabilities | 32xx/33xx | -108,000 |
+| Property, plant, and equipment depreciation expense | 32xx/33xx | 70,600 |
+| Property, plant, and equipment disposals and revaluations | 32xx/33xx | 2,000 |
+| Accounts receivable, net | 32xx/33xx | -2,500 |
+| Taxes receivable, net | 32xx/33xx | 43,700 |
+| Investments in government-sponsored enterprises | 32xx/33xx | -65,400 |
+| **Subtotal (per Financial Report table)** |  | **665,500** |
 
 #### A.2.2 Components of the budget deficit not part of net operating cost (cash/budget-only items)
 
 | Category | CoA Ref | Amount (USD mm) |
 |---|---:|---:|
-| Credit reform and other loan activities (budget receipts not in net operating cost) | 11xx/15xx | -145,600.00 |
-| Acquisition of capital assets | 11xx/15xx | -127,700.00 |
-| Investments | 11xx/15xx | -1,600.00 |
-| Inventory and related property, net | 11xx/15xx | -24,300.00 |
-| Advances and prepayments | 11xx/15xx | 106,300.00 |
-| Other assets | 11xx/15xx | 115,800.00 |
-| **Subtotal (per Financial Report table)** |  | **-77,100.00** |
+| Credit reform and other loan activities (budget receipts not in net operating cost) | 11xx/15xx | -145,600 |
+| Acquisition of capital assets | 11xx/15xx | -127,700 |
+| Investments | 11xx/15xx | -1,600 |
+| Inventory and related property, net | 11xx/15xx | -24,300 |
+| Advances and prepayments | 11xx/15xx | 106,300 |
+| Other assets | 11xx/15xx | 115,800 |
+| **Subtotal (per Financial Report table)** |  | **-77,100** |
 
 ### A.3 Accrual deficit → Change in net worth (net position)
 
@@ -77,9 +77,9 @@ For FY 2024, the **Statement of Operations and Changes in Net Position** present
 
 | Step | Concept | CoA Ref | Amount (USD mm) |
 |---:|---|---:|---:|
-| 1 | Net operating (cost)/revenue | 5999 | -2,425,000.00 |
-| 2 | Adjustments to beginning net position (changes in accounting principles) | 3293 | 20,400.00 |
-|  | **Change in net position (net worth change)** | 3199 | **-2,404,600.00** |
+| 1 | Net operating (cost)/revenue | 5999 | -2,425,000 |
+| 2 | Adjustments to beginning net position (changes in accounting principles) | 3293 | 20,400 |
+|  | **Change in net position (net worth change)** | 3199 | **-2,404,600** |
 
 ### A.4 Net worth → Debt (financing perspective)
 
@@ -92,10 +92,10 @@ because Treasury also finances:
 | Measure | CoA Ref | Amount (USD mm) |
 |---|---:|---:|
 | Unified budget deficit (cash) | 5xxx/9xxx | -1,832,800.00 |
-| Change in net position (accrual net worth change) | 3199 | -2,404,600.00 |
-| Federal debt (debt subject to limit), end FY 2023 | 2210 | 33,070,500.00 |
-| Federal debt (debt subject to limit), end FY 2024 | 2210 | 35,354,900.00 |
-| **Change in federal debt (subject to limit)** | 2210 | **2,284,400.00** |
+| Change in net position (accrual net worth change) | 3199 | -2,404,600 |
+| Federal debt (debt subject to limit), end FY 2023 | 2210 | 33,070,500 |
+| Federal debt (debt subject to limit), end FY 2024 | 2210 | 35,354,900 |
+| **Change in federal debt (subject to limit)** | 2210 | **2,284,400** |
 
 *Residual note:* The gap between the cash deficit and debt growth reflects additional financing needs and accounting effects; the authoritative detailed cash/debt bridge is the Financial Report’s cash-balance statement and debt notes.
 
@@ -117,8 +117,8 @@ To satisfy the requested split, this section presents:
 
 | Sector (SNA concept) | Proxy series | Amount (USD mm) |
 |---|---|---:|
-| General government (S.13) | Financial Accounts: General Government net lending/borrowing (transactions) | -2,260,085.00 |
-| Public corporations (S.11001/S.11002 — proxy) | Financial Accounts: Government-Sponsored Enterprises net lending/borrowing (transactions) | 62,891.00 |
+| General government (S.13) | Financial Accounts: General Government net lending/borrowing (transactions) | -2,260,085 |
+| Public corporations (S.11001/S.11002 — proxy) | Financial Accounts: Government-Sponsored Enterprises net lending/borrowing (transactions) | 62,891 |
 
 **Interpretation:** General government shows substantial **net borrowing** (negative), while the GSE proxy shows **net lending** (positive) in 2024.
 
