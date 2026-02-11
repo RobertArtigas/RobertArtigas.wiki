@@ -20,33 +20,33 @@
 
 | CoA Code | Revenue category | Amount (USD mm) |
 |---:|---|---:|
-| 4xxx | Individual income taxes | 2,703,100.00 |
-| 4xxx | Corporate income taxes | 420,400.00 |
-| 4xxx | Social insurance and retirement receipts | 1,635,400.00 |
-| 4xxx | Excise taxes | 83,700.00 |
-| 4xxx | Customs duties | 95,700.00 |
-| 4xxx | Miscellaneous earned revenues | -14,900.00 |
-| 4xxx | Other revenues | -400.00 |
-|  | **Total revenues** | **4,923,000.00** |
+| 4xxx | Individual income taxes | 2,703,100 |
+| 4xxx | Corporate income taxes | 420,400 |
+| 4xxx | Social insurance and retirement receipts | 1,635,400 |
+| 4xxx | Excise taxes | 83,700 |
+| 4xxx | Customs duties | 95,700 |
+| 4xxx | Miscellaneous earned revenues | -14,900 |
+| 4xxx | Other revenues | -400 |
+|  | **Total revenues** | **4,923,000** |
 
 
 ### Expenses
 
 | CoA Code | Expense category | Amount (USD mm) |
 |---:|---|---:|
-| 5xxx | Net cost of defense | 900,500.00 |
-| 5xxx | Net cost of health | 1,657,800.00 |
-| 5xxx | Net cost of income security | 1,864,700.00 |
-| 5xxx | Net cost of Social Security | 1,327,200.00 |
-| 5xxx | Net cost of Medicare | 1,043,600.00 |
-| 5xxx | Net cost of net interest | 879,000.00 |
-| 5xxx | All other net costs | 270,000.00 |
-|  | **Total expenses (net cost)** | **7,942,800.00** |
+| 5xxx | Net cost of defense | 900,500 |
+| 5xxx | Net cost of health | 1,657,800 |
+| 5xxx | Net cost of income security | 1,864,700 |
+| 5xxx | Net cost of Social Security | 1,327,200 |
+| 5xxx | Net cost of Medicare | 1,043,600 |
+| 5xxx | Net cost of net interest | 879,000 |
+| 5xxx | All other net costs | 270,000 |
+|  | **Total expenses (net cost)** | **7,942,800** |
 
 
 ### Net Operating Cost
 
-**Net operating cost (Expenses − Revenues): 3,019,800.00 USD mm**
+**Net operating cost (Expenses − Revenues): 3,019,800 USD mm**
 
 
 ---
