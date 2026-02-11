@@ -21,57 +21,57 @@
 
 | CoA Code | Line item | Amount (USD mm) |
 |---:|---|---:|
-| 4xxx | Total budget receipts | 4,918,700.00 |
-| 5xxx | Total budget outlays | -6,751,500.00 |
-| 5xxx | Net cash from budget activities (budget deficit) | -1,832,800.00 |
-| 5xxx | Add: adjustments for non-cash outlays included in the budget | 1,030,100.00 |
-| 5xxx | Cash interest paid (non-budget federal debt activity) | -500,300.00 |
-|  | **Net cash from operating activities** | **-1,303,000.00** |
+| 4xxx | Total budget receipts | 4,918,700 |
+| 5xxx | Total budget outlays | -6,751,500 |
+| 5xxx | Net cash from budget activities (budget deficit) | -1,832,800 |
+| 5xxx | Add: adjustments for non-cash outlays included in the budget | 1,030,100 |
+| 5xxx | Cash interest paid (non-budget federal debt activity) | -500,300 |
+|  | **Net cash from operating activities** | **-1,303,000** |
 
 
 ### Cash flows from investing activities
 
 | CoA Code | Line item | Amount (USD mm) |
 |---:|---|---:|
-| 1150/1165 | Loan disbursements and default payments | -238,000.00 |
-| 4200 | Fees | 22,700.00 |
-| 1150 | Principal and interest repayments | 151,800.00 |
-| 1150 | Other collections on defaulted loans & sale of foreclosed property | 6,100.00 |
-| 1140 | Repayments of special purpose vehicle investments | 9,600.00 |
-|  | **Net cash from investing activities** | **-47,800.00** |
+| 1150/1165 | Loan disbursements and default payments | -238,000 |
+| 4200 | Fees | 22,700 |
+| 1150 | Principal and interest repayments | 151,800 |
+| 1150 | Other collections on defaulted loans & sale of foreclosed property | 6,100 |
+| 1140 | Repayments of special purpose vehicle investments | 9,600 |
+|  | **Net cash from investing activities** | **-47,800** |
 
 
 ### Cash flows from financing activities
 
 | CoA Code | Line item | Amount (USD mm) |
 |---:|---|---:|
-| 2210 | Borrowings (Treasury securities issued) | 28,817,900.00 |
-| 2210 | Repayments (Treasury securities retired) | -26,908,400.00 |
-| 2210 | Discount / premium (net) | -387,800.00 |
-|  | **Net cash from financing activities** | **1,521,700.00** |
+| 2210 | Borrowings (Treasury securities issued) | 28,817,900 |
+| 2210 | Repayments (Treasury securities retired) | -26,908,400 |
+| 2210 | Discount / premium (net) | -387,800 |
+|  | **Net cash from financing activities** | **1,521,700** |
 
 
 ### Other reconciling cash-flow items
 
 | CoA Code | Line item | Amount (USD mm) |
 |---:|---|---:|
-| 1140 | Allocations of Special Drawing Rights | 4,800.00 |
-| 7xxx | All other reconciling items | 79,800.00 |
-|  | **Net cash from other items** | **84,600.00** |
+| 1140 | Allocations of Special Drawing Rights | 4,800 |
+| 7xxx | All other reconciling items | 79,800 |
+|  | **Net cash from other items** | **84,600** |
 
 
 ### Net change in cash and cash equivalents
 
-**Net increase in cash and other monetary assets:** **255,500.00** USD mm
+**Net increase in cash and other monetary assets:** **255,500** USD mm
 
 
 ### Reconciliation of cash balances
 
 | CoA Code | Line item | Amount (USD mm) |
 |---:|---|---:|
-| 1100 | Beginning cash and other monetary assets | 922,200.00 |
-| 1100 | Net change in cash and other monetary assets | 255,500.00 |
-| 1100 | Ending cash and other monetary assets | 1,177,700.00 |
+| 1100 | Beginning cash and other monetary assets | 922,200 |
+| 1100 | Net change in cash and other monetary assets | 255,500 |
+| 1100 | Ending cash and other monetary assets | 1,177,700 |
 
 ---
 
