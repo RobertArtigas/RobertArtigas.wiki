@@ -21,9 +21,9 @@ This statement reconciles the **Net Operating Cost** reported in the income stat
 
 | CoA Reference | Reconciliation item | Amount (USD mm) |
 |---:|---|---:|
-| 5999 | Net operating cost (from Statement of Operations) | -2,037,500.00 |
-| 3290 | Other changes in net position not included in net operating cost (actuarial remeasurements, valuation changes, and other comprehensive items) | -1,576,500.00 |
-|  | **Total change in net position** | **-3,614,000.00** |
+| 5999 | Net operating cost (from Statement of Operations) | -2,037,500 |
+| 3290 | Other changes in net position not included in net operating cost (actuarial remeasurements, valuation changes, and other comprehensive items) | -1,576,500 |
+|  | **Total change in net position** | **-3,614,000** |
 
 ---
 
@@ -31,9 +31,9 @@ This statement reconciles the **Net Operating Cost** reported in the income stat
 
 | CoA Code | Description | Amount (USD mm) |
 |---:|---|---:|
-| 3100 | Net position at end of FY 2023 | -36,269,800.00 |
-| 3199 | Change in net position during FY 2024 | -3,614,000.00 |
-| 3199 | Net position at end of FY 2024 | -39,883,800.00 |
+| 3100 | Net position at end of FY 2023 | -36,269,800 |
+| 3199 | Change in net position during FY 2024 | -3,614,000 |
+| 3199 | Net position at end of FY 2024 | -39,883,800 |
 
 ---
 
