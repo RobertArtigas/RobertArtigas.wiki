@@ -21,26 +21,26 @@ This statement presents a **program-level** breakdown of federal spending using 
 
 | CoA Code | Program / Function | Amount (USD mm) |
 |---:|---|---:|
-| 5110 | National Defense | 873,523.00 |
-| 5120 | International Affairs | 72,000.00 |
-| 5130 | General Science, Space, and Technology | 41,476.00 |
-| 5140 | Administration of Justice | 83,793.00 |
-| 5150 | General Government | 35,316.00 |
-| 5210 | Health (non-Medicare) | 911,289.00 |
-| 5215 | Medicare | 874,133.00 |
-| 5220 | Social Security | 1,460,918.00 |
-| 5230 | Income Security | 670,548.00 |
-| 5240 | Veterans Benefits and Services | 325,637.00 |
-| 5310 | Education, Training, Employment, and Social Services | 306,370.00 |
-| 5410 | Transportation | 136,582.00 |
-| 5420 | Community and Regional Development | 85,215.00 |
-| 5510 | Natural Resources and Environment | 58,469.00 |
-| 5520 | Energy | 13,571.00 |
-| 5530 | Agriculture | 32,841.00 |
-| 5540 | Commerce and Housing Credit | 36,032.00 |
-| 5710 | Net Interest | 879,879.00 |
-| 5990 | Undistributed offsetting receipts (contra-outlays) | -146,736.00 |
-|  | **Total (sum of listed functions)** | **6,750,856.00** |
+| 5110 | National Defense | 873,523 |
+| 5120 | International Affairs | 72,000 |
+| 5130 | General Science, Space, and Technology | 41,476 |
+| 5140 | Administration of Justice | 83,793 |
+| 5150 | General Government | 35,316 |
+| 5210 | Health (non-Medicare) | 911,289 |
+| 5215 | Medicare | 874,133 |
+| 5220 | Social Security | 1,460,918 |
+| 5230 | Income Security | 670,548 |
+| 5240 | Veterans Benefits and Services | 325,637 |
+| 5310 | Education, Training, Employment, and Social Services | 306,370 |
+| 5410 | Transportation | 136,582 |
+| 5420 | Community and Regional Development | 85,215 |
+| 5510 | Natural Resources and Environment | 58,469 |
+| 5520 | Energy | 13,571 |
+| 5530 | Agriculture | 32,841 |
+| 5540 | Commerce and Housing Credit | 36,032 |
+| 5710 | Net Interest | 879,879 |
+| 5990 | Undistributed offsetting receipts (contra-outlays) | -146,736 |
+|  | **Total (sum of listed functions)** | **6,750,856** |
 
 ---
 
