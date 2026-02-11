@@ -122,7 +122,7 @@
 > - Include an appendix with the **exact prompt** used to generate the tables.
 
 ---
-
+##
 # Prompt Reconstruction --- U.S. Government FY 2024 National Health KPIs (Option A)
 
 This document reconstructs the structured prompt and technical
