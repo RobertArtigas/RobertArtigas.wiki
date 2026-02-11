@@ -18,41 +18,41 @@
 
 | CoA Code | Line item (mapped) | Amount (USD mm) |
 |---:|---|---:|
-| 1100 | Cash and Cash Equivalents (Cash and other monetary assets) | 1,177,700.00 |
-| 1180 | Accounts Receivable (net) | 278,700.00 |
-| 1150 | Loans Receivable (net) | 1,751,000.00 |
-| 1165 | Loan Guarantee Receivable / (Liability) (net) | 27,900.00 |
-| 1190 | Inventory and Related Property (net) | 447,300.00 |
-| 1210 | Property, Plant and Equipment (net) | 1,313,000.00 |
-| 1145 | Investments in Government-Sponsored Enterprises | 305,800.00 |
-| 1140 | Investments | 132,400.00 |
-| 1170 | Advances and Prepayments | 146,400.00 |
-| 1290 | Other Assets | 81,900.00 |
-|  | **Total assets** | **5,662,100.00** |
+| 1100 | Cash and Cash Equivalents (Cash and other monetary assets) | 1,177,700 |
+| 1180 | Accounts Receivable (net) | 278,700 |
+| 1150 | Loans Receivable (net) | 1,751,000 |
+| 1165 | Loan Guarantee Receivable / (Liability) (net) | 27,900 |
+| 1190 | Inventory and Related Property (net) | 447,300 |
+| 1210 | Property, Plant and Equipment (net) | 1,313,000 |
+| 1145 | Investments in Government-Sponsored Enterprises | 305,800 |
+| 1140 | Investments | 132,400 |
+| 1170 | Advances and Prepayments | 146,400 |
+| 1290 | Other Assets | 81,900 |
+|  | **Total assets** | **5,662,100** |
 
 
 ### Liabilities
 
 | CoA Code | Line item (mapped) | Amount (USD mm) |
 |---:|---|---:|
-| 2100 | Accounts Payable | 134,200.00 |
-| 2210 | Federal Debt and Interest Payable | 28,338,900.00 |
-| 2140 | Federal Employee and Veteran Benefits Payable | 15,033,400.00 |
-| 2180 | Environmental and Disposal Liabilities | 666,000.00 |
-| 2190 | Benefits Due and Payable | 320,000.00 |
-| 2170 | Insurance and Guarantee Program Liabilities | 106,000.00 |
-| 2160 | Advances from Others and Deferred Revenues | 363,100.00 |
-| 2990 | Other Liabilities | 584,300.00 |
-|  | **Total liabilities** | **45,545,900.00** |
+| 2100 | Accounts Payable | 134,200 |
+| 2210 | Federal Debt and Interest Payable | 28,338,900 |
+| 2140 | Federal Employee and Veteran Benefits Payable | 15,033,400 |
+| 2180 | Environmental and Disposal Liabilities | 666,000 |
+| 2190 | Benefits Due and Payable | 320,000 |
+| 2170 | Insurance and Guarantee Program Liabilities | 106,000 |
+| 2160 | Advances from Others and Deferred Revenues | 363,100 |
+| 2990 | Other Liabilities | 584,300 |
+|  | **Total liabilities** | **45,545,900** |
 
 
 ### Net Position (Equity)
 
 | CoA Code | Component | Amount (USD mm) |
 |---:|---|---:|
-| 3100 | Funds from Dedicated Collections | 3,707,300.00 |
-| 3105 | Funds other than those from Dedicated Collections | -43,591,100.00 |
-| 3199 | **Total net position** | **-39,883,800.00** |
+| 3100 | Funds from Dedicated Collections | 3,707,300 |
+| 3105 | Funds other than those from Dedicated Collections | -43,591,100 |
+| 3199 | **Total net position** | **-39,883,800** |
 
 ---
 
