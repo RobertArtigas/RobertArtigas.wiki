@@ -238,7 +238,7 @@
 - **Voter participation (2024 election):** U.S. Census Bureau — 2024 voting & registration tables press release.
 
 ---
-
+<!--
 ## Appendix: Exact prompt used to generate these KPI tables
 
 > Using the KPI definitions below, compute **Option A** KPIs for the **U.S. Government FY 2024** using a small set of public, primary sources (Treasury Financial Report / Fiscal Service, BEA/FRED, Census, BLS, CBO, etc.).  
@@ -298,7 +298,7 @@
 > | Disaster Preparedness Index | Shock readiness | Business continuity |
 > | Energy & Food Self-Sufficiency | Supply security | Inventory coverage |
 > | Military Readiness Ratio | Deterrence capacity | Security expenditure ROI |
-
+-->
 ## 
 ### 
 
