@@ -109,7 +109,7 @@
 - **Rule of Law score (2024):** World Justice Project — *Rule of Law Index 2024* country score table.  
 - **Voter participation (2024 election):** U.S. Census Bureau — 2024 voting & registration tables press release.
 
-### Sources with Links
+## Sources with Links
 
 - Treasury (Fiscal Service), **Monthly Treasury Statement** (includes FY 2024 totals table): https://fiscaldata.treasury.gov/reports-statements/monthly-treasury-statement/  (see Sept 2024 PDF)
 - Treasury (Fiscal Service), **FY 2024 budget results press release** (includes receipts/outlays/deficit narrative and debt held by the public): https://fiscal.treasury.gov/news/press-releases/fy-2024-budget-results.html
