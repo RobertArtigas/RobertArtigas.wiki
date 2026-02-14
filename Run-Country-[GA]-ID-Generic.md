@@ -61,7 +61,7 @@ If you do a search for facts or data list all the sources in a section. If there
 
 Maintain neutral analytical tone.
 
-Use GitHub-compatible Markdown table formatting with alignment markers. Include the complete exact prompt in an appendix; wrap appendix section in an HTML comment block (<!-- … -->) so it does not render in Markdown. Before the exact prompt, in the appendix, create a versioning system with a version number and date of document creation to keep track of documents. Create an MD file to download.
+Use GitHub-compatible Markdown table formatting with alignment markers. Include the complete exact prompt in an appendix; wrap appendix section in an HTML comment block so it does not render in Markdown. Before the exact prompt, in the appendix, create a versioning system with a version number and date of document creation to keep track of documents. Create an MD file to download.
 -->
 
 
