@@ -1,57 +1,57 @@
-# Human Survival Needs — Inelastic to Elastic Ordering
+# Human Survival Needs Ranked by Physiological Inelasticity
+
+---
 
 ## Overview
 
-This document ranks human survival needs from most **inelastic** (immediately life-critical physiological requirements) to most **elastic** (systemic or access-mediated needs whose absence increases mortality risk indirectly).  
-Time estimates are high-level educational approximations and highly context-dependent.
+This document ranks human survival needs from most inelastic (immediately life-critical based on direct physiological failure) to most elastic (indirect or systemic contributors to survival). Estimates are high-level educational approximations based on general biological tolerance limits. Actual survival time varies significantly by age, health, environment, and context.
 
 ---
 
-## Survival Needs Ranking
+## Ranked Survival Needs
 
 | Order Number | Type | Need Name | Approximate Time Before Death if Completely Absent |
-|---:|:---|:---|:---|
-| 1 | Inelastic | Oxygen / breathable air | Minutes (~3–10 minutes) |
-| 2 | Inelastic | Circulation integrity (catastrophic blood loss) | Minutes (~1–10 minutes) |
-| 3 | Inelastic | Immediate thermal regulation (extreme heat or cold exposure) | Hours (<1–24 hours depending on environment) |
-| 4 | Inelastic | Potable water / hydration | Days (~2–7 days) |
-| 5 | Inelastic | Sleep / restorative rest | Days to weeks (severe deprivation may become fatal; variable) |
-| 6 | Inelastic | Food / caloric energy | Weeks (~3–8+ weeks depending on reserves and health) |
-| 7 | Elastic | Basic sanitation / waste management | Days to months (risk-mediated via disease exposure) |
-| 8 | Elastic | Shelter (protection from elements and hazards) | Days to months (environment-dependent) |
-| 9 | Elastic | Basic healthcare access | Variable (hours to years depending on condition prevalence) |
-| 10 | Elastic | Transportation (access to essentials) | Variable (days to months depending on geography and access) |
-| 11 | Elastic | Trade / exchange systems | Variable (weeks to months depending on self-sufficiency) |
-| 12 | Elastic | Work / income generation | Variable (weeks to months depending on reserves and support systems) |
-| 13 | Elastic | Self-defense / personal security | Variable (immediate to long-term depending on threat level) |
+|:------------:|:-----|:----------|:---------------------------------------------------|
+| 1 | Inelastic | Oxygen (Breathable Air) | ~3–6 minutes (brain injury begins within minutes) |
+| 2 | Inelastic | Protection from Extreme Heat | Minutes to <1 hour in severe exposure |
+| 3 | Inelastic | Protection from Extreme Cold | Minutes to hours in severe exposure |
+| 4 | Inelastic | Circulatory Blood Volume (No catastrophic bleeding) | Minutes without intervention |
+| 5 | Inelastic | Water (Hydration) | ~2–4 days (environment dependent) |
+| 6 | Inelastic | Sleep (Severe total deprivation) | Variable; fatality reported after weeks in extreme cases |
+| 7 | Inelastic | Food (Caloric Intake) | ~1–3 months depending on body reserves |
+| 8 | Inelastic | Basic Shelter | Hours to days in hostile climates; indirect but critical in extremes |
+| 9 | Elastic | Protection from Violence (Self-Defense Capacity) | No fixed timeline; immediate risk if exposed to lethal threat |
+| 10 | Elastic | Sanitation | Days to weeks; infection risk increases progressively |
+| 11 | Elastic | Medical Care Access | Variable; depends on injury or illness severity |
+| 12 | Elastic | Transportation | No direct physiological death; indirect through access to resources |
+| 13 | Elastic | Trade (Exchange Systems) | No direct physiological death; supports access to food, water, shelter |
+| 14 | Elastic | Work (Economic Production) | No direct physiological death; enables sustained access to resources |
+| 15 | Elastic | Social Cooperation | No direct physiological death; strongly affects long-term survival probability |
+| 16 | Elastic | Governance / Law | No direct physiological death; stabilizes access to survival systems |
+| 17 | Elastic | Education / Knowledge | No immediate death effect; improves adaptive survival capability |
+| 18 | Elastic | Communication Systems | No direct physiological death; improves coordination and emergency response |
 
 ---
 
-## Interpretive Notes
+## Classification Logic
 
-- **Inelastic needs** are directly tied to rapid physiological failure when absent.
-- **Elastic needs** influence survival indirectly by affecting access to inelastic needs.
-- Time estimates vary widely based on age, health status, environmental conditions, and available reserves.
-- This ranking is educational and not prescriptive.
+- **Inelastic Needs**: Direct absence causes rapid physiological collapse or death within a predictable timeframe.
+- **Elastic Needs**: Absence does not directly cause immediate physiological failure but significantly affects long-term survival probability through systemic or environmental mechanisms.
 
 ---
 
 ## Sources
 
-No external search for facts or quantitative data was conducted for this document.  
-Time ranges reflect widely accepted general physiological survival approximations.
+No external search was performed. Time estimates reflect widely accepted high-level physiological tolerance ranges used in general survival education (e.g., “rule of threes” framework) and basic human biology references.
 
-## Sources with Links
-
-No external links were used.
+---
 
 <!--
-## Appendix: Document Metadata and Exact Prompt
+Version: 1
+Date: 2026-02-15
+File Name: human_survival_needs_framework_v1.md
 
-Version: 1.0  
-Date of Creation: 2026-02-14
-
-### Exact Prompt Used
+Complete Exact Prompt:
 
 Create a structured Markdown document listing human survival needs ranked from most inelastic (most immediately life-critical) to most elastic (least immediately life-critical), based on physiological criteria of what causes death.  
 Order needs from most critical to least critical.  
@@ -63,9 +63,13 @@ If you do a search for facts or data, list all the sources in a section. If ther
 
 Maintain a neutral analytical tone.
 
-Use GitHub-compatible Markdown table formatting with alignment markers. Include the complete exact prompt in an appendix; wrap appendix section in an HTML comment block so it does not render in Markdown. Before the exact prompt, in the appendix, create a versioning system with a version number and date of document creation to keep track of documents. Create an MD file to download.
--->
+Include the complete exact prompt in an appendix; wrap the appendix section in a comment block so it does not render in Markdown. Before the exact prompt, in the appendix, create a versioning system with an integer version number, date of document creation, and file name with the version number appended to the file name to keep track of documents. If the file version number does not exist for this specific file, start at 1. If you run into a version number in a document, update the version for this file by adding 1, update the date to today's date, and update the file name by appending the new version number to the document. Put the version information only in the hidden appendix.
 
+Use only raw GitHub-Flavored Markdown pipe tables with alignment rows.
+No ASCII tables. No conversion tools. Write the .md file as plain text.
+
+Create an .MD file with the internal file name to download.
+-->
 
 ## 
 ### 
