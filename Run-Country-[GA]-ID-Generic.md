@@ -55,13 +55,13 @@ Date of Creation: 2026-02-14
 
 ### Exact Prompt Used
 
-Define population framework for a country: Create a national Identification record for the country. The record primary identifier will be DNA and ENERGY based. Create a list of identification fields including galaxy, star, planet and country of beginning of consciousness. Create a species identifier, type of entity, status of entity, beginning of consciousness date, end of conscious date. 
+Define the population framework for a country: Create a national identification record for the country. The record primary identifier will be DNA- and ENERGY-based. Create a list of identification fields, including galaxy, star, planet, and country of beginning of consciousness. Create a species identifier, type of entity, status of entity, beginning of consciousness date, and end of consciousness date. 
 
-If you do a search for facts or data list all the sources in a section. If there are any sources with links create a second section showing the sources and the links.
+If you do a search for facts or data, list all the sources in a section. If there are any sources with links, create a second section showing the sources and the links.
 
-Maintain neutral analytical tone.
+Maintain a neutral analytical tone.
 
-Use GitHub-compatible Markdown table formatting with alignment markers. Include the complete exact prompt in an appendix; wrap appendix section in an HTML comment block so it does not render in Markdown. Before the exact prompt, in the appendix, create a versioning system with a version number and date of document creation to keep track of documents. Create an MD file to download.
+Use GitHub-compatible Markdown table formatting with alignment markers. Include the complete exact prompt in an appendix; wrap the appendix section in an HTML comment block so it does not render in Markdown. Before the exact prompt, in the appendix, create a versioning system with a version number and date of document creation to keep track of documents. Create an MD file to download.
 -->
 
 
