@@ -179,12 +179,12 @@ Date of Creation: 2026-02-14
 
 ### Exact Prompt Used
 
-Define population in a generic nation from the perspective of who, what, when, where, why, how, and how much giving descriptions.
+Define population in a generic nation from the perspective of who, what, when, where, why, how, and how much, giving descriptions.
 Create tables with up to 20 entries showing the rights and responsibilities from the nation to the people and from the people to the nation. 
 Create a table with up to 40 entries showing mutual contributions between a nation and an individual.
 Create a table with up to 40 entries showing the type of relationships between a nation and an individual. 
 
-If you do a search for facts or data, list all the sources in a section. If there are any sources with links create a second section showing the sources and the links.
+If you do a search for facts or data, list all the sources in a section. If there are any sources with links, create a second section showing the sources and the links.
 
 Maintain a neutral analytical tone.
 
