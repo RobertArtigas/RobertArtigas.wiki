@@ -4,7 +4,7 @@
 
 ## I. National Context
 
-This document defines a conceptual national population identification framework for the United States of America (ISO 3166-1 alpha-3: USA). The system is structured around a DNA-based primary identifier integrated within a civil registry architecture that includes legal, demographic, and consciousness-related attributes.
+This document defines a conceptual national population identification framework for the United States of America (ISO 3166-1 alpha-3: USA). The system is structured around a DNA-based primary identifier integrated within a federal civil registry architecture that includes legal, demographic, biometric, and consciousness-related attributes.
 
 ---
 
@@ -14,17 +14,17 @@ This document defines a conceptual national population identification framework 
 |:---------------|:-----------|:----------|:------------|:------|
 | National Identifier | Nation Code | String (ISO 3166-1 alpha-3) | Official country identifier for the United States. | Fixed value: "USA". |
 | Primary Identifier | DNA Signature Hash | String (Cryptographic Hash) | Encoded genomic sequence hash serving as the biological uniqueness anchor. | Example: SHA-512 hash derived from standardized whole-genome reference sequence. |
-| Civil Registry | National Identification Number | String (Alphanumeric) | Unique federal civil registry identifier. | Must be unique within national namespace. |
+| Civil Registry | Federal Identification Number | String (Alphanumeric) | Unique federal civil registry identifier. | Must be unique within the USA national namespace. |
 | Consciousness Origin | Country of Beginning of Consciousness | String (ISO 3166-1 alpha-3) | Sovereign state where recognized self-aware consciousness began. | Example: "USA", "CAN", "MEX". |
-| Biological Classification | Species Identifier | String (Taxonomic Code) | Taxonomic classification of the entity. | Example: "Homo sapiens". |
-| Entity Classification | Type of Entity | Enumerated String | Biological, hybrid, synthetic-biological, synthetic, other. | Controlled vocabulary maintained by federal registry authority. |
+| Entity Classification | Type of Entity | Enumerated String | Biological, hybrid, synthetic-biological, synthetic, other. | Controlled vocabulary defined by federal registry authority. |
 | Entity Status | Status of Entity | Enumerated String | Active, inactive, deceased, archived, unknown. | Updated upon verified legal or biological change. |
 | Temporal Marker | Beginning of Consciousness Date | Date (ISO 8601) | Recorded date of first recognized conscious awareness. | Format: YYYY-MM-DD. |
 | Temporal Marker | End of Consciousness Date | Date (ISO 8601, Nullable) | Recorded date of cessation of consciousness, if applicable. | Null if entity remains active. |
-| Demographic | Date of Birth | Date (ISO 8601) | Official biological birth date recorded in civil registry. | Format: YYYY-MM-DD. |
+| Biological Classification | Species Identifier | String (Taxonomic Code) | Taxonomic classification of the entity. | Example: "Homo sapiens". |
+| Demographic | Date of Birth | Date (ISO 8601) | Official biological birth date recorded in registry. | Format: YYYY-MM-DD. |
 | Demographic | Place of Birth | String | City, state, and country of birth. | Example: "Austin, Texas, USA". |
 | Registry Integrity | Registration Timestamp | DateTime (ISO 8601 UTC) | Official date and time of record creation. | Format: YYYY-MM-DDThh:mm:ssZ. |
-| Registry Integrity | Issuing Authority Code | String | Identifier of federal or state authority issuing record. | Example: Federal Population Registry Code. |
+| Registry Integrity | Issuing Authority Code | String | Identifier of federal or state authority issuing record. | Example: Federal Population Registry Authority Code. |
 | Biometric Anchor | Biometric Reference Key | Binary/Encrypted Blob | Encrypted biometric template reference. | May include fingerprint, retinal, or facial recognition template. |
 | Legal Status | Citizenship Status | Enumerated String | Citizen, lawful permanent resident, non-immigrant, stateless, other. | Defined under U.S. immigration and nationality law. |
 | Legal Capacity | Legal Capacity Status | Enumerated String | Full capacity, limited capacity, guardianship, suspended. | Reflects legal competence under civil law. |
@@ -38,7 +38,6 @@ This document defines a conceptual national population identification framework 
 | Category | Field Name | Description |
 |:---------|:-----------|:------------|
 | Genetic | Genomic Integrity Status | Indicates whether genomic sequence is verified, modified, partial, or unknown. |
-| Civil | Social Security Reference Link | Linkage indicator to existing federal identification systems (if applicable). |
 | Civil | State Residency Code | U.S. state or territory of primary residence. |
 | Civil | Federal District Code | Federal district jurisdiction classification. |
 | Legal | Identity Verification Level | Tiered verification classification (e.g., Level 1–5). |
@@ -74,9 +73,9 @@ No external sources were used. ISO 3166-1 alpha-3 code "USA" is applied as speci
 ---
 
 <!--
-Version: 1
+Version: 2
 Date: 2026-02-15
-File Name: usa_population_identification_framework_v1.md
+File Name: usa_population_identification_framework_v2.md
 
 Complete Exact Prompt:
 
@@ -97,6 +96,7 @@ No ASCII tables. No conversion tools. Write the .md file as plain text.
 
 Create an .MD file with the internal file name to download.
 -->
+
 
 ## 
 ### 
