@@ -99,7 +99,7 @@ Include the complete exact prompt in an appendix; wrap appendix section in an co
 Use only raw GitHub-Flavored Markdown pipe tables with alignment rows.
 No ASCII tables. No conversion tools. Write the .md file as plain text.
 
-Create a MD file with the internal file name to download.
+Create an MD file with the internal file name to download.
 -->
 
 
