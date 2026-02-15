@@ -80,11 +80,11 @@ File Name: usa_population_identification_framework_v1.md
 
 Complete Exact Prompt:
 
-Define the population framework for the United States: Create a national Identification record for the nation. Use ISO 3166-1 alpha-3 code for the nation. The record primary identifier will be DNA. Create a list of identification fields including country of beginning of consciousness. Create a type of entity, status of entity, beginning of consciousness date, end of conscious date. 
+Define the population framework for the United States: Create a national identification record for the nation. Use the ISO 3166-1 alpha-3 code for the nation. The record primary identifier will be DNA. Create a list of identification fields, including the country of beginning of consciousness. Create a type of entity, status of entity, beginning of consciousness date, and end of consciousness date. 
 
-For the first table Core National Identification Record Structure create: Field Category, Field Name, Data Type, Description, and Notes. The notes should contain an example if appropritate or some explanation of the usage of the field.
-For the second table Extended Population Framework Attributes create: Category , Field Name , Description.
-For the third table Identification System Architecture Layers create: Layer , Description
+For the first table, Core National Identification Record Structure, create Field Category, Field Name, Data Type, Description, and Notes. The notes should contain an example if appropriate or some explanation of the usage of the field.
+For the second table, Extended Population Framework Attributes create Category, Field Name, and Description.
+For the third table Identification System Architecture Layers create Layer and Description
 
 If you do a search for facts or data, list all the sources in a section. If there are any sources with links, create a second section showing the sources and the links.
 
