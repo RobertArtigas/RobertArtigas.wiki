@@ -50,9 +50,6 @@ No external links were used.
 <!--
 ## Appendix: Document Metadata and Exact Prompt
 
-Version: 1.0  
-Date of Creation: 2026-02-14
-
 ### Exact Prompt Used
 
 Define the population framework for a country: Create a national identification record for the country. The record primary identifier will be DNA- and ENERGY-based. Create a list of identification fields, including galaxy, star, planet, and country of beginning of consciousness. Create a species identifier, type of entity, status of entity, beginning of consciousness date, and end of consciousness date. 
