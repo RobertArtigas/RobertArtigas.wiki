@@ -1,3 +1,7 @@
+
+
+
+<!--
 # U.S. Government FY 2024 — National Health KPIs (Option A)
 
 *(National-level KPI ratios framed as financial-ratio analogues; computed only where authoritative public sources support a clean calculation.)*
@@ -120,7 +124,7 @@
 
 
 ---
-
+-->
 <!--
 ## Appendix: Exact prompt used to generate these KPI tables
 
