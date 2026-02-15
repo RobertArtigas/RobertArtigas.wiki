@@ -4,7 +4,7 @@
 
 ## I. Conceptual Population Framework
 
-This document defines a structured national population identification framework centered on a dual primary identifier composed of DNA-based and ENERGY-based components. The framework integrates biological, spatial, legal, and consciousness-related attributes within a sovereign civil registry model.
+This framework defines a national population identification system structured around a dual primary identifier composed of DNA-based and ENERGY-based components. The model integrates biological, energetic, spatial, legal, and consciousness-related attributes within a sovereign civil registry architecture.
 
 ---
 
@@ -12,26 +12,26 @@ This document defines a structured national population identification framework 
 
 | Field Category | Field Name | Data Type | Description | Notes |
 |:---------------|:-----------|:----------|:------------|:------|
-| Primary Identifier | DNA Signature Hash | String (SHA-512 or equivalent) | Encoded genomic sequence hash serving as biological uniqueness marker. | Example: SHA-512 hash of full genomic reference sequence. |
-| Primary Identifier | Energy Signature Vector | Numeric Array (Float64[]) | Quantified energetic emission profile captured at baseline registration. | May represent bioelectromagnetic measurements standardized to national calibration protocol. |
-| Universal Origin | Galaxy of Origin | String (ISO-like code) | Galaxy associated with biological or energetic origin. | Example: "Milky Way". |
+| Primary Identifier | DNA Signature Hash | String (Cryptographic Hash) | Encoded genomic sequence hash serving as the biological uniqueness anchor. | Example: SHA-512 hash derived from standardized whole-genome reference. |
+| Primary Identifier | Energy Signature Vector | Numeric Array (Float64[]) | Quantified energetic emission profile captured at baseline registration. | Represents calibrated bioelectromagnetic spectrum readings. |
+| Universal Origin | Galaxy of Origin | String | Galaxy associated with biological or energetic origin. | Example: "Milky Way". |
 | Universal Origin | Star of Origin | String | Star within the originating star system. | Example: "Sol". |
 | Universal Origin | Planet of Origin | String | Planet of biological embodiment or formation. | Example: "Earth". |
-| Consciousness Origin | Country of Beginning of Consciousness | String (ISO 3166-1 alpha-3) | Sovereign state where recognized self-aware consciousness began. | Example: "USA", "DEU". |
-| Consciousness Origin | Consciousness Onset Coordinates | Decimal (Latitude, Longitude) | Geographic coordinates of initial recorded conscious awareness event. | Format: ±DD.DDDD, ±DD.DDDD. |
+| Consciousness Origin | Country of Beginning of Consciousness | String (ISO 3166-1 alpha-3) | Sovereign state where recognized self-aware consciousness began. | Example: "USA", "CAN", "DEU". |
+| Consciousness Origin | Consciousness Onset Coordinates | Decimal (Lat, Long) | Geographic coordinates of initial recorded conscious awareness event. | Format: ±DD.DDDD, ±DD.DDDD. |
 | Biological Classification | Species Identifier | String (Taxonomic Code) | Taxonomic classification of the entity. | Example: "Homo sapiens". |
-| Entity Classification | Type of Entity | Enumerated String | Biological, hybrid, synthetic-biological, synthetic, digital-conscious, other. | Controlled vocabulary list maintained by registry authority. |
-| Entity Status | Status of Entity | Enumerated String | Active, inactive, deceased, transformed, archived, unknown. | Updated upon legal or biological status change. |
+| Entity Classification | Type of Entity | Enumerated String | Biological, hybrid, synthetic-biological, synthetic, digital-conscious, other. | Controlled vocabulary maintained by registry authority. |
+| Entity Status | Status of Entity | Enumerated String | Active, inactive, deceased, transformed, archived, unknown. | Updated upon verified legal or biological change. |
 | Temporal Marker | Beginning of Consciousness Date | Date (ISO 8601) | Recorded date of first recognized conscious awareness. | Format: YYYY-MM-DD. |
-| Temporal Marker | End of Consciousness Date | Date (ISO 8601, nullable) | Recorded date of cessation of consciousness, if applicable. | Null if entity is active. |
-| Civil Registry | National Identification Number | String (Alphanumeric) | Unique country-issued civil registry identifier. | Must be unique within national registry namespace. |
+| Temporal Marker | End of Consciousness Date | Date (ISO 8601, Nullable) | Recorded date of cessation of consciousness, if applicable. | Null if entity remains active. |
+| Civil Registry | National Identification Number | String (Alphanumeric) | Unique country-issued registry identifier. | Must be unique within national namespace. |
 | Registry Integrity | Registration Timestamp | DateTime (ISO 8601 UTC) | Official date and time of record creation. | Format: YYYY-MM-DDThh:mm:ssZ. |
-| Registry Integrity | Issuing Authority Code | String | Identifier of national registry authority issuing the record. | Example: National Population Registry Code. |
-| Biometric Anchor | Multi-Modal Biometric Key | Binary/Encrypted Blob | Composite biometric identifier reference. | Contains encrypted facial, retinal, and fingerprint templates. |
-| Legal Status | Citizenship Status | Enumerated String | Citizen, resident, dual citizen, stateless, protected status, other. | Aligned with national immigration law. |
+| Registry Integrity | Issuing Authority Code | String | Identifier of registry authority issuing the record. | Example: National Population Registry Authority Code. |
+| Biometric Anchor | Multi-Modal Biometric Key | Binary/Encrypted Blob | Composite biometric identifier reference. | Contains encrypted facial, retinal, fingerprint, and genomic templates. |
+| Legal Status | Citizenship Status | Enumerated String | Citizen, resident, dual citizen, stateless, protected status, other. | Defined by national nationality law. |
 | Legal Capacity | Legal Capacity Status | Enumerated String | Full capacity, limited capacity, guardianship, suspended. | Reflects legal competence under civil law. |
-| Data Governance | Consent Registry ID | UUID | Reference to data processing consent authorization record. | Links to privacy compliance system. |
-| Archival Status | Archival Classification | Enumerated String | Permanent, restricted, sealed, temporary, classified. | Determines retention and access control policies. |
+| Data Governance | Consent Registry ID | UUID | Reference to consent authorization record. | Links to privacy compliance system. |
+| Archival Status | Archival Classification | Enumerated String | Permanent, restricted, sealed, temporary, classified. | Determines retention and access policy. |
 
 ---
 
@@ -53,7 +53,7 @@ This document defines a structured national population identification framework 
 | Registry | Record Update Timestamp | Most recent modification date and time. |
 | Security | Encryption Standard | Applied cryptographic standard protecting record data. |
 | Security | Access Classification | Public, restricted, confidential, classified. |
-| Audit | Audit Trail Identifier | Reference to access and modification logs for governance oversight. |
+| Audit | Audit Trail Identifier | Reference to access and modification logs. |
 
 ---
 
@@ -79,16 +79,16 @@ No external sources were used. This document represents a conceptual governance 
 ---
 
 <!--
-Version: 2
+Version: 4
 Date: 2026-02-15
-File Name: national_population_identification_framework_v2.md
+File Name: national_population_identification_framework_v4.md
 
 Complete Exact Prompt:
 
 Define the population framework for a country: Create a national identification record for the country. The record primary identifier will be DNA-based and ENERGY-based. Create a list of identification fields, including galaxy, star, planet, and country of beginning of consciousness. Create a species identifier, type of entity, status of entity, beginning of consciousness date, and end of consciousness date. 
-For the first table Core National Identification Record Structure create: Field Category, Field Name, Data Type, Description, and Notes. The notes should contain an example if appropritate or some explanation of the usage of the field.
-For the second table Extended Population Framework Attributes create: Category , Field Name , Description.
-For the third table Identification System Architecture Layers create: Layer , Description
+For the first table, Core National Identification Record Structure, create Field Category, Field Name, Data Type, Description, and Notes. The notes should contain an example if appropriate or some explanation of the usage of the field.
+For the second table, Extended Population Framework Attributes create Category, Field Name, and Description.
+For the third table Identification System Architecture Layers create Layer and Description
 
 If you do a search for facts or data, list all the sources in a section. If there are any sources with links, create a second section showing the sources and the links.
 
@@ -101,8 +101,6 @@ No ASCII tables. No conversion tools. Write the .md file as plain text.
 
 Create an .MD file with the internal file name to download.
 -->
-
-
 
 ## 
 ### 
