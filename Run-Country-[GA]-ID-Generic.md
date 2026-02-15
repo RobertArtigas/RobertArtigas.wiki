@@ -94,12 +94,12 @@ If you do a search for facts or data, list all the sources in a section. If ther
 
 Maintain a neutral analytical tone.
 
-Include the complete exact prompt in an appendix; wrap appendix section in an comment block so it does not render in Markdown. Before the exact prompt, in the appendix, create a versioning system with an integer version number, date of document creation, and file name with the version number appended to the file name to keep track of documents. If the file version number does not exist for this specific file start at 1. If you run into a version number in a document, update the version for this file by adding 1, update the date to todays date, update the file name appending the new version number to the document. Put the version information only in the hidden appendix.
+Include the complete exact prompt in an appendix; wrap the appendix section in a comment block so it does not render in Markdown. Before the exact prompt, in the appendix, create a versioning system with an integer version number, date of document creation, and file name with the version number appended to the file name to keep track of documents. If the file version number does not exist for this specific file, start at 1. If you run into a version number in a document, update the version for this file by adding 1, update the date to today's date, and update the file name by appending the new version number to the document. Put the version information only in the hidden appendix.
 
 Use only raw GitHub-Flavored Markdown pipe tables with alignment rows.
 No ASCII tables. No conversion tools. Write the .md file as plain text.
 
-Create an MD file with the internal file name to download.
+Create an .MD file with the internal file name to download.
 -->
 
 
