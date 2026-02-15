@@ -1,100 +1,49 @@
-# Option A National Health KPIs — U.S. Government FY 2024
-
-## Scope and conventions
-- **Fiscal year:** FY 2024 (U.S. federal fiscal year ending **September 30, 2024**).
-- **Units:** Currency **inputs/results are shown in USD millions** where applicable.
-- **Rule for gaps:** If a KPI cannot be computed cleanly from authoritative public sources in scope, it is marked **Not computed (out of scope)**.
-
----
-
+# U.S. Government FY 2024 — Option A National Health KPIs
+All monetary inputs and results are shown in **USD millions** unless otherwise noted. Where a KPI cannot be computed cleanly from authoritative public sources in scope, it is marked **Not computed (out of scope)**.
 ## A. Solvency & Sustainability Ratios
+| KPI | Value (Fiscal Year) | Units | Inputs (Fiscal Year) | Method / Formula | Primary source(s) | Notes |
+|:---|---:|:---|:---|:---|:---|:---|
+| Debt-to-GDP | 1.225 | ratio | Debt (total federal debt): 35,460,000; GDP (FY 2024 nominal): 28,947,898 | Debt-to-GDP = Total federal debt ÷ nominal GDP (FY average) | GAO Schedules of Federal Debt (FY 2024); BEA/FRED GDP (nominal) | GDP uses FY proxy as the average of 2023 Q4, 2024 Q1–Q3 nominal GDP (annual rate); debt is as of 2024-09-30. || Interest-to-Revenue | 17.93% | percent | Net interest spending: 881,700; Total receipts: 4,918,000 | Interest-to-Revenue = Net interest spending ÷ total receipts | GAO consolidated financial audit (FY 2024); Treasury Fiscal Service Combined Statement (FY 2024) | Uses **net interest spending** (budget concept) and total cash-basis receipts from the Combined Statement. || Dependency Ratio | 0.653 | ratio | Under 18: 73.1; 65+: 61.2; 18–64 (derived): 205.8 | Dependency Ratio = (Under 18 + 65+) ÷ (18–64) | U.S. Census Bureau (Vintage 2024 population estimates) | Uses July 1, 2024 national population estimates; aligns with demographic dependency framing (non-working age vs working age) but does not measure employment status. || Pension Funding Ratio | Not computed (out of scope) | — | — | Requires consolidated actuarial obligations and comparable asset measures for major federal retirement systems in a single, authoritative FY 2024 source set | — | Federal retirement and social insurance programs have multiple trust funds and actuarial measures; computing a single funding ratio is not cleanly defined within the source scope provided. |## B. Liquidity & Shock Absorption Ratios
+| KPI | Value (Fiscal Year) | Units | Inputs (Fiscal Year) | Method / Formula | Primary source(s) | Notes |
+|:---|---:|:---|:---|:---|:---|:---|
+| Foreign Reserves Coverage | Not computed (out of scope) | — | — | Commonly: official reserve assets ÷ average monthly imports (months) | — | U.S. reserve assets exist, but selecting a single authoritative “official reserves” figure and matching import measure (BOP vs customs basis) for FY 2024 coverage is not cleanly specified here. || Fiscal Buffer Ratio | Not computed (out of scope) | — | — | Would require a defined “buffer” asset (e.g., TGA cash balance, liquid financial assets) and a defined “current obligations” denominator | — | No single, standard public definition for this KPI was provided; multiple plausible constructions would create proxy risk. || Supply Chain Resilience Index | Not computed (out of scope) | — | — | Would require a defined index methodology (e.g., concentration, import reliance by critical sector) | — | The KPI name implies an index; without a primary-source definition and method, it cannot be computed without inventing a proxy. |## C. Productivity & Efficiency Ratios
+| KPI | Value (Fiscal Year) | Units | Inputs (Fiscal Year) | Method / Formula | Primary source(s) | Notes |
+|:---|---:|:---|:---|:---|:---|:---|
+| GDP per Capita | 85,116 | USD per person | GDP (FY 2024 nominal): 28,947,898; Population (July 1, 2024): 340.1 | GDP per Capita = nominal GDP ÷ population | BEA/FRED GDP (nominal); U.S. Census Bureau population estimates | GDP uses FY proxy (avg of 2023 Q4, 2024 Q1–Q3 nominal GDP annual rate). Population uses July 1, 2024 estimate as an approximation for FY scale. || Labor Participation Rate | Not computed (out of scope) | — | — | Would require a fiscal-year average (Oct 2023–Sep 2024) for the BLS-defined participation rate | BLS/FRED CIVPART (available) | Not computed because the fiscal-year aggregation and reporting basis (seasonally adjusted vs not) must be specified to avoid an arbitrary choice; compute once the reporting convention is specified. || Infrastructure ROI | Not computed (out of scope) | — | — | Output per infrastructure unit requires a defined infrastructure stock/quantity measure and attribution method | — | No single authoritative “infrastructure unit” denominator and attribution method were specified. || Education-to-Outcome Ratio | Not computed (out of scope) | — | — | Requires a defined education spend measure and a defined outcome metric (skills/attainment) for FY 2024 | — | Multiple valid outcomes exist (test scores, attainment, earnings); without a defined outcome, computation would require an arbitrary proxy. |## D. Trust & Legitimacy Ratios
+| KPI | Value (Fiscal Year) | Units | Inputs (Fiscal Year) | Method / Formula | Primary source(s) | Notes |
+|:---|---:|:---|:---|:---|:---|:---|
+| Institutional Trust Index | Not computed (out of scope) | — | — | Would require a defined index and a primary, authoritative survey source selected for FY 2024 | — | Trust measures are typically survey-based (e.g., Gallup, Pew) and not a single official government KPI; selection is definitional. || Corruption Perception Index | Not computed (out of scope) | — | — | CPI is published by Transparency International; not an official U.S. primary source metric | Transparency International (non-government) | Outside the requested “primary U.S. government sources” scope. || Rule of Law Index | Not computed (out of scope) | — | — | Typically from WJP Rule of Law Index; not a U.S. government primary source metric | World Justice Project (non-government) | Outside the requested “primary U.S. government sources” scope. || Voter Participation Rate | Not computed (out of scope) | — | — | Would require defining the relevant election (e.g., 2024 general), eligible population denominator, and the “FY 2024” mapping | U.S. Census CPS Voting & Registration (possible) | Election participation is not naturally a fiscal-year concept; mapping FY 2024 to an election cycle and denominator needs explicit definition to avoid proxy selection. |## E. Risk & Resilience Ratios
+| KPI | Value (Fiscal Year) | Units | Inputs (Fiscal Year) | Method / Formula | Primary source(s) | Notes |
+|:---|---:|:---|:---|:---|:---|:---|
+| Health System Surge Capacity | Not computed (out of scope) | — | — | Requires defined capacity measures (beds, staffing, ICU, etc.) and standardization | — | Multiple plausible operationalizations; not defined here. || Disaster Preparedness Index | Not computed (out of scope) | — | — | Requires a defined index and primary source | — | Without a specified index definition, computation would require a proxy. || Energy & Food Self-Sufficiency | Not computed (out of scope) | — | — | Requires a defined self-sufficiency measure (production/consumption, net imports) and scope (energy types, food categories) | — | The KPI bundles multiple systems; needs a defined methodology and scope to avoid arbitrary choices. || Military Readiness Ratio | Not computed (out of scope) | — | — | Readiness is multidimensional; no single public, primary-source readiness ratio exists | — | Public reporting includes budget and selected readiness indicators, but not a single authoritative ratio suitable for FY 2024 computation. |## Sources (no links)
+- U.S. Department of the Treasury, Bureau of the Fiscal Service — **Combined Statement of Receipts, Outlays, & Balances (FY 2024)** (total receipts).
+- U.S. Government Accountability Office (GAO) — **Schedules of Federal Debt (FY 2024)** (total federal debt as of 2024-09-30).
+- U.S. Government Accountability Office (GAO) — **Financial Audit: FY 2024 and FY 2023 Consolidated Financial Statements of the U.S. Government** (net interest spending).
+- U.S. Bureau of Economic Analysis / FRED — **GDP (nominal, current dollars, quarterly annual rate)** (FY 2024 GDP proxy).
+- U.S. Census Bureau — **Vintage 2024 population estimates** (total population July 1, 2024; under 18; age 65+).
 
-| KPI | FY 2024 value | Units | Inputs (FY 2024) | Method / Formula | Primary source(s) | Notes |
-|:---|---:|:---:|:---|:---|:---|:---|
-| Debt-to-GDP | 1.225 | ratio | Total federal debt = 35,460,000 (USD millions); GDP (avg SAAR over FY quarters) = 28,947,897.8 (USD millions) | Total federal debt ÷ FY GDP (avg of quarterly SAAR within FY: 2023-10-01, 2024-01-01, 2024-04-01, 2024-07-01) | GAO Schedules of Federal Debt; FRED (BEA) GDP series | Debt is **total federal debt managed by Fiscal Service** (gross: public + intragovernmental). GDP is an FY approximation using 4 quarterly SAAR observations. |
-| Interest-to-Revenue | 17.928% | percent | Net interest spending = 881,700 (USD millions); Total receipts = 4,918,100 (USD millions) | Net interest spending ÷ total receipts | GAO consolidated financial statements report; Treasury Combined Statement | Uses **net interest spending** from GAO narrative and **total receipts** from Treasury Combined Statement (cash/budget basis). |
-| Dependency Ratio | 0.653 | ratio | Non-working proxy = (Under 18 = 73.1M + Age 65+ = 61.2M); Working proxy = Age 18–64 = 205.8M | (Under 18 + Age 65+) ÷ (Age 18–64) | U.S. Census Bureau Vintage 2024 Population Estimates releases | Proxy: uses age groups as a stand-in for “non-working / working” because an FY 2024 “non-employed / employed” population split is not a single, clean primary-series statistic. |
-| Pension Funding Ratio | Not computed (out of scope) | — | — | Requires a single authoritative definition of “assets” and “obligations” across federal civilian + military retirement programs and consistent FY 2024 measurement | — | Federal “pension” obligations span multiple programs and accounting bases; not computed without a clean, single-source construct in the specified scope. |
-
----
-
-## B. Liquidity & Shock Absorption Ratios
-
-| KPI | FY 2024 value | Units | Inputs (FY 2024) | Method / Formula | Primary source(s) | Notes |
-|:---|---:|:---:|:---|:---|:---|:---|
-| Foreign Reserves Coverage | Not computed (out of scope) | — | — | Typically: official reserves ÷ average monthly imports | — | Requires consistent “official reserves” and “imports” series and a clearly defined coverage convention for the U.S.; not computed here. |
-| Fiscal Buffer Ratio | Not computed (out of scope) | — | — | Requires an agreed definition of “buffer” (e.g., liquid assets, fiscal space, emergency borrowing capacity) and denominator | — | No single authoritative primary KPI definition provided within the allowed source set. |
-| Supply Chain Resilience Index | Not computed (out of scope) | — | — | Would require a defined index and component weighting (e.g., import concentration, critical goods dependency) | — | Not computed without a primary, authoritative index definition in scope. |
-
----
-
-## C. Productivity & Efficiency Ratios
-
-| KPI | FY 2024 value | Units | Inputs (FY 2024) | Method / Formula | Primary source(s) | Notes |
-|:---|---:|:---:|:---|:---|:---|:---|
-| GDP per Capita | 85,116 | USD per person | GDP (avg SAAR over FY quarters) = 28,947,897.8 (USD millions); Population (July 1, 2024 estimate) = 340.1M | (FY GDP in USD) ÷ population | FRED (BEA) GDP series; U.S. Census Bureau population estimates | FY GDP uses the same quarterly SAAR averaging convention as Debt-to-GDP; population is the **July 1, 2024** estimate. |
-| Labor Participation Rate | 62.63% | percent | Monthly LFPR (Oct 2023–Sep 2024) averaged from FRED CIVPART | Average of 12 monthly observations spanning FY 2024 | FRED (BLS) CIVPART series | FY window aligns to fiscal year months (Oct–Sep). |
-| Infrastructure ROI | Not computed (out of scope) | — | — | “Output per infrastructure unit” requires a defined infrastructure stock measure and method | — | Not computed without a primary, authoritative infrastructure “unit” definition and dataset convention. |
-| Education-to-Outcome Ratio | Not computed (out of scope) | — | — | Requires a defined “skills/outcomes” metric linked to education spending for a single ratio | — | Not computed without an authoritative, in-scope outcome metric and mapping. |
-
----
-
-## D. Trust & Legitimacy Ratios
-
-| KPI | FY 2024 value | Units | Inputs (FY 2024) | Method / Formula | Primary source(s) | Notes |
-|:---|---:|:---:|:---|:---|:---|:---|
-| Institutional Trust Index | Not computed (out of scope) | — | — | Requires a primary, defined index series (e.g., survey-based) and FY 2024 aggregation rule | — | Not computed because “trust” is not defined to a specific primary index within the allowed sources. |
-| Corruption Perception Index | Not computed (out of scope) | — | — | Requires a defined index source and reference year | — | Not computed; commonly used indices are external to the specified primary-source set. |
-| Rule of Law Index | Not computed (out of scope) | — | — | Requires a defined index source and reference year | — | Not computed; index selection/definition not specified within scope. |
-| Voter Participation Rate | Not computed (out of scope) | — | — | Requires a defined denominator (VAP, VEP, registered voters) and a FY 2024 mapping to elections | — | FY 2024 spans parts of two election cycles; no single authoritative FY 2024 participation KPI definition provided in scope. |
-
----
-
-## E. Risk & Resilience Ratios
-
-| KPI | FY 2024 value | Units | Inputs (FY 2024) | Method / Formula | Primary source(s) | Notes |
-|:---|---:|:---:|:---|:---|:---|:---|
-| Health System Surge Capacity | Not computed (out of scope) | — | — | Would require a defined surge metric (e.g., staffed beds, ICU surge protocols) and national aggregation | — | Not computed without a primary, authoritative national KPI definition in scope. |
-| Disaster Preparedness Index | Not computed (out of scope) | — | — | Requires a defined index and reference year | — | Not computed without an authoritative index definition in scope. |
-| Energy & Food Self-Sufficiency | Not computed (out of scope) | — | — | Requires defined self-sufficiency measures (production vs consumption) and datasets | — | Not computed without explicit definitional choices and primary datasets in scope. |
-| Military Readiness Ratio | Not computed (out of scope) | — | — | Requires a defined readiness construct (force posture, availability rates, etc.) and reporting series | — | Not computed because readiness is multi-dimensional and not defined to a single primary KPI in scope. |
-
----
-
-## Sources (no links)
-- U.S. Government Accountability Office (GAO), **GAO-25-107138** — *Bureau of the Fiscal Service’s FY 2024 and FY 2023 Schedules of Federal Debt*.
-- U.S. Government Accountability Office (GAO), **GAO-25-107421** — *FY 2024 and FY 2023 Consolidated Financial Statements of the U.S. Government*.
-- U.S. Department of the Treasury, Bureau of the Fiscal Service — **Combined Statement of Receipts, Outlays, & Balances (FY 2024)**.
-- Federal Reserve Economic Data (FRED) / Bureau of Economic Analysis (BEA) — **GDP (A191RC)**.
-- Federal Reserve Economic Data (FRED) / Bureau of Labor Statistics (BLS) — **Labor Force Participation Rate (CIVPART)**.
-- U.S. Census Bureau — **Vintage 2024 Population Estimates (July 1, 2024 population; 2023–2024 age 65+ and under 18 counts)**.
-
-## Sources and links
-
-| Source | Link |
-|:---|:---|
-| GAO-25-107138 (Schedules of Federal Debt) | https://www.gao.gov/assets/gao-25-107138.pdf |
-| GAO-25-107421 (Consolidated Financial Statements) | https://www.gao.gov/assets/gao-25-107421.pdf |
-| Treasury Fiscal Service Combined Statement (FY 2024) | https://www.fiscal.treasury.gov/files/reports-statements/combined-statement/cs2024/2024-cs-final.pdf |
-| FRED GDP (A191RC) CSV | https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP |
-| FRED Labor Force Participation Rate (CIVPART) data | https://fred.stlouisfed.org/data/CIVPART |
-| Census July 1, 2024 population estimates story | https://www.census.gov/library/stories/2024/12/population-estimates.html |
-| Census age 65+ and under 18 (Vintage 2024) press release | https://www.census.gov/newsroom/press-releases/2025/older-adults-outnumber-children.html |
+## Sources (with links)
+- Treasury Fiscal Service — Combined Statement (FY 2024 PDF): https://fiscal.treasury.gov/files/reports-statements/combined-statement/cs2024/2024-cs-final.pdf
+- GAO (accessible PDF excerpt with totals): https://www.gao.gov/assets/880/874710.pdf
+- GAO consolidated financial audit (PDF): https://www.gao.gov/assets/gao-25-107421.pdf
+- FRED GDP series (GDP): https://fred.stlouisfed.org/series/GDP
+- Census population estimates story (July 1, 2024 total population): https://www.census.gov/library/stories/2024/12/population-estimates.html
+- Census Vintage 2024 press kit (age 65+ and under 18): https://www.census.gov/newsroom/press-kits/2025/2024-population-estimates-characteristics.html
 
 <!--
-## Appendix — Versioning and exact prompt (hidden)
+## Appendix
 
-| Item | Value |
-|:---|:---|
-| Version | 2 |
-| Document creation date | 2026-02-15 |
-| Internal file name | us_gov_fy2024_optionA_kpis_v2.md |
+| Version | Date (YYYY-MM-DD) | File Name |
+|:---:|:---:|:---|
+| 3 | 2026-02-15 | us_gov_fy2024_optionA_kpis_v3.md |
 
-### Exact prompt
+### Exact Prompt
+
 Using the KPI definitions below, compute **Option A** KPIs for the **U.S. Government FY 2024** using a small set of public, primary sources (Treasury Financial Report / Fiscal Service, BEA/FRED, Census, BLS, CBO, etc.).  
 Use USD millions for currency-based inputs/results where applicable.  
 Where a KPI cannot be computed cleanly from authoritative public sources in scope, mark it as Not computed (out of scope) rather than inventing a proxy.  
 Put the categories into their own sections: A. Solvency & Sustainability Ratios. B. Liquidity & Shock Absorption Ratios, C. Productivity & Efficiency Ratios, D. Trust & Legitimacy Ratios, and E. Risk & Resilience Ratios.
+For each section the tables should contain the following data: KPI, Value (Fiscal Year), Units, Inputs (Fiscal Year), Method / Formula, Primary source(s), Notes.
 
 
 
@@ -169,7 +118,10 @@ Here are the ratios:
 > | Disaster Preparedness Index | Shock readiness | Business continuity |
 > | Energy & Food Self-Sufficiency | Supply security | Inventory coverage |
 > | Military Readiness Ratio | Deterrence capacity | Security expenditure ROI |
+
 -->
+
+
 
 <!-- EVERYTHING BELOW HERE DISAPPERS - OLD PAGE
 # U.S. Government FY 2024 — National Health KPIs (Option A)
