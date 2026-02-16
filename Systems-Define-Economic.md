@@ -234,12 +234,14 @@ No external factual searches were conducted in the preparation of this document.
 
 No external links were used in the preparation of this document.
 
-[//]: # (VERSION INFORMATION)
-[//]: # (Version: 1)
-[//]: # (Date of Creation: 2026-02-16)
-[//]: # (File Name: Reference_Guide_Economic_Systems_v1.md)
-[//]: # (EXACT PROMPT BELOW)
-[//]: # (Create a document titled:
+<!--
+VERSION INFORMATION
+Version: 1
+Date of Creation: 2026-02-16
+File Name: Reference_Guide_Economic_Systems_v1.md
+
+EXACT PROMPT BELOW
+Create a document titled:
 
 # Reference Guide: Economic Systems
 
