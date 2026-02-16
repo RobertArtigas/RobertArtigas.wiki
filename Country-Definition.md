@@ -1,3 +1,8 @@
+
+
+
+
+
 <!-- # A Framework for Defining a Country -->
 
 A country is not merely land, people, or government. It is a **system of interdependent structures** that together create legitimacy, stability, identity, and continuity over time.
