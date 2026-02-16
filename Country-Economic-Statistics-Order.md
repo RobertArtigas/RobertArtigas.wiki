@@ -488,6 +488,8 @@ It also requires acting before imbalance becomes crisis.
 Take care of the cojones and the frijoles will take care of themselves. Try to have getaway money - but don't be fanatic about it. <br/>
 _Robert A. Heinlein_ <br/>
 
+##
+
 It is enough that the people know there was an election. The people who cast the votes decide nothing. 
 The people who count the votes decide everything. <br/>
 _Joseph Stalin_ <br/>
