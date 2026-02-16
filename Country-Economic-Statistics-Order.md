@@ -2,9 +2,9 @@
 
 Economic statistics can be systematically mapped to three interdependent orders that define how a country functions:
 
-- Monetary Order – how value, money, credit, and financial stability are managed  
-- Political Order – how authority, public resources, legitimacy, and distribution are governed  
-- World Order – how the country interacts economically with other nations  
+- **Monetary Order** – how value, money, credit, and financial stability are managed  
+- **Political Order** – how authority, public resources, legitimacy, and distribution are governed  
+- **World Order** – how the country interacts economically with other nations  
 
 The purpose of this document is to clarify why each statistic matters and which systemic order it primarily informs.
 
