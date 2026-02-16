@@ -120,7 +120,7 @@ The goal is not perfect code—it is *working software that can evolve safely*.
 ## 
 
 
-[Gangsta’s Paradise](https://video.search.yahoo.com/search/video?fr=mcafee&p=youtube+gangstas+paradise+videos+full&type=E210US105G0#id=1&vid=641ef5cfe65484f0bbc2c4e5c87be8eb&action=click) <br/>
+[Gangsta’s Paradise](https://www.youtube.com/watch?v=N44lUwwvNFs) <br/>
 Coolio <br/>
 Featuring <br/>
 L.V. (South Central Cartel) <br/>
