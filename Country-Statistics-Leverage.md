@@ -1,4 +1,266 @@
-<!-- # Economic Statistics, Leverage Points, and Systemic Failure -->
+# Economic Statistics, Leverage Points, and Systemic Failure
+
+**Reference:** [**System Places to Intervene**](https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene)
+
+## Using Data to Detect High‑Leverage Failures in Monetary, Political, and World Orders
+
+This document integrates:
+- Economic Statistics (what we measure)
+- Leverage Points (where intervention has the greatest effect)
+- System Orders (Monetary, Political, World)
+
+Its purpose is diagnostic: distinguishing low‑level noise from high‑leverage systemic failure.
+
+## How to Read This Framework
+
+- Low leverage statistics indicate operational tuning problems.
+- Mid leverage statistics signal structural stress.
+- High leverage statistics warn of goal, legitimacy, or paradigm failure.
+- Ignoring high‑leverage signals while adjusting low‑level parameters leads to crisis.
+
+## 1. High‑Leverage Failure Signals (Leverage Points 01–03)
+### Paradigms, Goals, and Purpose
+
+#### Key Statistics
+- Persistent decline in GDP per capita
+- Collapse in labor force participation
+- Long‑term productivity stagnation
+- Widening income and wealth inequality
+- Sustained loss of public trust indicators
+- Chronic current account crises or capital flight
+
+#### Interpretation
+Failures at this level indicate breakdown of underlying goals or governing paradigms. Technical policy adjustments cannot restore coherence without redefining purpose and legitimacy.
+
+## 2. Structural Failure Signals (Leverage Points 04–06)
+### Self‑Organization, Rules, and Information
+
+#### Key Statistics
+- Rising non‑performing loans
+- Persistent budget deficits without growth
+- Regulatory arbitrage indicators
+- Data suppression or delayed publication
+- Declining tax compliance
+- Growing informal economy
+
+#### Interpretation
+Institutional mechanisms no longer enforce rules or adapt effectively. Governance capacity weakens and legitimacy erodes before visible collapse.
+
+## 3. Feedback and Stability Failures (Leverage Points 07–09)
+### Feedback Loops and Delays
+
+#### Key Statistics
+- Inflation volatility
+- Asset bubbles
+- Sharp unemployment swings
+- Credit growth decoupled from income growth
+- Lagging fiscal or monetary response indicators
+
+#### Interpretation
+Corrective feedback is delayed or distorted. Instability increases and crisis becomes likely, though still preventable through timely reform.
+
+## 4. Operational and Parameter Failures (Leverage Points 10–12)
+### Structure, Buffers, and Numbers
+
+#### Key Statistics
+- Budget overruns
+- Inventory shortages
+- Infrastructure bottlenecks
+- Short‑term interest rate misalignment
+- Reserve adequacy ratios
+
+#### Interpretation
+These are visible symptoms rather than root causes. Adjustments provide temporary relief but do not restore systemic alignment.
+
+## Mapping Statistics to Orders and Leverage
+
+### Monetary Order
+- Low leverage: short‑term interest rates, reserve levels
+- Mid leverage: credit growth, bank health metrics, inflation expectations
+- High leverage: currency substitution, capital flight, trust collapse
+
+### Political Order
+- Low leverage: spending reallocations
+- Mid leverage: tax compliance, service delivery indicators
+- High leverage: employment participation collapse, inequality expansion, legitimacy erosion
+
+### World Order
+- Low leverage: tariff adjustments, sanction magnitudes
+- Mid leverage: trade balance shifts, reserve adequacy
+- High leverage: external debt crises, alliance breakdown, reserve currency displacement
+
+## Diagnostic Rule of Thumb
+
+**If policymakers argue over numbers while trust, participation, and legitimacy decline, failure is occurring at a higher leverage point.**
+
+## Practical Use
+
+- Use high‑leverage statistics to guide strategic reform and paradigm correction.
+- Use mid‑leverage statistics to repair institutions and restore rule coherence.
+- Use low‑leverage statistics only after systemic alignment is restored.
+
+## Closing Insight
+
+**Data does not merely describe conditions; it reveals where intervention still matters, and early response to high‑leverage signals reduces the cost of systemic correction.**
+
+## Sources
+
+No external factual data or research sources were used in the preparation of this document.
+
+## Sources with Links
+
+No external links were used in the preparation of this document.
+
+<!--
+VERSION INFORMATION
+Version: 1
+Date of Creation: 2026-02-16
+File Name: Economic_Statistics_Leverage_Points_and_Systemic_Failure_v1.md
+
+EXACT PROMPT
+
+Create a document titled:
+
+# Economic Statistics, Leverage Points, and Systemic Failure
+
+Include a bolded reference line at the top formatted as:
+
+**Reference:** [**System Places to Intervene**](https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene)
+
+Add a subtitle:
+
+## Using Data to Detect High‑Leverage Failures in Monetary, Political, and World Orders
+
+The document must explain that it integrates:
+- Economic Statistics (what we measure)
+- Leverage Points (where intervention has the greatest effect)
+- System Orders (Monetary, Political, World)
+
+State clearly that the purpose of the document is diagnostic: distinguishing low‑level noise from high‑leverage systemic failure.
+
+---
+
+Include a section titled:
+
+## How to Read This Framework
+
+Explain clearly:
+- Low leverage statistics indicate operational tuning problems.
+- Mid leverage statistics signal structural stress.
+- High leverage statistics warn of goal, legitimacy, or paradigm failure.
+- Ignoring high‑leverage signals while adjusting low‑level parameters leads to crisis.
+
+---
+
+Structure the document into four leverage tiers using clear section headings:
+
+1. High‑Leverage Failure Signals (Leverage Points 01–03)
+2. Structural Failure Signals (Leverage Points 04–06)
+3. Feedback and Stability Failures (Leverage Points 07–09)
+4. Operational and Parameter Failures (Leverage Points 10–12)
+
+For each tier:
+- Provide a short descriptive subtitle explaining the level (e.g., Paradigms, Goals, and Purpose; Self‑Organization, Rules, and Information; Feedback Loops and Delays; Structure, Buffers, and Numbers).
+- Include a subsection titled "Key Statistics" with concise bullet points listing relevant indicators.
+- Include a subsection titled "Interpretation" explaining what these signals mean systemically.
+
+High‑Leverage tier must include statistics such as:
+- Persistent decline in GDP per capita
+- Collapse in labor force participation
+- Long‑term productivity stagnation
+- Widening income and wealth inequality
+- Sustained loss of public trust indicators
+- Chronic current account crises or capital flight
+
+Structural tier must include statistics such as:
+- Rising non‑performing loans
+- Persistent budget deficits without growth
+- Regulatory arbitrage indicators
+- Data suppression or delayed publication
+- Declining tax compliance
+- Growing informal economy
+
+Feedback tier must include statistics such as:
+- Inflation volatility
+- Asset bubbles
+- Sharp unemployment swings
+- Credit growth decoupled from income growth
+- Lagging fiscal or monetary response indicators
+
+Operational tier must include statistics such as:
+- Budget overruns
+- Inventory shortages
+- Infrastructure bottlenecks
+- Short‑term interest rate misalignment
+- Reserve adequacy ratios
+
+---
+
+Include a section titled:
+
+## Mapping Statistics to Orders and Leverage
+
+Create subsections for:
+- Monetary Order
+- Political Order
+- World Order
+
+For each, categorize examples into:
+- Low leverage
+- Mid leverage
+- High leverage
+
+---
+
+Include a section titled:
+
+## Diagnostic Rule of Thumb
+
+Provide a bolded statement explaining that if policymakers argue over numbers while trust, participation, and legitimacy decline, failure is occurring at a higher leverage point.
+
+---
+
+Include a section titled:
+
+## Practical Use
+
+Provide bullet points explaining how to use:
+- High‑leverage statistics for strategic reform
+- Mid‑leverage statistics for institutional repair
+- Low‑leverage statistics only after alignment is restored
+
+---
+
+End the document with a section titled:
+
+## Closing Insight
+
+Provide a bolded concluding insight emphasizing that data reveals where intervention still matters and that early response to high‑leverage signals reduces systemic pain.
+
+Maintain a neutral, analytical tone.
+Do not reference specific countries.
+Do not cite additional sources.
+Keep the structure clean, hierarchical, and durable.
+
+If you do a search for facts or data, list all the sources in a section. If there are any sources with links, create a second section showing the sources and the links.
+
+Maintain a neutral analytical tone.
+
+Include the complete exact prompt in an appendix; wrap the appendix section in a comment block so it does not render in Markdown. Before the exact prompt, in the appendix, create a versioning system with an integer version number, date of document creation, and file name with the version number appended to the file name to keep track of documents. If the file version number does not exist for this specific file, start at 1. If you run into a version number in a document, update the version for this file by adding 1, update the date to today's date, and update the file name by appending the new version number to the document. Put the version information only in the hidden appendix.
+
+Use only raw GitHub-Flavored Markdown pipe tables with alignment rows.
+No ASCII tables. No conversion tools. Do not use any triple backticks, code fences, or fenced blocks.
+Do not use raw HTML blocks and Pandoc extensions.
+Output must be plain Markdown only. Write the .md file as plain text.
+
+Create an .MD file with the internal file name to download.
+
+-->
+
+
+
+<!-- OLD REPORT
+# Economic Statistics, Leverage Points, and Systemic Failure
 
 **Reference:** [**System Places to Intervene**](https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene)
 
@@ -135,6 +397,8 @@ Fixing them without higher‑level alignment produces temporary relief only.
 Data does not merely describe reality, it reveals **where intervention still matters**.
 
 The earlier a system responds to high‑leverage signals, the less painful the correction.
+
+-->
 
 ## 
 
