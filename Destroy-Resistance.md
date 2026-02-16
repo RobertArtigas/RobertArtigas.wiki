@@ -114,12 +114,11 @@ Finished work fuels future action.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ## 
-### 
+ 
 Once we stop judging our environment and everything in it, we can begin integrating with it. That’s just another way of describing the transition from childhood to adulthood. It’s not about goodness or badness, but is-ness. All judgment is fallacious. It bespeaks an eyes-closed perspective, which, of course, is no perspective at all. <br/>
 _-Jedvaita: The Way the World Unfolds_
 
 ##
-
 
 [Gangsta’s Paradise](https://video.search.yahoo.com/search/video?fr=mcafee&p=youtube+gangstas+paradise+videos+full&type=E210US105G0#id=1&vid=641ef5cfe65484f0bbc2c4e5c87be8eb&action=click) <br/>
 Coolio <br/>
