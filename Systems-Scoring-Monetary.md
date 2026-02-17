@@ -1,4 +1,13 @@
-<!-- # Quantitative Scoring Model: Monetary Order Indicators -->
+
+
+
+
+
+
+
+
+
+# Quantitative Scoring Model: Monetary Order Indicators
 ## Classifying a Country’s Monetary System in Practice
 
 This document defines a **quantitative scoring model** for a country’s **Monetary Order** — how money is issued, trusted, transmitted, and stabilized in reality.
@@ -273,7 +282,7 @@ Compute:
 A monetary order is defined by trust, discipline, and transmission.
 This scoring model quantifies those foundations.
 
-
+-->
 
 ## 
 
