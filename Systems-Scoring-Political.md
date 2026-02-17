@@ -1,4 +1,13 @@
-<!-- # Quantitative Scoring Model: Classifying a Country’s Actual Political System -->
+
+
+
+ 
+ 
+
+
+
+ 
+ # Quantitative Scoring Model: Classifying a Country’s Actual Political System
 ## A Practical, Data-Driven Framework
 
 This document converts the “actual political system diagnostics” into a **scoring model**.  
@@ -297,7 +306,7 @@ This model can be populated from:
 
 > **A country’s political system is defined by what happens when power is challenged.**  
 This scoring model quantifies that reality across measurable dimensions.
-
+-->
 
 ## 
 
