@@ -53,11 +53,11 @@ File Name: human_survival_needs_framework_v1.md
 
 Complete Exact Prompt:
 
-Create a structured Markdown document listing human survival needs ranked from most inelastic (most immediately life-critical) to most elastic (least immediately life-critical), based on physiological criteria of what causes death.  
-Order needs from most critical to least critical.  
-Include transportation, self-defense, trade, and work in their correct systemic survival categories.  
-Include columns: Order Number, Type (Elastic or Inelastic), Need Name, and Approximate Time Before Death if completely absent.  
-Provide high-level educational estimates only (no procedural detail or optimization).  
+Create a structured Markdown document listing human survival needs ranked from most inelastic (most immediately life-critical) to most elastic (least immediately life-critical), based on physiological criteria of what causes death.
+Order needs from most critical to least critical.
+Include transportation, self-defense, trade, and work in their correct systemic survival categories.
+Include columns: Order Number, Type (Elastic or Inelastic), Need Name, and Approximate Time Before Death if completely absent.
+Provide high-level educational estimates only (no procedural detail or optimization).
 
 If you do a search for facts or data, list all the sources in a section. If there are any sources with links, create a second section showing the sources and the links.
 
