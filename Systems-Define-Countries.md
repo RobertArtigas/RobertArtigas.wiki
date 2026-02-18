@@ -1,9 +1,3 @@
-# Prompt to Recreate: Global Reference — Countries by Political and Economic Systems
-
-Use this prompt to recreate the document **exactly** (content, headings, and table formatting) using the **same data** shown below.
-
-Create a document titled:
-
 # Global Reference: Countries by Political and Economic Systems
 
 All entries are ISO 3166-1 alpha-2 official codes. Political and economic systems are assigned using the provided **Systems Define Political** and **Systems Define Economic** definitions.
