@@ -792,8 +792,6 @@ All entries are ISO 3166-1 alpha-2 official codes. Political and economic system
 
 ---
 
--->
-
 ## 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
