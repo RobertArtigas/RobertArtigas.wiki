@@ -605,3 +605,57 @@ We are the architects of our situation. <br/>
 _Simon Sinek_ <br/>
 
 ##
+
+[Crawling in the Dark](https://www.youtube.com/watch?v=V_OfwOmtzv0) <br/>
+Colm R. McGuinness <br/>
+ <br/>
+[Verse 1] <br/>
+An age that was golden at the edge of collapse <br/>
+Messengers of the father, corrupted and trapped <br/>
+Abandoned through slumber, a time of such grief <br/>
+People cry out for mercy, but they shall not receive <br/>
+ <br/>
+[Pre-Chorus] <br/>
+Under the reign of an unfit king <br/>
+The start of a new dark age now begins <br/>
+Save us from apocalyptic sin <br/>
+Now deliver us <br/>
+ <br/>
+[Chorus] <br/>
+Deliver us now <br/>
+From the schism of faith <br/>
+Those who bow to the maker <br/>
+And who follow the wraith <br/>
+We'rе slipping away <br/>
+And turning to dust <br/>
+Tell me you'll stay <br/>
+Beforе we crumble to rust <br/>
+Death and decay <br/>
+Until you're crawling in the dark <br/>
+ <br/>
+[Verse 2] <br/>
+Claw your way to the surface at the start of an age <br/>
+Killing for bloodsport, a sentinel slave <br/>
+Sent to the frontline, an endless crusade <br/>
+An unholy war against a timeless rage <br/>
+ <br/>
+[Pre-Chorus] <br/>
+Under the reign of an unfit king <br/>
+The start of a new dark age now begins <br/>
+Save us from apocalyptic sin <br/>
+Now deliver us <br/>
+ <br/>
+[Chorus] <br/>
+Deliver them <br/>
+To the end they deserve <br/>
+Watch them beg for forgiveness <br/>
+As they all burn <br/>
+We're slipping away <br/>
+And turning to dust <br/>
+Tell me you'll stay <br/>
+Before we crumble to rust <br/>
+Death and decay <br/>
+Until you're crawling in the dark <br/>
+ <br/>
+
+##
