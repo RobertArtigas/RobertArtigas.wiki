@@ -334,17 +334,6 @@ All entries are ISO 3166-1 alpha-2 official codes. Political and economic system
 
 ---
 
-Output requirements:
-- Use only raw GitHub-Flavored Markdown pipe tables with alignment rows.
-- No conversion tools.
-- Do not use any triple backticks, code fences, or fenced blocks.
-- No ASCII tables.
-- Do not use raw HTML blocks and Pandoc extensions.
-- Output must be plain Markdown only. Write the .md file as plain text.
-- If you do a search for facts or data, list all the sources in a section titled **## Sources**.
-- If there are any sources with links, create a second section titled **## Sources and Links** showing those sources and links. If there are no sources with links, do not output that section.
-- Maintain a neutral analytical tone. Do not cite external sources in the main body.
-
 <!--
 Versioning (hidden)
 - Version: 1
