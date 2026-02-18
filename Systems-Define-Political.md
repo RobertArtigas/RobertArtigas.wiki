@@ -588,3 +588,73 @@ They combine structural forms (federal/unitary), power sources (democratic/autho
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+
+[Repent](https://www.youtube.com/watch?v=SeIPgSs-tls&list=RDSeIPgSs-tls&start_radio=1) <br/>
+Colm R. McGuinness <br/>
+Warhammer40K <br/>
+ <br/>
+[Verse 1] <br/>
+In these ruined halls <br/>
+But one we shall serve <br/>
+Repent, for tomorrow you die <br/>
+ <br/>
+Redemption for all <br/>
+But few shall deserve <br/>
+We purge all the ones who defy <br/>
+ <br/>
+[Pre-chorus] <br/>
+The first order in his name <br/>
+An unforgiven shame <br/>
+The embers of Caliban’s flame <br/>
+ <br/>
+[Chorus] <br/>
+Repent for the fallen ones <br/>
+We’re sent to avenge the sons <br/>
+Of lions, the damned, for their sins we atone <br/>
+Lament for the brotherhood <br/>
+We’ve spent our weight in blood <br/>
+We cling to the remnants of hope and our home <br/>
+ <br/>
+[Verse 2] <br/>
+Our treacherous kin <br/>
+Their blood shall be spilt <br/>
+For casting us into despair <br/>
+The burden of duty <br/>
+Outweighs all our guilt <br/>
+They must carry their own lion’s share <br/>
+ <br/>
+[Pre-chorus] <br/>
+The first order in his name <br/>
+An unforgiven shame <br/>
+The embers of Caliban’s flame <br/>
+ <br/>
+[Chorus] <br/>
+Repent for the fallen ones <br/>
+We’re sent to avenge the sons <br/>
+Of lions, the damned, for their sins we atone <br/>
+Lament for the brotherhood <br/>
+We’ve spent our weight in blood <br/>
+We cling to the remnants of hope and our home <br/>
+ <br/>
+[Bridge] <br/>
+We do not forgive <br/>
+We do not forget <br/>
+To pay for their crimes <br/>
+We must claim their debt <br/>
+ <br/>
+From the depths of the rock <br/>
+To the stars we beset <br/>
+To hunt them all down <br/>
+They all must <br/>
+ <br/>
+[Chorus] <br/>
+Repent for the fallen ones <br/>
+We’re sent to avenge the sons <br/>
+Of lions, the damned, for their sins we atone <br/>
+Lament for the brotherhood <br/>
+We’ve spent our weight in blood <br/>
+We cling to the remnants of hope and our home <br/>
+ <br/>
+
+##
