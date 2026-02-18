@@ -823,7 +823,7 @@ Is Tiggers are wonderful things <br/>
 Their tops are made out of rubber <br/>
 Their bottoms are made out of springs <br/>
  <br/>
-They're bouncy, trouncy, flouncy, pumpy <br/>
+They're bouncy, trouncy, flouncy, pouncy <br/>
 Fun, fun, fun, fun, FUN! <br/>
 But the most wonderful thing about Tiggers <br/>
 Is I'm the only one <br/>
