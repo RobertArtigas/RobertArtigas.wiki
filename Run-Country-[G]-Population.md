@@ -206,3 +206,50 @@ Create a MD file with the internal file name to download.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+[Death by Chain](https://www.youtube.com/watch?v=1hNnvSMuVg4) <br/>
+Colm R. McGuinness <br/>
+Warhammer40k <br/>
+ <br/>
+[Verse 1] <br/>
+Forgotten sons, but loyal still <br/>
+Answer the most brutal will <br/>
+No glory gained, no names remain <br/>
+Their hands stay clean while ours are stained <br/>
+ <br/>
+[Pre-Chorus] <br/>
+Our Chainfists rev, our bolters ring <br/>
+The void remembers everything <br/>
+ <br/>
+[Chorus] <br/>
+Death by chain <br/>
+Bound here together <br/>
+A debt is claimed <br/>
+The void still remembers <br/>
+ <br/>
+[Verse 2] <br/>
+No warning shots, no lives escape <br/>
+Everything is in close range <br/>
+So purge their ships and claim the debt <br/>
+The ledger's written all in red <br/>
+ <br/>
+[Pre-Chorus] <br/>
+So brave the void and chaos lands <br/>
+The walking massacre demands <br/>
+ <br/>
+[Chorus] <br/>
+Death by chain <br/>
+Bound here together <br/>
+A debt is claimed <br/>
+The void still remembers <br/>
+ <br/>
+[Instrumental Break] <br/>
+ <br/>
+[Chorus] <br/>
+Death by chain <br/>
+Bound here together <br/>
+A debt is claimed <br/>
+The void still remembers <br/>
+ <br/>
+
+##
