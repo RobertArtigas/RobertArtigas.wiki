@@ -789,3 +789,47 @@ All entries are ISO 3166-1 alpha-2 official codes. Political and economic system
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+[The Wonderful Thing About Tiggers](https://video.search.yahoo.com/search/video?fr=mcafee&p=youtube+tigger+song&type=E210US105G0#id=4&vid=b5aaa16a4bd7097f0c8af931c038b89d&action=view) <br/>
+Lyrics from The Many Adventures of Winnie the Pooh <br/>
+ <br/>
+The wonderful thing about Tiggers <br/>
+Is Tiggers are wonderful things <br/>
+Their tops are made out of rubber <br/>
+Their bottoms are made out of springs <br/>
+ <br/>
+They're bouncy, trouncy, flouncy, pouncy <br/>
+Fun, fun, fun, fun, FUN! <br/>
+But the most wonderful thing about Tiggers <br/>
+Is I'm the only one <br/>
+ <br/>
+The wonderful thing about Tiggers <br/>
+Is Tiggers are marvelous chaps <br/>
+They're loaded with vim and with vigor <br/>
+They love to leap in your laps <br/>
+ <br/>
+They're jumpy, bumpy, clumpy, pumpy <br/>
+Fun, fun, fun, fun, FUN! <br/>
+But the most wonderful thing about Tiggers <br/>
+Is I'm the only one <br/>
+ <br/>
+Tiggers are cuddly fellas <br/>
+Tiggers are awfully sweet <br/>
+Everyone elses is jealous <br/>
+That's why I repeat and repeat <br/>
+ <br/>
+The wonderful thing about Tiggers <br/>
+Is Tiggers are wonderful things <br/>
+Their tops are made out of rubber <br/>
+Their bottoms are made out of springs <br/>
+ <br/>
+They're bouncy, trouncy, flouncy, pumpy <br/>
+Fun, fun, fun, fun, FUN! <br/>
+But the most wonderful thing about Tiggers <br/>
+Is I'm the only one <br/>
+ <br/>
+I'm the only one <br/>
+ <br/>
+Composed by Richard M. Sherman and Robert B. Sherman <br/>
+Performed by Paul Winchell as Tigger <br/>
+ <br/>
