@@ -39,6 +39,8 @@
 | Employment by Race/Ethnicity | Employment distribution by race and ethnicity. | CPS | Used for equity and disparity analysis. |
 | Employment by Geographic Area (State, Metro, County) | Employment and unemployment statistics by location. | LAUS / QCEW | LAUS for unemployment rates; QCEW for payroll counts. |
 | Business Establishments and Employment Counts | Establishment counts and associated employment totals. | QCEW / BED | QCEW for level; BED for dynamic changes. |
+| | | | |
+| Business Establishments and Employment Counts | Establishment counts and associated employment totals. | QCEW / BED | QCEW for level; BED for dynamic changes. |
 
 ---
 
