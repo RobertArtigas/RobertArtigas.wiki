@@ -40,7 +40,7 @@
 | Employment by Geographic Area (State, Metro, County) | Employment and unemployment statistics by location. | LAUS / QCEW | LAUS for unemployment rates; QCEW for payroll counts. |
 | Business Establishments and Employment Counts | Establishment counts and associated employment totals. | QCEW / BED | QCEW for level; BED for dynamic changes. |
 | | | | |
-| Over Employed | More Hours than are wanted | | Salaried individual working overtime hours and not being paid for overtime hours. |
+| Over Employed | More Hours than are wanted | | Salaried or hourly individual working overtime hours and not being paid for overtime hours. |
 | Under Employed | Less Hours than are wanted | | Individual not working enough hours. |
 | GIG Employed | Unknown number of hours| | Working job based on service paid when you complete job. |
 | Household Employed | Unknown number of hours | | Not paid for the hours worked. |
