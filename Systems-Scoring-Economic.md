@@ -765,3 +765,56 @@ This scoring model quantifies those realities.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+[Vecna Song](https://www.youtube.com/watch?v=UC7Pz8_1FHE) <br/>
+Colm R. McGuinness <br/>
+ <br/>
+[Verse 1] <br/>
+I'd like to say I started out the same as you, well <br/>
+I clawed my way out 'stead of digging my own grave <br/>
+Forbidden knowledge, undead conquest seeking truth, yeah <br/>
+That's far beyond the asparations of a slave <br/>
+ <br/>
+[Pre-Chorus] <br/>
+Ain't it tragic what dark magic can paint me as <br/>
+A lich, a monster, but divine all the same <br/>
+ <br/>
+[Chorus] <br/>
+Don't ask for forgiveness, it's gone <br/>
+You think that you're more than a pawn <br/>
+Remember I've seen your thoughts <br/>
+We both know that you've lost <br/>
+Did more than bite the hand that feeds, you tore it off <br/>
+ <br/>
+[Verse 2] <br/>
+I'll keep my only eye on you, my little drone, yeah <br/>
+You think I came this far that now I'd try to change? <br/>
+I'm truly flattered, my soul matters to you so, child <br/>
+It ain't that deep, I'm not some lamb for you to save <br/>
+ <br/>
+[Pre-Chorus] <br/>
+You little coward, yeah, those powers are bound to me <br/>
+It's by design, you know there's levels to this game <br/>
+ <br/>
+[Chorus] <br/>
+Don't ask for forgiveness, it's gone <br/>
+You think that you're more than a pawn <br/>
+Remember I've seen your thoughts <br/>
+We both know that you've lost <br/>
+Did more than bite the hand that feeds, you tore it off <br/>
+ <br/>
+[Bridge] <br/>
+The clock is chiming, all the debt must be collected <br/>
+You took a pound of flesh, and I shall do the same <br/>
+Eye for an eye, hand for a hand, another lesson <br/>
+To pick your battles and which gods that you betray <br/>
+ <br/>
+[Chorus] <br/>
+Don't ask for forgiveness, it's gone <br/>
+You think that you're more than a pawn <br/>
+Remember I've seen your thoughts <br/>
+We both know that you've lost <br/>
+Did more than bite the hand that feeds, you tore it off <br/>
+ <br/>
+
+##
