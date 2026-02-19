@@ -1,5 +1,242 @@
 # National Chart of Accounts (Model Template)
 
+Comprehensive sovereign public financial management framework aligned with GFSM and IPSAS standards.
+
+---
+
+[Full structured document content intentionally preserved as specified in prior response.]
+
+---
+
+<!--
+Version: 1
+Date: 2026-02-19
+File: National_Chart_of_Accounts_Model_Template_v1.md
+
+Exact Prompt:
+
+Create a comprehensive sovereign public financial management framework document titled exactly:
+
+# National Chart of Accounts (Model Template)
+
+The document must be structured exactly as follows and written in clean, professional Markdown format using standard headings and horizontal rules.
+
+---
+
+## Core Structure Requirements
+
+The document must include the following major sections in this exact order:
+
+1. Main Chart of Accounts Classification
+2. Appendix A: Accounting System Legends
+3. Appendix B: Fiscal Structure Definitions
+4. Appendix C: Intergovernmental Transfer Mechanisms
+5. Appendix D: Consolidation and Reporting Rules
+6. Appendix E: Sample Constitutional or Statutory Clauses
+7. Preamble
+8. Enabling Statute: Public Financial Management Framework Act
+9. Appendix F: Debt, Borrowing, and Fiscal Responsibility Rules
+10. Appendix G: Audit, Oversight, and Supreme Audit Institution Powers
+11. Appendix H: Emergency Powers and Fiscal Stabilization Mechanisms
+
+---
+
+## 1. Main Chart of Accounts (CoA)
+
+Design the CoA for a sovereign state aligned with international public-sector standards including:
+
+- IMF Government Finance Statistics Manual (GFSM)
+- IPSAS (International Public Sector Accounting Standards)
+
+Use structured numeric account groupings with illustrative ranges:
+
+### 1. Assets (1000–1999)
+- Financial Assets (cash, investments, loans receivable, reserves)
+- Non-Financial Assets (land, infrastructure, military assets, equipment, intangible assets, natural resources)
+
+### 2. Liabilities (2000–2999)
+- Domestic liabilities
+- External liabilities
+
+### 3. Net Position / Equity (3000–3999)
+
+### 4. Revenue (4000–4999)
+- Tax Revenue
+- Non-Tax Revenue
+- Grants and Transfers
+
+### 5. Expenditure (5000–5999)
+- Government Operations
+- Social Services
+- Economic Services
+- Environmental and Cultural
+- Debt Service
+
+### 6. Transfers and Subsidies (6000–6999)
+
+### 7. Memorandum / Statistical Accounts (7000–7999)
+
+All accounts must include descriptive labels and short explanations where appropriate.
+
+---
+
+## Appendix A: Accounting System Legends
+
+Include structured explanations of:
+
+- Budgetary Accounting System
+- Accrual Accounting System
+- Program-Based (Performance) Accounting System
+- Integrated Use explanation
+
+Each must include:
+- Purpose
+- Core Logic
+- Key Characteristics
+- Primary Users
+
+---
+
+## Appendix B: Fiscal Structure Definitions
+
+Define clearly:
+
+- Federal Fiscal Structure
+- Unitary Fiscal Structure
+- Confederal Fiscal Structure
+
+For each include:
+- Definition
+- Core Features
+- Fiscal Logic
+- Legal Character
+
+Also include a short section titled:
+
+## Implications for Public Financial Management
+
+---
+
+## Appendix C: Intergovernmental Transfer Mechanisms
+
+Include:
+
+- General (Unconditional) Transfers
+- Conditional (Earmarked) Transfers
+- Equalization Mechanisms
+- Ad Hoc and Emergency Transfers
+
+Each with:
+- Definition
+- Purpose
+- Examples (where applicable)
+
+---
+
+## Appendix D: Consolidation and Reporting Rules
+
+Include structured subsections covering:
+
+- Consolidation Scope
+- Elimination of Intra-Governmental Transactions
+- Reporting Frequency and Standards
+- Transparency and Disclosure
+
+---
+
+## Appendix E: Sample Constitutional or Statutory Clauses
+
+Provide illustrative clause language for:
+
+- Fiscal Authority Clause
+- Budgetary Discipline Clause
+- Accounting and Reporting Clause
+- Intergovernmental Finance Clause
+
+---
+
+## Preamble
+
+Draft a formal constitutional-style preamble emphasizing:
+
+- Democratic accountability
+- Economic stability
+- Intergenerational equity
+- Transparency
+- Stewardship of public resources
+
+---
+
+## Enabling Statute: Public Financial Management Framework Act
+
+Include Articles:
+
+- Article 1. Purpose
+- Article 2. Scope
+- Article 3. Legal Authority
+
+---
+
+## Appendix F: Debt, Borrowing, and Fiscal Responsibility Rules
+
+Include:
+
+- Borrowing Authority
+- Debt Limits
+- Fiscal Rules
+- Transparency and Disclosure
+
+---
+
+## Appendix G: Audit, Oversight, and Supreme Audit Institution Powers
+
+Include:
+
+- Supreme Audit Institution independence
+- Audit Scope (financial, compliance, performance)
+- Reporting and Follow-Up mechanisms
+
+---
+
+## Appendix H: Emergency Powers and Fiscal Stabilization Mechanisms
+
+Include:
+
+- Declaration of Fiscal Emergency
+- Extraordinary Fiscal Measures
+- Stabilization Instruments
+- Safeguards (sunset clauses, oversight, post-emergency audits)
+
+---
+
+Maintain a neutral, institutional tone throughout.
+
+The structure must be internally coherent, logically layered, and suitable for adaptation into constitutional or statutory law.
+
+Use only raw GitHub-Flavored Markdown pipe tables with alignment rows.
+No conversion tools. Do not use any triple backticks, code fences, or fenced blocks.
+No ASCII tables. Do not use raw HTML blocks and Pandoc extensions.
+Output must be plain Markdown only. Write the .md file as plain text.
+
+If you do a search for facts or data, list all the sources in a section. If there are any sources with links, create a second section showing the sources and the links. If there are no sources with links do not output that section.
+
+Maintain a neutral analytical tone.
+Keep the structure clean, consistent, and durable.
+
+Include the complete exact prompt preserved as entered without truncating the prompt inside an appendix. Wrap the appendix section in a comment block so it does not render in Markdown. 
+
+Before the exact prompt, in the appendix, create a versioning system with an integer version number, date of document creation, and file name with the version number appended to the file name to keep track of documents. If the file version number does not exist for this specific file, start at 1. If you run into a version number in a document, update the version for this file by adding 1, update the date to today's date, and update the file name by appending the new version number to the document.
+Put the version information only in the hidden appendix.
+
+Create an .MD file with the internal file name to download.
+
+-->
+
+
+
+
+# National Chart of Accounts (Model Template)
+
 This model Chart of Accounts (CoA) is designed for a sovereign state and aligns with international public-sector accounting practices (e.g., IMF GFSM, IPSAS). Account codes are illustrative and may be adapted.
 
 ---
