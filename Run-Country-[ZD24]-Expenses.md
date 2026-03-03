@@ -66,7 +66,7 @@ This statement presents a **program-level** breakdown of federal spending using 
 ### Extraction notes
 
 - The FY 2024 values were taken from worksheet `hist03z1` (Table 3.1) in the OMB Historical Tables workbook.
-- Amounts are already reported in **millions of dollars** in the source; they are presented here with **two-decimal rounding** for consistency across statements.
+- Amounts are already reported in **millions of dollars** in the source.
 
 
 
