@@ -20,54 +20,54 @@ Ask these **quietly, one at a time**, and visibly act on what you hear.
 
 ## Expectations & Gaps
 
- * What did you expect that didn't happen?
- * What did you expect to work differently?
- * What did you expect to be obvious that wasn't?
- * What felt inconsistent with the rest?
- * What surprised you, good or bad?
+* What did you expect that didn't happen?
+* What did you expect to work differently?
+* What did you expect to be obvious that wasn't?
+* What felt inconsistent with the rest?
+* What surprised you, good or bad?
 
 ---
 
 ## Clarity & Confidence
 
- * What felt unclear, even briefly?
- * Where did you hesitate or second-guess yourself?
- * What made you stop and think, "Am I doing this right?"
- * What did you have to double-check?
- * What felt fragile or easy to mess up?
- * What did you have to figure out on your own?
+* What felt unclear, even briefly?
+* Where did you hesitate or second-guess yourself?
+* What made you stop and think, "Am I doing this right?"
+* What did you have to double-check?
+* What felt fragile or easy to mess up?
+* What did you have to figure out on your own?
 
 ---
 
 ## Time & Effort
 
- * What would have saved you time today?
- * What took longer than you planned?
- * What almost made you reach out for help?
- * What did you ignore because it didn't feel worth dealing with?
+* What would have saved you time today?
+* What took longer than you planned?
+* What almost made you reach out for help?
+* What did you ignore because it didn't feel worth dealing with?
 
 ---
 
 ## Intelligence & Anticipation
 
- * What did you wish the software already knew?
+* What did you wish the software already knew?
 
 ---
 
 ## Ownership & Perspective
 
- * What would you change if you were in our seat?
- * What would you warn a coworker about before they tried this?
+* What would you change if you were in our seat?
+* What would you warn a coworker about before they tried this?
 
 ---
 
 ## Strengths & Signals to Amplify
 
- * What part worked better than you expected?
- * What did you trust immediately?
- * What earned your confidence today?
- * What would make tomorrow's use smoother?
- * What would you miss most if this disappeared tomorrow?
+* What part worked better than you expected?
+* What did you trust immediately?
+* What earned your confidence today?
+* What would make tomorrow's use smoother?
+* What would you miss most if this disappeared tomorrow?
 
 ---
 
