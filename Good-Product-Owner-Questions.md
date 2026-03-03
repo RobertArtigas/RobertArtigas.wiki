@@ -51,7 +51,8 @@ Ask these **quietly, one at a time**, and visibly act on what you hear.
 ## Intelligence & Anticipation
 
 * What did you wish the software already knew?
-* How would the software acquire that knowledge?
+* Where would the software acquire that knowledge?
+* What additional resources were needed?
 
 ---
 
