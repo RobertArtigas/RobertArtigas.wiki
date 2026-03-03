@@ -20,11 +20,11 @@ Ask these **quietly, one at a time**, and visibly act on what you hear.
 
 ## Expectations & Gaps
 
-8.  What did you expect that didn't happen?
-9.  What did you expect to work differently?
-10. What did you expect to be obvious that wasn't?
-11. What felt inconsistent with the rest?
-12. What surprised you --- good or bad?
+ * What did you expect that didn't happen?
+ * What did you expect to work differently?
+ * What did you expect to be obvious that wasn't?
+ * What felt inconsistent with the rest?
+ * What surprised you, good or bad?
 
 ------------------------------------------------------------------------
 
