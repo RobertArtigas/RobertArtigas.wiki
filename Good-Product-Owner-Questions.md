@@ -4,7 +4,7 @@ Thoughtful questions uncover friction, rebuild trust, and surface real
 signal.\
 Ask these **quietly, one at a time**, and visibly act on what you hear.
 
-------------------------------------------------------------------------
+---
 
 ## Friction & Frustration
 
@@ -16,7 +16,7 @@ Ask these **quietly, one at a time**, and visibly act on what you hear.
  * What broke your flow?
  * Where did you lose momentum?
 
-------------------------------------------------------------------------
+---
 
 ## Expectations & Gaps
 
@@ -26,50 +26,50 @@ Ask these **quietly, one at a time**, and visibly act on what you hear.
  * What felt inconsistent with the rest?
  * What surprised you, good or bad?
 
-------------------------------------------------------------------------
+---
 
 ## Clarity & Confidence
 
-13. What felt unclear, even briefly?
-14. Where did you hesitate or second-guess yourself?
-15. What made you stop and think, "Am I doing this right?"
-16. What did you have to double-check?
-17. What felt fragile or easy to mess up?
-18. What did you have to figure out on your own?
+ * What felt unclear, even briefly?
+ * Where did you hesitate or second-guess yourself?
+ * What made you stop and think, "Am I doing this right?"
+ * What did you have to double-check?
+ * What felt fragile or easy to mess up?
+ * What did you have to figure out on your own?
 
-------------------------------------------------------------------------
+---
 
 ## Time & Effort
 
-19. What would have saved you time today?
-20. What took longer than you planned?
-21. What almost made you reach out for help?
-22. What did you ignore because it didn't feel worth dealing with?
+ * What would have saved you time today?
+ * What took longer than you planned?
+ * What almost made you reach out for help?
+ * What did you ignore because it didn't feel worth dealing with?
 
-------------------------------------------------------------------------
+---
 
 ## Intelligence & Anticipation
 
-23. What did you wish the software already knew?
+ * What did you wish the software already knew?
 
-------------------------------------------------------------------------
+---
 
 ## Ownership & Perspective
 
-24. What would you change if you were in our seat?
-25. What would you warn a coworker about before they tried this?
+ * What would you change if you were in our seat?
+ * What would you warn a coworker about before they tried this?
 
-------------------------------------------------------------------------
+---
 
 ## Strengths & Signals to Amplify
 
-26. What part worked better than you expected?
-27. What did you trust immediately?
-28. What earned your confidence today?
-29. What would make tomorrow's use smoother?
-30. What would you miss most if this disappeared tomorrow?
+ * What part worked better than you expected?
+ * What did you trust immediately?
+ * What earned your confidence today?
+ * What would make tomorrow's use smoother?
+ * What would you miss most if this disappeared tomorrow?
 
-------------------------------------------------------------------------
+---
 
 If you ask these deliberately and visibly act on even a few answers, you rebuild the signal quickly.
 
