@@ -8,13 +8,13 @@ Ask these **quietly, one at a time**, and visibly act on what you hear.
 
 ## Friction & Frustration
 
- * What almost made this frustrating?
- * What part felt slower than it should have?
-3.  What felt harder than the outcome justified?
-4.  What felt like extra work?
-5.  What step felt unnecessary?
-6.  What broke your flow?
-7.  Where did you lose momentum?
+* What almost made this frustrating?
+* What part felt slower than it should have?
+* What felt harder than the outcome justified?
+* What felt like extra work?
+* What step felt unnecessary?
+* What broke your flow?
+* Where did you lose momentum?
 
 ------------------------------------------------------------------------
 
