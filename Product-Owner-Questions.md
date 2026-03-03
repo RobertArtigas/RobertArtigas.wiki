@@ -8,7 +8,7 @@ Ask these **quietly, one at a time**, and visibly act on what you hear.
 
 ## Friction & Frustration
 
-1.  What almost made this frustrating?
+ *  What almost made this frustrating?
 2.  What part felt slower than it should have?
 3.  What felt harder than the outcome justified?
 4.  What felt like extra work?
@@ -71,16 +71,9 @@ Ask these **quietly, one at a time**, and visibly act on what you hear.
 
 ------------------------------------------------------------------------
 
-If you ask these deliberately, and visibly act on even a few answers
----\
-you rebuild signal quickly.
+If you ask these deliberately and visibly act on even a few answers, you rebuild the signal quickly.
 
 This is the opposite of drive‑thru feedback.
-
-
-
-
-
 
 ##
 
