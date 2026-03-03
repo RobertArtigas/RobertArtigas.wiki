@@ -8,7 +8,7 @@ Ask these **quietly, one at a time**, and visibly act on what you hear.
 
 ## Friction & Frustration
 
- *  What almost made this frustrating?
+  * What almost made this frustrating?
 2.  What part felt slower than it should have?
 3.  What felt harder than the outcome justified?
 4.  What felt like extra work?
