@@ -86,3 +86,14 @@ This is the opposite of drive‑thru feedback.
 
 ##
 ###
+
+Toyota discovered that the cost of not fixing problems immediately is enormous... <br/>
+from The Leader's Guide to Radical Management—_Stephen Denning_
+
+
+##
+
+We have all the time in the world, and not a moment to lose. <br/>
+_Dr. David Wolf_
+
+##
