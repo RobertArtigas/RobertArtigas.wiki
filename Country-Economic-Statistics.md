@@ -594,6 +594,7 @@ A country should ensure:
 Crazy — a nonscientific term meaning that the person to whom one applies that label has a world picture differing from the accepted one. <br/>
 _Robert A. Heinlein_ <br/>
 
+##
 
 Politics have no relation to morals. <br/>
 _Niccolo Machiavelli_ <br/>
