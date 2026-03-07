@@ -97,3 +97,52 @@ We have all the time in the world, and not a moment to lose. <br/>
 _Dr. David Wolf_
 
 ##
+
+[My Love Will Never Die](https://www.youtube.com/watch?v=Jz28OYKlaLU) <br/>
+Claire Wyndham <br/>
+ <br/>
+[Chorus 1] <br/>
+My love, My love <br/>
+My fearless love <br/>
+I will not say goodbye <br/>
+Sea may rise <br/>
+Sky may fall <br/>
+My love will never die <br/>
+ <br/>
+[Chorus 2] <br/>
+Go on, go on <br/>
+Go bravely on into the blackest night <br/>
+ <br/>
+[Bridge] <br/>
+Ooh, ooh, ooh, oh <br/>
+Ooh, ooh, ooh, oh <br/>
+ <br/>
+[Chorus 3] <br/>
+My heart, my heart <br/>
+My drowning heart <br/>
+Oh, all the tears I've cried <br/>
+Oh, I may weep forevermore <br/>
+My love will never die <br/>
+ <br/>
+[Chorus 4] <br/>
+My love, my love <br/>
+My fearless love <br/>
+I will not say goodbye <br/>
+Sea may rise <br/>
+Sky may fall <br/>
+My love will never die <br/>
+ <br/>
+[Bridge] <br/>
+Ooh, ooh, ooh <br/>
+ <br/>
+[Reprise] <br/>
+Ah, ah, ah, ah <br/>
+Ah, ah, ah, ah <br/>
+ <br/>
+[Outro] <br/>
+Sea may rise <br/>
+Sky may fall <br/>
+My love will never die <br/>
+My love will never die <br/>
+ <br/>
+##
