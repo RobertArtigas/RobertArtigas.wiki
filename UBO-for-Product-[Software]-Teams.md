@@ -183,9 +183,62 @@ Use your product to drive traffic to other business areas, or use existing asset
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
-## 
+##
 ###
  
-**It is necessary to the success** of the dramatic dreamstate that we are both able-minded and unthinking -- meaning we _can_ think but don’t -- which is exactly the situation we find ourselves in. Anyone who does any actual thinking will instantly surpass all the philosophers, scientists, academics and sages who are firmly stuck in the dreamstate. Simply grasping/grokking the concept of nonduality at its simplest level beheads all the brainy-ass folk in a single stroke. How is this possible? Hell if I know. The only thing I can point to is the human cocktail.<BR/>
+**It is necessary to the success** of the dramatic dream state that we are both able-minded and unthinking — meaning we _can_ think but don’t — which is exactly the situation we find ourselves in. Anyone who does any actual thinking will instantly surpass all the philosophers, scientists, academics, and sages who are firmly stuck in the dream state. Simply grasping/grokking the concept of nonduality at its simplest level beheads all the brainy-ass folk in a single stroke. How is this possible? Hell if I know. The only thing I can point to is the human cocktail. <BR/>
 `The Human Cocktail - Jed McKenna`
+
+##
+
+[Wicked Game](https://www.youtube.com/watch?v=dVdbteQ5spY) <br/>
+Chris Isaak <br/>
+ <br/>
+[Pre-Chorus] <br/>
+The world was on fire, and no one could save me but you <br/>
+It's strange what desire will make foolish people do <br/>
+I never dreamed that I'd meet somebody like you <br/>
+And I never dreamed that I'd lose somebody like you <br/>
+ <br/>
+[Chorus] <br/>
+No, I don't wanna fall in love (This world is only gonna break your heart) <br/>
+No, I don't wanna fall in love (This world is only gonna break your heart) <br/>
+With you (With you) (This world is only gonna break your heart) <br/>
+ <br/>
+[Verse] <br/>
+What a wicked game to play <br/>
+To make me feel this way <br/>
+What a wicked thing to do <br/>
+To let me dream of you <br/>
+What a wicked thing to say <br/>
+You never felt this way <br/>
+What a wicked thing to do <br/>
+To make me dream of you <br/>
+ <br/>
+[Chorus]
+And I don't wanna fall in love (This world is only gonna break your heart) <br/>
+No, I don't wanna fall in love (This world is only gonna break your heart) <br/>
+With you <br/>
+ <br/>
+[Guitar Solo] <br/>
+ <br/>
+[Pre-Chorus] <br/>
+The world was on fire, and no one could save me but you <br/>
+It's strange what desire will make foolish people do <br/>
+I never dreamed that I'd love somebody like you <br/>
+And I never dreamed that I'd lose somebody like you <br/>
+ <br/>
+[Chorus] <br/>
+No, I don't wanna fall in love (This world is only gonna break your heart) <br/>
+No, I don't wanna fall in love (This world is only gonna break your heart) <br/>
+With you (With you) <br/>
+(This world is only gonna break your heart) <br/>
+No, I— (This world is only gonna break your heart) <br/>
+(This world is only gonna break your heart) <br/>
+ <br/>
+[Outro] <br/>
+Nobody loves no one <br/>
+ <br/>
+
+##
 ##
