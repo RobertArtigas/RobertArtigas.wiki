@@ -1,6 +1,6 @@
 # Universal Business Objectives (UBO) for Product Teams
 
-Universal Business Objectives (UBOs) help software product teams focus
+**U**niversal **B**usiness **O**bjectives (**UBO**s) help software product teams focus
 development on outcomes that matter most to customers and the business.\
 To maintain focus, product teams should select **no more than five
 objectives per quarter**, with **one or two being the ideal target**.
