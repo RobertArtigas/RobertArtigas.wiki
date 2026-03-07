@@ -117,7 +117,7 @@ The goal is not perfect code—it is *working software that can evolve safely*.
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
-## 
+##
 
 
 [Gangsta’s Paradise](https://www.youtube.com/watch?v=N44lUwwvNFs) <br/>
