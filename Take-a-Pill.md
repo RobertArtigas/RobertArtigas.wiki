@@ -3,7 +3,8 @@
 A Neutral Analytical Overview
 
 ## 1. Purpose and Scope
-This document provides a structured analytical description of a set of metaphorical “pill” concepts that appear in contemporary digital discourse.  
+This document provides a structured analytical description of a set of metaphorical “pill” concepts that appear in contemporary digital discourse.
+  
 The objective is to present these concepts in a neutral and systematic format suitable for institutional analysis, policy review, or adaptation into legal or governance frameworks if necessary.
 
 The terminology originates from popular culture and has evolved into shorthand labels for different interpretive perspectives regarding knowledge, institutions, and social systems.
