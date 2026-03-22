@@ -18,19 +18,9 @@ Think of it as a **real-time ground-truth layer** that complements hard data suc
 
 ## Beige Book Release Schedule and Links
 
-The Federal Reserve publishes the Beige Book **8 times per year**. Each report is accessible from the official page above. Below is a structured table representing the typical annual release cycle with direct navigation links.
+The Federal Reserve publishes the Beige Book **8 times per year**.
 
-| Report # | Typical Timing | Description | Link |
-|:--|:--|:--|:--|
-| 1 | January | Early-year economic conditions | https://www.federalreserve.gov/monetarypolicy/beigebook202601-summary.htm |
-| 2 | March | Pre-spring economic update | https://www.federalreserve.gov/monetarypolicy/beigebook202602-summary.htm |
-| 3 | April | Early Q2 conditions | https://www.federalreserve.gov/monetarypolicy/beigebook.htm |
-| 4 | June | Mid-year economic snapshot | https://www.federalreserve.gov/monetarypolicy/beigebook.htm |
-| 5 | July | Early summer update | https://www.federalreserve.gov/monetarypolicy/beigebook.htm |
-| 6 | September | Late summer / pre-fall conditions | https://www.federalreserve.gov/monetarypolicy/beigebook.htm |
-| 7 | October | Early Q4 conditions | https://www.federalreserve.gov/monetarypolicy/beigebook.htm |
-| 8 | December | Year-end economic summary | https://www.federalreserve.gov/monetarypolicy/beigebook.htm |
-
+[2026](https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm)
 
 ## Notes on Access
 
@@ -38,7 +28,6 @@ The Federal Reserve publishes the Beige Book **8 times per year**. Each report i
 - Individual reports are listed chronologically on that page.
 - Reports are typically labeled by **release date**, not by number.
 - Historical archives are available going back multiple decades.
-
 
 ## Structure of Each Beige Book Report
 
