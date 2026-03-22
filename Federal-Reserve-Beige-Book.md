@@ -13,6 +13,9 @@ Here is how it works.
 
 Think of it as a **real-time ground-truth layer** that complements hard data such as GDP or CPI.
 
+---
+
+
 ## Beige Book Release Schedule and Links
 
 The Federal Reserve publishes the Beige Book **8 times per year**. Each report is accessible from the official page above. Below is a structured table representing the typical annual release cycle with direct navigation links.
@@ -28,7 +31,6 @@ The Federal Reserve publishes the Beige Book **8 times per year**. Each report i
 | 7 | October | Early Q4 conditions | https://www.federalreserve.gov/monetarypolicy/beigebook.htm |
 | 8 | December | Year-end economic summary | https://www.federalreserve.gov/monetarypolicy/beigebook.htm |
 
----
 
 ## Notes on Access
 
@@ -37,7 +39,6 @@ The Federal Reserve publishes the Beige Book **8 times per year**. Each report i
 - Reports are typically labeled by **release date**, not by number.
 - Historical archives are available going back multiple decades.
 
----
 
 ## Structure of Each Beige Book Report
 
@@ -51,8 +52,6 @@ Each report includes:
 | Tone | Qualitative narrative (expansion, flat, contraction) |
 
 ---
-
-
 
 
 ## Primary Data Sources
