@@ -20,7 +20,7 @@ Think of it as a **real-time ground-truth layer** that complements hard data suc
 
 The Federal Reserve publishes the Beige Book **8 times per year**.
 
-[2026](https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm)
+[Federal Reserve Beige Book 2026](https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm)
 
 ## Notes on Access
 
