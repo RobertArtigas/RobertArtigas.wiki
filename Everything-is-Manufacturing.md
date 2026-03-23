@@ -92,7 +92,7 @@ Internal file name: everything_is_manufacturing_v1.md
 
 Exact prompt preserved as entered:
 
-Create a piece of writing with the title "Everything is Manufacturing." Showing that all products and services in existence are created that way. Do research and use a software product and a software service as two examples. Show the manufacturing steps for both.     
+Create a piece of writing with the title "Everything is Manufacturing." Showing that all products and services in existence are created that way. Do research and use a software product and a software service as two examples. Show the manufacturing steps for both.
 
 Use only raw GitHub-Flavored Markdown pipe tables with alignment rows.
 No conversion tools. Do not use any triple backticks, code fences, or fenced blocks.
