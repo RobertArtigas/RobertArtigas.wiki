@@ -67,7 +67,7 @@ A software service is continuously produced and delivered through ongoing operat
 
 ## Analytical Conclusion
 
-Manufacturing is a generalized concept describing structured transformation systems. All economic output—whether product or service—follows a repeatable sequence of design, transformation, validation, and delivery. The distinction between manufacturing and services reflects differences in delivery method, not underlying process.
+Manufacturing is a generalized concept describing structured transformation systems. All economic output, whether product or service, follows a repeatable sequence of design, transformation, validation, and delivery. The distinction between manufacturing and services reflects differences in delivery method, not underlying process.
 
 ## Sources
 
