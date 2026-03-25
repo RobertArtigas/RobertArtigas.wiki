@@ -80,3 +80,86 @@ Create an .MD file with the internal file name to download.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+[Will of Man](https://www.youtube.com/watch?v=j0pJAqvyKQg) <br/>
+Colm R. McGuinness <br/>
+ <br/>
+[Refrain] <br/>
+Sanctus <br/>
+Ignis <br/>
+Ferrum <br/>
+Machina <br/>
+Ritus <br/>
+Fides <br/>
+Praeda <br/>
+Dominus <br/>
+ <br/>
+[Verse 1] <br/>
+Let every traitor know <br/>
+The 13th legion rains justice down below <br/>
+See the banners of blue and gold <br/>
+The suits of steel and hearts so cold <br/>
+ <br/>
+[Pre-Chorus] <br/>
+Brothers, who do you serve? <br/>
+Give them the ending that they deserve <br/>
+ <br/>
+[Chorus] <br/>
+Guilliman's Son, you stand <br/>
+Your ground and carry the will of man <br/>
+With your courage and honor, wield <br/>
+The sword, the Emperor is the shield <br/>
+ <br/>
+[Refrain] <br/>
+Sanctus <br/>
+Ignis <br/>
+Ferrum <br/>
+Machina <br/>
+Ritus <br/>
+Fides <br/>
+Praeda <br/>
+Dominus <br/>
+ <br/>
+[Verse 2] <br/>
+They come bearing their words and lies <br/>
+We remember Calth, the burning skies <br/>
+But Macragge was built to stand <br/>
+If treachery should befall this land <br/>
+ <br/>
+[Pre-Chorus] <br/>
+A Primarch hears our call <br/>
+A golden one to protect us all <br/>
+ <br/>
+[Chorus] <br/>
+Guilliman's Son, you stand <br/>
+Your ground and carry the will of man <br/>
+With your courage and honor, wield <br/>
+The sword, the Emperor is the shield <br/>
+ <br/>
+[Refrain] <br/>
+Sanctus <br/>
+Ignis <br/>
+Ferrum <br/>
+Machina <br/>
+Ritus <br/>
+Fides <br/>
+Praeda <br/>
+Dominus <br/>
+ <br/>
+[Bridge] <br/>
+(Sanctus) What is your duty? <br/>
+To serve the Emperor's will <br/>
+What is the Emperor's will? <br/>
+That we fight and die <br/>
+What is death? <br/>
+It is our duty <br/>
+(Praeda) What is your duty? <br/>
+ <br/>
+[Chorus] <br/>
+Guilliman's Son, you stand <br/>
+Your ground and carry the will of man <br/>
+With your courage and honor, wield <br/>
+The sword, the Emperor is the shield <br/>
+ <br/>
+
+##
