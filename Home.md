@@ -138,10 +138,6 @@ Identity creates success.
 * [Interview Questions](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Questions)
 * [Business Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst)
 
-##
-###
-“You are not a drop in the ocean. You are the entire ocean in a drop.”
-― Rumi
 
 ##
 
@@ -149,6 +145,11 @@ Identity creates success.
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+###
+“You are not a drop in the ocean. You are the entire ocean in a drop.”
+**― Rumi**
 
 ##
 ###
