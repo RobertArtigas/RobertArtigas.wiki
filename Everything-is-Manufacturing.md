@@ -234,3 +234,8 @@ Create an .MD file with the internal file name to download.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Don't Try To Understand Women. Women Understand Women, And They Hate Each Other. <br/>
+**- Al Bundy, Married With Children** <br/>
+
+##
