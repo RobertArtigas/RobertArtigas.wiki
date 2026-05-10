@@ -67,7 +67,7 @@ Loyalty becomes most visible under pressure. A committed partner does not disapp
 
 Kindness is often underestimated in modern relationships.
 
-Long-term happiness depends heavily on whether a partner consistently treats others with patience, empathy, and care—not only during good moments but also during stress and inconvenience as well.
+Long-term happiness depends heavily on whether a partner consistently treats others with patience, empathy, and care. Not only during good moments but also during stress and inconvenience as well.
 
 Compassion appears in simple actions:
 
