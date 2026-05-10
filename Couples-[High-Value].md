@@ -4,7 +4,7 @@
 
 There comes a moment in many relationships when a person quietly asks themselves a difficult question:
 
-**“Is this relationship adding to my life—or slowly draining the joy from it?”**
+**“Is this relationship adding to my life, or slowly draining the joy from it?”**
 
 According to the ideas presented in this discussion, most people don’t enter unhealthy relationships intentionally. Instead, they often lack a clear understanding of the traits that actually sustain long-term happiness.
 
