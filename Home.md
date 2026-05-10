@@ -16,7 +16,7 @@ Your level of success, will rarely exceed your level of personal development, be
 
 ### Identity, Alignment, and Success
 
-> Your level of success will rarely exceed your level of personal development, because success is not something you chase—it is something you attract by the person you become.  
+> Your level of success will rarely exceed your level of personal development, because success is not something you chase, it is something you attract by the person you become.  
 >  
 > The key to success is having no resistance to what you want to create and no resistance to who you choose to become.  
 >  
