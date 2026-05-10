@@ -37,7 +37,7 @@ Accountability is increasingly rare but critically important.
 
 Healthy partners take responsibility for their actions and mistakes instead of shifting blame or becoming defensive. They apologize sincerely and make an effort to improve behaviors that harm the relationship.
 
-Accountability demonstrates:
+Accountability demonstrates the following:
 
 - humility,
 - self-awareness,
@@ -52,7 +52,7 @@ Without accountability, trust slowly erodes.
 
 The discussion emphasizes that loyalty goes beyond physical faithfulness.
 
-True loyalty includes:
+True loyalty includes the following:
 
 - protecting the relationship when your partner is absent,
 - defending them against disrespect,
@@ -67,7 +67,7 @@ Loyalty becomes most visible under pressure. A committed partner does not disapp
 
 Kindness is often underestimated in modern relationships.
 
-Long-term happiness depends heavily on whether a partner consistently treats others with patience, empathy, and care—not only during good moments, but during stress and inconvenience as well.
+Long-term happiness depends heavily on whether a partner consistently treats others with patience, empathy, and care—not only during good moments but also during stress and inconvenience as well.
 
 Compassion appears in simple actions:
 
@@ -119,18 +119,18 @@ Feeling genuinely seen and heard is one of the most important emotional experien
 
 Many people feel emotionally neglected not because they lack love, but because their efforts go unnoticed.
 
-Appreciation means recognizing and valuing:
+Appreciation means recognizing and valuing the following:
 
 - sacrifices,
 - daily contributions,
 - emotional support,
 - and small acts of care.
 
-Simple words like:
+Simple words like
 
 - “Thank you,”
 - “I’m proud of you,”
-- or “That meant a lot”
+- or “That meant a lot."
 
 can dramatically strengthen emotional connection and motivation.
 
