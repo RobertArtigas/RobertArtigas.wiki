@@ -185,4 +185,4 @@ These qualities create relationships that feel emotionally safe, deeply supporti
 ##
 
 The power is never in the book. The power is always in the reader. <br/>
-**- Roberto Artigas y Soler **<br/>
+**- Roberto Artigas y Soler**<br/>
