@@ -22,6 +22,15 @@ The book argues that
 | *This Time Is Different* | Carmen Reinhart & Kenneth Rogoff | https://www.amazon.com/s?k=This+Time+Is+Different+Reinhart+Rogoff |
 | *Principles for Navigating Big Debt Crises* | Ray Dalio | https://www.amazon.com/s?k=Principles+for+Navigating+Big+Debt+Crisis+Ray+Dalio |
 
+### Suggested Reading Order
+
+| Order | Book | Reason |
+|---|---|---|
+| 1 | The Big Short | Accessible introduction to financial crises |
+| 2 | Manias, Panics, and Crashes | Learn historical patterns of speculation |
+| 3 | Lords of Finance | Understand central banking history |
+| 4 | This Time Is Different | Deep historical debt-cycle analysis |
+| 5 | Principles for Navigating Big Debt Crises | Modern framework for understanding debt cycles |
 
 ---
 
