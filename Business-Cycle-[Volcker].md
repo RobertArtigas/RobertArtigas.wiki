@@ -14,23 +14,15 @@ The book argues that
 ---
 
 # Major Themes
-| Book | Author | Amazon Link |
-|---|---|---|
-| *The Big Short* | Michael Lewis | https://www.amazon.com/s?k=The+Big+Short+Michael+Lewis |
-| *Manias, Panics, and Crashes* | Charles Kindleberger | https://www.amazon.com/s?k=Manias+Panics+and+Crashes+Charles+Kindleberger |
-| *Lords of Finance* | Liaquat Ahamed | https://www.amazon.com/s?k=Lords+of+Finance+Liaquat+Ahamed |
-| *This Time Is Different* | Carmen Reinhart & Kenneth Rogoff | https://www.amazon.com/s?k=This+Time+Is+Different+Reinhart+Rogoff |
-| *Principles for Navigating Big Debt Crises* | Ray Dalio | https://www.amazon.com/s?k=Principles+for+Navigating+Big+Debt+Crisis+Ray+Dalio |
 
-### Suggested Reading Order
-
-| Order | Book | Reason |
-|---|---|---|
-| 1 | The Big Short | Accessible introduction to financial crises |
-| 2 | Manias, Panics, and Crashes | Learn historical patterns of speculation |
-| 3 | Lords of Finance | Understand central banking history |
-| 4 | This Time Is Different | Deep historical debt-cycle analysis |
-| 5 | Principles for Navigating Big Debt Crises | Modern framework for understanding debt cycles |
+| Theme | Description |
+|---|---|
+| Business Cycles | Economies naturally expand and contract |
+| Monetary Policy | Central banks heavily influence cycles |
+| Inflation | Loose money eventually creates inflation pressure |
+| Credit Expansion | Excess borrowing amplifies instability |
+| Speculation | Investor psychology creates bubbles |
+| Financial Discipline | Sustainable growth requires restraint |
 
 ---
 
@@ -312,13 +304,24 @@ Can:
 
 # Recommended Further Reading
 
-| Book | Author |
-|---|---|
-| Manias, Panics, and Crashes | Charles Kindleberger |
-| The Big Short | Michael Lewis |
-| This Time Is Different | Reinhart & Rogoff |
-| Principles for Navigating Big Debt Crises | Ray Dalio |
-| Lords of Finance | Liaquat Ahamed |
+| Book | Author | Amazon Link |
+|---|---|---|
+| *The Big Short* | Michael Lewis | https://www.amazon.com/s?k=The+Big+Short+Michael+Lewis |
+| *Manias, Panics, and Crashes* | Charles Kindleberger | https://www.amazon.com/s?k=Manias+Panics+and+Crashes+Charles+Kindleberger |
+| *Lords of Finance* | Liaquat Ahamed | https://www.amazon.com/s?k=Lords+of+Finance+Liaquat+Ahamed |
+| *This Time Is Different* | Carmen Reinhart & Kenneth Rogoff | https://www.amazon.com/s?k=This+Time+Is+Different+Reinhart+Rogoff |
+| *Principles for Navigating Big Debt Crises* | Ray Dalio | https://www.amazon.com/s?k=Principles+for+Navigating+Big+Debt+Crisis+Ray+Dalio |
+
+### Suggested Reading Order
+
+| Order | Book | Reason |
+|---|---|---|
+| 1 | The Big Short | Accessible introduction to financial crises |
+| 2 | Manias, Panics, and Crashes | Learn historical patterns of speculation |
+| 3 | Lords of Finance | Understand central banking history |
+| 4 | This Time Is Different | Deep historical debt-cycle analysis |
+| 5 | Principles for Navigating Big Debt Crises | Modern framework for understanding debt cycles |
+ 
 
 ---
 
