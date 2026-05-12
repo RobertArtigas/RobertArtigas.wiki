@@ -13,7 +13,7 @@ The book argues that
 
 ---
 
-# Major ThemesBuss
+# Major Themes
 
 | Theme | Description |
 |---|---|
