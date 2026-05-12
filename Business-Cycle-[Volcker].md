@@ -14,15 +14,14 @@ The book argues that
 ---
 
 # Major Themes
+| Book | Author | Amazon Link |
+|---|---|---|
+| *The Big Short* | Michael Lewis | https://www.amazon.com/s?k=The+Big+Short+Michael+Lewis |
+| *Manias, Panics, and Crashes* | Charles Kindleberger | https://www.amazon.com/s?k=Manias+Panics+and+Crashes+Charles+Kindleberger |
+| *Lords of Finance* | Liaquat Ahamed | https://www.amazon.com/s?k=Lords+of+Finance+Liaquat+Ahamed |
+| *This Time Is Different* | Carmen Reinhart & Kenneth Rogoff | https://www.amazon.com/s?k=This+Time+Is+Different+Reinhart+Rogoff |
+| *Principles for Navigating Big Debt Crises* | Ray Dalio | https://www.amazon.com/s?k=Principles+for+Navigating+Big+Debt+Crisis+Ray+Dalio |
 
-| Theme | Description |
-|---|---|
-| Business Cycles | Economies naturally expand and contract |
-| Monetary Policy | Central banks heavily influence cycles |
-| Inflation | Loose money eventually creates inflation pressure |
-| Credit Expansion | Excess borrowing amplifies instability |
-| Speculation | Investor psychology creates bubbles |
-| Financial Discipline | Sustainable growth requires restraint |
 
 ---
 
