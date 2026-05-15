@@ -239,3 +239,53 @@ Don't Try To Understand Women. Women Understand Women, And They Hate Each Other.
 **- Al Bundy, Married With Children** <br/>
 
 ##
+
+[Room Full of Mirrors](https://www.youtube.com/watch?v=1b8F4Mvxs5M) <br/>
+Jimi Hendrix <br/>
+The Jimi Hendrix Experience  <br/>
+ <br/>
+[Verse 1] <br/>
+I used to live in a room full of mirrors <br/>
+All I could see was me <br/>
+Well, I take my spirit and I smash my mirrors <br/>
+Now the whole world is here for me to see <br/>
+I said the whole world is here for me to see <br/>
+Now I am searching for my love to be <br/>
+Hey! <br/>
+ <br/>
+[Chorus] <br/>
+Yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah <br/>
+ <br/>
+[Verse 2] <br/>
+Rubber glass was all in my brain <br/>
+Cotton screaming crying in my head <br/>
+Rubber glass was all in my brain <br/>
+Just the thought of my dreams cut me in my bed <br/>
+And just the thought of my dreams cut me in my bed <br/>
+I said making love was strange in my bed <br/>
+ <br/>
+[Chorus] <br/>
+Yeah, yeah, yeah, yeah, yeah <br/>
+ <br/>
+[Bridge] <br/>
+All right <br/>
+Ooh ooh <br/>
+Yeah, yeah, yeah <br/>
+Yeah, yeah, yeah <br/>
+Yeah, yeah, yeah <br/>
+No place stumping <br/>
+No place far <br/>
+Can't find the floor <br/>
+Nowhere at all <br/>
+See nothing but sunshine <br/>
+All around <br/>
+ <br/>
+[Outro] <br/>
+Love come shining over the mountains <br/>
+Love come shining over the sea <br/>
+Love will shine on my baby <br/>
+Then I'll know who's exactly for me <br/>
+Lord, I'll know who will be for me <br/>
+In the meantime, which is a groovy time <br/>
+ <br/>
+##
