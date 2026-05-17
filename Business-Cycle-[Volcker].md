@@ -352,8 +352,8 @@ Understanding the business cycle helps:
 
 ##
 
-The wise magician always adds the security clause at the end of his decrees:
-"This or something better in harmony for everyone under grace in a perfect way." <br/>
+The wise magician always adds the security clause at the end of his decrees: <br/>
+_"This or something better in harmony for everyone under grace in a perfect way."_ <br/>
 **- Roberto Artigas y Soler** <br/>
 
 
