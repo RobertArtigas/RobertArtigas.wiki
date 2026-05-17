@@ -403,8 +403,9 @@ The goal is:
 10. Kahneman, Daniel (2011).  
     *Thinking, Fast and Slow.*
 
-
-
+<!--
+define metacognition. Give me chapters on what is is, what it allows, plusses and minuses, how to develop it, how to use it, how it can be best to develop the self and improve the appropriate skills. Give references to all the sources you access and links to them. Give examples where needed. Create an MD file to download.
+-->
 
 ##
 
