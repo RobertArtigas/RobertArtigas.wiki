@@ -189,7 +189,7 @@ The power is never in the book. The power is always in the reader. <br/>
 
 ##
 
-Protect your dreams. Protect your reality. <br/>
-_Do not give dogs what is sacred; do not throw your pearls to swine. _
-_If you do, they may trample them under their feet and turn and tear you to pieces._ <br/>
+**Protect your dreams. Protect your reality.** <br/>
+_Do not give dogs what is sacred; do not throw your pearls to swine.
+If you do, they may trample them under their feet and turn and tear you to pieces._<br/>
 **Matthew 7:6** <br/>
