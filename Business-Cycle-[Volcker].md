@@ -351,3 +351,10 @@ Understanding the business cycle helps:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+The wise magician always adds the security clause at the end of his decrees:
+"This or something better in harmony for everyone under grace in a perfect way." <br/>
+**- Roberto Artigas y Soler** <br/>
+
+
+##
