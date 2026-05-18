@@ -415,3 +415,68 @@ define metacognition. Give me chapters on what is is, what it allows, plusses an
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+[We Won't Back Down](https://www.youtube.com/watch?v=IdN9dL98-Cg) <br/>
+WATPatriots <br/>
+ <br/>
+You stole our voice but not our breath  <br/>
+We've stared you down, we've tasted death <br/>
+You sold our land, betrayed our name  <br/>
+Called us thugs, then hid your shame <br/>
+You poison our children, rewrite our past  <br/>
+You flood our streets, erase us fast <br/>
+But every lie and every scar  <br/>
+Just fuels the fire you've pushed too far <br/>
+ <br/>
+We won't back down, we won't give in  <br/>
+This is our home and we fight to win <br/>
+You lie, you cheat, you rule through fear  <br/>
+But the clock is ticking, our time is near <br/>
+We won't back down, we won't retreat  <br/>
+We stand as one and we won't be beat <br/>
+So mark our words, make no mistake  <br/>
+You've poked the beast, now it's wide awake <br/>
+ <br/>
+You bend our words then twist the law  <br/>
+Crush our rights with your iron claw <br/>
+Your lapdog breast just sneers and spins  <br/>
+But truth survives and freedom wins <br/>
+You call us hateful, mere racist thugs  <br/>
+But we're the fire you fail to snuff <br/>
+We are the children of those who bled  <br/>
+And we won't kneel, not now, not dead <br/>
+ <br/>
+We won't back down, we won't give in  <br/>
+This is our land, you will not win <br/>
+We're done with begging, done with shame  <br/>
+Done with playing your twisted game <br/>
+We won't back down nor compromise  <br/>
+We've seen enough, now we must rise <br/>
+You've ruled through fear for far too long  <br/>
+We are the people and we are strong <br/>
+ <br/>
+We are the workers, the proud, the free  <br/>
+Not pawns, not pets, not your property <br/>
+You tried to bury our voice in the dust  <br/>
+But now we rise, cause rise we must <br/>
+We won't back down, we won't give in  <br/>
+No matter the cost, we must win <br/>
+You came for the weak, you came for the old  <br/>
+You preyed on the young with hearts so cold <br/>
+ <br/>
+We won't back down, we rise to the call  <br/>
+We'll watch as your empires crumble and fall <br/>
+No second chance, no more delay  <br/>
+You pushed too far, now it's time to pay <br/>
+Like knights of old with sword in hand  <br/>
+We rise again to guard this land <br/>
+You mocked our cross, you spat our creed  <br/>
+But heaven sees and you will bleed <br/>
+ <br/>
+The cold still lives in blood and bone  <br/>
+We fight with faith, for we are not alone <br/>
+Vengeance is his, but we're the hand  <br/>
+That brings the judgement on this land <br/>
+ <br/>
+
+##
