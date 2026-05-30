@@ -10,7 +10,7 @@ This guide summarizes Alabama property tax rules that commonly affect seniors, r
 
 ## Core Homestead Requirements
 
-To qualify for Alabama homestead-related property tax relief, the property generally must be:
+To qualify for Alabama homestead-related property tax relief, the property generally must be
 
 | Requirement | Rule |
 | :--- | :--- |
@@ -37,7 +37,7 @@ Source: Alabama Department of Revenue, Homestead Exemptions: https://www.revenue
 | Blind homeowner | Any age | Depends on exemption claimed | Exempt from all state-levied property taxes; may qualify for additional relief. |
 
 Sources:  
-- Alabama Department of Revenue FAQ, “I am over 65. Do I have to pay property taxes?”: https://www.revenue.alabama.gov/faqs/i-am-over-65-do-i-have-to-pay-property-taxes/  
+- Alabama Department of Revenue FAQ, “I am over 65. Do I have to pay property taxes?" : https://www.revenue.alabama.gov/faqs/i-am-over-65-do-i-have-to-pay-property-taxes/  
 - Alabama Department of Revenue, Property (Ad Valorem) Tax: https://www.revenue.alabama.gov/tax-types/property-ad-valorem-tax/  
 - Alabama Administrative Code Rule 810-4-1-.23: https://admincode.legislature.state.al.us/api/rule/810-4-1-.23  
 
