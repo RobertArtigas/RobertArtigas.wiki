@@ -362,12 +362,12 @@ Lagging Indicators:
 - Corporate Bankruptcies
 
 Scoring:
-0-100 Risk Scale
-0-20 Creation
-20-40 Expansion
-40-60 Acceleration
-60-80 Bubble
-80-100 Destruction Risk
+* 0-100 Risk Scale
+* 0-20 Creation
+* 20-40 Expansion
+* 40-60 Acceleration
+* 60-80 Bubble
+* 80-100 Destruction Risk
 
 
 ##
