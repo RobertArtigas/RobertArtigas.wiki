@@ -1,5 +1,6 @@
-# Market State Descriptor Framework v3.0
 <!--
+# Market State Descriptor Framework v3.0
+
 PROMPT HISTORY
 
 Original Prompt:
