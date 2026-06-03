@@ -1,6 +1,6 @@
 <!-- # Destroy Your Resistance -->
 
-Resistance is not a lack of ability—it is friction between intention and action.  
+Resistance is not a lack of ability, it is friction between intention and action.  
 This framework helps you recognize resistance, reduce it systematically, and convert momentum into results.
 
 ---
