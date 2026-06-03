@@ -92,7 +92,7 @@ Accountability converts intention into consistency.
 
 Completion dissolves resistance permanently.
 
-- If stuck, change your approach—not your goal
+- If stuck, change your approach, not your goal
 - Lower the bar if necessary, but finish
 - Done creates confidence; unfinished work creates drag
 
