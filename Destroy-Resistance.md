@@ -72,7 +72,7 @@ When you are “on a roll”:
 - Work ahead while energy is high
 - Bank progress for low-energy days
 
-Momentum is temporary—use it fully.
+Momentum is temporary, use it fully.
 
 ---
 
