@@ -356,5 +356,12 @@ The wise magician always adds the security clause at the end of his decrees: <br
 _"This or something better in harmony for everyone under grace in a perfect way."_ <br/>
 **- Roberto Artigas y Soler** <br/>
 
+##
+
+The most valuable business of coming decades will be built by entrepreneurs
+who seek to empower people rather than try to make them obsolete. <br/>
+**Zero to one - Peter Thiel, Blake Masters** <br/>
+
+##
 
 ##
