@@ -193,3 +193,8 @@ The power is never in the book. The power is always in the reader. <br/>
 _Do not give dogs what is sacred; do not throw your pearls to swine. <br/>
 If you do, they may trample them under their feet and turn and tear you to pieces._<br/>
 **Matthew 7:6** <br/>
+
+##
+
+The heart has its reasons, which reason knows nothing of. <br/>
+**- Blaise Pascal** <br/>
