@@ -107,7 +107,7 @@ Unfinished code accumulates drag; shipped code creates clarity.
 > **In software development, resistance hides behind “best practices.”  
 > Momentum is created by finishing small, real things.**
 
-The goal is not perfect code—it is *working software that can evolve safely*.
+The goal is not perfect code, it is *working software that can evolve safely*.
 
 
 ##
