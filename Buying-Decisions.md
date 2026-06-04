@@ -138,7 +138,6 @@ Most purchases are emotionally and spiritually motivated, mentally justified, an
 
 
 ## 
-### 
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
