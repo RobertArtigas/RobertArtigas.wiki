@@ -1,7 +1,7 @@
 <!--
 HIDDEN PROMPT SECTION
 Original user prompt:
-In palm reading there is a feature that combines the heart and life lines as a line across the palm from one side of the hand to the other. This line is on one hand or the other or, in rare cases, on both hands. Give me a document that explains the meaning of the feature on left side, right side, both hands and the percentages of the world population with each of the features. Put this prompt on a hidden MD section. Create an MD file to download with this information.
+In palm reading there is a feature that combines the heart and life lines as a line across the palm from one side of the hand to the other. This line is on one hand or the other or, in rare cases, on both hands. Give me a document that explains the meaning of the feature on the left side, the right side, both hands, and the percentages of the world population with each of the features. Put this prompt on a hidden MD section. Create an MD file to download with this information.
 -->
 
 # The Single Transverse Palmar Crease / Simian Line in Palm Reading
