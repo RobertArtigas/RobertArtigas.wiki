@@ -2,13 +2,15 @@
 HIDDEN PROMPT SECTION
 Original user prompt:
 In palm reading there is a feature that combines the heart and life lines as a line across the palm from one side of the hand to the other. This line is on one hand or the other or, in rare cases, on both hands. Give me a document that explains the meaning of the feature on the left side, the right side, both hands, and the percentages of the world population with each of the features. Put this prompt on a hidden MD section. Create an MD file to download with this information.
+
+The prompt says “heart and life line,” but most palmistry and medical sources describe this feature as a merged **heart line and head line**, not the life line.
 -->
 
 # The Single Transverse Palmar Crease / Simian Line in Palm Reading
 
 ## Important terminology note
 
-The feature described in palmistry is most commonly called the **Simian Line**. In medical/anatomical terminology, it is called a **single transverse palmar crease** or **single palmar crease**. It is usually described as the joining of the **heart line** and **head line** into one crease running across the palm. The prompt says “heart and life line,” but most palmistry and medical sources describe this feature as a merged **heart line and head line**, not the life line.
+The feature described in palmistry is most commonly called the **Simian Line**. In medical/anatomical terminology, it is called a **single transverse palmar crease** or **single palmar crease**. It is usually described as the joining of the **heart line** and **head line** into one crease running across the palm. 
 
 The older term “simian crease” is now less preferred in medical writing because “simian” can carry a negative or pejorative tone. Neutral terms such as **single transverse palmar crease** or **single palmar crease** are preferred.
 
