@@ -444,16 +444,16 @@ Version: 2.0
 
 
 "Feedback always wins." <br/>
-** - Tom Meloche**
+**- Tom Meloche**
  
 ##
 
 "The only way to deliver to the people who are achieving is to not burden them with people who aren’t." <br/>
-** - Anonymous**
+**- Anonymous**
  
 ##
 
 "Build metrics that fight each other." <br/>
-** - Eric Ries** (author of Lean Startup, Incorruptible, etc.)
+**- Eric Ries** (author of Lean Startup, Incorruptible, etc.)
 
 ##
