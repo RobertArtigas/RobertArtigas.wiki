@@ -441,3 +441,19 @@ Version: 2.0
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+
+"Feedback always wins." <br/>
+** - Tom Meloche**
+ 
+##
+
+"The only way to deliver to the people who are achieving is to not burden them with people who aren’t." <br/>
+** - Anonymous**
+ 
+##
+
+"Build metrics that fight each other." <br/>
+** - Eric Ries** (author of Lean Startup, Incorruptible, etc.)
+
+##
