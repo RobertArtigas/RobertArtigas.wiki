@@ -330,3 +330,8 @@ The framework penalizes:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+A man's first duty is to his own conscience and honor; the party and country come second to that, and never first. <br/>
+**- Mark Twain** <br/>
+
+##
