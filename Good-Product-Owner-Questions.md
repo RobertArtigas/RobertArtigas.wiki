@@ -58,7 +58,7 @@ Ask these **quietly, one at a time**, and visibly act on what you hear.
 
 ## Ownership & Perspective
 
-* What would you change if you were in our seat?
+* What would you change if you were in our product owner seat?
 * What would you warn a coworker about before they tried this?
 
 ---
