@@ -135,3 +135,11 @@ From a medical viewpoint, it is simply a recognized anatomical variation. It can
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+
+I am more than my physical body. <br/>
+Because I am more than physical matter, I can perceive that which is greater than the physical world. <br/>
+Therefore, I deeply desire to expand, to experience, to know, to understand, to control, and to use such greater energies and energy systems as may be beneficial and constructive to me and those who follow me. <br/>
+Also, I deeply desire the help and cooperation, the assistance and understanding of those individuals whose wisdom, development, and experience are equal or greater than my own. <br/>
+I ask their guidance and protection from any influence or source that might provide me with less than my stated desires <br/>
+**- The Gateway Experience** <br/>
