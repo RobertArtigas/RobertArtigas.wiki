@@ -274,4 +274,7 @@ This document is for general educational purposes only. It is not legal, tax, in
 
 ##
 
+"Trust is the most underrated asset. Trust creates alignment. Alignment enables speed. Speed leads to ferocious execution that leaves competitors scrambling to understand what happened." <br/>
+**- Eric Ries** <br/>
+
 ##
