@@ -326,3 +326,10 @@ Software engineering is ultimately the discipline of turning complex problems in
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+No business that depends for existence on paying less than living wages
+to its workers has any right to continue in this country. <br/>
+**- Franklin D. Roosevelt** <br/>
+
+
+##
