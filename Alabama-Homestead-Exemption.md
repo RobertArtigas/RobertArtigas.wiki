@@ -179,3 +179,8 @@ Source: Alabama Department of Revenue, Homestead Exemptions: https://www.revenue
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Romantic love is the most convincing mask of the will to live. <br>
+**- Arthur Schopenhauer** <br/>
+
+##
