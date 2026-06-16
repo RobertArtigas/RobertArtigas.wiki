@@ -146,3 +146,8 @@ Create an .MD file with the internal file name to download.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+He who gives away too much loses the mystery that fuels desire. <br/>
+**- Arthur Schopenhauer** <br/>
+
+##
