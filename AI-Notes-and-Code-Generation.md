@@ -3,7 +3,7 @@
 
 There are several areas related to artificial intelligence located in a number of repositories. 
 The **code generation** has been around for at least a decade. It has been updated on and off for quite a while.
-The **AI notes and articles** is related to the latest **LLM area** and contains help and articles associated with
+The **AI notes and articles** is related to the latest **LLM** area and contains help and articles associated with
 the underlying concepts related to that area of artificial intelligence.
 
 * [Code Generation](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki/%5BA%5D-Steps-of-Code-Generation)
