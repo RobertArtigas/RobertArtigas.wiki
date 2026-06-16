@@ -1,5 +1,5 @@
 
-# A.I. Notes, Articles, and Code Generation
+# A.I. Notes and Code Generation
 
 
 
