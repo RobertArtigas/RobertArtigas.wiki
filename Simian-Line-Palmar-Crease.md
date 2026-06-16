@@ -136,6 +136,10 @@ From a medical viewpoint, it is simply a recognized anatomical variation. It can
 
 ##
 
+He who does not enjoy solitude will not love freedom. <br/>
+**- Arthur Schopenhauer** <br/>
+
+##
 
 I am more than my physical body. <br/><br/>
 Because I am more than physical matter, I can perceive that which is greater than the physical world. <br/><br/>
