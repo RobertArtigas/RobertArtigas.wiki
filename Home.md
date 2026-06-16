@@ -134,7 +134,7 @@ Identity creates success.
 
 ## Informative Facts
 
-### * [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume)
+* [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume)
 * [AI Notes and Articles](https://github.com/RobertArtigas/Installers/wiki)
 * [Interview Questions](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Questions)
 * [Business Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst)
