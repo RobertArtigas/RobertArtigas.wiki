@@ -89,6 +89,8 @@ While computer languages may look very different on the surface, they are built 
 Determination can be defined by focus, commitment, and will. The items that complete goals. <br/>
 _Roberto Artigas y Soler_ <br/>
 
+##
+
 Your enemies cannot make you hate them, define you, or make you obsessively think about them,
 only you can do that. <br/>
 _Steward Strafford_ <br/>
