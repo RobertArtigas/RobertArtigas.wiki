@@ -95,7 +95,7 @@ Individuals with kidney disease should consult a healthcare professional before 
 ## Magnesium buy link pages
 
 * [Amazon: Magnesium Glycinate](https://www.amazon.com/dp/B07RD4DFNZ?ref=nb_sb_ss_w_as-reorder_k1_1_8&amp=&crid=88H0H6TOCSWQ&sprefix=msgnesio&th=1)
-* [Amazon: Magnesium 12-in-1 complex](https://www.amazon.com/s?k=magnesium%2B12%2Bin%2B1%2Bcomplex&i=hpc&crid=3D2AQD72EUAUF&sprefix=magnesium%2B12-* *** * [Amazon: Magnesium 12-in-1 complex](* [Amazon: Magnesium 12-in-1 complex](https://www.amazon.com/s?k=magnesium%2B12%2Bin%2B1%2Bcomplex&i=hpc&crid=3D2AQD72EUAUF&sprefix=magnesium%2B12-)
+* [Amazon: Magnesium 12-in-1 complex](https://www.amazon.com/s?k=magnesium%2B12%2Bin%2B1%2Bcomplex&i=hpc&crid=3D2AQD72EUAUF&sprefix=magnesium%2B12-) [Amazon: Magnesium 12-in-1 complex]([Amazon: Magnesium 12-in-1 complex](https://www.amazon.com/s?k=magnesium%2B12%2Bin%2B1%2Bcomplex&i=hpc&crid=3D2AQD72EUAUF&sprefix=magnesium%2B12-)
 
 
 ##
