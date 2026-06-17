@@ -22,3 +22,8 @@ One of the best lessons you can learn in life is to master how to remain calm. <
 **- Bruce Lee** </br>
 
 ##
+
+Everyone sees what you appear to be; few perceive what you truly are. <br/>
+**- Niccolo Machiavelli** <br/>
+
+##
