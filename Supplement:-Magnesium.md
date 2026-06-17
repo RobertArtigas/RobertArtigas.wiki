@@ -96,7 +96,7 @@ Individuals with kidney disease should consult a healthcare professional before 
 
 * [Amazon: Magnesium Glycinate](https://www.amazon.com/dp/B07RD4DFNZ?ref=nb_sb_ss_w_as-reorder_k1_1_8&amp=&crid=88H0H6TOCSWQ&sprefix=msgnesio&th=1)
 * [Amazon: Magnesium 12-in-1 complex](https://www.amazon.com/s?k=magnesium%2B12%2Bin%2B1%2Bcomplex&i=hpc&crid=3D2AQD72EUAUF&sprefix=magnesium%2B12-)
-* [Amazon: Magnesium 12-in-1 complex](https://www.amazon.com/NatureBell-Magnesium-Complex-1000mg-4-Months/dp/B0FNTZ3WYF/ref=sr_1_1_sspa?crid=3D2AQD72EUAUF&dib=eyJ2IjoiMSJ9.G1zwpHnSdFaVSUd7h9Il_ayz4vvRPwfgfifVJGlgECebFSwzjJW8jJlHAVaBpuShGmw59rxLEAby43SOtCvYthxkvvqr7qwPgJPJGjQSVrUITidbhsrqagQnBoz_m7o35lPRgjZx_klm8ePET5-mVzI3H1DzE898eUaYXf1YhpT08nujr1zkRS2m870ijkGge6SbTy-EP0lrC4kgFtCZp7pI6AeZagO9wdwZGD812xspvbK_Eo4EyUhprGV3Biq8A4C---YEO_afNn7j4GdAbgRBtu4P9Lv3L-EIhE7xS2A.Naz2ZBEevf_1Y8cmkpxCHHnfqkWRfWAAoNdHLTrRCS0&dib_tag=se&keywords=magnesium%2B12%2Bin%2B1%2Bcomplex&qid=1781733690&s=hpc&sprefix=magnesium%2B12-&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)
+* [Amazon: Magnesium 12-in-1 complex: 1000mg](https://www.amazon.com/NatureBell-Magnesium-Complex-1000mg-4-Months/dp/B0FNTZ3WYF/ref=sr_1_1_sspa?crid=3D2AQD72EUAUF&dib=eyJ2IjoiMSJ9.G1zwpHnSdFaVSUd7h9Il_ayz4vvRPwfgfifVJGlgECebFSwzjJW8jJlHAVaBpuShGmw59rxLEAby43SOtCvYthxkvvqr7qwPgJPJGjQSVrUITidbhsrqagQnBoz_m7o35lPRgjZx_klm8ePET5-mVzI3H1DzE898eUaYXf1YhpT08nujr1zkRS2m870ijkGge6SbTy-EP0lrC4kgFtCZp7pI6AeZagO9wdwZGD812xspvbK_Eo4EyUhprGV3Biq8A4C---YEO_afNn7j4GdAbgRBtu4P9Lv3L-EIhE7xS2A.Naz2ZBEevf_1Y8cmkpxCHHnfqkWRfWAAoNdHLTrRCS0&dib_tag=se&keywords=magnesium%2B12%2Bin%2B1%2Bcomplex&qid=1781733690&s=hpc&sprefix=magnesium%2B12-&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)
 
 
 ##
