@@ -251,7 +251,7 @@ The most successful individuals continuously improve these traits throughout the
 ##
 
 The day you stop needing her attention, she discovers the value of your absence. <Br/>
-**- Arthur Schopenhaur** <br/>
+**- Arthur Schopenhauer** <br/>
 
 ##
 
