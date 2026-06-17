@@ -249,3 +249,13 @@ The most successful individuals continuously improve these traits throughout the
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+The day you stop needing her attention, she discovers the value of your absence. <Br/>
+**- Arthur Schopenhaur** <br/>
+
+##
+
+When you learn to survive without anyone, you can survive anything. <br/>
+**- Bruce Lee **<br/>
+
+##
