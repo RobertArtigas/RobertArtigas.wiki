@@ -256,6 +256,6 @@ The day you stop needing her attention, she discovers the value of your absence.
 ##
 
 When you learn to survive without anyone, you can survive anything. <br/>
-**- Bruce Lee **<br/>
+**- Bruce Lee** <br/>
 
 ##
