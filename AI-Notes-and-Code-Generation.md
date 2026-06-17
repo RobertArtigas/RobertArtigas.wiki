@@ -17,3 +17,8 @@ the underlying concepts related to that area of artificial intelligence.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+One of the best lessons you can learn in life is to master how to remain calm. <br/>
+**- Bruce Lee** </br>
+
+##
