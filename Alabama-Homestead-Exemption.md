@@ -184,3 +184,9 @@ Romantic love is the most convincing mask of the will to live. <br>
 **- Arthur Schopenhauer** <br/>
 
 ##
+
+Loneliness does not come from having no people about one, but being unable to communicate
+the things that seem important to oneself. <br/>
+**- Carl Gustav Jung** <br/>
+
+##
