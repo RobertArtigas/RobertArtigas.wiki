@@ -107,3 +107,20 @@ Individuals with kidney disease should consult a healthcare professional before 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+To remember who you are is to return home, not to a place... but to a vibration. <br/>
+**- Upanishads** <br/>
+
+##
+
+A wise man can always be found alone. A weak man can always be found in a crowd. <br/>
+**- Bruce Lee** <br/>
+
+##
+
+If you are depressed, you are living in the past. <br/>
+If you are anxious, you are living in the future. <br/>
+If you are at peace, you are living in the present. <br/>
+**- Lao Tzu** <br/>
+
+##
