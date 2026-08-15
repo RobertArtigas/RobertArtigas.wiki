@@ -3,9 +3,10 @@
 <!--
 Source-status labels distinguish shared canon, Catholic deuterocanon,
 the Ethiopian Orthodox broader canon, Dead Sea Scrolls, and related literature.
--->
+
 
 *Text-Based Reference Guide*
+-->
 
 # Angels and Archangels
 
