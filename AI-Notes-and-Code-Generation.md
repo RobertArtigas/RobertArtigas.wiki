@@ -27,3 +27,53 @@ Everyone sees what you appear to be; few perceive what you truly are. <br/>
 **- Niccolo Machiavelli** <br/>
 
 ##
+
+[I WANNA BE YOUR SLAVE - Måneskin](https://www.youtube.com/watch?v=M6ZZKNPrSPw) <br/>
+ <br/>
+I wanna be your slave, I wanna be your master <br/>
+I wanna make your heartbeat run like rollercoasters <br/>
+I wanna be a good boy, I wanna be a gangster <br/>
+'Cause you could be the beauty and I could be the monster <br/>
+I love you since this morning, not just for aesthetic <br/>
+I wanna touch your body, so fucking electric <br/>
+I know you're scared of me, you say that I'm too eccentric <br/>
+I'm crying all my tears and that's fucking pathetic <br/>
+I wanna make you hungry, then I wanna feed ya <br/>
+I wanna paint your face like you're my Mona Lisa <br/>
+I wanna be a champion, I wanna be a loser <br/>
+I'll even be a clown 'cause I just wanna amuse ya <br/>
+I wanna be your sex toy, I wanna be your teacher <br/>
+I wanna be your sin, I wanna be your preacher <br/>
+I wanna make you love me, then I wanna leave ya <br/>
+'Cause, baby, I'm your David and you're my Goliath <br/>
+ <br/>
+Uh-huh <br/>
+Mhm, uh-huh <br/>
+ <br/>
+Because I'm the devil who's searching for redemption <br/>
+And I'm a lawyer who's searching for redemption <br/>
+And I'm a killer who's searching for redemption <br/>
+A motherfucking monster who's searching for redemption <br/>
+And I'm a bad guy who's searching for redemption <br/>
+And I'm a blonde girl who's searching for redemption <br/>
+And I'm a freak that is searching for redemption <br/>
+A motherfucking monster who's searching for redemption <br/>
+ <br/>
+I wanna be your slave, I wanna be your master <br/>
+I wanna make your heartbeat run like rollercoasters <br/>
+I wanna be a good boy, I wanna be a gangster <br/>
+'Cause you can be the beauty and I could be the monster <br/>
+I wanna make you quiet, I wanna make you nervous <br/>
+I wanna set you free but I'm too fucking jealous <br/>
+I wanna pull your strings like you're my Telecaster <br/>
+And if you want to use me, I could be your puppet <br/>
+ <br/>
+'Cause I'm the devil who's searching for redemption <br/>
+And I'm a lawyer who's searching for redemption <br/>
+And I'm a killer who's searching for redemption <br/>
+A motherfucking monster who's searching for redemption <br/>
+ <br/>
+I wanna be your slave, I wanna be your master <br/>
+
+
+##
