@@ -254,8 +254,6 @@ Consider ending each day with three questions:
 - **What consequence or pattern did I notice?**
 - **What is one wiser choice I can make tomorrow?**
 
-
-
 ##
 ###
 
@@ -266,19 +264,18 @@ Consider ending each day with three questions:
 
 ##
 
-
-
-
-##
-###
-
-<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
-[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
-
+_Be delusional._ Believe that you have the ability to make it work no matter what. Believe that regardless of what happens, it'll all work out in the end. Because that's what it takes. Anything and everything else leads to self-sabotage and failure. If you don't believe you have what it takes, then your subconscious will do everything it can to prove that you're right. You don't need to be special or talented; you don't need all the support in the world. All you need is to believe with every fiber of your being that you're capable of figuring it out. And sooner or later, you will. <br/>
+**- Ross Harkness** <br/>
+ 
 ##
 
+Every major technology gets used twice. First, people bolt it onto the work they already do. Then someone rebuilds the work around the new ceiling the technology makes possible. The second person wins. <br/>
+**- Rich Schefren**<br/>
+ 
 ##
 
-##
+Tomorrow is far more unpredictable than just a shinier version of yesterday. <br/>
+**- Gaping Void** <br/>
+
+
+
