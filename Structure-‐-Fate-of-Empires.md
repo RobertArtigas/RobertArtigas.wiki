@@ -234,7 +234,7 @@ Purpose: Master outline for the planned multi-volume handbook.
 
 [This 150-Year Farmer's Chart Predicted Every Major Crash — What 2026 Says](https://www.youtube.com/watch?v=ii4LnjSUifQ) - Video for the chart below.
 
-<img width="1754" height="690" alt="image" src="https://github.com/user-attachments/assets/958ba787-fadf-4059-915e-e509ac8b771e" />
+<img width="1754" height="490" alt="image" src="https://github.com/user-attachments/assets/958ba787-fadf-4059-915e-e509ac8b771e" />
 
 
 ##
