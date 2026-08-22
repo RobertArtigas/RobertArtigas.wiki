@@ -236,7 +236,6 @@ Purpose: Master outline for the planned multi-volume handbook.
 
 <img width="1754" height="490" alt="image" src="https://github.com/user-attachments/assets/958ba787-fadf-4059-915e-e509ac8b771e" />
 
-
 ##
 
 
