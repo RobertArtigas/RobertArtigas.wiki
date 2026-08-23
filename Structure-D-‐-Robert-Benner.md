@@ -1,13 +1,13 @@
 
-# Robert Brenner's Structural Cycle of Capitalist Development
+# Robert Benner's Structural Cycle of Capitalist Development
 
 ## The long boom, overcapacity, profitability decline, long downturn, bubble-supported growth, crisis, and possible renewal
 
-> **Scope:** This document reconstructs Robert Brenner's account of postwar capitalist development as a series of structural stages. It provides definitions, mechanisms, examples, statistical indicators, transition rules, and comparisons with Ray Dalio, Sir John Bagot Glubb, and Samuel Benner.
+> **Scope:** This document reconstructs Robert Benner's account of postwar capitalist development as a series of structural stages. It provides definitions, mechanisms, examples, statistical indicators, transition rules, and comparisons with Ray Dalio, Sir John Bagot Glubb, and Samuel Benner.
 >
-> **Methodological warning:** Brenner does **not** offer a mechanically timed cycle or a fixed sequence of calendar dates. “Structural cycle” is used here as an organizing term for recurring causal relationships in his work. The stage labels and quantitative framework are an analytical implementation of Brenner's thesis, not a model published or endorsed by him.
+> **Methodological warning:** Benner does **not** offer a mechanically timed cycle or a fixed sequence of calendar dates. “Structural cycle” is used here as an organizing term for recurring causal relationships in his work. The stage labels and quantitative framework are an analytical implementation of Brenner's thesis, not a model published or endorsed by him.
 >
-> **Perspective:** Brenner is a Marxist historian and political economist. His explanation is influential and contested. This document presents the theory analytically rather than treating it as established fact.
+> **Perspective:** Benner is a Marxist historian and political economist. His explanation is influential and contested. This document presents the theory analytically rather than treating it as established fact.
 
 ---
 
