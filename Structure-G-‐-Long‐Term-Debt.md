@@ -6,7 +6,7 @@
 >
 > **Scientific status:** A long-term debt cycle is not a universally fixed-period law. Research strongly supports recurring credit booms, leveraged asset-price cycles, banking crises, sovereign-debt crises, and prolonged balance-sheet repair. Evidence for a regular 50–100-year clock is much weaker. The framework should therefore test mechanisms and regimes rather than assume a calendar.
 >
-> **Terminology note:** “LT Debt” means **long-term debt** in this document. The historical market-cycle writer was **Samuel Benner**, not “Samuel Brenner.” **Robert Brenner** is a separate economic historian.
+> **Terminology note:** “LT Debt” means **long-term debt** in this document. The historical market-cycle writer was **Samuel Benner**. **Robert Brenner** is a separate economic historian.
 >
 > **Use warning:** This is an educational and research framework, not investment, lending, legal, or fiscal advice. High debt does not by itself establish insolvency, and no numerical threshold works in every monetary and institutional system.
 
