@@ -1,7 +1,7 @@
 # The Glubb Structural Cycle
 
 <!-- 
-Revisit and research and create an MD for the Glubb structure cycle. Provide references. Create sections for each cycle provide definitions for each cycle and provide examples for each cycle. Give a framework that shows how to use statistical data how we transition form one cycle to the other. Use a similar structure to Dalio, Samual Benner, Robert Benner, Kondratiev K-Wave, World Order, LT debt, Real state
+Revisit and research and create an MD for the Glubb structure cycle. Provide references. Create sections for each cycle, provide definitions for each cycle, and provide examples for each cycle. Give a framework that shows how to use statistical data and how we transition from one cycle to the other. Use a similar structure to Dalio, Samuel Benner, Robert Brenner, Kondratiev K-Wave, World Order, LT debt, Real state
 -->
 
 
