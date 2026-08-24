@@ -6,7 +6,7 @@
 >
 > **Scientific status:** Glubb offered comparative historical observations, not a validated law of history. His roughly 250-year average depends on a small, selectively defined sample and on start and end dates that he explicitly called “largely arbitrary.” The stages are best used as hypotheses about sequences and mechanisms—not as a calendar, prophecy, or diagnosis based on a country's age.
 >
-> **Terminology correction:** The nineteenth-century market-cycle writer was **Samuel Benner**, not “Samuel Brenner.” **Robert Brenner** is a different scholar. “Real state” is treated here as the **18.6-year real-estate cycle**.
+> **Terminology correction:** The nineteenth-century market-cycle writer was **Samuel Benner**. “Real state” is treated here as the **18.6-year real-estate cycle**.
 >
 > **Ethical and analytical warning:** Glubb's language reflects the imperial, religious, gender, class, and migration assumptions of his time. Immigration, public welfare, secularization, education, and intellectual life are not in themselves evidence of decline. This document retains his terminology when reporting his argument, then replaces loaded proxies with neutral variables such as integration, fiscal sustainability, legitimacy, trust, implementation capacity, and institutional performance.
 
