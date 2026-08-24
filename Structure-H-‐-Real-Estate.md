@@ -1,6 +1,6 @@
 # The 18.6-Year Real Estate Structural Cycle
 
-## Land, property, construction, credit, phase transitions, statistical testing, historical examples, and comparison with Dalio, Glubb, Samuel Benner, Robert Benner, the Kondratiev K-Wave, World Order, and the Long-Term Debt cycle
+## Land, property, construction, credit, phase transitions, statistical testing, historical examples, and comparison with Dalio, Glubb, Samuel Benner, Robert Brenner, the Kondratiev K-Wave, World Order, and the Long-Term Debt cycle
 
 > **Scope:** This reference examines the claimed approximately 18–18.6-year real-estate or land cycle. It explains the modern Harrison-Anderson model, its relationship to Homer Hoyt's historical research, mainstream property-cycle mechanisms, phase definitions, historical examples, statistical testing, transition rules, comparisons with related cyclical frameworks, and source data.
 >
