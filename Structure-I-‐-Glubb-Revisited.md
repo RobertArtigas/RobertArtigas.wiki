@@ -5,7 +5,7 @@ Revisit and research and create an MD for the Glubb structure cycle. Provide ref
 -->
 
 
-## *The Fate of Empires*: six ages, historical examples, statistical transition rules, and comparison with Dalio, Samuel Benner, Robert Benner, Kondratiev, world-order, long-term-debt, and real-estate cycles
+## *The Fate of Empires*: six ages, historical examples, statistical transition rules, and comparison with Dalio, Samuel Benner, Robert Brenner, Kondratiev, world-order, long-term-debt, and real-estate cycles
 
 > **Scope:** This reference revisits Sir John Bagot Glubb's 1976–1977 essay *The Fate of Empires and Search for Survival*. It explains his six ages, identifies the examples he used, translates his qualitative claims into measurable hypotheses, supplies a reproducible transition framework, compares the model with related cycle theories, and provides primary and scholarly references.
 >
