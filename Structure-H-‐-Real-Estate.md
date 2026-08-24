@@ -1,12 +1,12 @@
 # The 18.6-Year Real Estate Structural Cycle
 
-## Land, property, construction, credit, phase transitions, statistical testing, historical examples, and comparison with Dalio, Glubb, Samuel Benner, Robert Brenner, the Kondratiev K-Wave, World Order, and the Long-Term Debt cycle
+## Land, property, construction, credit, phase transitions, statistical testing, historical examples, and comparison with Dalio, Glubb, Samuel Benner, Robert Benner, the Kondratiev K-Wave, World Order, and the Long-Term Debt cycle
 
 > **Scope:** This reference examines the claimed approximately 18–18.6-year real-estate or land cycle. It explains the modern Harrison-Anderson model, its relationship to Homer Hoyt's historical research, mainstream property-cycle mechanisms, phase definitions, historical examples, statistical testing, transition rules, comparisons with related cyclical frameworks, and source data.
 >
 > **Scientific status:** Real-estate, construction, land-price, and mortgage-credit cycles are well documented. A stable, universal, forecastable period of exactly 18.6 years is **not** an established law of economics. Homer Hoyt's own Chicago peaks were irregular, and he did not establish a fixed interval. The 18.6-year lunar nodal cycle is a real astronomical phenomenon, but no credible causal evidence establishes that it drives real-estate prices.
 >
-> **Terminology note:** “RE” means **real estate**. The historical market-cycle writer was **Samuel Benner**, not “Samuel Brenner.” The economic historian **Robert Brenner** is a different person.
+> **Terminology note:** “RE” means **real estate**. The historical market-cycle writer was **Samuel Benner**. The economic historian **Robert Benner** is a different person.
 >
 > **Use warning:** This is an educational and research framework, not investment, mortgage, tax, appraisal, or legal advice. Cycle age must never substitute for local cash flow, affordability, supply, credit, or risk analysis.
 
