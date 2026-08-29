@@ -1541,3 +1541,9 @@ Use the framework to estimate which balance-sheet regime best fits the evidence 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+It is sometimes an appropriate response to reality to go insane. <br/>
+**- Philip K. Dick** <br/>
+
+
+##
