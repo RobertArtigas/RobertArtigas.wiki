@@ -20,6 +20,7 @@ Likewise, there is **no known Gnostic Aramaic version** of the Lord's Prayer pre
 ### Aramaic (Syriac)
 
 Abwoon d'bashmaya,
+
 nethqadash shmakh.
 Tethe malkuthakh.
 Nehwe sebyanakh,
