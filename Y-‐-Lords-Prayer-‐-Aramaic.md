@@ -20,19 +20,25 @@ Likewise, there is **no known Gnostic Aramaic version** of the Lord's Prayer pre
 ### Aramaic (Syriac)
 
 Abwoon d'bashmaya,
-
 nethqadash shmakh.
+
 Tethe malkuthakh.
+
 Nehwe sebyanakh,
 aykana d'bashmaya aph b'arha.
+
 Havlan lakhma d'sunqanan yaomana.
+
 Washboqlan khaubayn aykana daph khnan shbaqan l'khayyabayn.
+
 Wela tahlan l'nesyuna,
 ela patsan min bisha.
+
 Metol dilakhie malkutha,
 wahayla,
 wateshbukhta,
 l'alam almin.
+
 Amen.
 
 ---
