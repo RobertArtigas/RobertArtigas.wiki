@@ -367,6 +367,14 @@ Thomas Aquinas, Summa Theologiae I, q.109, ordering of fallen angels: [Open sour
 Angel names move through Hebrew or Aramaic, Greek, Ethiopic (Geʿez), Latin, and modern English transliteration. Semihazah/Semyaza, Saraqael/Sariel, Remiel/Ramiel, and the chiefs in 1 Enoch 6 are especially variable. This guide preserves recognizable English forms and signals where identities should not be merged automatically.
 
 
+##
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+## 
 
 
 
