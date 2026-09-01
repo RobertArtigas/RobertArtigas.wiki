@@ -250,7 +250,7 @@ Oh, what are you waiting for? <br/>
 Lo-lo-love me like you do <br/>
 Love me like you do, lo-lo-love me like you do, oh <br/>
 Touch me like you do, to-to-touch me like you do, oh-oh <br/>
-Aw, what are you waiting for?
+Aw, what are you waiting for? <br/>
  <br/>
 So love me like you do, lo-lo-love me like you do <br/>
 Love me like you do, lo-lo-love me like you do, oh <br/>
