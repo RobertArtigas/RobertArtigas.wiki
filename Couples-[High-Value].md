@@ -198,3 +198,66 @@ If you do, they may trample them under their feet and turn and tear you to piece
 
 The heart has its reasons, which reason knows nothing of. <br/>
 **- Blaise Pascal** <br/>
+
+##
+
+[Ellie Goulding - Love Me Like You Do](https://www.youtube.com/watch?v=uWoYIOcOpwU)
+ <br/>
+You're the light, you're the night <br/>
+You're the colour of my blood <br/>
+You're the cure, you're the pain <br/>
+You're the only thing I wanna touch <br/>
+Never knew that it could mean so much, so much <br/>
+ <br/>
+You're the fear, I don't care <br/>
+'Cause I've never been so high <br/>
+Follow me through the dark <br/>
+Let me take you past the satellites <br/>
+You can see the world you brought to life, to life <br/>
+ <br/>
+So love me like you do, lo-lo-love me like you do <br/>
+Love me like you do, lo-lo-love me like you do <br/>
+Touch me like you do, to-to-touch me like you do <br/>
+What are you waiting for? <br/>
+ <br/>
+Fading in, fading out <br/>
+On the edge of paradise <br/>
+Every inch of your skin <br/>
+Is a holy grail I've gotta find <br/>
+Only you can set my heart on fire, on fire, yeah <br/>
+ <br/>
+I'll let you set the pace <br/>
+'Cause I'm not thinkin' straight <br/>
+My head's spinnin' around, I can't see clear no more <br/>
+What are you waiting for? <br/>
+ <br/>
+So love me like you do, lo-lo-love me like you do <br/>
+Love me like you do, lo-lo-love me like you do <br/>
+Touch me like you do, to-to-touch me like you do <br/>
+Oh, what are you waiting for? <br/>
+ <br/>
+So love me like you do, lo-lo-love me like you do <br/>
+Love me like you do, lo-lo-love me like you do <br/>
+Touch me like you do, to-to-touch me like you do <br/>
+What are you waiting for? <br/>
+ <br/>
+I'll let you set the pace <br/>
+'Cause I'm not thinkin' straight <br/>
+My head's spinnin' around, I can't see clear no more <br/>
+Oh, what are you waiting for? <br/>
+ <br/>
+Lo-lo-love me like you do <br/>
+Love me like you do, lo-lo-love me like you do, oh <br/>
+Touch me like you do, to-to-touch me like you do, oh-oh <br/>
+Aw, what are you waiting for?
+ <br/>
+So love me like you do, lo-lo-love me like you do <br/>
+Love me like you do, lo-lo-love me like you do, oh <br/>
+Touch me like you do, to-to-touch me like you do, oh-oh <br/>
+Oh, what are you waiting for? <br/>
+ <br/>
+Ah <br/>
+Ah, ah <br/>
+ <br/>
+
+##
