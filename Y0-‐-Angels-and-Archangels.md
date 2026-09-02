@@ -404,6 +404,7 @@ Fear no death. Fear no fall. Faith stands higher than them all. <br/>
  <br/>
 Let death come. Let fear fall. Faith stands higher than them all. <br/>
 Steel may break. Flesh may fall. Faith stands higher than them all. <br/>
+ <br/>
 Raise the cross. Hold the line. Stand unbroken. Stand divine. <br/>
 Fear no death. Fear no fall. Faith stands higher than them all. <br/>
  <br/>
