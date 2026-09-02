@@ -378,6 +378,37 @@ Angel names move through Hebrew or Aramaic, Greek, Ethiopic (Geʿez), Latin, and
 
 [Templar Crusader Battle Chant](https://www.youtube.com/watch?v=jHGoPIwC6D0) <br/>
  <br/>
+One faith, one blood, one oath, one God. <br/>
+ <br/>
+Night is cold, drums are near. Stand your ground, know no fear. <br/>
+Shield to shield, side by side. None shall break, none shall hide. <br/>
+The fire burns, the bells ring. The cross stands above all kings. <br/>
+ <br/>
+One faith, one blood, one oath, one God. <br/>
+ <br/>
+Raise the cross. Hold the line. Stand unbroken. Stand divine. <br/>
+Fear no death. Fear no fall. Faith stands higher than them all. <br/>
+Raise the cross. Hold the line. Stand unbroken. Stand divine. <br/>
+Fear no death. Fear no fall. Faith stands higher than them all. <br/>
+ <br/>
+Storms might rise, kingdoms fall, still we hear the battle call. <br/>
+Hand in hand, steel and flame, we endure in his name. <br/>
+Shield to shield, side by side. None shall break, none shall hide. <br/>
+ <br/>
+One faith, one blood, one oath, one God. <br/>
+ <br/>
+Raise the cross. Hold the line. Stand unbroken. Stand divine. <br/>
+Fear no death. Fear no fall. Faith stands higher than them all. <br/>
+Raise the cross. Hold the line. Stand unbroken. Stand divine. <br/>
+Fear no death. Fear no fall. Faith stands higher than them all. <br/>
+ <br/>
+Let death come. Let fear fall. Faith stands higher than them all. <br/>
+Steel may break. Flesh may fall. Faith stands higher than them all. <br/>
+Raise the cross. Hold the line. Stand unbroken. Stand divine. <br/>
+Fear no death. Fear no fall. Faith stands higher than them all. <br/>
+ <br/>
+One faith, one blood, one oath, one God. <br/>
+ <br/>
 
 ##
 
