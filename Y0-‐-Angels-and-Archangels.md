@@ -376,6 +376,10 @@ Angel names move through Hebrew or Aramaic, Greek, Ethiopic (Geʿez), Latin, and
 
 ## 
 
+[Templar Crusader Battle Chant](https://www.youtube.com/watch?v=jHGoPIwC6D0) <br/>
+ <br/>
+
+##
 
 
 
