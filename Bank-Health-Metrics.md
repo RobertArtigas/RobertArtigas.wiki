@@ -123,3 +123,9 @@ Comprehensive framework of the major categories, ratios, metrics, and calculatio
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Never mistake my silence for weakness. <br/>
+No one plans a _**murder**_ out loud. <br/>
+**- Unknown** <br/>
+
+##
