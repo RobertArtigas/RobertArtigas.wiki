@@ -27,29 +27,32 @@ The real people below illustrate selected public actions, work, or artistic them
 | Archetype | Empathy | Skills | Independence | Wisdom | Creativity |
 |---|---:|---:|---:|---:|---:|
 | Innocent / Idealist | 80% | 50% | 45% | 60% | 65% |
-| | | | | | |
 | Everyman / Realist | 85% | 65% | 50% | 70% | 55% |
-| | | | | | |
 | Hero / Warrior | 65% | 95% | 85% | 70% | 65% |
-| | 12% | 5% | 33% | 39% | 2% |
 | Caregiver / Father | 95% | 80% | 60% | 80% | 60% |
-| | 1% | 10% | 4% | 27% | 3% |
 | Explorer / Seeker | 55% | 80% | 95% | 70% | 85% |
-| | 6% | 11% | 54% | 10% | 11% |
 | Rebel / Revolutionary | 60% | 75% | 95% | 60% | 90% |
-| | 23% | 8% | 59% | 12% | 22% |
 | Lover | 95% | 70% | 55% | 65% | 90% |
-| | 12% | 5% | 38% | 32% | 1% |
 | Creator | 65% | 95% | 85% | 70% | 100% |
-| | 3% | 10% | 11% | 15% | 40% |
 | Jester | 75% | 80% | 75% | 65% | 95% |
-| | 8% | 13% | 11% | 11% | 63% |
 | Sage | 70% | 85% | 85% | 100% | 80% |
-| | 20% | 10% | 12% | 50% | 21% |
 | Magician | 75% | 90% | 85% | 85% | 95% |
-| | 49% | 15% | 8% | 4% | 19% |
 | Ruler / King | 65% | 90% | 90% | 85% | 70% | 
-| | 15% | 3% | 42% | 37% | 10% |
+
+| Archetype | Empathy | Skills | Independence | Wisdom | Creativity |
+|---|---:|---:|---:|---:|---:|
+| King | 15% | 3% | 42% | 37% | 10% |
+| Father | 1% | 10% | 4% | 27% | 3% |
+| Warrior | 2% | 15% | 20% | 18% | 24% |
+| Magician | 49% | 15% | 8% | 4% | 19% |
+| Lover | 12% | 5% | 38% | 32% | 1% |
+| Sage | 20% | 10% | 12% | 50% | 21% |
+| Explorer | 6% | 11% | 54% | 10% | 11% |
+| Creator | 3% | 10% | 11% | 15% | 40% |
+| Hero | 12% | 5% | 33% | 39% | 2% |
+| Rebel | 23% | 8% | 59% | 12% | 22% |
+| Jester | 8% | 13% | 11% | 10% | 63% |
+
 
 ## 1. Innocent / Idealist
 
