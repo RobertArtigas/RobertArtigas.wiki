@@ -39,6 +39,8 @@ The real people below illustrate selected public actions, work, or artistic them
 | Magician | 75% | 90% | 85% | 85% | 95% |
 | Ruler / King | 65% | 90% | 90% | 85% | 70% | 
 
+## Comparison table (Alternative)
+
 | Archetype | Empathy | Skills | Independence | Wisdom | Creativity |
 |---|---:|---:|---:|---:|---:|
 | King | 15% | 3% | 42% | 37% | 10% |
@@ -52,7 +54,6 @@ The real people below illustrate selected public actions, work, or artistic them
 | Hero | 12% | 5% | 33% | 39% | 2% |
 | Rebel | 23% | 8% | 59% | 12% | 22% |
 | Jester | 8% | 13% | 11% | 10% | 63% |
-
 
 ## 1. Innocent / Idealist
 
