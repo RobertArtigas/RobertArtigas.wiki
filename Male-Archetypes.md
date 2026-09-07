@@ -105,7 +105,7 @@ The real people below illustrate selected public actions, work, or artistic them
 4. **Jackie Robinson:** Broke Major League Baseball’s modern color barrier while facing sustained racial hostility.
 5. **Chesley Sullenberger:** Piloted the emergency landing of US Airways Flight 1549 on the Hudson River.
 
-## 4. Caregiver
+## 4. Caregiver / Farther
 
 **Core motivation:** Protect well-being, relieve suffering, and provide dependable support. The constructive Caregiver combines compassion with competence and boundaries.
 
@@ -285,7 +285,7 @@ These examples concern creative expression, not claims that the artists were ide
 
 These examples illustrate transformation through technology, medicine, or experience design—not supernatural abilities.
 
-## 12. Ruler
+## 12. Ruler / King
 
 **Core motivation:** Establish order, coordinate resources, and sustain institutions. The constructive Ruler treats authority as stewardship and accepts accountability.
 
