@@ -39,16 +39,16 @@ The real people below illustrate selected public actions, work, or artistic them
 | Rebel / Revolutionary | 60% | 75% | 95% | 60% | 90% |
 | | | | | | |
 | Lover | 95% | 70% | 55% | 65% | 90% |
-
+| | | | | | |
 | Creator | 65% | 95% | 85% | 70% | 100% |
-
+| | | | | | |
 | Jester | 75% | 80% | 75% | 65% | 95% |
-
+| | | | | | |
 | Sage | 70% | 85% | 85% | 100% | 80% |
-
+| | | | | | |
 | Magician | 75% | 90% | 85% | 85% | 95% |
-
-| Ruler / King | 65% | 90% | 90% | 85% | 70% |
+| | | | | | |
+| Ruler / King | 65% | 90% | 90% | 85% | 70% | 
 | | 15% | 3% | 42% | 37% | 10% |
 
 ## 1. Innocent / Idealist
