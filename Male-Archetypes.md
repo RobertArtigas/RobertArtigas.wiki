@@ -27,17 +27,29 @@ The real people below illustrate selected public actions, work, or artistic them
 | Archetype | Empathy | Skills | Independence | Wisdom | Creativity |
 |---|---:|---:|---:|---:|---:|
 | Innocent / Idealist | 80% | 50% | 45% | 60% | 65% |
+| | | | | | |
 | Everyman / Realist | 85% | 65% | 50% | 70% | 55% |
+| | | | | | |
 | Hero / Warrior | 65% | 95% | 85% | 70% | 65% |
+| | | | | | |
 | Caregiver / Father | 95% | 80% | 60% | 80% | 60% |
+| | | | | | |
 | Explorer / Seeker | 55% | 80% | 95% | 70% | 85% |
+| | | | | | |
 | Rebel / Revolutionary | 60% | 75% | 95% | 60% | 90% |
+| | | | | | |
 | Lover | 95% | 70% | 55% | 65% | 90% |
+
 | Creator | 65% | 95% | 85% | 70% | 100% |
+
 | Jester | 75% | 80% | 75% | 65% | 95% |
+
 | Sage | 70% | 85% | 85% | 100% | 80% |
+
 | Magician | 75% | 90% | 85% | 85% | 95% |
+
 | Ruler / King | 65% | 90% | 90% | 85% | 70% |
+| | 15% | 3% | 42% | 37% | 10% |
 
 ## 1. Innocent / Idealist
 
