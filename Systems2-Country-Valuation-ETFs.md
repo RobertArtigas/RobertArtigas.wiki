@@ -1,4 +1,4 @@
-# U.S.-Listed Country ETFs — Expanded List
+# U.S.-Listed Country ETFs
 
 Research checked September 9, 2026. One ETF for each of the 45 countries and markets below, including **Poland (EPOL)**. Sorted by annual expense ratio, ascending; ties are alphabetical by market.
 
