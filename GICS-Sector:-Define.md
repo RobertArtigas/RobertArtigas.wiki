@@ -22,7 +22,7 @@ The ETF tickers below are broad S&P 500 sector trackers. They do not isolate eac
 - [10. Utilities — XLU](#sector-10)
 - [11. Real Estate — XLRE](#sector-11)
 
-<img width="2005" height="1016" alt="image" src="https://github.com/user-attachments/assets/acb9f0a1-2763-4f17-a051-dfd0dd7edf1b" />
+<img width="1005" height="1016" alt="image" src="https://github.com/user-attachments/assets/acb9f0a1-2763-4f17-a051-dfd0dd7edf1b" />
 
 <a id="sector-1"></a>
 
