@@ -1308,3 +1308,16 @@ The calendar may suggest when to look more closely. The data must determine whet
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+
+[This 150-Year Farmer's Chart Predicted Every Major Crash — What 2026 Says](https://www.youtube.com/watch?v=ii4LnjSUifQ) - Video for the chart below.
+
+<img width="1754" height="490" alt="image" src="https://github.com/user-attachments/assets/958ba787-fadf-4059-915e-e509ac8b771e" />
+
+<img width="1806" height="490" alt="image" src="https://github.com/user-attachments/assets/2872f389-8709-463d-885f-3d17047a9630" />
+
+##
+
+
+##
+
