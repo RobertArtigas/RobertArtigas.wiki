@@ -1619,7 +1619,7 @@ The statistical framework should be considered successful only if it identifies 
 
 ##
 
-How can I blame the wind for the mess it made if it was me that opened the window? <br/>
+How can I blame the wind for the mess it made, if it was me that opened the window? <br/>
 **- Mahmoud Darwish** <br/> 
 
 ##
