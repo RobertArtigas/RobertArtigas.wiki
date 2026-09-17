@@ -1166,3 +1166,8 @@ Used this way, Glubb is not a countdown. He is a starting hypothesis for compara
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+If you deeply observe, everything is your teacher. <br/>
+**- Buddha** <br/>
+
+##
