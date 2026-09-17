@@ -1648,3 +1648,10 @@ The calendar should remain secondary. Statistical confidence should depend on cr
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+I've seen beauty in people who were called ugly. <br/>
+I've seen the devil in the most angelic faces. <br/>
+**- Unknown** <br/>
+
+
+##
