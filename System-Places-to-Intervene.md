@@ -170,6 +170,12 @@ By Donella Meadows~ Folks who do systems analysis have a great belief in “leve
 
 ##
 
+Never become so thirsty that you drink from every cup presented to you.
+_That is how you get poisoned._ <br/>
+**- Unknown** <br/>
+
+##
+
 _[**Valhalla Calling**](https://www.youtube.com/watch?v=jxptIpCYAJA&list=RDMM) - Miracle of Sound_ <br/>
  <br/>
 [Verse 1] <br/>
