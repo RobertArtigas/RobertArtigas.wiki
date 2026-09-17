@@ -1578,3 +1578,13 @@ Treat **18.6 years as a falsifiable hypothesis and optional prior**. Treat vacan
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+A cat that dreams of becoming a lion must lose its appetite for rats. <br/>
+**- African Proverb** <br/>
+
+##
+
+Strong minds discuss ideas, average minds discuss events, and weak minds discuss people. <br/>
+**- Socrates** <br/>
+
+##
