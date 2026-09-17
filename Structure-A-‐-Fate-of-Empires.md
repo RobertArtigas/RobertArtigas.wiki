@@ -396,6 +396,13 @@ Prompt 2 — 2026-09-17
 
 ##
 
+Hell is empty, and all the devils are here. <br/>
+**- William Shakespeare** <br/>
+
+
+
+##
+
 [This 150-Year Farmer's Chart Predicted Every Major Crash — What 2026 Says](https://www.youtube.com/watch?v=ii4LnjSUifQ) - Video for the chart below.
 
 <img width="1754" height="490" alt="image" src="https://github.com/user-attachments/assets/958ba787-fadf-4059-915e-e509ac8b771e" />
