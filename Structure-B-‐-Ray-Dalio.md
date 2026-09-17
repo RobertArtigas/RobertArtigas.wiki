@@ -995,3 +995,9 @@ Used carefully, the two frameworks generate valuable questions. Used carelessly,
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+He worried about tomorrow, but he died today. <br/>
+**- Osho** <br/>
+
+
+##
