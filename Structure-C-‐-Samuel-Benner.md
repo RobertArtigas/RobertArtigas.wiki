@@ -1,4 +1,5 @@
 
+
 # Samuel Benner's Structural Market Cycle
 
 ## Definitions, historical examples, statistical transition framework, and comparison with Ray Dalio and Sir John Bagot Glubb
@@ -596,57 +597,59 @@ Do not change the question after seeing which result looks favorable.
 
 ## 2. Select data representing the mechanism
 
+The links in the following tables lead to the exact series when a stable public series exists. Rows that require construction identify the component sources and calculation. Downloaded data should be stored with the retrieval date, vintage, units, frequency, seasonal-adjustment status, and transformation history.
+
 ### Growth and real activity
 
 | Variable | Example source/series | Purpose |
 |---|---|---|
-| Real GDP | BEA / FRED `GDPC1` | Quarterly aggregate output |
-| Industrial production | Federal Reserve / FRED `INDPRO` | Monthly production cycle |
-| Payroll employment | BLS / FRED `PAYEMS` | Labor-market breadth |
-| Unemployment | BLS / FRED `UNRATE` | Lagging labor stress |
-| Real personal income less transfers | BEA/FRED | NBER-style coincident activity |
-| Capacity utilization | Federal Reserve / FRED `TCU` | Industrial slack or pressure |
+| Real GDP | [BEA via FRED `GDPC1`](https://fred.stlouisfed.org/series/GDPC1) | Quarterly aggregate output |
+| Industrial production | [Federal Reserve via FRED `INDPRO`](https://fred.stlouisfed.org/series/INDPRO) | Monthly production cycle |
+| Payroll employment | [BLS via FRED `PAYEMS`](https://fred.stlouisfed.org/series/PAYEMS) | Labor-market breadth |
+| Unemployment | [BLS via FRED `UNRATE`](https://fred.stlouisfed.org/series/UNRATE) | Lagging labor stress |
+| Real personal income less transfers | [BEA via FRED `W875RX1`](https://fred.stlouisfed.org/series/W875RX1) | NBER-style coincident activity |
+| Capacity utilization | [Federal Reserve via FRED `TCU`](https://fred.stlouisfed.org/series/TCU) | Industrial slack or pressure |
 
 ### Inflation and commodity prices
 
 | Variable | Example source/series | Purpose |
 |---|---|---|
-| Consumer prices | BLS / FRED `CPIAUCSL` | General inflation |
-| Producer prices | BLS / FRED `PPIACO` | Broad wholesale pressure |
-| Corn prices | USDA NASS / FRED where available | Agricultural cycle |
-| Hog prices | USDA AMS/NASS | Livestock supply cycle |
-| Industrial metals | World Bank, IMF, or market data | Modern analogue to pig iron |
+| Consumer prices | [BLS via FRED `CPIAUCSL`](https://fred.stlouisfed.org/series/CPIAUCSL) | General inflation |
+| Producer prices | [BLS via FRED `PPIACO`](https://fred.stlouisfed.org/series/PPIACO) | Broad wholesale pressure |
+| Corn prices | [USDA NASS Quick Stats](https://www.nass.usda.gov/Quick_Stats/) and [monthly price charts](https://www.nass.usda.gov/Charts_and_Maps/A_to_Z/in-prices.php) | Agricultural cycle |
+| Hog prices | [USDA NASS Quick Stats](https://www.nass.usda.gov/Quick_Stats/) and [monthly price charts](https://www.nass.usda.gov/Charts_and_Maps/A_to_Z/in-prices.php) | Livestock supply cycle |
+| Industrial metals | [World Bank Pink Sheet](https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet) or [IMF Primary Commodity Price System](https://data.imf.org/en/datasets/IMF.RES%3APCPS) | Modern analogue to pig iron |
 
 ### Credit and liquidity
 
 | Variable | Example source/series | Purpose |
 |---|---|---|
-| High-yield option-adjusted spread | FRED `BAMLH0A0HYM2` | Default and liquidity risk |
-| Baa–Treasury spread | Moody's/FRED | Long historical credit stress |
-| Senior Loan Officer Survey | Federal Reserve | Lending standards and demand |
-| Financial Conditions Index | Chicago Fed `NFCI` | Broad financial tightness |
-| St. Louis Fed Financial Stress Index | FRED `STLFSI4` | Panic intensity |
-| Bank credit | Federal Reserve H.8 | Credit expansion or contraction |
+| High-yield option-adjusted spread | [ICE BofA via FRED `BAMLH0A0HYM2`](https://fred.stlouisfed.org/series/BAMLH0A0HYM2) | Default and liquidity risk |
+| Baa–Treasury spread | [Moody's/FRED `BAA10Y`](https://fred.stlouisfed.org/series/BAA10Y) | Long historical credit stress |
+| Senior Loan Officer Survey | [Federal Reserve SLOOS data](https://www.federalreserve.gov/data/sloos.htm) | Lending standards and demand |
+| Financial Conditions Index | [Chicago Fed via FRED `NFCI`](https://fred.stlouisfed.org/series/NFCI) | Broad financial tightness |
+| St. Louis Fed Financial Stress Index | [FRED `STLFSI4`](https://fred.stlouisfed.org/series/STLFSI4) | Panic intensity |
+| Bank credit | [Federal Reserve H.8 release and downloads](https://www.federalreserve.gov/releases/h8/) | Credit expansion or contraction |
 
 ### Profitability, valuation, and markets
 
 | Variable | Example source | Purpose |
 |---|---|---|
-| Corporate profits | BEA NIPA | Profit cycle |
-| Profit share/margins | BEA and company data | Capacity for investment and debt service |
-| Equity total returns | CRSP, S&P, or carefully documented historical series | Market outcome |
-| Drawdown | Calculated from total-return index | Panic identification |
-| Valuation | Earnings yield, CAPE, price/book, EV/cash flow | High- versus low-price context |
-| Volatility | Cboe VIX or historical realized volatility | Stress and uncertainty |
+| Corporate profits | [BEA Corporate Profits and NIPA tables](https://www.bea.gov/data/income-saving/corporate-profits) | Profit cycle |
+| Profit share/margins | [BEA NIPA data](https://www.bea.gov/itable/national-gdp-and-personal-income) and consistently defined company-account data | Capacity for investment and debt service |
+| Equity total returns | [CRSP U.S. Stock and Index data](https://www.crsp.org/research/) or another documented total-return series | Market outcome |
+| Drawdown | Calculated from a selected [CRSP total-return index](https://www.crsp.org/research/) or equivalent; retain the provider's variable-definition guide with the analysis | Panic identification |
+| Valuation | [Robert Shiller's historical market data](https://www.econ.yale.edu/~shiller/) for earnings yield/CAPE; CRSP or company accounts for other ratios | High- versus low-price context |
+| Volatility | [Cboe VIX historical data](https://www.cboe.com/tradable_products/vix/vix_historical_data) or realized volatility calculated from the selected return series | Stress and uncertainty |
 
 ### Policy and yield curve
 
 | Variable | Example source/series | Purpose |
 |---|---|---|
-| Federal funds rate | FRED `FEDFUNDS` | Monetary stance |
-| 10-year minus 2-year yield | FRED `T10Y2Y` | Tightening and growth expectations |
-| Real policy rate | Policy rate minus inflation | Restrictiveness |
-| Fiscal balance | Treasury, BEA, CBO | Fiscal impulse and sustainability |
+| Federal funds rate | [Federal Reserve via FRED `FEDFUNDS`](https://fred.stlouisfed.org/series/FEDFUNDS) | Monetary stance |
+| 10-year minus 2-year yield | [Treasury/Federal Reserve via FRED `T10Y2Y`](https://fred.stlouisfed.org/series/T10Y2Y) | Tightening and growth expectations |
+| Real policy rate | Construct from [`FEDFUNDS`](https://fred.stlouisfed.org/series/FEDFUNDS) minus a declared inflation measure such as [`CPIAUCSL`](https://fred.stlouisfed.org/series/CPIAUCSL) | Restrictiveness |
+| Fiscal balance | [Treasury Monthly Treasury Statement data](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/), [BEA NIPA data](https://www.bea.gov/itable/national-gdp-and-personal-income), or [CBO historical budget data](https://www.cbo.gov/data/budget-economic-data) | Fiscal impulse and sustainability |
 
 ## 3. Transform the data consistently
 
@@ -1269,14 +1272,36 @@ Avoid:
 
 ### Official statistical data
 
-- Federal Reserve Bank of St. Louis, [FRED economic database](https://fred.stlouisfed.org/). Growth, prices, labor, yields, credit, and stress data.
+- Federal Reserve Bank of St. Louis, [FRED economic database](https://fred.stlouisfed.org/). Growth, prices, labor, yields, credit, and stress data. Exact series used above: [`GDPC1`](https://fred.stlouisfed.org/series/GDPC1), [`INDPRO`](https://fred.stlouisfed.org/series/INDPRO), [`PAYEMS`](https://fred.stlouisfed.org/series/PAYEMS), [`UNRATE`](https://fred.stlouisfed.org/series/UNRATE), [`W875RX1`](https://fred.stlouisfed.org/series/W875RX1), [`TCU`](https://fred.stlouisfed.org/series/TCU), [`CPIAUCSL`](https://fred.stlouisfed.org/series/CPIAUCSL), [`PPIACO`](https://fred.stlouisfed.org/series/PPIACO), [`BAMLH0A0HYM2`](https://fred.stlouisfed.org/series/BAMLH0A0HYM2), [`BAA10Y`](https://fred.stlouisfed.org/series/BAA10Y), [`NFCI`](https://fred.stlouisfed.org/series/NFCI), [`STLFSI4`](https://fred.stlouisfed.org/series/STLFSI4), [`FEDFUNDS`](https://fred.stlouisfed.org/series/FEDFUNDS), and [`T10Y2Y`](https://fred.stlouisfed.org/series/T10Y2Y).
 - Federal Reserve Board, [Industrial Production and Capacity Utilization](https://www.federalreserve.gov/releases/g17/).
 - Federal Reserve Board, [Senior Loan Officer Opinion Survey](https://www.federalreserve.gov/data/sloos.htm).
+- Federal Reserve Board, [H.8 Assets and Liabilities of Commercial Banks](https://www.federalreserve.gov/releases/h8/).
+- Federal Reserve Bank of Chicago, [National Financial Conditions Index](https://www.chicagofed.org/research/data/nfci/current-data).
 - U.S. Bureau of Economic Analysis, [GDP and national accounts](https://www.bea.gov/data/gdp/gross-domestic-product).
 - U.S. Bureau of Economic Analysis, [Corporate Profits](https://www.bea.gov/data/income-saving/corporate-profits).
 - U.S. Bureau of Labor Statistics, [Consumer Price Index](https://www.bls.gov/cpi/) and [Producer Price Index](https://www.bls.gov/ppi/).
 - USDA National Agricultural Statistics Service, [Quick Stats](https://quickstats.nass.usda.gov/). Agricultural production and price data.
-- USDA Agricultural Marketing Service, [market data](https://www.ams.usda.gov/market-news). Livestock and commodity-market information.
+- USDA National Agricultural Statistics Service, [monthly corn and hog prices received](https://www.nass.usda.gov/Charts_and_Maps/A_to_Z/in-prices.php) and [Agricultural Prices Program methodology](https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Prices/).
+- USDA Agricultural Marketing Service, [Market News](https://www.ams.usda.gov/market-news). Livestock and commodity-market information.
+- World Bank, [Commodity Markets “Pink Sheet” data](https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/world-bank-commodities-price-data-the-pink-sheet).
+- International Monetary Fund, [Primary Commodity Price System](https://data.imf.org/en/datasets/IMF.RES%3APCPS) and [documentation](https://www.imf.org/en/research/commodity-prices).
+- U.S. Treasury, [Monthly Treasury Statement dataset](https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/).
+- Congressional Budget Office, [Key Budget and Economic Data](https://www.cbo.gov/data/budget-economic-data), including historical budget balances and vintage projections.
+
+### Market, valuation, and volatility data
+
+- Center for Research in Security Prices, [CRSP research data products](https://www.crsp.org/research/). CRSP is subscription data; record the database vintage, selected index, return field, and the variable-definition guide supplied with that release.
+- Robert J. Shiller, [official Yale data page](https://www.econ.yale.edu/~shiller/). Long-run U.S. stock-price, earnings, dividend, interest-rate, and CAPE data; document the workbook vintage used.
+- Cboe Global Markets, [VIX historical data](https://www.cboe.com/tradable_products/vix/vix_historical_data) and [VIX methodology](https://cdn.cboe.com/resources/vix/VIX_Methodology.pdf).
+
+### Data citation and reproducibility rules
+
+- Cite the originating agency as well as the redistribution platform. For example, `GDPC1` is produced by BEA and distributed through FRED.
+- Record series ID, title, units, frequency, seasonal adjustment, observation window, retrieval date, and transformation for every analytical variable.
+- Preserve real-time vintages when testing forecasts. Revised historical data must not be substituted silently for the data available at the forecast date.
+- State whether market indexes are price-return or total-return indexes and whether prices are nominal or inflation-adjusted.
+- For constructed variables—drawdowns, real policy rates, profit shares, or spreads—publish the formula and all component series.
+- Note licensing restrictions. Links to CRSP, Moody's/ICE BofA series, or proprietary index providers do not imply unrestricted redistribution rights.
 
 ### Modern Benner-chart reference—use cautiously
 
@@ -1299,6 +1324,31 @@ The calendar may suggest when to look more closely. The data must determine whet
 
 *Prepared as an educational research reference. It is not investment advice or a prediction of a particular market outcome.*
 
+<!--
+HIDDEN DOCUMENT HISTORY
+
+Document metadata
+- Working title: Samuel Benner's Structural Market Cycle
+- Current version: 1.1
+- Version date: 2026-09-17
+- Internal filename: Samuel_Benner_Structural_Market_Cycle_v1.1.md
+
+Version history
+
+Version 1.1 — 2026-09-17
+- Added direct links for every dataset or constructed-data source named in the statistical implementation tables.
+- Expanded the official-data bibliography with exact FRED series, Federal Reserve, Chicago Fed, USDA, World Bank, IMF, Treasury, CBO, CRSP, Yale/Shiller, and Cboe sources.
+- Added data-citation, vintage-control, reproducibility, transformation, and licensing requirements.
+- Added this hidden version and prompt history section.
+
+Version 1.0 — source document supplied by the user
+- Established the definitions, historical examples, statistical transition framework, worked cases, limitations, and comparisons with Ray Dalio, Sir John Bagot Glubb, and Robert Brenner.
+
+Prompt history
+
+Prompt 1 — 2026-09-17
+- The user supplied the document beginning “Samuel Benner's Structural Market Cycle” and requested that reference links be added for all data sources, followed by a hidden section recording the version and prompt.
+-->
 
 ##
 
