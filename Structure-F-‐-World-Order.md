@@ -1465,3 +1465,9 @@ Use statistical indicators to estimate probabilities, not certainties. Use histo
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+If you're going to overthink, at least overthink all the ways it could work out in your favor, the
+best-case scenario, and every version of your life that turns out better than expected. <br/>
+**- Unknown** <br/>
+
+##
