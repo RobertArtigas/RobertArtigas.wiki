@@ -177,7 +177,7 @@ _That is how you get poisoned._ <br/>
 ##
 
 When plunder becomes a way of life for a group of men in a society, over the course of time they create for themselves a legal system that authorizes it and a moral code that glorifies it. <br/>
-**― Frédéric Bastiat** <br/>
+**- Frédéric Bastiat** <br/>
 
 ##
 
