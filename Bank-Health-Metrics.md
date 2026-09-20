@@ -546,3 +546,73 @@ No one plans a _**murder**_ out loud. <br/>
 **- Unknown** <br/>
 
 ##
+
+[Dies Irae - Day of Wrath](https://www.youtube.com/watch?v=Vj7R9LeiJPE) <br/>
+Gregorian Chant <br/>
+ <br/>
+Mors stupebit et natura <br/>
+Cum resurget creatura <br/>
+Judicanti responsura <br/>
+ <br/>
+Liber scriptus proferetur <br/>
+In quo totum continetur <br/>
+Unde mundus judicetur <br/>
+ <br/>
+Judex ergo cum sedebit <br/>
+Quidquid latet apparebit: <br/>
+Nil inultum remanebit <br/>
+ <br/>
+Quid sum miser tunc dicturus? <br/>
+Quem patronum rogaturus <br/>
+Cum vix justus sit securus? <br/>
+ <br/>
+Rex tremendæ majestatis <br/>
+Qui salvandos salvas gratis <br/>
+Salva me, fons pietatis <br/>
+ <br/>
+Recordare, Jesu pie <br/>
+Quod sum causa tuæ viæ: <br/>
+Ne me perdas illa die <br/>
+ <br/>
+Quærens me, sedisti lassus: <br/>
+Redemisti Crucem passus: <br/>
+Tantus labor non sit cassus <br/>
+ <br/>
+Juste Judex ultionis <br/>
+Donum fac remissionis <br/>
+Ante diem rationis <br/>
+ <br/>
+Ingemisco, tamquam reus: <br/>
+Culpa rubet vultus meus: <br/>
+Supplicanti parce, Deus <br/>
+ <br/>
+Qui Mariam absolvisti <br/>
+Et latronem exaudisti <br/>
+Mihi quoque spem dedisti <br/>
+
+Preces meæ non sunt dignæ; <br/>
+Sed tu bonus fac benigne <br/>
+Ne perenni cremer igne <br/>
+ <br/>
+Inter oves locum præsta <br/>
+Et ab hædis me sequestra <br/>
+Statuens in parte dextra <br/>
+ <br/>
+Confutatis maledictis <br/>
+Flammis acribus addictis <br/>
+Voca me cum benedictis <br/>
+ <br/>
+Oro supplex et acclinis <br/>
+Cor contritum quasi cinis <br/>
+Gere curam mei finis <br/>
+ <br/>
+Lacrimosa dies illa <br/>
+Qua resurget ex favilla <br/>
+Judicandus homo reus <br/>
+Huic ergo parce, Deus: <br/>
+ <br/>
+Pie Jesu Domine <br/>
+Dona eis requiem.  <br/>
+Amen <br/>
+ <br/>
+##
