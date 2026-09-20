@@ -708,4 +708,8 @@ Editorial notes:
 
 ##
 
+The man that does not wish to belong to the mass needs only to cease taking himself easily. <br/>
+**- Friedrich Nietzsche** <br/>
+
+
 ##
