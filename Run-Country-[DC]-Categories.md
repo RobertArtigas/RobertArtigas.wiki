@@ -256,3 +256,8 @@ It allows a constitutional state to plan staffing, control budgets, and publish 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Your time is limited, so don't waste it living someone else's life. <br/>
+**- Steve Jobs** <br/>
+
+##
