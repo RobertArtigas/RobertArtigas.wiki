@@ -259,3 +259,9 @@ This envelope model complements the constitutional and fiscal‑rule framework b
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+We can know only that we know nothing. <br/>
+And that is the highest degree of human wisdom. <br/>
+**- Leo Tolstoy** <br/>
+
+##
