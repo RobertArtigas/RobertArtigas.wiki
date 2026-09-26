@@ -81,6 +81,12 @@ Create an .MD file with the internal file name to download.
 
 ##
 
+**Epictetus** once wrote, <br/>
+ <br/>
+It's not what happens to you, but how you reach to it that matters. <br/>
+
+##
+
 [Will of Man](https://www.youtube.com/watch?v=j0pJAqvyKQg) <br/>
 Colm R. McGuinness <br/>
  <br/>
