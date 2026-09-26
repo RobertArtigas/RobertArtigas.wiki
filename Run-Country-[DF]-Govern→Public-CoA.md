@@ -160,7 +160,6 @@ This version adds front-loaded clarity on government account ranges and uses cle
 
 
 
-
 ## 
 ### 
 
@@ -168,5 +167,12 @@ This version adds front-loaded clarity on government account ranges and uses cle
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+Stop using your energy to worry. <br/>
+Use your energy to believe, create, love, grow, glow, manifest, and heal. <br/>
+**- Unknown** <br/>
+
 
 ##
