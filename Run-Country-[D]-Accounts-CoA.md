@@ -722,6 +722,12 @@ Create an .MD file with the internal file name to download.
 
 ##
 
+May we never lose the drive to pursue the things we love no matter how bumpy the road becomes. <br/>
+**- Unknown** <br/>
+
+
+##
+
 [To the Eye We Shall Return](https://www.youtube.com/watch?v=3c01zTbEgt0) <br/>
 Colm R. McGuinness <br/>
 Warhammer40K <br/>
