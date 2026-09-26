@@ -240,3 +240,10 @@ Minimum controls:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+In six months, you'll have six months of excuses or six months of progress.
+The choice is yours. <br/>
+**-Unknown** <br/>
+
+
+##
