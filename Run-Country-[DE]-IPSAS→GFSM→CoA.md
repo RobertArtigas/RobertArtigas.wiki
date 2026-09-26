@@ -193,3 +193,14 @@ This extended CoA framework enables **one integrated ledger** to support:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+I just heard someone say: <br/>
+ <br/>
+Unfortunately, some people were not put here to evolve. <br/>
+They are here to remind you what it looks like if you don't. <br/>
+ <br/>
+And that makes so much sense. <br/>
+ <br/>
+**- Unknown** <br/>
+
+##
