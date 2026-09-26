@@ -193,7 +193,7 @@ A country is a sovereign system whose long-term success depends on maintaining a
 ##
 
 I don't want a soft life because I'm lazy.
-I want a soft lie because I've spent most of my life in survival mode.
+I want a soft lie because I've spent most of my life in survival mode. <br/>
 My nervous system has been in fight or flight since childhood and now I'm choosing peace, softness, and stability.
  <br/>
 **- Susana Jalo** <br/>
