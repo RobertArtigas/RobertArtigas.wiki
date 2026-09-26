@@ -261,6 +261,11 @@ Therefore, with humility and resolve, we ordain and establish this Constitution 
 
 ##
 
+The smartest people are all self-taught, even if they went to school. <br/>
+**- Maval Ravikant** <br/>
+
+##
+
 [One of the Martyrs](https://www.youtube.com/watch?v=prw4OBPqO6I) <br/>
 Colm R. McGuinness <br/>
 Warhammer40K <br/>
