@@ -262,7 +262,7 @@ Therefore, with humility and resolve, we ordain and establish this Constitution 
 ##
 
 The smartest people are all self-taught, even if they went to school. <br/>
-**- Maval Ravikant** <br/>
+**- Naval Ravikant** <br/>
 
 ##
 
