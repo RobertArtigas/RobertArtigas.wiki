@@ -64,7 +64,7 @@ Represents:
 - Intergenerational fairness
 - Strategic optionality
 
-A country can run short-term “deficits” while still increasing national equity *if assets grow faster than liabilities*.
+**A country can run short-term “deficits” while still increasing national equity *if assets grow faster than liabilities*.**
 
 ---
 
