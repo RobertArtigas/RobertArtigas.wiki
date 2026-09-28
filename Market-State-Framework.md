@@ -385,7 +385,7 @@ Scoring:
 2) I anchor my consciousness in the immortal spark, untouched by the turbulence of this transitory realm. <br/>
 3) I reclaim my focus and attention as sovereign forces of my own divine essence. <br/>
  <br/>
-_Speak these as facts just before sleep and just after waking._
+_Speak these as facts just before sleep and just after waking._  <br/>
  <br/>
 Nag Hamadi Texts (philosophical and spiritual traditions)
  <br/>
