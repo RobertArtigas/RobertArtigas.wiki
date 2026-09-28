@@ -337,7 +337,9 @@ A person might use the Caregiver pattern at home, the Creator pattern at work, a
 - **Related book:** Margaret Mark and Carol S. Pearson, *The Hero and the Outlaw: Building Extraordinary Brands Through the Power of Archetypes* (2001).
 - The attribute definitions, numerical ratings, practical scenarios, and placement of real people are original editorial interpretations for this guide. The framework reference does not provide or validate these percentages or these individual classifications.
 
-
+##
+##
+##
 
 # The 12 Female Archetypes
 
