@@ -383,11 +383,9 @@ Scoring:
  <br/>
 1) I withdraw all consent from every agreement, pattern, and illusion that diminishes my awareness. <br/> 
 2) I anchor my consciousness in the immortal spark, untouched by the turbulence of this transitory realm. <br/>
-3) I reclaim my focus and attention as sovereign forces of my own divine essence. 
- <br/>
- <br/>
-**Speak these as if they were facts just before sleep and just after waking.** <br/>
- <br/>
-Nag Hamadi Texts (philosophical and spiritual traditions)
+3) I reclaim my focus and attention as sovereign forces of my own divine essence. <br/>
+<br/>
+Speak these as if they were facts just before sleep and just after waking. <br/>
+Nag Hamadi Texts (philosophical and spiritual traditions) <br/>
  <br/>
 ##
