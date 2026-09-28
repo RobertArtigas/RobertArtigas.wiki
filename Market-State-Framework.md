@@ -378,3 +378,15 @@ Scoring:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ## 
+
+**Revoke the Hidden Contract** <br/>
+ <br/>
+1) I withdraw all consent from every agreement, pattern, and illusion that diminishes my awareness. <br/> 
+2) I anchor my consciousness in the immortal spark, untouched by the turbulence of this transitory realm. <br/>
+3) I reclaim my focus and attention as sovereign forces of my own divine essence. <br/>
+ <br/>
+_Speak these as facts just before sleep and just after waking._
+ <br/>
+Nag Hamadi Texts (philosophical and spiritual traditions)
+ <br/>
+##
