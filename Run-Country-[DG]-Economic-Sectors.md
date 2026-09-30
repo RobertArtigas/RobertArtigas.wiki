@@ -136,3 +136,22 @@ Create an .MD file with the internal file name to download.
 
 ##
 
+Growth is evidence that you're doing the right things for your customers. <br/>
+**- Richard Koch** <br/>
+
+
+##
+
+The difference between the right word and almost the right word is the difference between lightning and a lightning bug. <br/>
+**- Mark Twain** <br/>
+
+
+##
+
+
+Somewhere in your company, there is probably a weird little prototype wearing clown shoes that’s trying to tell you what the future looks like. Try them on. Lace them up. See how they feel. You can always take them off, but history suggests you probably won't want to. <br/>
+**- Gaping Void** <br/>
+
+
+
+##
