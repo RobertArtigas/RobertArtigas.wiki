@@ -227,3 +227,10 @@ Misalignment between these orders is the root cause of instability, distrust, an
 The Twelve Principles of Efficiency by Harrington Emerson
 
 ##
+
+Originality is the sum of your responses to your constraints. Originality, like happiness, is best achieved indirectly. <br/>
+**- Mark McShirley (CEO, Roof Simple)** <br/>
+  <br/>
+A less nuanced version: If you chase originality as a goal, you may get gimmicks. If you solve a real problem under real constraints, originality is often what emerges from the solution. <br/>
+
+##
