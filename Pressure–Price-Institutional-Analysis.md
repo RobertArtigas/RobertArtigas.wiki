@@ -607,6 +607,6 @@ People will quit a program before they will quit a relationship. <BR/>
 ##
 
 The world doesn't care about your entrenched assumptions. <BR/>
-- NCSEA Future of Structural Engineering study, 2026 <BR/>
+**- NCSEA Future of Structural Engineering study, 2026** <BR/>
 
 ##
