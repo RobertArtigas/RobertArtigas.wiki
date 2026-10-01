@@ -600,3 +600,13 @@ This document describes a research framework. It does not recommend any security
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+People will quit a program before they will quit a relationship. <BR/>
+**- Tim Francis' kinesiology professor** <BR/>
+
+##
+
+The world doesn't care about your entrenched assumptions. <BR/>
+- NCSEA Future of Structural Engineering study, 2026 <BR/>
+
+##
