@@ -328,3 +328,13 @@ No official number of fields, accomplishments, or degrees defines a polymath. Th
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ## 
+
+Those who commit to nothing are distracted by everything. <br/>
+**- Bhagavad Gita** <br/>
+
+##
+
+Life is like riding a bicycle. To keep your balance, you must keep moving. <br/>
+**- Albert Einstein** <br/> 
+
+##
