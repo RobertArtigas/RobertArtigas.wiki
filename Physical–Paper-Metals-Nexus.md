@@ -600,3 +600,21 @@ For gold and silver, the meaningful test is not whether “paper” claims outnu
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Ego says, <br/>
+Once everything falls into place, I'll feel peace. <br/>
+Spirit says, <br/>
+Find your peace first. and everything will fall into place. <br/>
+**- Marianne Williamson** <br/>
+
+##
+
+We have two lives, and the second begins when we realize we only have one. <br/>
+**- Confucius** <br/>
+
+##
+
+The measure of intelligence is the ability to change. <br/>
+**- Albert Einstein** <br/>
+
+##
