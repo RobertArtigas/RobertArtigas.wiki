@@ -289,3 +289,10 @@ END_DOCUMENT_METADATA
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+The game of life is a game of boomerangs. <br/>
+Our thoughts, deeds, and words return to us sooner or later with outstanding accuracy. <br/>
+**- Florence Scovel Shinn** <br/>
+
+
+##
