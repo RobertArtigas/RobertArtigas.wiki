@@ -278,3 +278,61 @@ This document is for general educational purposes only. It is not legal, tax, in
 **- Eric Ries** <br/>
 
 ##
+
+[**Truly Madly Deeply, Song by Savage Garden, 1997**](https://www.youtube.com/watch?v=WQnAxOQxQIU) <br/> 
+ <br/> 
+I'll be your dream, I'll be your wish, I'll be your fantasy <br/> 
+I'll be your hope, I'll be your love, be everything that you need <br/> 
+I love you more with every breath truly, madly, deeply do <br/> 
+I will be strong, I will be faithful 'cause I'm counting on <br/> 
+ <br/> 
+A new beginnin' <br/> 
+A reason for livin' <br/> 
+A deeper meaning, yeah <br/> 
+ <br/> 
+Well, I wanna stand with you on a mountain <br/> 
+I wanna bathe with you in the sea <br/> 
+I wanna lay like this forever <br/> 
+Until the sky falls down on me <br/> 
+ <br/> 
+And when the stars are shining brightly in the velvet sky <br/> 
+I'll make a wish, send it to heaven, then make you want to cry <br/> 
+The tears of joy for all the pleasure and the certainty <br/> 
+That we're surrounded by the comfort and protection <br/> 
+ <br/> 
+Of the highest powers <br/> 
+In lonely hours (lonely hours, girl) <br/> 
+The tears devour you <br/> 
+ <br/> 
+Well, I wanna stand with you on a mountain <br/> 
+I wanna bathe with you in the sea <br/> 
+I wanna lay like this forever <br/> 
+Until the sky falls down on me <br/> 
+ <br/> 
+Oh, can you see it, baby? <br/> 
+You don't have to close your eyes <br/> 
+It's standin' right before you <br/> 
+All that you need will surely come <br/> 
+Ooh-ooh-ooh, yeah <br/> 
+ <br/> 
+I'll be your dream, I'll be your wish, I'll be your fantasy <br/> 
+I'll be your hope, I'll be your love, be everything that you need <br/> 
+I'll love you more with every breath, truly, madly, deeply do <br/> 
+Mm <br/> 
+ <br/> 
+I wanna stand with you on a mountain <br/> 
+I wanna bathe with you in the sea <br/> 
+I wanna lay like this forever <br/> 
+Until the sky falls down on me <br/> 
+ <br/> 
+Well, I wanna stand with you on a mountain <br/> 
+I wanna bathe with you in the sea <br/> 
+I want to live like this forever <br/> 
+Until the sky falls down on me <br/> 
+ <br/> 
+Ooh-ooh-ooh, ooh-ooh-ooh-yeah <br/> 
+Ooh-ooh-ooh <br/> 
+La-la-di-da-yeah, da-yeah, la <br/> 
+La-la-di-da-yeah, da-yeah, la <br/> 
+ <br/> 
+##
