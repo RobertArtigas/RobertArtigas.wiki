@@ -566,3 +566,16 @@ Keep the 11 sectors as the top level and track the subcategories beneath them. A
 
 ##
 
+The world doesn't care about your entrenched assumptions. <br/>
+**- NCSEA Future of Structural Engineering study, 2026** <br/>
+ 
+##
+
+Originality is the sum of your responses to your constraints. Originality, like happiness, is best achieved indirectly. <br/>
+**- Mark McShirley (CEO, Roof Simple)** <br/>
+ <br/>
+_A less nuanced version:_ If you chase originality as a goal, you may get gimmicks. If you solve a real problem under real constraints, originality is often what emerges from the solution. <br/> 
+
+##
+
+
