@@ -8,11 +8,11 @@ The supplied guidance images are grouped here until an appropriate permanent loc
 
 ### Image 1
 
-![Supplied competition infographic — image 1](./assets/competition-infographic-1.png)
+<img width="1089" height="817" alt="image" src="https://github.com/user-attachments/assets/bd45f414-1df0-4d15-b819-b6a703237267" />
 
 ### Image 2
 
-![Supplied competition infographic — image 2](./assets/competition-infographic-2.png)
+<img width="1313" height="885" alt="image" src="https://github.com/user-attachments/assets/00cac6f0-cbba-43c9-947f-db88b52c2d97" />
 
 ## 1. Purpose and central finding
 
