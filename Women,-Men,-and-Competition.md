@@ -2,15 +2,13 @@
 # Women, Men, Competition, and Conflict
 ## Same-gender competition, cross-gender misunderstandings, and practical communication
 
-## Reference images — temporary placement
+## Reference images
 
-The supplied guidance images are grouped here until an appropriate permanent location is chosen. Both attachments contain the same infographic. Their claims are examined in Section 2.
-
-### Image 1
+### Competition
 
 <img width="1089" height="817" alt="image" src="https://github.com/user-attachments/assets/bd45f414-1df0-4d15-b819-b6a703237267" />
 
-### Image 2
+### Power
 
 <img width="1313" height="885" alt="image" src="https://github.com/user-attachments/assets/00cac6f0-cbba-43c9-947f-db88b52c2d97" />
 
@@ -22,7 +20,7 @@ The research supports some average differences in particular behaviors and setti
 
 A useful practical distinction is between approaches:
 
-- Evidence and problem solving.
+- Evidence and problem-solving.
 - Emotion and relational impact.
 - Status and recognition.
 - Fairness and participation.
