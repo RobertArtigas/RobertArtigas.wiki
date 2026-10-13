@@ -1,4 +1,4 @@
-# : Technology, Economics, and Development
+# Geothermal and Turbines: Technology, Economics, and Development
 
 Research reviewed: **October 12, 2026**. Editorial revision: **October 13, 2026** (America/Chicago). This revision reorganizes the existing research; it does not update financial periods or reverify external sources. Figures are company-wide unless identified as project or segment figures.
 
@@ -10,14 +10,14 @@ Geothermal power and natural-gas turbines can provide dependable electricity, bu
 | --- | --- | --- |
 | Energy source | Underground heat recovered through wells and converted to electricity | Fuel combustion drives a turbine connected to a generator |
 | Development priorities | Resource confirmation, wells, fluid circulation, plant construction and electrical delivery | Equipment, gas supply, emissions controls, plant construction and electrical delivery |
-| Principal operating risks | Reservoir performance, well integrity, water management and induced seismicity | Fuel cost and availability, emissions limits, maintenance and equipment reliability |
+| Principal operating risks | Reservoir performance, well integrity, water management and induced seismicity | Fuel cost and availability, emissions limits, maintenance, and equipment reliability |
 | Economic tests | Sustainable net generation, operating costs and returns on well/plant investment | Delivered electricity cost, equipment/service margins and fuel-price exposure |
 
 Technology references: [Utah geothermal power-production guidance](https://www.waterrights.utah.gov/geothermal/power-production.asp), [EPA combustion-turbine overview](https://www.epa.gov/stationary-sources-air-pollution/stationary-gas-and-combustion-turbines-new-source-performance).
 
 Cape Station's first 33 MW plant reached commercial operation on September 30, 2026. It provides a current case study of enhanced geothermal development in Utah. [Fervo commercial-operation announcement](https://ir.fervoenergy.com/news-releases/news-release-details/fervo-energy-declares-commercial-operation-cape-station-ahead)
 
-The report distinguishes **completed milestones**, **management targets** and **unverified requirements**. First power, positive project cash flow, corporate net income and positive free cash flow measure different stages of financial performance. Future break-even dates are stated only where supported by reviewed sources.
+The report distinguishes **completed milestones**, **management targets**, and **unverified requirements**. First power, positive project cash flow, corporate net income and positive free cash flow measure different stages of financial performance. Future break-even dates are stated only where supported by reviewed sources.
 
 ## Contents
 
@@ -33,7 +33,7 @@ The report distinguishes **completed milestones**, **management targets** and **
 
 ### Industry roles and exposure
 
-Geothermal businesses earn revenue through different roles: project ownership, electricity generation, drilling, stimulation, equipment supply and equity investment. Fervo develops Cape Station; Devon, H&P and Liberty have documented relationships with Fervo. Ormat operates geothermal assets in Utah and supplies geothermal technology. [Cape Station partners](https://fervoenergy.com/fervo-energy-breaks-ground-on-the-worlds-largest-next-gen-geothermal-project/), [Ormat operating results](https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Reports-Second-Quarter-2026-Financial-Results/default.aspx)
+Geothermal businesses earn revenue through different roles: project ownership, electricity generation, drilling, stimulation, equipment supply, and equity investment. Fervo develops Cape Station; Devon, H&P, and Liberty have documented relationships with Fervo. Ormat operates geothermal assets in Utah and supplies geothermal technology. [Cape Station partners](https://fervoenergy.com/fervo-energy-breaks-ground-on-the-worlds-largest-next-gen-geothermal-project/), [Ormat operating results](https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Reports-Second-Quarter-2026-Financial-Results/default.aspx)
 
 | Company | Primary listed ticker | Verified exposure | Exposure limitation |
 | --- | --- | --- | --- |
