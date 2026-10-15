@@ -1033,8 +1033,9 @@ For a future revision:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
 [**Human Decode xLab**](https://www.youtube.com/@HumanDecodeLab-xLab) <br/>
- <br/>
 [5 Question Traps That Quietly Shift the Blame Onto You](https://www.youtube.com/watch?v=K_WYqpzKwc8) <br/>
 [7 Psychological Defenses That Make Manipulation Stop Working](https://www.youtube.com/watch?v=hcUzyahw-vQ) <br/>
+
 ##
