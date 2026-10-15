@@ -1033,3 +1033,7 @@ For a future revision:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+[5 Question Traps That Quietly Shift the Blame Onto You](https://www.youtube.com/watch?v=K_WYqpzKwc8)
+
+##
