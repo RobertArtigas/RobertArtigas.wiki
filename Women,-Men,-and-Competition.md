@@ -1038,6 +1038,6 @@ For a future revision:
 [5 Question Traps That Quietly Shift the Blame Onto You](https://www.youtube.com/watch?v=K_WYqpzKwc8) <br/>
 [7 Psychological Defenses That Make Manipulation Stop Working](https://www.youtube.com/watch?v=hcUzyahw-vQ) <br/>
 [5 Boundaries That Make Manipulation Much Harder ](https://www.youtube.com/watch?v=g8GhxxsW1rE) <br/>
-[ ]() <br/>
+[How to Stop People From Talking Over You Without Fighting for Attention](https://www.youtube.com/watch?v=LlvM-J9BZGk) <br/>
 
 ##
