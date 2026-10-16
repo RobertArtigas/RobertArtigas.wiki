@@ -191,7 +191,7 @@ the things that seem important to oneself. <br/>
 
 ##
 
-[A Country Boy Can Survive, Hank Williams Jr.[(https://www.youtube.com/watch?v=oMdlApv4-ys) <br/>
+[A Country Boy Can Survive, Hank Williams Jr.](https://www.youtube.com/watch?v=oMdlApv4-ys) <br/>
  <br/>
 [Verse 1] <br/>
 The preacher man says it's the end of time <br/>
