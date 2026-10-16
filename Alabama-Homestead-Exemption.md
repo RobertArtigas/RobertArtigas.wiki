@@ -190,3 +190,68 @@ the things that seem important to oneself. <br/>
 **- Carl Gustav Jung** <br/>
 
 ##
+
+[A Country Boy Can Survive, Hank Williams Jr.[(https://www.youtube.com/watch?v=oMdlApv4-ys) <br/>
+ <br/>
+[Verse 1] <br/>
+The preacher man says it's the end of time <br/>
+And the Mississippi River, she's a-goin' dry <br/>
+The interest is up and the stock market's down <br/>
+And you only get mugged if you go downtown <br/>
+ <br/>
+[Verse 2] <br/>
+I live back in the woods, you see <br/>
+My woman and the kids and the dogs and me <br/>
+I got a shotgun, a rifle and a 4-wheel drive <br/>
+And a country boy can survive, country folks can survive <br/>
+ <br/>
+[Verse 3] <br/>
+I can plow a field all day long <br/>
+I can catch catfish from dusk 'til dawn <br/>
+We make our own whiskey and our own smoke too <br/>
+Ain't too many things these old boys can't do <br/>
+We grow good ol' tomatoes and homemade wine <br/>
+And a country boy can survive, country folks can survive <br/>
+ <br/>
+[Chorus] <br/>
+Because you can't starve us out and you can't make us run <br/>
+'Cause we're them old boys raised on shotguns <br/>
+We say grace, and we say ma'am <br/>
+If you ain't into that, we don't give a damn <br/>
+ <br/>
+[Verse 4] <br/>
+We came from the West Virginia coal mines <br/>
+And the Rocky Mountains and the western skies <br/>
+[nd we can skin a buck, we can run a trotline <br/>
+And a country boy can survive, country folks can survive <br/>
+ <br/>
+[Verse 5] <br/>
+I had a good friend in New York City <br/>
+He never called me by my name, just "Hillbilly" <br/>
+My grandpa taught me how to live off the land <br/>
+And his taught him to be a businessman <br/>
+He used to send me pictures of the Broadway nights <br/>
+And I'd send him some homemade wine <br/>
+But he was killed by a man with a switchblade knife <br/>
+For 43 dollars, my friend lost his life <br/>
+I'd love to spit some Beech-Nut in that dude's eyes <br/>
+Then shoot him with my old .45 <br/>
+'Cause a country boy can survive, country folks can survive <br/>
+ <br/>
+[Chorus]
+'Cause you can't starve us out and you can't make us run <br/>
+'Cause we're them old boys raised on shotguns <br/>
+We say grace, and we say ma'am <br/>
+If you ain't into that, we don't give a damn <br/>
+ <br/>
+[Verse 6] <br/>
+We're from North California and south Alabam' <br/>
+And little towns all around this land <br/>
+And we can skin a buck, and run a trotline <br/>
+And a country boy can survive, country folks can survive <br/>
+ <br/>
+[Outro] <br/>
+A country boy can survive <br/>
+Country folks can survive <br/>
+
+##
