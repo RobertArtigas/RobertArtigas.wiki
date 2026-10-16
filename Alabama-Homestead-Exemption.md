@@ -238,7 +238,7 @@ I'd love to spit some Beech-Nut in that dude's eyes <br/>
 Then shoot him with my old .45 <br/>
 'Cause a country boy can survive, country folks can survive <br/>
  <br/>
-[Chorus]
+[Chorus] <br/>
 'Cause you can't starve us out and you can't make us run <br/>
 'Cause we're them old boys raised on shotguns <br/>
 We say grace, and we say ma'am <br/>
