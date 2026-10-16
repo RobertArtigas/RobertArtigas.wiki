@@ -222,7 +222,7 @@ If you ain't into that, we don't give a damn <br/>
 [Verse 4] <br/>
 We came from the West Virginia coal mines <br/>
 And the Rocky Mountains and the western skies <br/>
-And we can skin a buck, we can run a trotline <br/>
+And we can skin a buck, we can run a troutline <br/>
 And a country boy can survive, country folks can survive <br/>
  <br/>
 [Verse 5] <br/>
@@ -247,7 +247,7 @@ If you ain't into that, we don't give a damn <br/>
 [Verse 6] <br/>
 We're from North California and south Alabam' <br/>
 And little towns all around this land <br/>
-And we can skin a buck, and run a trotline <br/>
+And we can skin a buck, and run a troutline <br/>
 And a country boy can survive, country folks can survive <br/>
  <br/>
 [Outro] <br/>
