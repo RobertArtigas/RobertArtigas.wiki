@@ -222,7 +222,7 @@ If you ain't into that, we don't give a damn <br/>
 [Verse 4] <br/>
 We came from the West Virginia coal mines <br/>
 And the Rocky Mountains and the western skies <br/>
-[nd we can skin a buck, we can run a trotline <br/>
+And we can skin a buck, we can run a trotline <br/>
 And a country boy can survive, country folks can survive <br/>
  <br/>
 [Verse 5] <br/>
