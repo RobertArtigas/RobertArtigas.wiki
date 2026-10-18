@@ -262,3 +262,9 @@ Create an MD document that you can download on men, woman, and hierarchy. Resear
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+**Proverbs 21:19** <br/>
+Better to live in a desert <br/>
+than with a quarrelsome and nagging wife. <br/>
+
+##
