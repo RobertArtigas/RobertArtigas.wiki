@@ -186,7 +186,6 @@ This reference discusses the Syriac Peshitta text, explains differences between 
 
 ## 
 
-
 ### **Revoke the Hidden Contract** <br/>
 ###  <br/>
 ### 1) I withdraw all consent from every agreement, pattern, and illusion that diminishes my awareness. <br/> 
