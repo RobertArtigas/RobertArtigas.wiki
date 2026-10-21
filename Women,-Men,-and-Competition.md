@@ -1039,5 +1039,5 @@ For a future revision:
 [7 Psychological Defenses That Make Manipulation Stop Working](https://www.youtube.com/watch?v=hcUzyahw-vQ) <br/>
 [5 Boundaries That Make Manipulation Much Harder ](https://www.youtube.com/watch?v=g8GhxxsW1rE) <br/>
 [How to Stop People From Talking Over You Without Fighting for Attention](https://www.youtube.com/watch?v=LlvM-J9BZGk) <br/>
-
+[Train Your Mind to Respond, Not React — The Psychology of Staying Calm Under Pressure](https://www.youtube.com/watch?v=eWvB0QcMcqU)
 ##
