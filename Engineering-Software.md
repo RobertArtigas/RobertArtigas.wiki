@@ -126,14 +126,10 @@ Miyamoto Musashi <BR/>
  <br/>
 You're not where you want to be. <br/>
 You feel like you're supposed to be somewhere else. <br/>
- <br/>
 Well, say you snap your fingers and be wherever you want to be. <br/>
 I bet you'd feel the same way. Not in the right place. <br/>
- <br/>
 The point is, you can't get so hung up on where you'd rather be that you forget how to make the most of where you are. <br/>
- <br/>
 Take a break from worrying about what you can't control. <br/>
- <br/>
 Live a little. <br/>
  <br/>
 
