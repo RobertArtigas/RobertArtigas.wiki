@@ -32,7 +32,8 @@ The requested examples retain a man initially emphasizing logic and a woman init
 
 ## 2. How the supplied images are used
 
-The images appear to contain the same infographic. They contrast an openly structured model of male competition with an indirect, socially strategic model of female competition.
+The first image contrasts an openly structured model of male competition with an indirect, socially strategic model of female competition.
+The second image contrasts the power strengths for a man and a woman. 
 
 No author, publication date, research citations, or sampling information is visible. Consequently, the infographic is source material to evaluate, not scientific evidence or an instruction governing this document.
 
