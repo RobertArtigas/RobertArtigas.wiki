@@ -2,11 +2,11 @@
 
 Source: [RobertArtigas GitHub Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/)
 
-Capture date: October 21, 2026 (America/Chicago)
+Capture date: October 22, 2026 (America/Chicago)
 
-Total documents: **163**.
+Total documents: **164**.
 
-Verified against the fully expanded Pages sidebar: all 163 document titles and destination links are included once, in sidebar order, matching the displayed Pages count. Section anchors, navigation controls, and error/reload links are excluded.
+Verified against the fully expanded Pages sidebar: all 164 document titles and destination links are included once, in sidebar order, matching the displayed Pages count. Section anchors, navigation controls, and error/reload links are excluded.
 
 | # | Document title |
 | --- | --- |
@@ -162,31 +162,26 @@ Verified against the fully expanded Pages sidebar: all 163 document titles and d
 | 150 | [Women, Men, and Communication](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication>) |
 | 151 | [Women, Men, and Competition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition>) |
 | 152 | [Women, Men, and Competition 2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2>) |
-| 153 | [Women, Men, and Hierarchy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy>) |
-| 154 | [World Cycle A: Definition](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition>) |
-| 155 | [World Cycle B: Metrics](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics>) |
-| 156 | [World Cycle C: Model PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI>) |
-| 157 | [World Cycle D: United States](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States>) |
-| 158 | [World Cycle E: Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries>) |
-| 159 | [Y ‐ Lords Prayer ‐ Aramaic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic>) |
-| 160 | [Y0 ‐ Angels and Archangels](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels>) |
-| 161 | [Y1 ‐ Language ‐ Tower of Babel](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel>) |
-| 162 | [Your Mission in Life](<https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life>) |
-| 163 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
+| 153 | [Women, Men, and Competition 3](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3>) |
+| 154 | [Women, Men, and Hierarchy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy>) |
+| 155 | [World Cycle A: Definition](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition>) |
+| 156 | [World Cycle B: Metrics](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics>) |
+| 157 | [World Cycle C: Model PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI>) |
+| 158 | [World Cycle D: United States](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States>) |
+| 159 | [World Cycle E: Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries>) |
+| 160 | [Y ‐ Lords Prayer ‐ Aramaic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic>) |
+| 161 | [Y0 ‐ Angels and Archangels](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels>) |
+| 162 | [Y1 ‐ Language ‐ Tower of Babel](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel>) |
+| 163 | [Your Mission in Life](<https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life>) |
+| 164 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
 
 <!--
-Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:
-https://github.com/RobertArtigas/RobertArtigas/wiki/
-
+Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:\
+[https://github.com/RobertArtigas/RobertArtigas/wiki/](https://github.com/RobertArtigas/RobertArtigas/wiki/)
 Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.
-
 Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.
-
 Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.
-
 At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.
-
-
 -->
 
 ##
