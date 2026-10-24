@@ -182,8 +182,7 @@ Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this 
 Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.\
 Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.\
 Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.\
-At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.\
-
+At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.
 -->
 
 ##
