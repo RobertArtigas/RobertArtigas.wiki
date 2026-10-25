@@ -8,8 +8,6 @@
 
 ## 1. Scope and original-portfolio verification
 
-The user identified **[pro.marketclarityhub.com](https://pro.marketclarityhub.com/)** as the source of the “midterm-meltdown portfolio.” The supplied domain could not be resolved during preparation. Consequently, the original portfolio's holdings, purchase prices, allocation weights, and performance **could not be independently verified**.
-
 This document provides a **related-stock research watchlist based on the requested themes**. It does not attribute the companies below to that publisher. A similarly titled investment promotion was found elsewhere, but a similar title does not establish that it is the same portfolio.
 
 The themes are connected but distinct:
