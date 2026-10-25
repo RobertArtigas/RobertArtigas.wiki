@@ -8,7 +8,7 @@
 
 ## 1. Scope and original-portfolio verification
 
-This document provides a **related-stock research watchlist based on the requested themes**. It does not attribute the companies below to that publisher. A similarly titled investment promotion was found elsewhere, but a similar title does not establish that it is the same portfolio.
+This document provides a **related-stock research watchlist based on the requested themes**. 
 
 The themes are connected but distinct:
 
