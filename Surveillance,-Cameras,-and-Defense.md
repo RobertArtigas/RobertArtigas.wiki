@@ -6,7 +6,7 @@
 **Currency:** US dollars per share  
 **Coverage:** 13 US-listed companies and five related ETFs
 
-## 1. Scope and original-portfolio verification
+## 1. Scope and verification
 
 This document provides a **related-stock research watchlist based on the requested themes**. 
 
