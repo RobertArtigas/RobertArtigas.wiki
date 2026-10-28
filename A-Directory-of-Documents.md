@@ -1,13 +1,15 @@
 # RobertArtigas Wiki — Document Index
 
-**Source:** [RobertArtigas GitHub Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/)  
-**Capture date:** 2026-10-24 (America/Chicago)  
-**Total documents:** 168
+Source: [RobertArtigas GitHub Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/)
 
-The Pages sidebar was fully expanded. The 168 unique document links below match the wiki's Pages count of 168 and preserve the sidebar's order, displayed titles, and destination URLs, including Home. Section anchors, navigation controls, and error/reload links are excluded.
+Capture date: 2026-10-28
+
+Total documents: **171**
+
+Verified against the fully expanded Pages sidebar: 171 unique documents, including Home. Titles, destination URLs, and sidebar order are preserved; section anchors, navigation controls, and error/reload links are excluded.
 
 | # | Document title |
-|---|---|
+| --- | --- |
 | 1 | [Home](<https://github.com/RobertArtigas/RobertArtigas/wiki>) |
 | 2 | [A Directory of Documents](<https://github.com/RobertArtigas/RobertArtigas/wiki/A-Directory-of-Documents>) |
 | 3 | [AI Notes and Code Generation](<https://github.com/RobertArtigas/RobertArtigas/wiki/AI-Notes-and-Code-Generation>) |
@@ -26,7 +28,7 @@ The Pages sidebar was fully expanded. The 168 unique document links below match 
 | 16 | [Destroy Resistance](<https://github.com/RobertArtigas/RobertArtigas/wiki/Destroy-Resistance>) |
 | 17 | [Destroy Resistance ‐ Software](<https://github.com/RobertArtigas/RobertArtigas/wiki/Destroy-Resistance-%E2%80%90-Software>) |
 | 18 | [Engineering Software](<https://github.com/RobertArtigas/RobertArtigas/wiki/Engineering-Software>) |
-| 19 | [Essentialism (The Book)](<https://github.com/RobertArtigas/RobertArtigas/wiki/Essentialism-(The-Book)>) |
+| 19 | [Essentialism \(The Book\)](<https://github.com/RobertArtigas/RobertArtigas/wiki/Essentialism-(The-Book)>) |
 | 20 | [Everything is Manufacturing](<https://github.com/RobertArtigas/RobertArtigas/wiki/Everything-is-Manufacturing>) |
 | 21 | [Everything is More Important](<https://github.com/RobertArtigas/RobertArtigas/wiki/Everything-is-More-Important>) |
 | 22 | [Federal Reserve Beige Book](<https://github.com/RobertArtigas/RobertArtigas/wiki/Federal-Reserve-Beige-Book>) |
@@ -107,80 +109,81 @@ The Pages sidebar was fully expanded. The 168 unique document links below match 
 | 97 | [Salt Bateries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries>) |
 | 98 | [Salt Bateries ‐ Companies](<https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries-%E2%80%90-Companies>) |
 | 99 | [Short‐Squeeze Detection Trading](<https://github.com/RobertArtigas/RobertArtigas/wiki/Short%E2%80%90Squeeze-Detection-Trading>) |
-| 100 | [Simian Line Palmar Crease](<https://github.com/RobertArtigas/RobertArtigas/wiki/Simian-Line-Palmar-Crease>) |
-| 101 | [Six Thinking Hats](<https://github.com/RobertArtigas/RobertArtigas/wiki/Six-Thinking-Hats>) |
-| 102 | [Software Engineering](<https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Engineering>) |
-| 103 | [Software Product Quality](<https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Product-Quality>) |
-| 104 | [SOLID Principles](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles>) |
-| 105 | [SOLID Principles ‐ DDD & EDA](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-DDD-&-EDA>) |
-| 106 | [SOLID Principles ‐ Non‐OOP](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-Non%E2%80%90OOP>) |
-| 107 | [Space, Electric, and Metal Markets](<https://github.com/RobertArtigas/RobertArtigas/wiki/Space,-Electric,-and-Metal-Markets>) |
-| 108 | [Standards and Conventions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Standards-and-Conventions>) |
-| 109 | [STAR Interview Guide](<https://github.com/RobertArtigas/RobertArtigas/wiki/STAR-Interview-Guide>) |
-| 110 | [Stoicism](<https://github.com/RobertArtigas/RobertArtigas/wiki/Stoicism>) |
-| 111 | [Structure A ‐ Fate of Empires](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-A-%E2%80%90-Fate-of-Empires>) |
-| 112 | [Structure B ‐ Ray Dalio](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-B-%E2%80%90-Ray-Dalio>) |
-| 113 | [Structure C ‐ Samuel Benner](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-C-%E2%80%90-Samuel-Benner>) |
-| 114 | [Structure D ‐ Robert Brenner](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-D-%E2%80%90-Robert-Brenner>) |
-| 115 | [Structure E ‐ Kondratiev K‐Wave](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-E-%E2%80%90-Kondratiev-K%E2%80%90Wave>) |
-| 116 | [Structure F ‐ World Order](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-F-%E2%80%90-World-Order>) |
-| 117 | [Structure G ‐ Long‐Term Debt](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-G-%E2%80%90-Long%E2%80%90Term-Debt>) |
-| 118 | [Structure H ‐ Real Estate](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-H-%E2%80%90-Real-Estate>) |
-| 119 | [Structure I ‐ Glubb Revisited](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-I-%E2%80%90-Glubb-Revisited>) |
-| 120 | [Structure J ‐ Pocorobba](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-J-%E2%80%90-Pocorobba>) |
-| 121 | [Success Long Term Achievement](<https://github.com/RobertArtigas/RobertArtigas/wiki/Success-Long-Term-Achievement>) |
-| 122 | [Supplement: Magnesium](<https://github.com/RobertArtigas/RobertArtigas/wiki/Supplement:-Magnesium>) |
-| 123 | [System Places to Intervene](<https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene>) |
-| 124 | [Systems Define Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Countries>) |
-| 125 | [Systems Define Economic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Economic>) |
-| 126 | [Systems Define Political](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Political>) |
-| 127 | [Systems Scoring Economic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Economic>) |
-| 128 | [Systems Scoring Monetary](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Monetary>) |
-| 129 | [Systems Scoring Political](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Political>) |
-| 130 | [Systems Total PEM Combined](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Combined>) |
-| 131 | [Systems Total PEM Failure‐Risk](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Failure%E2%80%90Risk>) |
-| 132 | [Systems Total PEM Transition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Transition>) |
-| 133 | [Systems2 Country Concentrated Power](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Concentrated-Power>) |
-| 134 | [Systems2 Country PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI>) |
-| 135 | [Systems2 Country PEM‐CPI Policy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Policy>) |
-| 136 | [Systems2 Country PEM‐CPI Risk](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Risk>) |
-| 137 | [Systems2 Country PEM‐CPI Score](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Score>) |
-| 138 | [Systems2 Country PEM‐CPI Trends](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Trends>) |
-| 139 | [Systems2 Country PEM‐CPI: USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI:-USA>) |
-| 140 | [Systems2 Country Valuation ETFs](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Valuation-ETFs>) |
-| 141 | [Take a Pill](<https://github.com/RobertArtigas/RobertArtigas/wiki/Take-a-Pill>) |
-| 142 | [Tax aware short‐long investing](<https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-aware-short%E2%80%90long-investing>) |
-| 143 | [Tax loss harvesting](<https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-loss-harvesting>) |
-| 144 | [Technical Docs Checklist](<https://github.com/RobertArtigas/RobertArtigas/wiki/Technical-Docs-Checklist>) |
-| 145 | [The Overton Window](<https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window>) |
-| 146 | [Theory: Complex Systems Science](<https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science>) |
-| 147 | [UBO for Product \[Software\] Teams](<https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams>) |
-| 148 | [V ‐ Market Architecture](<https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture>) |
-| 149 | [Valuation Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market>) |
-| 150 | [Valuation Market Historical](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical>) |
-| 151 | [What is your brand?](<https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F>) |
-| 152 | [Who Wants What](<https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What>) |
-| 153 | [Women, Men, and Communication](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication>) |
-| 154 | [Women, Men, and Competition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition>) |
-| 155 | [Women, Men, and Competition 2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2>) |
-| 156 | [Women, Men, and Competition 3](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3>) |
-| 157 | [Women, Men, and Hierarchy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy>) |
-| 158 | [Women, Men, and Relationships](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships>) |
-| 159 | [World Cycle A: Definition](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition>) |
-| 160 | [World Cycle B: Metrics](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics>) |
-| 161 | [World Cycle C: Model PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI>) |
-| 162 | [World Cycle D: United States](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States>) |
-| 163 | [World Cycle E: Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries>) |
-| 164 | [Y ‐ Lords Prayer ‐ Aramaic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic>) |
-| 165 | [Y0 ‐ Angels and Archangels](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels>) |
-| 166 | [Y1 ‐ Language ‐ Tower of Babel](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel>) |
-| 167 | [Your Mission in Life](<https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life>) |
-| 168 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
+| 100 | [Sideways and Up Movement](<https://github.com/RobertArtigas/RobertArtigas/wiki/Sideways-and-Up-Movement>) |
+| 101 | [Simian Line Palmar Crease](<https://github.com/RobertArtigas/RobertArtigas/wiki/Simian-Line-Palmar-Crease>) |
+| 102 | [Six Thinking Hats](<https://github.com/RobertArtigas/RobertArtigas/wiki/Six-Thinking-Hats>) |
+| 103 | [Software Engineering](<https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Engineering>) |
+| 104 | [Software Product Quality](<https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Product-Quality>) |
+| 105 | [SOLID Principles](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles>) |
+| 106 | [SOLID Principles ‐ DDD & EDA](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-DDD-&-EDA>) |
+| 107 | [SOLID Principles ‐ Non‐OOP](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-Non%E2%80%90OOP>) |
+| 108 | [Space, Electric, and Metal Markets](<https://github.com/RobertArtigas/RobertArtigas/wiki/Space,-Electric,-and-Metal-Markets>) |
+| 109 | [Standards and Conventions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Standards-and-Conventions>) |
+| 110 | [STAR Interview Guide](<https://github.com/RobertArtigas/RobertArtigas/wiki/STAR-Interview-Guide>) |
+| 111 | [Stoicism](<https://github.com/RobertArtigas/RobertArtigas/wiki/Stoicism>) |
+| 112 | [Structure A ‐ Fate of Empires](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-A-%E2%80%90-Fate-of-Empires>) |
+| 113 | [Structure B ‐ Ray Dalio](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-B-%E2%80%90-Ray-Dalio>) |
+| 114 | [Structure C ‐ Samuel Benner](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-C-%E2%80%90-Samuel-Benner>) |
+| 115 | [Structure D ‐ Robert Brenner](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-D-%E2%80%90-Robert-Brenner>) |
+| 116 | [Structure E ‐ Kondratiev K‐Wave](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-E-%E2%80%90-Kondratiev-K%E2%80%90Wave>) |
+| 117 | [Structure F ‐ World Order](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-F-%E2%80%90-World-Order>) |
+| 118 | [Structure G ‐ Long‐Term Debt](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-G-%E2%80%90-Long%E2%80%90Term-Debt>) |
+| 119 | [Structure H ‐ Real Estate](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-H-%E2%80%90-Real-Estate>) |
+| 120 | [Structure I ‐ Glubb Revisited](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-I-%E2%80%90-Glubb-Revisited>) |
+| 121 | [Structure J ‐ Pocorobba](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-J-%E2%80%90-Pocorobba>) |
+| 122 | [Success Long Term Achievement](<https://github.com/RobertArtigas/RobertArtigas/wiki/Success-Long-Term-Achievement>) |
+| 123 | [Supplement: Magnesium](<https://github.com/RobertArtigas/RobertArtigas/wiki/Supplement:-Magnesium>) |
+| 124 | [Surveillance, Cameras, and Defense](<https://github.com/RobertArtigas/RobertArtigas/wiki/Surveillance,-Cameras,-and-Defense>) |
+| 125 | [System Places to Intervene](<https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene>) |
+| 126 | [Systems Define Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Countries>) |
+| 127 | [Systems Define Economic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Economic>) |
+| 128 | [Systems Define Political](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Political>) |
+| 129 | [Systems Scoring Economic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Economic>) |
+| 130 | [Systems Scoring Monetary](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Monetary>) |
+| 131 | [Systems Scoring Political](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Political>) |
+| 132 | [Systems Total PEM Combined](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Combined>) |
+| 133 | [Systems Total PEM Failure‐Risk](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Failure%E2%80%90Risk>) |
+| 134 | [Systems Total PEM Transition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Transition>) |
+| 135 | [Systems2 Country Concentrated Power](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Concentrated-Power>) |
+| 136 | [Systems2 Country PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI>) |
+| 137 | [Systems2 Country PEM‐CPI Policy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Policy>) |
+| 138 | [Systems2 Country PEM‐CPI Risk](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Risk>) |
+| 139 | [Systems2 Country PEM‐CPI Score](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Score>) |
+| 140 | [Systems2 Country PEM‐CPI Trends](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Trends>) |
+| 141 | [Systems2 Country PEM‐CPI: USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI:-USA>) |
+| 142 | [Systems2 Country Valuation ETFs](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Valuation-ETFs>) |
+| 143 | [Take a Pill](<https://github.com/RobertArtigas/RobertArtigas/wiki/Take-a-Pill>) |
+| 144 | [Tax aware short‐long investing](<https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-aware-short%E2%80%90long-investing>) |
+| 145 | [Tax loss harvesting](<https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-loss-harvesting>) |
+| 146 | [Technical Docs Checklist](<https://github.com/RobertArtigas/RobertArtigas/wiki/Technical-Docs-Checklist>) |
+| 147 | [The Overton Window](<https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window>) |
+| 148 | [Theory: Complex Systems Science](<https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science>) |
+| 149 | [UBO for Product \[Software\] Teams](<https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams>) |
+| 150 | [V ‐ Market Architecture](<https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture>) |
+| 151 | [Valuation Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market>) |
+| 152 | [Valuation Market Historical](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical>) |
+| 153 | [What is your brand?](<https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F>) |
+| 154 | [Who Wants What](<https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What>) |
+| 155 | [Women, Men, and Communication](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication>) |
+| 156 | [Women, Men, and Competition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition>) |
+| 157 | [Women, Men, and Competition 2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2>) |
+| 158 | [Women, Men, and Competition 3](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3>) |
+| 159 | [Women, Men, and Hierarchy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy>) |
+| 160 | [Women, Men, and Relationships](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships>) |
+| 161 | [World Cycle A: Definition](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition>) |
+| 162 | [World Cycle B: Metrics](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics>) |
+| 163 | [World Cycle C: Model PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI>) |
+| 164 | [World Cycle D: United States](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States>) |
+| 165 | [World Cycle E: Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries>) |
+| 166 | [Y ‐ Lords Prayer ‐ Aramaic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic>) |
+| 167 | [Y0 ‐ Angels and Archangels](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels>) |
+| 168 | [Y1 ‐ Language ‐ Tower of Babel](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel>) |
+| 169 | [Y2: Lifespans: 900  to 120 Years](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years>) |
+| 170 | [Your Mission in Life](<https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life>) |
+| 171 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
 
 <!--
-Recreation prompt (verbatim):
-
-Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:\\\
+Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:\\
 [https\://github.com/RobertArtigas/RobertArtigas/wiki/]\(https\://github.com/RobertArtigas/RobertArtigas/wiki/)\
 Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.\
 Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.\
