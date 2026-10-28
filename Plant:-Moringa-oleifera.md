@@ -518,13 +518,38 @@ Recheck food recalls, regulatory assessments, clinical evidence and technical st
 -->
 
 
-
-
 ##
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) -->
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+Once men turned their thinking over to machines in the hope that this would set them free.
+But that only permitted other men with machines to enslave them. <br/>
+**- Frank Herbert** <br/>
+
+##
+
+Being hated by idiots is the price you pay for not being one of them. <br/>
+**- Jean Cocteau** <br/>
+
+##
+
+You find rhythm when you realize that even the steps backwards are part of the dance. <br/>
+**- Yvan Byeajee** <br/>
+
+##
+
+It's an easy game, if you can control your emotions. <br/>
+**- Warren Buffet** <br/>
+
+##
+
+The art of knowing is knowing what to ignore. <br/>
+**- Rumi** <br/>
+
 
 ##
