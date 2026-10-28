@@ -207,7 +207,7 @@ The child who is not embraced by the village will burn it down to feel its warmt
 ##
 
 Everything we hear is opinion, not a fact.
-Everything we see us a perspective, not the truth. <BR/>
+Everything we see is a perspective, not the truth. <BR/>
 **- Marcus Aurelius** <br/>
 
 ##
@@ -220,13 +220,12 @@ validated or understood by anyone. <br/>
 
 Develop interest in life as you see it; in people, things, literature, music.
 The world is so rich, simply throbbing with rich treasures,
-beutiful souls and intersting people. <br/>
-Forget yourself. <br/>
+beutiful souls and intersting people. Forget yourself. <br/>
 **- Henry Miller** <br/>
 
 ##
 
-When small me begin to cast big shawdows,
+When small men begin to cast big shawdows,
 it means the sun is about to set. <br/>
 **- Lin Yutang** <br/>
 
