@@ -362,8 +362,29 @@ Scope: A practical narrative synthesis. Research notes do not claim that the who
 
 ##
 
+To be happy you must eliminate two things:
+The fear of a bad future and the momory of a bad past. <br/>
+**- Seneca** <br/>
 
+##
 
+Your normal day is someone's dream,
+so be thankful every day. <br/>
+**- Anonymous** <br/>
 
+##
+
+Until death, all defeat is psychological. <br/>
+**- Unknown** <br/>
+
+##
+
+You're so focused on the future that you don't realize,
+today was what you prayed for years ago. <br/>
+**- Unknown** <br/>
+
+##
+
+**May all the good you've ever given circle back and return to you.** <br/>
 
 ##
