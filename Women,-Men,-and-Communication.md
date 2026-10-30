@@ -707,3 +707,27 @@ The earliest available request in this conversation was “Read this,” followe
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Life is like riding a bicycle. <br/>
+To keep your balance, you must keep moving. <br/>
+**- Albert Einstein** <br/>
+
+##
+
+In life, the only things you can control are your effort and your attitude. <br/>
+Everything else in not up to you. <br/>
+
+##
+
+There's a Japanese legend that says, <br/> 
+ <br/>
+if you feel that you're losing everything, remember,
+trees lose their leaves every year, yet they stand tall
+and wait for better days to come. <br/>
+
+##
+
+As you start to walk on the way, the way appears. <br/>
+**- Rumi** <br/>
+
+##
