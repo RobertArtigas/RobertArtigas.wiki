@@ -201,33 +201,9 @@ At the end of the Markdown source, include this entire recreation prompt in an H
 
 ##
 
-The child who is not embraced by the village will burn it down to feel its warmth. <br/>
-**- African Proverb** <br/>
+How can you make someone happy, when you are not happy yourself?
 
 ##
 
-Everything we hear is opinion, not a fact.
-Everything we see is a perspective, not the truth. <BR/>
-**- Marcus Aurelius** <br/>
-
+Happy Spouse, Happy House!
 ##
-
-The highest form of peace is having no desire to be seen,
-validated or understood by anyone. <br/>
-**- Epictetus** <br/>
-
-##
-
-Develop interest in life as you see it; in people, things, literature, music.
-The world is so rich, simply throbbing with rich treasures,
-beutiful souls and intersting people. Forget yourself. <br/>
-**- Henry Miller** <br/>
-
-##
-
-When small men begin to cast big shawdows,
-it means the sun is about to set. <br/>
-**- Lin Yutang** <br/>
-
-##
-
