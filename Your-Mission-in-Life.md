@@ -127,7 +127,17 @@ Your mission is not achieved all at once. It is built, step by step.
 Above everything else, your passion always wins. <br/>
 _Roberto Artigas y Soler_
 
+##
 
+Anger is not the problem. Yelling is. <br/>
+Disappointment is not the problem. Blaming is. <br/>
+Failure is not the problem. Quitting is. <br/>
+Disagreement is not the problem. Disrespecting is. <br/>
+Pain is not the problem. Hurting is. <br/>
+Jealousy is not the problem. Controlling is. <br/>
+Social media is not the problem. Comparison is. <br/>
+**Your feelings are valid...** <br/>
+**But your reaction is your choice.** <br/>
 
 ##
 
