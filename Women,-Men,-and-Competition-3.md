@@ -502,7 +502,7 @@ but nothing ever grows there. <br/>
 
 ##
 
-The fears we don't face become our limits.
+The fears we don't face become our limits. <br/>
 **- Robin Sharma** <br/>
 
 ##
