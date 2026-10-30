@@ -12,6 +12,16 @@ The statistical answer
 
 The studies reviewed do not establish a general percentage of men or women who “compete fairly” or sabotage rivals across everyday life. They do provide narrower, useful estimates. In one peer-review experiment, **43.3% of reviews by men and 48.3% by women were accurate; 47.0% and 39.7%, respectively, under-reported rivals’ scores.** These are percentages of reviews, not percentages of people. [[4, working paper p. 13]](#ref4)
 
+## Reference images
+
+### Competition
+
+<img width="1089" height="817" alt="image" src="https://github.com/user-attachments/assets/bd45f414-1df0-4d15-b819-b6a703237267" />
+
+### Power Dynamics
+
+<img width="1313" height="885" alt="image" src="https://github.com/user-attachments/assets/00cac6f0-cbba-43c9-947f-db88b52c2d97" />
+
 ## 1. A coherent model of competitive behavior
 
 The armed-runners metaphor identifies a problem of institutional design: finishing ahead can mean improving your own result or impairing somebody else’s. The gender-and-conflict essay adds a second insight: visible style does not reliably identify either competence or intent. A direct challenge can expose a real flaw or intimidate a rival. A private conversation can coordinate useful work or spread a false allegation.
