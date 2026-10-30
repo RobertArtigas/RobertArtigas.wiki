@@ -12,6 +12,16 @@ The goal is to **reduce avoidable guessing and unsupported assumptions**, not to
 
 The examples include men and women in different roles. They are fictional illustrations, not evidence that a style belongs to one gender. The principles also apply to same-gender relationships. Research often uses binary sex categories and predominantly opposite-sex samples, which limits broader generalization.
 
+## Reference images
+
+### Competition
+
+<img width="1089" height="817" alt="image" src="https://github.com/user-attachments/assets/bd45f414-1df0-4d15-b819-b6a703237267" />
+
+### Power Dynamics
+
+<img width="1313" height="885" alt="image" src="https://github.com/user-attachments/assets/00cac6f0-cbba-43c9-947f-db88b52c2d97" />
+
 ## 1. What the images establish and what they assume
 
 The first image contrasts visible, supposedly rule-governed male rivalry with hidden female competition for belonging and attention. The second assigns men physical, financial, and authority-based power, and women sexual, reputational, and emotional power. Neither image supplies research, a sampling frame, or a definition that allows its prevalence claims to be checked.
