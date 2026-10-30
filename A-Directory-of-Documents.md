@@ -201,7 +201,7 @@ At the end of the Markdown source, include this entire recreation prompt in an H
 
 ##
 
-**How can you make someone happy, when you are not happy yourself?**
+**How can you make someone else happy, when you are not happy yourself?**
 
 ##
 
