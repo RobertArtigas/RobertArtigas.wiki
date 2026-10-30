@@ -495,3 +495,26 @@ Source handling and reproducibility:
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+A confort zone is a beautiful place,
+but nothing ever grows there. <br/>
+**- Unknown** <br/>
+
+##
+
+The fears we don't face become our limits.
+**- Robin Sharma** <br/>
+
+##
+
+The privilege of a lifetime is to become who you truly are. <br/>
+**- Unknown** <br/>
+
+##
+
+The one thing that you have that nobody else has is you.
+Your voice, your mind, your story, your vision.
+So write and draw and build and play and dance and live as only you can. <br/>
+**- Neil Gaiman** <br/>
+
+##
