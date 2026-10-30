@@ -12,6 +12,16 @@ The important difference is the appropriate **depth, scope, and duration of the 
 
 This guide combines research with practical recommendations. The exact 17-item list is an organizing framework, not a validated diagnostic scale. Research notes distinguish evidence from suggested applications; fictional examples are not study findings. Many studies concern particular cultures, opposite-sex couples, or established work teams, so applying them elsewhere requires judgment. Associations with satisfaction or performance do not establish that any one behavior guarantees a successful relationship.
 
+## Reference images
+
+### Competition
+
+<img width="1089" height="817" alt="image" src="https://github.com/user-attachments/assets/bd45f414-1df0-4d15-b819-b6a703237267" />
+
+### Power Dynamics
+
+<img width="1313" height="885" alt="image" src="https://github.com/user-attachments/assets/00cac6f0-cbba-43c9-947f-db88b52c2d97" />
+
 ## 1. Personal Relationships
 
 ### 1. Emotional maturity
