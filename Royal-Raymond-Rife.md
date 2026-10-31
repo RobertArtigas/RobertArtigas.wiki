@@ -219,6 +219,6 @@ Revision history:
 ##
 
 
-[**The official RIFE Web Site**](https://royalrife.com/freq.html)      **There is a link above in the references.**
+[**The official ROYAL RIFE Web Site**](https://royalrife.com/freq.html)      **There is a link above in the references.**
 
 ##
