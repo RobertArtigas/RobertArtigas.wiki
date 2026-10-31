@@ -179,7 +179,7 @@ The links throughout the document support the nearby claims. These are the princ
 | [Rife Historical Documents](https://rife.org/) | Advocacy-oriented repository of historical materials; its own notice flags inaccurate older transcriptions. |
 | [People v. Marsh, 1962](https://law.justia.com/cases/california/supreme-court/2d/58/732.html) | Primary appellate opinion; distinguishes legal intent from proof of a cure. |
 | [Folsom DOJ release](https://centerforinquiry.s3.amazonaws.com/wp-content/uploads/sites/33/2021/04/22174302/news_2010.pdf) and [appeal](https://law.justia.com/cases/federal/appellate-courts/ca9/10-50119/10-50119-2011-04-18.html) | Primary government release hosted by a third party, plus primary appellate text. |
-| [Experimental frequency compilation](https://royalrife.com/freq.html) | Documents circulated numerical claims; not a validated treatment database. |
+| [Experimental frequency compilation](https://royalrife.com/freq.html) | **Documents circulated numerical claims; not a validated treatment database.** |
 | [FTC, 2020](https://www.ftc.gov/system/files/warning-letters/covid-19-letter_to_bioenergywellness.pdf) | Primary warning concerning unsupported COVID-19 advertising. |
 | [FDA Optune assessment](https://www.accessdata.fda.gov/cdrh_docs/pdf10/p100034s013b.pdf) | Regulatory assessment of a distinct Tumor Treating Fields system. |
 | [FDA TheraBionic records](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfhde/hde.cfm?id=512962) | Defined device, indication, and humanitarian approval pathway. |
@@ -219,6 +219,6 @@ Revision history:
 ##
 
 
-[**The OFFICIAL Web Site**](https://royalrife.com/freq.html) There is a link above in the references. This is easier to find.
+[**The official RIFE Web Site**](https://royalrife.com/freq.html)      **There is a link above in the references.**
 
 ##
