@@ -1,6 +1,8 @@
 
 # U.S. Treasury Yield Curve — Latest Yields, Economic Signals, and Federal Reserve Chart
 
+Boo
+
 **Query date: November 1, 2026 (America/Chicago)**  
 **Latest official Treasury observation: October 30, 2026**
 
