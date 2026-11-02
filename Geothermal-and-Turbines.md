@@ -1,6 +1,6 @@
 # Geothermal and Turbines: Technology, Economics, and Development
 
-Research reviewed: **October 12, 2026**. Editorial revision: **October 13, 2026** (America/Chicago). This revision reorganizes the existing research; it does not update financial periods or reverify external sources. Figures are company-wide unless identified as project or segment figures.
+Operating and development research reviewed: **October 12, 2026**. Original editorial revision: **October 13, 2026**. Stock-price and dividend section added: **November 2, 2026** (America/Chicago), using **October 30, 2026 closing prices**. The earlier operating research and financial periods retain their original review dates. Figures are company-wide unless identified as project or segment figures.
 
 ## Overview
 
@@ -21,6 +21,7 @@ The report distinguishes **completed milestones**, **management targets**, and *
 
 ## Contents
 
+- [Stock prices and dividends](#stock-prices-and-dividends)
 - [Geothermal businesses and financial performance](#geothermal-businesses-and-financial-performance)
 - [Geothermal approvals and development timeline](#geothermal-approvals-and-development-timeline)
 - [Turbine suppliers and development projects](#turbine-suppliers-and-development-projects)
@@ -28,6 +29,47 @@ The report distinguishes **completed milestones**, **management targets**, and *
 - [Profitability tests and monitoring](#profitability-tests-and-monitoring)
 - [Downloadable documents and data](#downloadable-documents-and-data)
 - [Research limitations](#research-limitations)
+
+## Stock prices and dividends
+
+**Research date: November 2, 2026 (America/Chicago). Price date: October 30, 2026.** This section covers all ten listed companies discussed in the report. Prices are the unadjusted regular-session closing prices for the selected listing on October 30, a common completed trading date. They are historical snapshots, not live November 2 quotes; exchanges close at different times. Each price links to its historical-price source.
+
+Dividend amounts are **gross cash per ordinary/common share for one payment**, before withholding tax, brokerage charges or currency conversion. “Last payment date” means the latest payment identified on or before the research date, not the ex-dividend or record date. Payment months describe the recent schedule; dates can shift. The dividend source for each company appears in the final column.
+
+| Company | Exchange: ticker | Stock price — Oct. 30, 2026 close | Dividend payment month(s) | Last paid dividend per share | Last payment date | Dividend evidence |
+| --- | --- | ---: | --- | ---: | --- | --- |
+| Devon Energy Corporation | NYSE: **DVN** | [USD 52.15](https://stockanalysis.com/stocks/dvn/history/) | March, June, September, December; quarterly | USD 0.32 | September 30, 2026 | [Issuer dividend history](https://investors.devonenergy.com/investors/stock-information/dividend-history/default.aspx?LanguageId=1) |
+| Helmerich & Payne, Inc. | NYSE: **HP** | [USD 42.99](https://stockanalysis.com/stocks/hp/history/) | February, June and September paid in 2026; December also appears in the recent quarterly schedule | USD 0.25 | September 1, 2026 | [Issuer dividend history](https://ir.hpinc.com/stock-info/dividend-history/default.aspx) |
+| Liberty Energy Inc. | NYSE: **LBRT** | [USD 16.88](https://stockanalysis.com/stocks/lbrt/history/) | March, June, September, December; quarterly | USD 0.09 | September 18, 2026 | [September 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1694028/000169402826000062/lbrt-20260930.htm) |
+| Ormat Technologies, Inc. | NYSE: **ORA** | [USD 89.69](https://stockanalysis.com/stocks/ora/history/) | March, June, September, December; quarterly | USD 0.12 | September 2, 2026 | [Issuer dividend history](https://investor.ormat.com/stock-information/dividend/default.aspx) |
+| Fervo Energy Company | Nasdaq: **FRVO** | [USD 8.28](https://stockanalysis.com/stocks/frvo/history/) | No regular cash dividend | None reported on common shares | Not applicable | [IPO prospectus, dividend policy](https://ir.fervoenergy.com/static-files/fbd47c90-4741-4479-b5fa-0cff42940f15) |
+| GE Vernova Inc. | NYSE: **GEV** | [USD 857.87](https://stockanalysis.com/stocks/gev/history/) | February, April, July and November in the 2026 quarterly schedule | USD 0.50 | July 14, 2026 | [Issuer payment announcement](https://www.gevernova.com/news/press-releases/ge-vernova-declares-third-quarter-2026-dividend), [payment history](https://stockanalysis.com/stocks/gev/dividend/) |
+| Siemens Energy AG | Xetra: **ENR** | [EUR 126.92](https://stockanalysis.com/quote/etr/ENR/history/) | March in 2026; annual, following shareholder approval | EUR 0.70 | March 3, 2026 | [Issuer distribution announcement (PDF)](https://assets.siemens-energy.com/dam/eef58054-923c-424a-8d31-b3fd011691d8/HV2026_Dividende_Ergebnisverwendung_FINAL_EN-pdf_Original%20file.pdf) |
+| Mitsubishi Heavy Industries, Ltd. | Tokyo: **7011** | [JPY 3,413.00](https://stockanalysis.com/quote/tyo/7011/history/) | June and December; semiannual | JPY 13.00 | June 29, 2026 | [Issuer 2026 financial report, dividend disclosures (PDF)](https://www.mhi.com/finance/library/annual/pdf/report_2026_financial.pdf) |
+| Caterpillar Inc. | NYSE: **CAT** | [USD 622.75](https://stockanalysis.com/stocks/cat/history/) | February, May, August, November; quarterly | USD 1.63 | August 19, 2026 | [Issuer June 2026 declaration](https://www.caterpillar.com/en/news/corporate-press-releases/h/june-2026-dividends.html) |
+| Fermi Inc. / Fermi America | Nasdaq: **FRMI** | [USD 2.61](https://stockanalysis.com/stocks/frmi/history/) | No announced regular common-share cash dividend identified | None reported on common shares | Not applicable | [June 2026 Form 10-Q, dividends and distributions](https://www.sec.gov/Archives/edgar/data/2071778/000207177826000051/frmi-20260630.htm) |
+
+**Listing details:** HP is Helmerich & Payne, not HP Inc. (HPQ). ENR here means Siemens Energy on Xetra, not Energizer on the NYSE; some quote services use ENR.DE. Mitsubishi Heavy Industries is Tokyo 7011 (often 7011.T), not Mitsubishi Corporation. Fermi's price is for its Nasdaq common stock, rather than a London quote or depositary instrument. Amounts refer to the local ordinary/common shares shown, not ADR distributions.
+
+**Boom Supersonic:** The private developer discussed later in this report has no publicly traded common-stock ticker or exchange closing price. No public common-share dividend schedule was identified. A private investment valuation is not a quoted stock price.
+
+### Upcoming declared dividends — separate from payments already made
+
+These declarations illustrate why the last-paid amounts above may differ from the next payment. This is a selection of verified announcements, not a complete forward dividend calendar.
+
+| Company / ticker | Declared amount per share | Scheduled payment date | Source |
+| --- | ---: | --- | --- |
+| Liberty Energy / LBRT | USD 0.10 | December 18, 2026 | [Issuer third-quarter announcement](https://investors.libertyenergy.com/news-and-events/press-releases/2026/10-21-2026-223015990) |
+| GE Vernova / GEV | USD 0.50 | November 24, 2026 | [Issuer fourth-quarter dividend declaration](https://www.gevernova.com/news/press-releases/ge-vernova-declares-fourth-quarter-2026-dividend) |
+| Caterpillar / CAT | USD 1.63 | November 19, 2026 | [Issuer October dividend declaration](https://investors.caterpillar.com/news/news-details/2026/Caterpillar-Inc--Maintains-Dividend-6d7c77af4/default.aspx) |
+
+### How to read the stock and dividend information
+
+Stock price, dividend income and project profitability measure different things. The last payment is not an annual dividend: for example, Liberty's USD 0.09 last payment and USD 0.10 next declaration describe different quarters. Devon's September USD 0.32 payment was its fixed dividend, with no variable component in that payment. Fervo's dividend policy concerns its public common stock; distributions on project-level or preferred securities would not establish a common-share dividend. Fermi's discussion of a possible future REIT election does not establish a current dividend payment.
+
+Payment month is when cash is scheduled to be distributed. The ex-dividend date determines whether a purchase carries entitlement to a particular distribution; it is a separate date. A broker may credit foreign dividends later than the issuer's effective payment date. Historical payment patterns do not establish future payments, and annualizing one dividend can misstate income when rates or schedules change.
+
+The existing operating, project and financial discussion below retains its October review dates. This November addition updates the stock-price and dividend section only; it does not refresh all earnings, permits, development milestones or valuation measures elsewhere in the report.
 
 ## Geothermal businesses and financial performance
 
@@ -57,7 +99,7 @@ Relationship sources: [Devon investment announcement](https://investors.devonene
 | Ormat | 258.8 | 27.1 attributable to stockholders | $0.43 | 513.7 | Summed debt/convertible-note/commercial-paper carrying values approximately 3,151.2, excluding separate financing liabilities and leases | [Q2 results and balance sheet](https://investor.ormat.com/news-events/news/news-details/2026/Ormat-Technologies-Reports-Second-Quarter-2026-Financial-Results/default.aspx) |
 | Fervo | 0.113 | (55.9) | $(0.38), attributable to common stockholders | 2,106.4 | Current plus long-term debt carrying values 228.4 | [Q2 10-Q, financial statements F-2/F-4](https://www.sec.gov/Archives/edgar/data/1853868/000162828026056457/frvo-20260630.htm) |
 
-Debt totals above are descriptive, not standardized leverage ratios. They do not include every economic obligation. Restricted cash, leases, commitments, and subsidiary/nonrecourse financing require separate review. Stock prices and valuation multiples are not supplied because a consistent synchronized price dataset was not established; reported profitability alone does not establish an attractive purchase price.
+Debt totals above are descriptive, not standardized leverage ratios. They do not include every economic obligation. Restricted cash, leases, commitments, and subsidiary/nonrecourse financing require separate review. Dated stock prices appear in the stock-price and dividend section above. Valuation multiples are not calculated here; reported profitability alone does not establish an attractive purchase price.
 
 ### Devon — benefits, risks, and profitability
 
@@ -368,6 +410,151 @@ This register includes the relevant primary financial, regulatory and technical 
 
 Assess each business through realized output, recurring margins, remaining capital requirements and sustainable cash returns. Permits, backlogs, equipment deliveries and first power establish individual milestones; they do not by themselves establish investment value or lasting profitability.
 
+<!-- DOCUMENT RECREATION METADATA
+Version: 1
+Metadata added: November 2, 2026 (America/Chicago)
+Document: Geothermal and Turbines: Technology, Economics, and Development
+
+Recreation prompt:
+
+Create a comprehensive, standalone, downloadable Markdown document titled
+"Geothermal and Turbines: Technology, Economics, and Development". Save it as
+Geothermal-and-Turbines-with-Stock-Prices-and-Dividends-2026-11-02.md when
+reconstructing this dated edition. Include the complete research report, not
+only a stock table or summary. Use clear prose, a linked table of contents,
+comparison tables, and descriptive clickable citations near supported claims.
+
+DATE AND EVIDENCE POLICY
+Reconstruct this edition with operating/development research reviewed as of
+October 12, 2026, original editorial revision October 13, 2026, and a stock-price
+and dividend supplement researched November 2, 2026, all America/Chicago.
+For the supplement use October 30, 2026 unadjusted regular-session closes in
+each listing's local currency, not adjusted closes, extended-hours or live
+quotes. Do not use later evidence as if it had been available on those dates.
+If asked for a refreshed edition instead, research current sources, explicitly
+update the applicable review and price dates, and distinguish refreshed sections
+from retained historical research. Never copy old figures as current facts.
+Browse primary company filings, investor-relations releases and government
+records. Use a reputable historical-price provider for dated market prices.
+Verify company identities, listings, financial periods, units and currencies.
+Label unavailable or uncertain information rather than inventing it. Describe
+issuer statements as such; distinguish actual results, management targets,
+illustrative assumptions and unverified requirements. Cite sources throughout.
+
+REQUIRED CONTENT AND ORDER
+1. Opening date/scope statement and Overview: compare geothermal electricity
+   with natural-gas turbines by energy source, development priorities, operating
+   risks and economic tests. Explain enhanced geothermal systems versus
+   conventional geothermal. Introduce Cape Station and its reported first
+   commercial block; verify its dated output/COD announcement. Distinguish first
+   power, project cash flow, corporate net income and free cash flow.
+2. Contents with working links to every main section.
+3. Stock prices and dividends: cover Devon Energy Corporation (NYSE DVN),
+   Helmerich & Payne, Inc. (NYSE HP), Liberty Energy Inc. (NYSE LBRT), Ormat
+   Technologies, Inc. (NYSE ORA), Fervo Energy Company (Nasdaq FRVO), GE Vernova
+   Inc. (NYSE GEV), Siemens Energy AG (Xetra ENR), Mitsubishi Heavy Industries,
+   Ltd. (Tokyo 7011), Caterpillar Inc. (NYSE CAT), and Fermi Inc./Fermi America
+   (Nasdaq FRMI). Verify all listings for the specified date. Include a table
+   with company, exchange/ticker, linked dated stock price, dividend payment
+   months, last paid gross dividend per ordinary/common share, last payment
+   date, and dividend evidence. Distinguish HP from HPQ, Xetra ENR from NYSE
+   Energizer, 7011 from Mitsubishi Corporation, and Nasdaq FRMI from London
+   instruments. Specify USD, EUR or JPY; do not mix ADR and ordinary-share
+   amounts. Define payment date versus record and ex-dividend dates. Use
+   recent actual schedules where payment months shift. Identify companies
+   without common cash dividends using "None reported" and "Not applicable",
+   not invented payment dates. Explain that Boom Supersonic is private and has
+   no public exchange quote. Add a separate table for verified upcoming
+   declared dividends (including LBRT, GEV and CAT in this dated edition),
+   keeping future payments separate from amounts already paid. Explain fixed
+   versus variable dividends, single-payment versus annual amounts, foreign
+   tax/currency effects, project/preferred versus common dividends, and why a
+   possible future REIT election does not establish a current Fermi payout.
+4. Geothermal businesses and financial performance: compare the industry roles,
+   documented Fervo/Cape relationships, indirect exposure and limitations for
+   Devon, H&P, Liberty, Ormat and Fervo. Provide a sourced financial snapshot
+   with revenue, net income/loss, diluted EPS, cash and debt, identifying each
+   reporting period and definition. For this edition use the reviewed June 30,
+   2026 quarter/balances; identify H&P's fiscal Q3. Discuss each company's
+   benefits, risks and profitability separately, including one-off investment
+   gains, capital spending, financing and the difference between parent-wide
+   earnings and geothermal economics. Do not fabricate valuation multiples.
+5. Geothermal approvals and development timeline: provide a dated Cape Station
+   chronology spanning resource/land arrangements, exploration and production
+   environmental reviews, BLM decisions, unit agreement, financing, drilling,
+   synchronization and commercial operation, plus separately labeled future
+   development targets. Resolve or disclose conflicting announcement versus
+   legal-decision dates. Include a requirements/status table for land/resource
+   control, NEPA, state well approvals, injection/groundwater, water supply,
+   stormwater, air, seismic/reservoir management, electrical/commercial
+   acceptance, continuing compliance and closure. Cite BLM, Utah regulators,
+   trust-lands records and company sources. Disclose unverified permit numbers
+   or signed conditions; do not infer every approval from COD. Explain water,
+   seismicity, well-integrity, surface and lifecycle environmental tradeoffs.
+6. Turbine suppliers and development projects: compare GE Vernova, Siemens
+   Energy, Mitsubishi Heavy Industries and Caterpillar with sourced financial
+   periods, appropriate local units/currencies, revenue, earnings, margins,
+   backlog/orders and service exposure where supported. Explain each supplier's
+   technology, customer economics, production constraints, execution risks and
+   portfolio limitations. Cover Boom and Fermi separately as development
+   projects, with actual commercial/financing milestones, project dependencies,
+   profitability gaps and clearly labeled targets. Distinguish supplier profits
+   from a customer's generating-project profitability.
+7. Turbine approvals and development timeline: explain emissions applicability
+   and EPA combustion-turbine requirements; provide a Texas-campus permitting
+   checklist for land, air, fuel infrastructure, water, stormwater, electricity,
+   construction, operations and continuing compliance. Provide Fermi's dated
+   regulatory milestones and remaining gates, separating gas-turbine air
+   permissions from nuclear licensing, draft environmental review, final
+   decisions and authorization to operate. Use TCEQ, NRC and Federal Register
+   records; disclose access failures and unresolved conditions explicitly.
+8. Profitability tests and monitoring: explain evidence needed before claiming
+   project profitability, corporate profitability or investment value. Include
+   a transparent illustrative 100 MW net geothermal plant at 90% capacity
+   factor: 788,400 MWh/year; at USD 70, 100 and 130/MWh, approximately USD 55.2,
+   78.8 and 102.5 million annual gross revenue. State these are assumptions,
+   not a disclosed tariff or forecast. Show the formula and required cost,
+   financing, tax and capital deductions; avoid double-counting auxiliary
+   loads already included in net MW. For gas include fuel price times heat
+   rate and transport, controls, startup and maintenance costs. Explain
+   applicable tax-credit eligibility/registration/placed-in-service milestones
+   using IRS guidance; never apply a headline credit rate to all spending.
+   Include a practical monitoring/evidence checklist covering permits, metered
+   production, contracts, remaining funding/cost, normalized cash flow and
+   dated equity valuation. Do not invent a future break-even year.
+9. Downloadable documents and data: create detailed registers for company
+   financial documents, environmental/regulatory/tax documents, and technical
+   or scientific data. Cover each researched company's filings/presentations
+   and relevant SEC indexes/XBRL where available; Cape/BLM/Utah records;
+   Fermi/TCEQ/NRC/Federal Register materials; EPA/IRS guidance; and Utah FORGE,
+   GDR/OEDI, seismic/velocity-model/catalog/well-test/annual-report data and DOE
+   geothermal context. Give descriptive links, file formats, relevance and
+   actual access status. Distinguish direct downloads, HTML/document hubs,
+   search-index evidence, failed downloads and broken historical references.
+   Do not claim files were downloaded or independently verified unless they
+   were. Explain that FORGE research data are not Cape operating data.
+10. Research limitations: disclose missing permit/compliance files, confidential
+    tariffs, contract margins, private accounts, reporting-period limitations,
+    reliance on issuer statements and retrieval gaps. Conclude by explaining
+    why milestones alone do not establish lasting profitability or investment
+    value. Preserve this report's breadth rather than replacing sections with
+    a short investment recommendation.
+
+OUTPUT AND QUALITY CHECKS
+Deliver one UTF-8 Markdown file with all narrative, tables and citations; no
+external asset is needed to render its content. Verify table column counts,
+all ten stock rows, local currencies, price dates, payment versus ex-dividend
+dates, financial-period labels, arithmetic and internal Contents anchors.
+Preserve URL encoding. Do not include internal tool citation tokens. If editing
+the supplied report, preserve existing research except requested changes and
+necessary consistency corrections. A recreation prompt specifies the report's
+scope and method; it does not replace the need to retrieve and verify evidence.
+At the very end include an HTML comment containing hidden document metadata,
+Version: 1 for this edition, and this entire recreation prompt. Keep the version
+and prompt out of rendered body text. When intentionally updating a versioned
+edition later, increment the hidden version and revise this prompt as needed.
+Provide a clickable download link to the completed file.
+END DOCUMENT RECREATION METADATA -->
 
 ##
 
