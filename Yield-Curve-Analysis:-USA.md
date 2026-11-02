@@ -166,3 +166,12 @@ Place descriptive clickable citations near the facts or explanations they suppor
 File and hidden metadata:
 Save as USA-Yield-Curve-Explained-with-Fed-Chart-Links-YYYY-MM-DD.md, using the actual research date, and provide a download link. At the end of the Markdown source, include an HTML comment containing “Document version: 1”, the metadata/research date, the source observation and chart dates, and this complete recreation prompt. Keep all metadata and the prompt hidden from the rendered document. Produce only the single Markdown deliverable; no separate chart or asset files are needed.
 -->
+
+## 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
