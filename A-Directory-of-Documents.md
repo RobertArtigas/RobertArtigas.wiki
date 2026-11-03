@@ -181,7 +181,7 @@ Verified against the expanded sidebar’s **Pages 175** count. The table preserv
 | 169 | [Y0 ‐ Angels and Archangels](https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels) |
 | 170 | [Y1 ‐ Language ‐ Tower of Babel](https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel) |
 | 171 | [Y2: Lifespans: 900 to 120 Years](https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years) |
-| 172 | [Y4: God Within, God Beyond](https://github.com/RobertArtigas/RobertArtigas/wiki/Y4:-God-Within,-God-Beyond) |
+| 172 | [Y3: God Within, God Beyond](https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond) |
 | 173 | [Yield Curve Analysis: USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA) |
 | 174 | [Your Mission in Life](https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life) |
 | 175 | [zRole: Business Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) |
