@@ -223,6 +223,31 @@ Revision history:
 
 ##
 
+Forgetting is a form of freedom. <br/>
+**- Kahlil Gibran** <br/>
 
+##
+
+If your fish tank is dirty and the fish is sick,
+would you medicate the fish or clean the tank. <br/>
+**- Unknown** <br/>
+
+## 
+
+The moment you are disturbed by an insult or pleased by a praise,
+you are still a slave. <br/>
+**- Osho** <br/>
+
+##
+
+Once you carry your own water,
+you will learn the value of every drop. <br/>
+**- African Proverb** <br/>
+
+##
+
+Dead people receive more flowers than the living ones
+because regret is stronger than gratitude. <br/>
+**- Anne Frank** <br/>
 
 ##
