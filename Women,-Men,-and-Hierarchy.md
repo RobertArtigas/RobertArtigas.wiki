@@ -268,3 +268,12 @@ Better to live in a desert <br/>
 than with a quarrelsome and nagging wife. <br/>
 
 ##
+
+Once more into the fray... <br/>
+the last good fight I'll ever know... <br/>
+live and die on this day... <br/>
+live and die on this day... <br/>
+**- The Gray** <br/>
+
+
+##
