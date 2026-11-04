@@ -135,3 +135,16 @@ The exercise can be repeated with different people. If your answers begin to fee
 
 ##
 
+Every child is an artist.
+The problem is how to remain an artist once he grows up. <br/>
+**- Pablo Picasso** <br/>
+
+##
+
+We are what we pretend to be, so we must be careful about what we pretend to be. <br/>
+- Kurt Vonnegut <br/>
+
+
+
+##
+
