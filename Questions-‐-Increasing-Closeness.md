@@ -142,9 +142,24 @@ The problem is how to remain an artist once he grows up. <br/>
 ##
 
 We are what we pretend to be, so we must be careful about what we pretend to be. <br/>
-- Kurt Vonnegut <br/>
-
+**- Kurt Vonnegut** <br/>
 
 
 ##
+
+**Once you realize there is no real destination and life is a constant state of evolution, you'll actually start to find peace.** <br/>
+
+##
+
+May you leave every day of your life. <br/>
+**- Jonathan Swift** <br/>
+
+##
+
+Knowledge and ego are directly related.
+The less the knowledge, the greater the ego. <br/>
+**- Albert Einstein** <br/>
+
+##
+
 
