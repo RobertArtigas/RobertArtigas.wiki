@@ -277,28 +277,28 @@ live and die on this day... <br/>
 
 ##
 
-Statements and Awnsers - 10 comebacks to manipulators <br/>
+**Statements and Awnsers - 10 comebacks to manipulators** <br/>
  <br/>
 S01: I did everything for you and this is how you repay me? <br/>
-A01: You didn't do it for me, you did it to control me and now that control is gone, so is your power. <br/>
+**A01**: You didn't do it for me, you did it to control me and now that control is gone, so is your power. <br/>
  <br/>
 S02: Your remembering it wrong, that's not how it happened. <br/>
-A02: No, that's just how you want it remebered, because the truth does not serve your story. <br/>
+**A02**: No, that's just how you want it remebered, because the truth does not serve your story. <br/>
  <br/>
 S03: Why are you so cold lately? You've changed. <br/>
-A03: I stopped mistaking manipulation for care. That's not coldness, that's clarity. <br/>
+**A03**: I stopped mistaking manipulation for care. That's not coldness, that's clarity. <br/>
  <br/>
 S04: Everyone thinks you're being dramatic. <br/>
-A04: Everyone are just the people you've manipulated into thinking like you. <br/>
+**A04**: Everyone are just the people you've manipulated into thinking like you. <br/>
  <br/>
 S05: I was just trying to help. <br/>
-A05: Help doesn't come with hidden strings. That wasn't help, it was control dressed as kindness. <br/>
+**A05**: Help doesn't come with hidden strings. That wasn't help, it was control dressed as kindness. <br/>
  <br/>
 S06: You're too sensitive, you take everything personal. <br/>
-A06: You just don't like it that I see through your jokes. Sensitivity isn't weakness, it's awareness. <br/>
+**A06**: You just don't like it that I see through your jokes. Sensitivity isn't weakness, it's awareness. <br/>
  <br/>
 S07: Your the problem. You always twist things. <br/>
-A07: Funny coming from the person who rewrites reality every time they're cornered. <br/>
+**A07**: Funny coming from the person who rewrites reality every time they're cornered. <br/>
  <br/>
 S08: You wouldn't survive without me. <br/>
 A08: I already did every time you made me doubt myself. <br/>
