@@ -277,7 +277,7 @@ live and die on this day... <br/>
 
 ##
 
-**Statements and Awnsers - 10 comebacks to manipulators** <br/>
+**Statements and Awnsers - 10 anwsers to manipulators** <br/>
  <br/>
 S01: I did everything for you and this is how you repay me? <br/>
 **A01**: You didn't do it for me, you did it to control me and now that control is gone, so is your power. <br/>
