@@ -151,7 +151,7 @@ We are what we pretend to be, so we must be careful about what we pretend to be.
 
 ##
 
-May you leave every day of your life. <br/>
+May you live every day of your life. <br/>
 **- Jonathan Swift** <br/>
 
 ##
