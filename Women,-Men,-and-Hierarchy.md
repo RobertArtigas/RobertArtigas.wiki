@@ -282,7 +282,7 @@ live and die on this day... <br/>
 S01: I did everything for you and this is how you repay me? <br/>
 **A01**: You didn't do it for me, you did it to control me and now that control is gone, so is your power. <br/>
 S02: Your remembering it wrong, that's not how it happened. <br/>
-**A02**: No, that's just how you want it remebered, because the truth does not serve your story. <br/>
+**A02**: No, that's just how you want it remembered, because the truth does not serve your story. <br/>
 S03: Why are you so cold lately? You've changed. <br/>
 **A03**: I stopped mistaking manipulation for care. That's not coldness, that's clarity. <br/>
 S04: Everyone thinks you're being dramatic. <br/>
