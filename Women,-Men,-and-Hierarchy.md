@@ -301,13 +301,13 @@ S07: Your the problem. You always twist things. <br/>
 **A07**: Funny coming from the person who rewrites reality every time they're cornered. <br/>
  <br/>
 S08: You wouldn't survive without me. <br/>
-A08: I already did every time you made me doubt myself. <br/>
+**A08**: I already did every time you made me doubt myself. <br/>
  <br/>
 S09: You owe me after everything I've done for you. <br/>
-A09: Real love does not keep score. You did favors as leverage, not care. <br/>
+**A09**: Real love does not keep score. You did favors as leverage, not care. <br/>
  <br/>
 S10: I never meant to hurt you. <br/>
-A10: Maybe not at first. But once you saw it worked, you've never stopped. <br/>
+**A10**: Maybe not at first. But once you saw it worked, you've never stopped. <br/>
  <br/>
 
 ##
