@@ -256,6 +256,7 @@ _Winston Churchill_ <br/>
 
 ##
 
+**This too shall pass.** <br>
 
 ##
 [Before the Guard Did](https://www.youtube.com/watch?v=z4Mr66sClCI) <br/>
