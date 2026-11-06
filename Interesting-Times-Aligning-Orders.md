@@ -245,8 +245,14 @@ Lasting change in monetary, political, and world orders occurs not by tuning num
 We have met the enemy and he is us. <br/>
 _Walt Kelly_ <br/>
 
+##
+
 When there is no enemy within, the enemies outside cannot hurt you. <br/>
 _Winston Churchill_ <br/>
+
+##
+
+**Happiness is your current situation, without expectations.** <br/>
 
 ##
 
