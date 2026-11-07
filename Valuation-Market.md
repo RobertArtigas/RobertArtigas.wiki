@@ -160,3 +160,32 @@ Professional investors rarely rely on a single valuation metric. Instead, they c
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+It doesn't matter what we want.
+Once we get it, we want something else. <br/>
+**- Peter Baelish** <br/>
+
+##
+
+The ones who made it look easy did the hard part in private. <br/>
+**- Anonymous** <br/>
+
+##
+
+The magic in our childhood wasn't because you were a child
+, it was because you were living in the present. <br/>
+**- Unknown** <br/>
+
+##
+
+It always seems impossible until it's done. <br/>
+**- Nelson Mandela** <br/>
+
+##
+
+The disciplined man seems lucky because the weak
+only arrive in time to witness the reward,
+never the sacrifice. <br/>
+**- Epictetus** <br/>
+
+##
