@@ -670,6 +670,35 @@ END DOCUMENT VERSION AND RECREATION METADATA
 
 ##
 
+If you ask the grass, the zebra is the monster and the lion is the protector. <br/>
+**- Anonymous** <br/>
+
+##
+
+If you forgive the fox for stealing your chickens, he will take your sheep. <br/>
+**- Georgian Proverb** <br/>
+
+##
+
+No one can see you exactly as you are;
+everyone understands you only as much as their own knowledge allows. <br/>
+**- Hafez-e-Shirazi** <br/>
+
+##
+
+People are ready to go anywhere except within. <br/>
+**- Osho** <br/>
+
+##
+
+Do not sell your soul in exchange for anything.
+This is the only thing you have brought into this world.
+And the only thing you can take back. <br/>
+**- Rumi** <br/>
+
+##
+###
+
 [**Truly Madly Deeply, Song by Savage Garden, 1997**](https://www.youtube.com/watch?v=WQnAxOQxQIU) <br/> 
  <br/> 
 I'll be your dream, I'll be your wish, I'll be your fantasy <br/> 
