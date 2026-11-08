@@ -277,10 +277,10 @@ live and die on this day... <br/>
 
 ##
 
-**Statements and Awnsers - 10 anwsers to manipulators** <br/>
+**Statements and Answers - 10 answers to manipulators** <br/>
  <br/>
 S01: I did everything for you and this is how you repay me? <br/>
-**A01**: You didn't do it for me, you did it to control me and now that control is gone, so is your power. <br/>
+**A01: You didn't do it for me, you did it to control me and now that control is gone, so is your power.** <br/>
 S02: Your remembering it wrong, that's not how it happened. <br/>
 **A02**: No, that's just how you want it remembered, because the truth does not serve your story. <br/>
 S03: Why are you so cold lately? You've changed. <br/>
