@@ -5,7 +5,7 @@
 
 ## Start Here: Required Filings, Their Purpose, and Where to Find Them
 
-The framework combines financial performance, financial resilience, valuation, competitive advantage, regulatory exposure, industry structure, and management quality. The forms below supply different parts of that evidence. Read them together: an annual report establishes the baseline, interim reports update it, current reports disclose important developments, and proxy materials explain governance and incentives.
+**The framework combines financial performance, financial resilience, valuation, competitive advantage, regulatory exposure, industry structure, and management quality.** The forms below supply different parts of that evidence. Read them together: an annual report establishes the baseline, interim reports update it, current reports disclose important developments, and proxy materials explain governance and incentives.
 
 “Required” here means the research documents needed to apply this framework, where available and applicable. It does not mean every company is legally required to file every listed form. These are reports to retrieve and analyze, not forms the investor must submit.
 
