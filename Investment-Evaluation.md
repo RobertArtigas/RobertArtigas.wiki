@@ -900,3 +900,40 @@ A man's first duty is to his own conscience and honor; the party and country com
 **- Mark Twain** <br/>
 
 ##
+
+An enemy will agree, but a frined will argue. <br/>
+**- Russian Proverb** <br/>
+
+##
+
+It's dark becuase you're trying too hard.
+Lightly child, lightly. Learn to do everything lightly.
+Yes, feel lightly even though you're feeling deeply.
+Just lightly let things happen and lightly cope with them. <br/>
+**- Aldous Huxley** <br/>
+
+##
+
+No one can see you exactly as you are;
+everyone understands youi only as much as their own knowledge allows. <br/>
+**- Saadi Shirazi** <br/>
+
+##
+
+Whenever you find yourself on the side of the majority,
+it is time to pause and reflect. <br/>
+**- Mark Twain** <br/>
+
+##
+
+If everything you offered was not enough,
+offer your absense. <br/>
+**- Mario Benedetti** <br/>
+
+##
+
+Strike the monster while it is still a monster.
+Once you understand its pain, your hand will begin to weaken. <br/>
+**- Friedrich Nietzsche** <br/>
+
+##
