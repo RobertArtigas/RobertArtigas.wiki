@@ -711,5 +711,35 @@ Editorial notes:
 The man that does not wish to belong to the mass needs only to cease taking himself easily. <br/>
 **- Friedrich Nietzsche** <br/>
 
+##
+
+How can I blame the wind for the mess it made, if it was me who opened the window. <br/>
+**- Unknown** <br/>
+
+##
+
+The road to hell feels like heaven. <br/>
+The road to heaven often feels like hell. <br/>
+
+##
+
+Look at your wardrobe. Your routines. Your meals. Your home.
+Ask yourself if the reflect the person you want to be. <br/>
+**If not, start editing.** <br/>
+
+##
+
+Laziness kills consistency. <br/>
+Confort kills consistency. <br/>
+Doubt kills consistency. <br/>
+Fear kills consitency. <br/>
+ <br/>
+**Now read that again, right to left.** <br/>
+
+##
+
+Imagine reading a book with no way to turn back the page,
+how carefully would you read it? <br/>
+**That's life.** <br/>
 
 ##
