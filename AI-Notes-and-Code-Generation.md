@@ -29,6 +29,19 @@ Everyone sees what you appear to be; few perceive what you truly are. <br/>
 
 ##
 
+Asking for help isn't giving up. <br/>
+Asking for help is refusing to give up. <br/>
+**- Charlie Mackesy** <br/>
+
+##
+
+**Law of Avodiance** <br/>
+The more something threatens your identity
+, the more you will avoid it. <br/>
+**- Mark Manson** <br/>
+
+##
+
 [I WANNA BE YOUR SLAVE - Måneskin](https://www.youtube.com/watch?v=M6ZZKNPrSPw) <br/>
  <br/>
 I wanna be your slave, I wanna be your master <br/>
