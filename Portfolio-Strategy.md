@@ -240,3 +240,34 @@ END RECREATION PROMPT
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+A good traveler has no fixed plans
+and is not intenet on arriving. <br/>
+**- Lao Tzu** <br/>
+
+##
+
+Hearts can be wild creatures,
+maybe that's why our ribs are cages. <br/>
+**- Paulo Coelho** <br/>
+
+##
+
+You won't find the same person twice, 
+not even in the same person. <br/>
+**- Mahmoud Darwish** <br/>
+
+##
+
+Not everything in the heart can be said,
+so god created, sighs, tears, long sleep, cold smile
+and shivering hands. <br/>
+**- Nizar Qabbani** <br/>
+
+##
+
+Years of love have been forgot, in the hatred of a minute. <br/>
+**- Edgar Allan Poe** <br/>
+
+##
+
