@@ -216,7 +216,7 @@ At the end of the Markdown source, include this entire recreation prompt in an H
 
 When a fool gains power, the first thing he does is silence the wise.
 The next thing he does is gather other fools around him.
-The final things he does is destroy the nation. <Br/>
+The final thing he does is destroy the nation. <Br/>
 **- Plato** <br/>
 
 
