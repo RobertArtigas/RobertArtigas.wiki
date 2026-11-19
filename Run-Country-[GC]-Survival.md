@@ -83,7 +83,7 @@ Create an .MD file with the internal file name to download.
 
 **Epictetus** once wrote, <br/>
  <br/>
-It's not what happens to you, but how you reach to it that matters. <br/>
+It's not what happens to you, but how you react to it that matters. <br/>
 
 ##
 
