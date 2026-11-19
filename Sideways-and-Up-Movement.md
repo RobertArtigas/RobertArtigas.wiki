@@ -247,3 +247,35 @@ Visibility: Hidden in standard rendered Markdown, readable in the source file; t
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Let everything happen to you: beauty and terror.
+Just keep going. No feeling is final. <br/>
+**- Rainer Maria Rilke** <br/>
+
+##
+
+Pain is inevitable. Suffering is optional. <br/>
+**- Haruki Murakami**  <br/>
+
+##
+
+The world breaks everyone, and afterward, many are strong at the broken places. <br/>
+**- Ernest Hemingway**  <br/>
+
+##
+
+Not all those who wander are lost. <br/>
+-** J.R.R. Tolkien** <br/>
+
+## 
+
+Don't grieve. Anything you lose comes round in another form. <br/>
+**- Rumi** <br/>
+
+##
+
+It's not what happens to you, but how you react to it that matters. <br/>
+**- Epictetus** <br/>
+
+
+##
