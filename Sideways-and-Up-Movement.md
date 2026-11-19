@@ -265,7 +265,7 @@ The world breaks everyone, and afterward, many are strong at the broken places. 
 ##
 
 Not all those who wander are lost. <br/>
--** J.R.R. Tolkien** <br/>
+**- J.R.R. Tolkien** <br/>
 
 ## 
 
