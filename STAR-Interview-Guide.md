@@ -200,3 +200,36 @@ END HIDDEN RECORD
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ## 
+
+Maybe your garden isn't growing because every time a flowers grows,
+you cut it to prove to someone you are a gardener. <br/>
+**- Unknown** <br/>
+
+##
+
+The way we choose to see the world, creates the world we see. <br/>
+**- Unknown** <br/>
+
+##
+
+May we never lose the drive to pursue the things we love,
+no matter how bumpy the road is. <br/>
+
+##
+
+Sometimes we don't get what you want because you deserve better. <br/> 
+**- Unknown** <br/>
+
+##
+
+We don't see things as they are,
+we seem them as we are. <br/>
+**- Anais Nim** <br/>
+
+##
+
+Sometimes yuu need to stop seeing the good in people
+and start seeing what they show you. <br/>
+**- Unknown** <br/>
+
+##
