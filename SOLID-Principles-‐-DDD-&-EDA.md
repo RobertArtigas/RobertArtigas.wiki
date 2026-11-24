@@ -173,7 +173,30 @@ Applied well, SOLID prevents tight coupling from creeping in through shared mode
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ## 
-### 
 
+You could leave life right now.
+Let that determine what you do and say and think. <br/>
+**- Marcus Aurelius** <br/> 
 
-###
+##
+
+Whomever fights monsters should see to it that in the
+process he does not become a monster. <br/> 
+**- Friedrich Nietzsche** <br/>
+
+##
+
+Who controls the past controls the future. Who controls the present controls the past. <br/>
+**- George Orwell** <br/>
+
+##
+
+One must imagine Sisyphus happy. <br/>
+**- Albert Camus** <br/>
+
+##
+
+The mass of men lead lives of quiet desperation. <br/>
+**- Henry David Thoreau** <br/>
+
+##
