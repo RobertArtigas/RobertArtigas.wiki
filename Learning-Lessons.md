@@ -61,7 +61,7 @@ Now, some say her name is Mercy,
 and others say it's Lust.<br/>
 Her secret name is Isis. 
 Her secret soul is Dust.” <br/>
-_― Roger Zelazny, Creatures of Light and Darkness_
+**― Roger Zelazny, Creatures of Light and Darkness** <br/>
 
 <!--
 
