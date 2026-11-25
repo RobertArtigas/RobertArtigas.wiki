@@ -104,7 +104,7 @@
 | 96 | [Sector: Tech Saturation ETF](<https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-ETF>) |
 | 97 | [Sector: Tech Saturation Ticker](<https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-Ticker>) |
 | 98 | [Short‐Squeeze Detection Trading](<https://github.com/RobertArtigas/RobertArtigas/wiki/Short%E2%80%90Squeeze-Detection-Trading>) |
-| 99 | [Sideways and Up Movement](<https://github.com/RobertArtigas/RobertArtigas/wiki/Sideways-and-Up-Movement>) |
+| 99 | [Market: Sideways and Up](<https://github.com/RobertArtigas/RobertArtigas/wiki/Market: Sideways and Up) |
 | 100 | [Simian Line Palmar Crease](<https://github.com/RobertArtigas/RobertArtigas/wiki/Simian-Line-Palmar-Crease>) |
 | 101 | [Six Thinking Hats](<https://github.com/RobertArtigas/RobertArtigas/wiki/Six-Thinking-Hats>) |
 | 102 | [Software Engineering](<https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Engineering>) |
