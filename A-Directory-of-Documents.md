@@ -1,8 +1,8 @@
 # RobertArtigas Wiki — Document Index
 
-**Source:** [RobertArtigas GitHub wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/)  
-**Capture date:** 2026-11-21  
-**Total documents:** 196
+[Source wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured November 25, 2026
+
+**Total documents** 197, matching the expanded Pages sidebar.
 
 | # | Document title |
 | ---: | --- |
@@ -36,182 +36,182 @@
 | 28 | [GICS Sector: Dividend ETFs](<https://github.com/RobertArtigas/RobertArtigas/wiki/GICS-Sector:-Dividend-ETFs>) |
 | 29 | [GICS Sector: Dividend REITs](<https://github.com/RobertArtigas/RobertArtigas/wiki/GICS-Sector:-Dividend-REITs>) |
 | 30 | [GICS Sector: Dividend STOCKs](<https://github.com/RobertArtigas/RobertArtigas/wiki/GICS-Sector:-Dividend-STOCKs>) |
-| 31 | [GitHub: Free AI models](<https://github.com/RobertArtigas/RobertArtigas/wiki/GitHub:-Free-AI-models>) |
-| 32 | [Good Product Owner Questions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Good-Product-Owner-Questions>) |
-| 33 | [How to End a Meeting](<https://github.com/RobertArtigas/RobertArtigas/wiki/How-to-End-a-Meeting>) |
-| 34 | [I'm Overqualified](<https://github.com/RobertArtigas/RobertArtigas/wiki/I'm-Overqualified>) |
-| 35 | [Institutional Market Pressure](<https://github.com/RobertArtigas/RobertArtigas/wiki/Institutional-Market-Pressure>) |
-| 36 | [Interesting Times](<https://github.com/RobertArtigas/RobertArtigas/wiki/Interesting-Times>) |
-| 37 | [Interesting Times Aligning Orders](<https://github.com/RobertArtigas/RobertArtigas/wiki/Interesting-Times-Aligning-Orders>) |
-| 38 | [Interview Questions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Questions>) |
-| 39 | [Interview Red Flags for Employees](<https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Red-Flags-for-Employees>) |
-| 40 | [Interview Red Flags for Employers](<https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Red-Flags-for-Employers>) |
-| 41 | [Investment Evaluation](<https://github.com/RobertArtigas/RobertArtigas/wiki/Investment-Evaluation>) |
-| 42 | [Is My Idea Good?](<https://github.com/RobertArtigas/RobertArtigas/wiki/Is-My-Idea-Good%3F>) |
-| 43 | [Karma ‐ 12 Laws](<https://github.com/RobertArtigas/RobertArtigas/wiki/Karma-%E2%80%90-12-Laws>) |
-| 44 | [Learning Lessons](<https://github.com/RobertArtigas/RobertArtigas/wiki/Learning-Lessons>) |
-| 45 | [Male and Female Archetypes](<https://github.com/RobertArtigas/RobertArtigas/wiki/Male-and-Female-Archetypes>) |
-| 46 | [Market State Framework](<https://github.com/RobertArtigas/RobertArtigas/wiki/Market-State-Framework>) |
-| 47 | [Medical Diagnosis Codes](<https://github.com/RobertArtigas/RobertArtigas/wiki/Medical-Diagnosis-Codes>) |
-| 48 | [Metacognition: A Guide](<https://github.com/RobertArtigas/RobertArtigas/wiki/Metacognition:-A-Guide>) |
-| 49 | [Microcap Market Strategy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Microcap-Market-Strategy>) |
-| 50 | [Microservices](<https://github.com/RobertArtigas/RobertArtigas/wiki/Microservices>) |
-| 51 | [Natural Hydrogen and Helium](<https://github.com/RobertArtigas/RobertArtigas/wiki/Natural-Hydrogen-and-Helium>) |
-| 52 | [Organization Health](<https://github.com/RobertArtigas/RobertArtigas/wiki/Organization-Health>) |
-| 53 | [OSINT Handbook](<https://github.com/RobertArtigas/RobertArtigas/wiki/OSINT-Handbook>) |
-| 54 | [Physical–Paper Metals Nexus](<https://github.com/RobertArtigas/RobertArtigas/wiki/Physical%E2%80%93Paper-Metals-Nexus>) |
-| 55 | [Plant: Moringa oleifera](<https://github.com/RobertArtigas/RobertArtigas/wiki/Plant:-Moringa-oleifera>) |
-| 56 | [Politics](<https://github.com/RobertArtigas/RobertArtigas/wiki/Politics>) |
-| 57 | [Polymath Individual Identification](<https://github.com/RobertArtigas/RobertArtigas/wiki/Polymath-Individual-Identification>) |
-| 58 | [Portfolio Strategy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Portfolio-Strategy>) |
-| 59 | [Pressure–Price Institutional Analysis](<https://github.com/RobertArtigas/RobertArtigas/wiki/Pressure%E2%80%93Price-Institutional-Analysis>) |
-| 60 | [Principles of Efficiency](<https://github.com/RobertArtigas/RobertArtigas/wiki/Principles-of-Efficiency>) |
-| 61 | [Principles of Goverment](<https://github.com/RobertArtigas/RobertArtigas/wiki/Principles-of-Goverment>) |
-| 62 | [Questions ‐ Increasing Closeness](<https://github.com/RobertArtigas/RobertArtigas/wiki/Questions-%E2%80%90-Increasing-Closeness>) |
-| 63 | [Rates: Federal and Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Rates:-Federal-and-Market>) |
-| 64 | [Resume](<https://github.com/RobertArtigas/RobertArtigas/wiki/Resume>) |
-| 65 | [Royal Raymond Rife](<https://github.com/RobertArtigas/RobertArtigas/wiki/Royal-Raymond-Rife>) |
-| 66 | [Run Country \[A\] Definitions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BA%5D-Definitions>) |
-| 67 | [Run Country \[B\] Health](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BB%5D-Health>) |
-| 68 | [Run Country \[C\] Framework](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BC%5D-Framework>) |
-| 69 | [Run Country \[D\] Accounts CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BD%5D-Accounts-CoA>) |
-| 70 | [Run Country \[DA\] Staff and Budgets](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDA%5D-Staff-and-Budgets>) |
-| 71 | [Run Country \[DB\] COFOG L1,L2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDB%5D-COFOG-L1,L2>) |
-| 72 | [Run Country \[DC\] Categories](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDC%5D-Categories>) |
-| 73 | [Run Country \[DD\] Reconciliation CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDD%5D-Reconciliation-CoA>) |
-| 74 | [Run Country \[DE\] IPSAS→GFSM→CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDE%5D-IPSAS%E2%86%92GFSM%E2%86%92CoA>) |
-| 75 | [Run Country \[DF\] Govern→Public CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDF%5D-Govern%E2%86%92Public-CoA>) |
-| 76 | [Run Country \[DG\] Economic Sectors](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDG%5D-Economic-Sectors>) |
-| 77 | [Run Country \[DH\] Work Categories](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDH%5D-Work-Categories>) |
-| 78 | [Run Country \[E\] Law](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BE%5D-Law>) |
-| 79 | [Run Country \[EA\] Tradition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEA%5D-Tradition>) |
-| 80 | [Run Country \[EB\] Style](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEB%5D-Style>) |
-| 81 | [Run Country \[EC\] Institutions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEC%5D-Institutions>) |
-| 82 | [Run Country \[ED\] Fiscal Rules](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BED%5D-Fiscal-Rules>) |
-| 83 | [Run Country \[EE\] Commentary](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEE%5D-Commentary>) |
-| 84 | [Run Country \[EF\] Rules and Comments](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEF%5D-Rules-and-Comments>) |
-| 85 | [Run Country \[EG\] Report Policy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEG%5D-Report-Policy>) |
-| 86 | [Run Country \[EH\] Report Articles](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEH%5D-Report-Articles>) |
-| 87 | [Run Country \[F\] Departments](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BF%5D-Departments>) |
-| 88 | [Run Country \[FA\] Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFA%5D-Countries>) |
-| 89 | [Run Country \[FB\] US](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFB%5D-US>) |
-| 90 | [Run Country \[G\] Population](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BG%5D-Population>) |
-| 91 | [Run Country \[GA\] ID Generic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGA%5D-ID-Generic>) |
-| 92 | [Run Country \[GB\] ID USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGB%5D-ID-USA>) |
-| 93 | [Run Country \[GC\] Survival](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGC%5D-Survival>) |
-| 94 | [Salt Bateries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries>) |
-| 95 | [Salt Bateries ‐ Companies](<https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries-%E2%80%90-Companies>) |
-| 96 | [Short‐Squeeze Detection Trading](<https://github.com/RobertArtigas/RobertArtigas/wiki/Short%E2%80%90Squeeze-Detection-Trading>) |
-| 97 | [Sideways and Up Movement](<https://github.com/RobertArtigas/RobertArtigas/wiki/Sideways-and-Up-Movement>) |
-| 98 | [Simian Line Palmar Crease](<https://github.com/RobertArtigas/RobertArtigas/wiki/Simian-Line-Palmar-Crease>) |
-| 99 | [Six Thinking Hats](<https://github.com/RobertArtigas/RobertArtigas/wiki/Six-Thinking-Hats>) |
-| 100 | [Software Engineering](<https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Engineering>) |
-| 101 | [Software Product Quality](<https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Product-Quality>) |
-| 102 | [SOLID Principles](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles>) |
-| 103 | [SOLID Principles ‐ DDD \& EDA](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-DDD-&-EDA>) |
-| 104 | [SOLID Principles ‐ Non‐OOP](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-Non%E2%80%90OOP>) |
-| 105 | [Space, Electric, and Metal Markets](<https://github.com/RobertArtigas/RobertArtigas/wiki/Space,-Electric,-and-Metal-Markets>) |
-| 106 | [Standards and Conventions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Standards-and-Conventions>) |
-| 107 | [STAR Interview Guide](<https://github.com/RobertArtigas/RobertArtigas/wiki/STAR-Interview-Guide>) |
-| 108 | [Stoicism](<https://github.com/RobertArtigas/RobertArtigas/wiki/Stoicism>) |
-| 109 | [Structure A ‐ Fate of Empires](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-A-%E2%80%90-Fate-of-Empires>) |
-| 110 | [Structure B ‐ Ray Dalio](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-B-%E2%80%90-Ray-Dalio>) |
-| 111 | [Structure C ‐ Samuel Benner](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-C-%E2%80%90-Samuel-Benner>) |
-| 112 | [Structure D ‐ Robert Brenner](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-D-%E2%80%90-Robert-Brenner>) |
-| 113 | [Structure E ‐ Kondratiev K‐Wave](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-E-%E2%80%90-Kondratiev-K%E2%80%90Wave>) |
-| 114 | [Structure F ‐ World Order](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-F-%E2%80%90-World-Order>) |
-| 115 | [Structure G ‐ Long‐Term Debt](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-G-%E2%80%90-Long%E2%80%90Term-Debt>) |
-| 116 | [Structure H ‐ Real Estate](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-H-%E2%80%90-Real-Estate>) |
-| 117 | [Structure I ‐ Glubb Revisited](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-I-%E2%80%90-Glubb-Revisited>) |
-| 118 | [Structure J ‐ Pocorobba](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-J-%E2%80%90-Pocorobba>) |
-| 119 | [Structure K ‐ Strauss and Howe](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-K-%E2%80%90-Strauss-and-Howe>) |
-| 120 | [Success Long Term Achievement](<https://github.com/RobertArtigas/RobertArtigas/wiki/Success-Long-Term-Achievement>) |
-| 121 | [Supplement: Magnesium](<https://github.com/RobertArtigas/RobertArtigas/wiki/Supplement:-Magnesium>) |
-| 122 | [Surveillance, Cameras, and Defense](<https://github.com/RobertArtigas/RobertArtigas/wiki/Surveillance,-Cameras,-and-Defense>) |
-| 123 | [System Places to Intervene](<https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene>) |
-| 124 | [Systems Define Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Countries>) |
-| 125 | [Systems Define Economic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Economic>) |
-| 126 | [Systems Define Political](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Political>) |
-| 127 | [Systems Scoring Economic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Economic>) |
-| 128 | [Systems Scoring Monetary](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Monetary>) |
-| 129 | [Systems Scoring Political](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Political>) |
-| 130 | [Systems Total PEM Combined](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Combined>) |
-| 131 | [Systems Total PEM Failure‐Risk](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Failure%E2%80%90Risk>) |
-| 132 | [Systems Total PEM Transition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Transition>) |
-| 133 | [Systems2 Country Concentrated Power](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Concentrated-Power>) |
-| 134 | [Systems2 Country PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI>) |
-| 135 | [Systems2 Country PEM‐CPI Policy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Policy>) |
-| 136 | [Systems2 Country PEM‐CPI Risk](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Risk>) |
-| 137 | [Systems2 Country PEM‐CPI Score](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Score>) |
-| 138 | [Systems2 Country PEM‐CPI Trends](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Trends>) |
-| 139 | [Systems2 Country PEM‐CPI: USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI:-USA>) |
-| 140 | [Systems2 Country Valuation ETFs](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Valuation-ETFs>) |
-| 141 | [Take a Pill](<https://github.com/RobertArtigas/RobertArtigas/wiki/Take-a-Pill>) |
-| 142 | [Tax aware short‐long investing](<https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-aware-short%E2%80%90long-investing>) |
-| 143 | [Tax loss harvesting](<https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-loss-harvesting>) |
-| 144 | [Technical Docs Checklist](<https://github.com/RobertArtigas/RobertArtigas/wiki/Technical-Docs-Checklist>) |
-| 145 | [The Overton Window](<https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window>) |
-| 146 | [Theory: Complex Systems Science](<https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science>) |
-| 147 | [UBO for Product \[Software\] Teams](<https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams>) |
-| 148 | [US FY24 \[Z24‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial>) |
-| 149 | [US FY24 \[Z24‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet>) |
-| 150 | [US FY24 \[Z24‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90B%5D-Income-Statement>) |
-| 151 | [US FY24 \[Z24‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90C%5D-Cash-Flow>) |
-| 152 | [US FY24 \[Z24‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90D%5D-Expenses>) |
-| 153 | [US FY24 \[Z24‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90E%5D-Reconcile-2way>) |
-| 154 | [US FY24 \[Z24‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90F%5D-Reconcile-4way>) |
-| 155 | [US FY24 \[Z24‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90G%5D-National-KPIs>) |
-| 156 | [US FY25 \[Z25‐0\] Acronyms](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%900%5D-Acronyms>) |
-| 157 | [US FY25 \[Z25‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%909%5D-Financial>) |
-| 158 | [US FY25 \[Z25‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90A%5D-Balance-Sheet>) |
-| 159 | [US FY25 \[Z25‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90B%5D-Income-Statement>) |
-| 160 | [US FY25 \[Z25‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90C%5D-Cash-Flow>) |
-| 161 | [US FY25 \[Z25‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90D%5D-Expenses>) |
-| 162 | [US FY25 \[Z25‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90E%5D-Reconcile-2way>) |
-| 163 | [US FY25 \[Z25‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90F%5D-Reconcile-4way>) |
-| 164 | [US FY25 \[Z25‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90G%5D-National-KPIs>) |
-| 165 | [US FY26 \[Z26‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%909%5D-Financial>) |
-| 166 | [US FY26 \[Z26‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90A%5D-Balance-Sheet>) |
-| 167 | [US FY26 \[Z26‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90B%5D-Income-Statement>) |
-| 168 | [US FY26 \[Z26‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90C%5D-Cash-Flow>) |
-| 169 | [US FY26 \[Z26‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90D%5D-Expenses>) |
-| 170 | [US FY26 \[Z26‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90E%5D-Reconcile-2way>) |
-| 171 | [US FY26 \[Z26‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90F%5D-Reconcile-4way>) |
-| 172 | [US FY26 \[Z26‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs>) |
-| 173 | [V ‐ Market Architecture](<https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture>) |
-| 174 | [Valuation Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market>) |
-| 175 | [Valuation Market Historical](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical>) |
-| 176 | [What is your brand?](<https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F>) |
-| 177 | [Who Wants What](<https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What>) |
-| 178 | [Women, Men, and Communication](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication>) |
-| 179 | [Women, Men, and Competition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition>) |
-| 180 | [Women, Men, and Competition 2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2>) |
-| 181 | [Women, Men, and Competition 3](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3>) |
-| 182 | [Women, Men, and Hierarchy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy>) |
-| 183 | [Women, Men, and Relationships](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships>) |
-| 184 | [World Cycle A: Definition](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition>) |
-| 185 | [World Cycle B: Metrics](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics>) |
-| 186 | [World Cycle C: Model PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI>) |
-| 187 | [World Cycle D: United States](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States>) |
-| 188 | [World Cycle E: Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries>) |
-| 189 | [Y ‐ Lords Prayer ‐ Aramaic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic>) |
-| 190 | [Y0 ‐ Angels and Archangels](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels>) |
-| 191 | [Y1 ‐ Language ‐ Tower of Babel](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel>) |
-| 192 | [Y2: Lifespans: 900 to 120 Years](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years>) |
-| 193 | [Y3: God Within, God Beyond](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond>) |
-| 194 | [Yield Curve Analysis: USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA>) |
-| 195 | [Your Mission in Life](<https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life>) |
-| 196 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
+| 31 | [GICS Sector: Tech Saturation](<https://github.com/RobertArtigas/RobertArtigas/wiki/GICS-Sector:-Tech-Saturation>) |
+| 32 | [GitHub: Free AI models](<https://github.com/RobertArtigas/RobertArtigas/wiki/GitHub:-Free-AI-models>) |
+| 33 | [Good Product Owner Questions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Good-Product-Owner-Questions>) |
+| 34 | [How to End a Meeting](<https://github.com/RobertArtigas/RobertArtigas/wiki/How-to-End-a-Meeting>) |
+| 35 | [I'm Overqualified](<https://github.com/RobertArtigas/RobertArtigas/wiki/I'm-Overqualified>) |
+| 36 | [Institutional Market Pressure](<https://github.com/RobertArtigas/RobertArtigas/wiki/Institutional-Market-Pressure>) |
+| 37 | [Interesting Times](<https://github.com/RobertArtigas/RobertArtigas/wiki/Interesting-Times>) |
+| 38 | [Interesting Times Aligning Orders](<https://github.com/RobertArtigas/RobertArtigas/wiki/Interesting-Times-Aligning-Orders>) |
+| 39 | [Interview Questions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Questions>) |
+| 40 | [Interview Red Flags for Employees](<https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Red-Flags-for-Employees>) |
+| 41 | [Interview Red Flags for Employers](<https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Red-Flags-for-Employers>) |
+| 42 | [Investment Evaluation](<https://github.com/RobertArtigas/RobertArtigas/wiki/Investment-Evaluation>) |
+| 43 | [Is My Idea Good?](<https://github.com/RobertArtigas/RobertArtigas/wiki/Is-My-Idea-Good%3F>) |
+| 44 | [Karma ‐ 12 Laws](<https://github.com/RobertArtigas/RobertArtigas/wiki/Karma-%E2%80%90-12-Laws>) |
+| 45 | [Learning Lessons](<https://github.com/RobertArtigas/RobertArtigas/wiki/Learning-Lessons>) |
+| 46 | [Male and Female Archetypes](<https://github.com/RobertArtigas/RobertArtigas/wiki/Male-and-Female-Archetypes>) |
+| 47 | [Market State Framework](<https://github.com/RobertArtigas/RobertArtigas/wiki/Market-State-Framework>) |
+| 48 | [Medical Diagnosis Codes](<https://github.com/RobertArtigas/RobertArtigas/wiki/Medical-Diagnosis-Codes>) |
+| 49 | [Metacognition: A Guide](<https://github.com/RobertArtigas/RobertArtigas/wiki/Metacognition:-A-Guide>) |
+| 50 | [Microcap Market Strategy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Microcap-Market-Strategy>) |
+| 51 | [Microservices](<https://github.com/RobertArtigas/RobertArtigas/wiki/Microservices>) |
+| 52 | [Natural Hydrogen and Helium](<https://github.com/RobertArtigas/RobertArtigas/wiki/Natural-Hydrogen-and-Helium>) |
+| 53 | [Organization Health](<https://github.com/RobertArtigas/RobertArtigas/wiki/Organization-Health>) |
+| 54 | [OSINT Handbook](<https://github.com/RobertArtigas/RobertArtigas/wiki/OSINT-Handbook>) |
+| 55 | [Physical–Paper Metals Nexus](<https://github.com/RobertArtigas/RobertArtigas/wiki/Physical%E2%80%93Paper-Metals-Nexus>) |
+| 56 | [Plant: Moringa oleifera](<https://github.com/RobertArtigas/RobertArtigas/wiki/Plant:-Moringa-oleifera>) |
+| 57 | [Politics](<https://github.com/RobertArtigas/RobertArtigas/wiki/Politics>) |
+| 58 | [Polymath Individual Identification](<https://github.com/RobertArtigas/RobertArtigas/wiki/Polymath-Individual-Identification>) |
+| 59 | [Portfolio Strategy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Portfolio-Strategy>) |
+| 60 | [Pressure–Price Institutional Analysis](<https://github.com/RobertArtigas/RobertArtigas/wiki/Pressure%E2%80%93Price-Institutional-Analysis>) |
+| 61 | [Principles of Efficiency](<https://github.com/RobertArtigas/RobertArtigas/wiki/Principles-of-Efficiency>) |
+| 62 | [Principles of Goverment](<https://github.com/RobertArtigas/RobertArtigas/wiki/Principles-of-Goverment>) |
+| 63 | [Questions ‐ Increasing Closeness](<https://github.com/RobertArtigas/RobertArtigas/wiki/Questions-%E2%80%90-Increasing-Closeness>) |
+| 64 | [Rates: Federal and Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Rates:-Federal-and-Market>) |
+| 65 | [Resume](<https://github.com/RobertArtigas/RobertArtigas/wiki/Resume>) |
+| 66 | [Royal Raymond Rife](<https://github.com/RobertArtigas/RobertArtigas/wiki/Royal-Raymond-Rife>) |
+| 67 | [Run Country \[A\] Definitions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BA%5D-Definitions>) |
+| 68 | [Run Country \[B\] Health](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BB%5D-Health>) |
+| 69 | [Run Country \[C\] Framework](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BC%5D-Framework>) |
+| 70 | [Run Country \[D\] Accounts CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BD%5D-Accounts-CoA>) |
+| 71 | [Run Country \[DA\] Staff and Budgets](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDA%5D-Staff-and-Budgets>) |
+| 72 | [Run Country \[DB\] COFOG L1,L2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDB%5D-COFOG-L1,L2>) |
+| 73 | [Run Country \[DC\] Categories](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDC%5D-Categories>) |
+| 74 | [Run Country \[DD\] Reconciliation CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDD%5D-Reconciliation-CoA>) |
+| 75 | [Run Country \[DE\] IPSAS→GFSM→CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDE%5D-IPSAS%E2%86%92GFSM%E2%86%92CoA>) |
+| 76 | [Run Country \[DF\] Govern→Public CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDF%5D-Govern%E2%86%92Public-CoA>) |
+| 77 | [Run Country \[DG\] Economic Sectors](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDG%5D-Economic-Sectors>) |
+| 78 | [Run Country \[DH\] Work Categories](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDH%5D-Work-Categories>) |
+| 79 | [Run Country \[E\] Law](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BE%5D-Law>) |
+| 80 | [Run Country \[EA\] Tradition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEA%5D-Tradition>) |
+| 81 | [Run Country \[EB\] Style](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEB%5D-Style>) |
+| 82 | [Run Country \[EC\] Institutions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEC%5D-Institutions>) |
+| 83 | [Run Country \[ED\] Fiscal Rules](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BED%5D-Fiscal-Rules>) |
+| 84 | [Run Country \[EE\] Commentary](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEE%5D-Commentary>) |
+| 85 | [Run Country \[EF\] Rules and Comments](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEF%5D-Rules-and-Comments>) |
+| 86 | [Run Country \[EG\] Report Policy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEG%5D-Report-Policy>) |
+| 87 | [Run Country \[EH\] Report Articles](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEH%5D-Report-Articles>) |
+| 88 | [Run Country \[F\] Departments](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BF%5D-Departments>) |
+| 89 | [Run Country \[FA\] Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFA%5D-Countries>) |
+| 90 | [Run Country \[FB\] US](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFB%5D-US>) |
+| 91 | [Run Country \[G\] Population](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BG%5D-Population>) |
+| 92 | [Run Country \[GA\] ID Generic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGA%5D-ID-Generic>) |
+| 93 | [Run Country \[GB\] ID USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGB%5D-ID-USA>) |
+| 94 | [Run Country \[GC\] Survival](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGC%5D-Survival>) |
+| 95 | [Salt Bateries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries>) |
+| 96 | [Salt Bateries ‐ Companies](<https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries-%E2%80%90-Companies>) |
+| 97 | [Short‐Squeeze Detection Trading](<https://github.com/RobertArtigas/RobertArtigas/wiki/Short%E2%80%90Squeeze-Detection-Trading>) |
+| 98 | [Sideways and Up Movement](<https://github.com/RobertArtigas/RobertArtigas/wiki/Sideways-and-Up-Movement>) |
+| 99 | [Simian Line Palmar Crease](<https://github.com/RobertArtigas/RobertArtigas/wiki/Simian-Line-Palmar-Crease>) |
+| 100 | [Six Thinking Hats](<https://github.com/RobertArtigas/RobertArtigas/wiki/Six-Thinking-Hats>) |
+| 101 | [Software Engineering](<https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Engineering>) |
+| 102 | [Software Product Quality](<https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Product-Quality>) |
+| 103 | [SOLID Principles](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles>) |
+| 104 | [SOLID Principles ‐ DDD & EDA](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-DDD-&-EDA>) |
+| 105 | [SOLID Principles ‐ Non‐OOP](<https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-Non%E2%80%90OOP>) |
+| 106 | [Space, Electric, and Metal Markets](<https://github.com/RobertArtigas/RobertArtigas/wiki/Space,-Electric,-and-Metal-Markets>) |
+| 107 | [Standards and Conventions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Standards-and-Conventions>) |
+| 108 | [STAR Interview Guide](<https://github.com/RobertArtigas/RobertArtigas/wiki/STAR-Interview-Guide>) |
+| 109 | [Stoicism](<https://github.com/RobertArtigas/RobertArtigas/wiki/Stoicism>) |
+| 110 | [Structure A ‐ Fate of Empires](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-A-%E2%80%90-Fate-of-Empires>) |
+| 111 | [Structure B ‐ Ray Dalio](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-B-%E2%80%90-Ray-Dalio>) |
+| 112 | [Structure C ‐ Samuel Benner](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-C-%E2%80%90-Samuel-Benner>) |
+| 113 | [Structure D ‐ Robert Brenner](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-D-%E2%80%90-Robert-Brenner>) |
+| 114 | [Structure E ‐ Kondratiev K‐Wave](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-E-%E2%80%90-Kondratiev-K%E2%80%90Wave>) |
+| 115 | [Structure F ‐ World Order](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-F-%E2%80%90-World-Order>) |
+| 116 | [Structure G ‐ Long‐Term Debt](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-G-%E2%80%90-Long%E2%80%90Term-Debt>) |
+| 117 | [Structure H ‐ Real Estate](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-H-%E2%80%90-Real-Estate>) |
+| 118 | [Structure I ‐ Glubb Revisited](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-I-%E2%80%90-Glubb-Revisited>) |
+| 119 | [Structure J ‐ Pocorobba](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-J-%E2%80%90-Pocorobba>) |
+| 120 | [Structure K ‐ Strauss and Howe](<https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-K-%E2%80%90-Strauss-and-Howe>) |
+| 121 | [Success Long Term Achievement](<https://github.com/RobertArtigas/RobertArtigas/wiki/Success-Long-Term-Achievement>) |
+| 122 | [Supplement: Magnesium](<https://github.com/RobertArtigas/RobertArtigas/wiki/Supplement:-Magnesium>) |
+| 123 | [Surveillance, Cameras, and Defense](<https://github.com/RobertArtigas/RobertArtigas/wiki/Surveillance,-Cameras,-and-Defense>) |
+| 124 | [System Places to Intervene](<https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene>) |
+| 125 | [Systems Define Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Countries>) |
+| 126 | [Systems Define Economic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Economic>) |
+| 127 | [Systems Define Political](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Political>) |
+| 128 | [Systems Scoring Economic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Economic>) |
+| 129 | [Systems Scoring Monetary](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Monetary>) |
+| 130 | [Systems Scoring Political](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Political>) |
+| 131 | [Systems Total PEM Combined](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Combined>) |
+| 132 | [Systems Total PEM Failure‐Risk](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Failure%E2%80%90Risk>) |
+| 133 | [Systems Total PEM Transition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Transition>) |
+| 134 | [Systems2 Country Concentrated Power](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Concentrated-Power>) |
+| 135 | [Systems2 Country PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI>) |
+| 136 | [Systems2 Country PEM‐CPI Policy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Policy>) |
+| 137 | [Systems2 Country PEM‐CPI Risk](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Risk>) |
+| 138 | [Systems2 Country PEM‐CPI Score](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Score>) |
+| 139 | [Systems2 Country PEM‐CPI Trends](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Trends>) |
+| 140 | [Systems2 Country PEM‐CPI: USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI:-USA>) |
+| 141 | [Systems2 Country Valuation ETFs](<https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Valuation-ETFs>) |
+| 142 | [Take a Pill](<https://github.com/RobertArtigas/RobertArtigas/wiki/Take-a-Pill>) |
+| 143 | [Tax aware short‐long investing](<https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-aware-short%E2%80%90long-investing>) |
+| 144 | [Tax loss harvesting](<https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-loss-harvesting>) |
+| 145 | [Technical Docs Checklist](<https://github.com/RobertArtigas/RobertArtigas/wiki/Technical-Docs-Checklist>) |
+| 146 | [The Overton Window](<https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window>) |
+| 147 | [Theory: Complex Systems Science](<https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science>) |
+| 148 | [UBO for Product \[Software\] Teams](<https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams>) |
+| 149 | [US FY24 \[Z24‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial>) |
+| 150 | [US FY24 \[Z24‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet>) |
+| 151 | [US FY24 \[Z24‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90B%5D-Income-Statement>) |
+| 152 | [US FY24 \[Z24‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90C%5D-Cash-Flow>) |
+| 153 | [US FY24 \[Z24‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90D%5D-Expenses>) |
+| 154 | [US FY24 \[Z24‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90E%5D-Reconcile-2way>) |
+| 155 | [US FY24 \[Z24‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90F%5D-Reconcile-4way>) |
+| 156 | [US FY24 \[Z24‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90G%5D-National-KPIs>) |
+| 157 | [US FY25 \[Z25‐0\] Acronyms](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%900%5D-Acronyms>) |
+| 158 | [US FY25 \[Z25‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%909%5D-Financial>) |
+| 159 | [US FY25 \[Z25‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90A%5D-Balance-Sheet>) |
+| 160 | [US FY25 \[Z25‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90B%5D-Income-Statement>) |
+| 161 | [US FY25 \[Z25‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90C%5D-Cash-Flow>) |
+| 162 | [US FY25 \[Z25‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90D%5D-Expenses>) |
+| 163 | [US FY25 \[Z25‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90E%5D-Reconcile-2way>) |
+| 164 | [US FY25 \[Z25‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90F%5D-Reconcile-4way>) |
+| 165 | [US FY25 \[Z25‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90G%5D-National-KPIs>) |
+| 166 | [US FY26 \[Z26‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%909%5D-Financial>) |
+| 167 | [US FY26 \[Z26‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90A%5D-Balance-Sheet>) |
+| 168 | [US FY26 \[Z26‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90B%5D-Income-Statement>) |
+| 169 | [US FY26 \[Z26‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90C%5D-Cash-Flow>) |
+| 170 | [US FY26 \[Z26‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90D%5D-Expenses>) |
+| 171 | [US FY26 \[Z26‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90E%5D-Reconcile-2way>) |
+| 172 | [US FY26 \[Z26‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90F%5D-Reconcile-4way>) |
+| 173 | [US FY26 \[Z26‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs>) |
+| 174 | [V ‐ Market Architecture](<https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture>) |
+| 175 | [Valuation Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market>) |
+| 176 | [Valuation Market Historical](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical>) |
+| 177 | [What is your brand?](<https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F>) |
+| 178 | [Who Wants What](<https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What>) |
+| 179 | [Women, Men, and Communication](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication>) |
+| 180 | [Women, Men, and Competition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition>) |
+| 181 | [Women, Men, and Competition 2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2>) |
+| 182 | [Women, Men, and Competition 3](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3>) |
+| 183 | [Women, Men, and Hierarchy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy>) |
+| 184 | [Women, Men, and Relationships](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships>) |
+| 185 | [World Cycle A: Definition](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition>) |
+| 186 | [World Cycle B: Metrics](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics>) |
+| 187 | [World Cycle C: Model PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI>) |
+| 188 | [World Cycle D: United States](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States>) |
+| 189 | [World Cycle E: Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries>) |
+| 190 | [Y ‐ Lords Prayer ‐ Aramaic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic>) |
+| 191 | [Y0 ‐ Angels and Archangels](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels>) |
+| 192 | [Y1 ‐ Language ‐ Tower of Babel](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel>) |
+| 193 | [Y2: Lifespans: 900 to 120 Years](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years>) |
+| 194 | [Y3: God Within, God Beyond](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond>) |
+| 195 | [Yield Curve Analysis: USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA>) |
+| 196 | [Your Mission in Life](<https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life>) |
+| 197 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
 
 <!--
-Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:
-[https\\://github.com/RobertArtigas/RobertArtigas/wiki/]\\(https\\://github.com/RobertArtigas/RobertArtigas/wiki/)
-Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.
-Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.
-Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.
-At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.
+Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:\
+[https\\\\://github.com/RobertArtigas/RobertArtigas/wiki/]\\\\(https\\\\://github.com/RobertArtigas/RobertArtigas/wiki/)\
+Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.\
+Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.\
+Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.\
+At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.\
 -->
-
 
 ##
 
