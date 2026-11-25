@@ -6,17 +6,19 @@
 
 The sectors run from lowest to highest by **qualifying tech and AI holdings value ÷ all companies in the sector**. The result is a dollar amount per sector company. Each entry also shows the total qualifying holdings value, the qualifying share of companies and the qualifying share of that sector’s equity value.
 
-1. **[Energy](#energy)** — **$0.00 per company** · $0 in qualifying holdings · 0/21 companies (0.00%) · 0.00% of sector value
-2. **[Materials](#materials)** — **$0.00 per company** · $0 in qualifying holdings · 0/24 companies (0.00%) · 0.00% of sector value
-3. **[Financials](#financials)** — **$42,624,434.85 per company** · $3,239,457,049 in qualifying holdings · 8/76 companies (10.53%) · 3.08% of sector value
-4. **[Real Estate](#real-estate)** — **$137,087,225.95 per company** · $4,112,616,779 in qualifying holdings · 6/30 companies (20.00%) · 26.23% of sector value
-5. **[Utilities](#utilities)** — **$148,436,453.54 per company** · $4,601,530,060 in qualifying holdings · 9/31 companies (29.03%) · 25.28% of sector value
-6. **[Industrials](#industrials)** — **$155,472,767.31 per company** · $12,904,239,686 in qualifying holdings · 12/83 companies (14.46%) · 18.63% of sector value
-7. **[Health Care](#health-care)** — **$216,153,927.56 per company** · $12,969,235,654 in qualifying holdings · 15/60 companies (25.00%) · 14.88% of sector value
-8. **[Consumer Staples](#consumer-staples)** — **$266,340,754.04 per company** · $8,789,244,883 in qualifying holdings · 2/33 companies (6.06%) · 19.88% of sector value
-9. **[Consumer Discretionary](#consumer-discretionary)** — **$1,273,245,713.33 per company** · $59,842,548,526 in qualifying holdings · 15/47 companies (31.91%) · 73.83% of sector value
-10. **[Communication Services](#communication-services)** — **$3,286,229,464.88 per company** · $62,438,359,833 in qualifying holdings · 4/19 companies (21.05%) · 83.68% of sector value
-11. **[Information Technology](#information-technology)** — **$3,939,563,527.41 per company** · $299,406,828,083 in qualifying holdings · 76/76 companies (100.00%) · 100.00% of sector value
+| Sector | Qualifying value per sector company | Qualifying holdings value | Qualifying companies | % of sector equity value |
+| --- | ---: | ---: | ---: | ---: |
+| **[Energy](#energy)** | **$0.00** | $0 | 0/21 (0.00%) | 0.00% |
+| **[Materials](#materials)** | **$0.00** | $0 | 0/24 (0.00%) | 0.00% |
+| **[Financials](#financials)** | **$42,624,434.85** | $3,239,457,049 | 8/76 (10.53%) | 3.08% |
+| **[Real Estate](#real-estate)** | **$137,087,225.95** | $4,112,616,779 | 6/30 (20.00%) | 26.23% |
+| **[Utilities](#utilities)** | **$148,436,453.54** | $4,601,530,060 | 9/31 (29.03%) | 25.28% |
+| **[Industrials](#industrials)** | **$155,472,767.31** | $12,904,239,686 | 12/83 (14.46%) | 18.63% |
+| **[Health Care](#health-care)** | **$216,153,927.56** | $12,969,235,654 | 15/60 (25.00%) | 14.88% |
+| **[Consumer Staples](#consumer-staples)** | **$266,340,754.04** | $8,789,244,883 | 2/33 (6.06%) | 19.88% |
+| **[Consumer Discretionary](#consumer-discretionary)** | **$1,273,245,713.33** | $59,842,548,526 | 15/47 (31.91%) | 73.83% |
+| **[Communication Services](#communication-services)** | **$3,286,229,464.88** | $62,438,359,833 | 4/19 (21.05%) | 83.68% |
+| **[Information Technology](#information-technology)** | **$3,939,563,527.41** | $299,406,828,083 | 76/76 (100.00%) | 100.00% |
 
 ## How to read the company lists
 
@@ -338,13 +340,16 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 <!--
 DOCUMENT MAINTENANCE
-Version: 2.1.0
+Version: 2.1.3
 Created: 2026-11-25 (America/Chicago)
 Last verified: 2026-11-25 (America/Chicago)
 Market value and sector snapshot: 2026-11-23
 Dividend payment cutoff: 2026-11-23 (inclusive)
 Thematic membership snapshots: IBUY 2026-11-19; AIQ, BOTZ, FINX 2026-11-20; IDGT, IHI 2026-11-23; ARTY 2026-11-24; AIPO 2026-11-25.
 Change log:
+- 2.1.3 (2026-11-25): Replaced the sector overview list with a Markdown table.
+- 2.1.2 (2026-11-25): Changed the sector overview to an unordered Markdown list.
+- 2.1.1 (2026-11-25): Formatted the sector overview as a numbered list with four indented figures per sector.
 - 2.1.0 (2026-11-25): Added last cash dividend per share and payment year to both ticker tables in all 11 sectors, with linked sources.
 - 2.0.0 (2026-11-25): Ranked sectors by qualifying holdings value per sector company, added a single overview list, and added 10 largest holdings with share prices, position values and whole-proxy weights for each sector.
 - 1.1.0 (2026-11-25): Ranked sectors by the share of companies that qualify and moved that measure to the first percentage column.
@@ -357,7 +362,7 @@ Keep exchange-listed equity positions only. Exclude cash, derivatives, non-equit
 
 Screen for every Information Technology company and any other IVV issuer with an equity position in AIQ, BOTZ, FINX, IBUY, IDGT, IHI, ARTY or AIPO. Use full equity holdings and corroborate symbols or security identifiers as needed. Match eligible share classes at issuer level. Count each issuer once. Include all its listed IVV share classes in the matched market value. Use sponsor holdings or identify a dated full mirror where the sponsor download is unavailable. Record each source date. Exclude futures, cash, currencies and other non-equity items from the theme membership lists.
 
-Create one numbered sector overview. Rank sector entries from lowest to highest by unrounded qualifying issuer market value divided by total sector issuer count. Use alphabetical order for ties. Express the ranking measure in USD per company, with all sector issuers in the denominator. Also show the qualifying issuer market value, the qualifying and total company counts, the qualifying company percentage, and qualifying issuer market value divided by total sector equity value as a percentage. Include the 11 sector sections in that same order. In each section list the ten largest issuers across the whole sector by descending combined IVV position market value. For each issuer show its ticker, company name, IVV share price and IVV holding market value in USD, and its percentage of all listed IVV equity market value. Show each included ticker and its own price for multi-class issuers. Mark issuers that qualify in the tech/AI screen. Use the unrounded source data for calculations and display position values in whole dollars, prices in cents and percentage weights to two decimal places.
+Create one Markdown table for the sector overview. Use one row per sector and columns for the linked sector name, the ranking measure in dollars per sector company, qualifying holdings value, qualifying company count and percentage, and share of sector equity value. Rank sector entries from lowest to highest by unrounded qualifying issuer market value divided by total sector issuer count. Use alphabetical order for ties. Express the ranking measure in USD per company, with all sector issuers in the denominator. Also show the qualifying issuer market value, the qualifying and total company counts, the qualifying company percentage, and qualifying issuer market value divided by total sector equity value as a percentage. Include the 11 sector sections in that same order. In each section list the ten largest issuers across the whole sector by descending combined IVV position market value. For each issuer show its ticker, company name, IVV share price and IVV holding market value in USD, and its percentage of all listed IVV equity market value. Show each included ticker and its own price for multi-class issuers. Mark issuers that qualify in the tech/AI screen. Use the unrounded source data for calculations and display position values in whole dollars, prices in cents and percentage weights to two decimal places.
 
 Keep a tech and AI shortlist under each sector. Rank up to five screened companies by descending unrounded IVV market value and list ticker and company name. Fill remaining slots with additional sector companies with a specific, verified technology or AI tie using direct company disclosures. Mark each additional name with a dagger, keep it out of the calculations and cite its company disclosure. List screened companies first, then the additional examples by descending IVV position value. Describe the proxy, weighting, treatment of share classes, snapshot dates and normalization to all listed IVV equity value. Verify 11 sectors, 110 distinct top-ten entries, five shortlist names per sector, aggregate values, company counts, the whole-proxy weight denominator, and both sort orders. Put the version, creation and verification dates, source snapshot dates, change log and this recreation prompt inside a hidden HTML comment. Increment the version and log changes on updates.
 
@@ -511,8 +516,6 @@ XEL | 2026-10-20 | $0.5925
 XOM | 2026-09-10 | $1.03
 XYZ | none found | —
 -->
-
-
 
 
 ##
