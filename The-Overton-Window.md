@@ -50,7 +50,9 @@ There are millions of code lines of COBOL programs, and the programmers to maint
 
 You can recall the New York major asking for COBOL programmers during the COVID-19 pandemic when their COBOL systems could not handle the additional **stress** and volume of individuals using their ancient systems. These systems were not designed, maintained, evolved, or tested over a large period of time. Maintenance programmers were **expensive** and not in the budget. And if they were put in the budget, there would be more **taxes** needed to pay for these programmer persons. 
 
-So they saved money, and when they got a disaster, they did did the best they could with what they had. <BR/>
+So they saved money, and when they got a disaster, they did the best they could with what they had.
+
+ <BR/>
 **_Choices, actions, and consequences._** <BR/>
 The government (_that would be every individual in existence_) failed their task of being prepared. 
 
@@ -70,14 +72,6 @@ How was each language _born_, how did it _grow and mature_, how did it get _old_
 
 The **processes** for code creation repeat (**patterns**), and the **methods** for code creation change (**languages**). Please take a small moment to think about this underlying principle. It is prevalent for everything you do and everything you are involved with.
 
-## 
-### 
-Success is not personal; success is structural! Choose the identity you want to be!
-
-<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
-[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 <!--
 DOCUMENT MAINTENANCE
@@ -115,5 +109,4 @@ If the publisher moves either original image, find and verify its new URL before
 
 Success is not personal; success is structural! Choose the identity you want to be!
 
-
-##
+## 
