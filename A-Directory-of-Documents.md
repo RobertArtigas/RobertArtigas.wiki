@@ -51,60 +51,60 @@
 | 43 | [Karma ‐ 12 Laws](<https://github.com/RobertArtigas/RobertArtigas/wiki/Karma-%E2%80%90-12-Laws>) |
 | 44 | [Learning Lessons](<https://github.com/RobertArtigas/RobertArtigas/wiki/Learning-Lessons>) |
 | 45 | [Male and Female Archetypes](<https://github.com/RobertArtigas/RobertArtigas/wiki/Male-and-Female-Archetypes>) |
-| 46 | [Market State Framework](<https://github.com/RobertArtigas/RobertArtigas/wiki/Market-State-Framework>) |
-| 47 | [Medical Diagnosis Codes](<https://github.com/RobertArtigas/RobertArtigas/wiki/Medical-Diagnosis-Codes>) |
-| 48 | [Metacognition: A Guide](<https://github.com/RobertArtigas/RobertArtigas/wiki/Metacognition:-A-Guide>) |
-| 49 | [Microcap Market Strategy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Microcap-Market-Strategy>) |
-| 50 | [Microservices](<https://github.com/RobertArtigas/RobertArtigas/wiki/Microservices>) |
-| 51 | [Natural Hydrogen and Helium](<https://github.com/RobertArtigas/RobertArtigas/wiki/Natural-Hydrogen-and-Helium>) |
-| 52 | [Organization Health](<https://github.com/RobertArtigas/RobertArtigas/wiki/Organization-Health>) |
-| 53 | [OSINT Handbook](<https://github.com/RobertArtigas/RobertArtigas/wiki/OSINT-Handbook>) |
-| 54 | [Physical–Paper Metals Nexus](<https://github.com/RobertArtigas/RobertArtigas/wiki/Physical%E2%80%93Paper-Metals-Nexus>) |
-| 55 | [Plant: Moringa oleifera](<https://github.com/RobertArtigas/RobertArtigas/wiki/Plant:-Moringa-oleifera>) |
-| 56 | [Politics](<https://github.com/RobertArtigas/RobertArtigas/wiki/Politics>) |
-| 57 | [Polymath Individual Identification](<https://github.com/RobertArtigas/RobertArtigas/wiki/Polymath-Individual-Identification>) |
-| 58 | [Portfolio Strategy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Portfolio-Strategy>) |
-| 59 | [Pressure–Price Institutional Analysis](<https://github.com/RobertArtigas/RobertArtigas/wiki/Pressure%E2%80%93Price-Institutional-Analysis>) |
-| 60 | [Principles of Efficiency](<https://github.com/RobertArtigas/RobertArtigas/wiki/Principles-of-Efficiency>) |
-| 61 | [Principles of Goverment](<https://github.com/RobertArtigas/RobertArtigas/wiki/Principles-of-Goverment>) |
-| 62 | [Questions ‐ Increasing Closeness](<https://github.com/RobertArtigas/RobertArtigas/wiki/Questions-%E2%80%90-Increasing-Closeness>) |
-| 63 | [Rates: Federal and Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Rates:-Federal-and-Market>) |
-| 64 | [Resume](<https://github.com/RobertArtigas/RobertArtigas/wiki/Resume>) |
-| 65 | [Royal Raymond Rife](<https://github.com/RobertArtigas/RobertArtigas/wiki/Royal-Raymond-Rife>) |
-| 66 | [Run Country \[A\] Definitions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BA%5D-Definitions>) |
-| 67 | [Run Country \[B\] Health](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BB%5D-Health>) |
-| 68 | [Run Country \[C\] Framework](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BC%5D-Framework>) |
-| 69 | [Run Country \[D\] Accounts CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BD%5D-Accounts-CoA>) |
-| 70 | [Run Country \[DA\] Staff and Budgets](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDA%5D-Staff-and-Budgets>) |
-| 71 | [Run Country \[DB\] COFOG L1,L2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDB%5D-COFOG-L1,L2>) |
-| 72 | [Run Country \[DC\] Categories](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDC%5D-Categories>) |
-| 73 | [Run Country \[DD\] Reconciliation CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDD%5D-Reconciliation-CoA>) |
-| 74 | [Run Country \[DE\] IPSAS→GFSM→CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDE%5D-IPSAS%E2%86%92GFSM%E2%86%92CoA>) |
-| 75 | [Run Country \[DF\] Govern→Public CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDF%5D-Govern%E2%86%92Public-CoA>) |
-| 76 | [Run Country \[DG\] Economic Sectors](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDG%5D-Economic-Sectors>) |
-| 77 | [Run Country \[DH\] Work Categories](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDH%5D-Work-Categories>) |
-| 78 | [Run Country \[E\] Law](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BE%5D-Law>) |
-| 79 | [Run Country \[EA\] Tradition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEA%5D-Tradition>) |
-| 80 | [Run Country \[EB\] Style](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEB%5D-Style>) |
-| 81 | [Run Country \[EC\] Institutions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEC%5D-Institutions>) |
-| 82 | [Run Country \[ED\] Fiscal Rules](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BED%5D-Fiscal-Rules>) |
-| 83 | [Run Country \[EE\] Commentary](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEE%5D-Commentary>) |
-| 84 | [Run Country \[EF\] Rules and Comments](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEF%5D-Rules-and-Comments>) |
-| 85 | [Run Country \[EG\] Report Policy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEG%5D-Report-Policy>) |
-| 86 | [Run Country \[EH\] Report Articles](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEH%5D-Report-Articles>) |
-| 87 | [Run Country \[F\] Departments](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BF%5D-Departments>) |
-| 88 | [Run Country \[FA\] Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFA%5D-Countries>) |
-| 89 | [Run Country \[FB\] US](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFB%5D-US>) |
-| 90 | [Run Country \[G\] Population](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BG%5D-Population>) |
-| 91 | [Run Country \[GA\] ID Generic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGA%5D-ID-Generic>) |
-| 92 | [Run Country \[GB\] ID USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGB%5D-ID-USA>) |
-| 93 | [Run Country \[GC\] Survival](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGC%5D-Survival>) |
-| 94 | [Salt Bateries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries>) |
-| 95 | [Salt Bateries ‐ Companies](<https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries-%E2%80%90-Companies>) |
-| 96 | [Sector: Tech Saturation ETF](<https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-ETF>) |
-| 97 | [Sector: Tech Saturation Ticker](<https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-Ticker>) |
-| 98 | [Short‐Squeeze Detection Trading](<https://github.com/RobertArtigas/RobertArtigas/wiki/Short%E2%80%90Squeeze-Detection-Trading>) |
-| 99 | [Market: Sideways and Up](<https://github.com/RobertArtigas/RobertArtigas/wiki/Market: Sideways and Up) |
+| 46 | [Market: Sideways and Up](<https://github.com/RobertArtigas/RobertArtigas/wiki/Market:-Sideways-and-Up>) |
+| 47 | [Market: State Framework](<https://github.com/RobertArtigas/RobertArtigas/wiki/Market:-State-Framework>) |
+| 48 | [Medical Diagnosis Codes](<https://github.com/RobertArtigas/RobertArtigas/wiki/Medical-Diagnosis-Codes>) |
+| 49 | [Metacognition: A Guide](<https://github.com/RobertArtigas/RobertArtigas/wiki/Metacognition:-A-Guide>) |
+| 50 | [Microcap Market Strategy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Microcap-Market-Strategy>) |
+| 51 | [Microservices](<https://github.com/RobertArtigas/RobertArtigas/wiki/Microservices>) |
+| 52 | [Natural Hydrogen and Helium](<https://github.com/RobertArtigas/RobertArtigas/wiki/Natural-Hydrogen-and-Helium>) |
+| 53 | [Organization Health](<https://github.com/RobertArtigas/RobertArtigas/wiki/Organization-Health>) |
+| 54 | [OSINT Handbook](<https://github.com/RobertArtigas/RobertArtigas/wiki/OSINT-Handbook>) |
+| 55 | [Physical–Paper Metals Nexus](<https://github.com/RobertArtigas/RobertArtigas/wiki/Physical%E2%80%93Paper-Metals-Nexus>) |
+| 56 | [Plant: Moringa oleifera](<https://github.com/RobertArtigas/RobertArtigas/wiki/Plant:-Moringa-oleifera>) |
+| 57 | [Politics](<https://github.com/RobertArtigas/RobertArtigas/wiki/Politics>) |
+| 58 | [Polymath Individual Identification](<https://github.com/RobertArtigas/RobertArtigas/wiki/Polymath-Individual-Identification>) |
+| 59 | [Portfolio Strategy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Portfolio-Strategy>) |
+| 60 | [Pressure–Price Institutional Analysis](<https://github.com/RobertArtigas/RobertArtigas/wiki/Pressure%E2%80%93Price-Institutional-Analysis>) |
+| 61 | [Principles of Efficiency](<https://github.com/RobertArtigas/RobertArtigas/wiki/Principles-of-Efficiency>) |
+| 62 | [Principles of Goverment](<https://github.com/RobertArtigas/RobertArtigas/wiki/Principles-of-Goverment>) |
+| 63 | [Questions ‐ Increasing Closeness](<https://github.com/RobertArtigas/RobertArtigas/wiki/Questions-%E2%80%90-Increasing-Closeness>) |
+| 64 | [Rates: Federal and Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Rates:-Federal-and-Market>) |
+| 65 | [Resume](<https://github.com/RobertArtigas/RobertArtigas/wiki/Resume>) |
+| 66 | [Royal Raymond Rife](<https://github.com/RobertArtigas/RobertArtigas/wiki/Royal-Raymond-Rife>) |
+| 67 | [Run Country \[A\] Definitions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BA%5D-Definitions>) |
+| 68 | [Run Country \[B\] Health](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BB%5D-Health>) |
+| 69 | [Run Country \[C\] Framework](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BC%5D-Framework>) |
+| 70 | [Run Country \[D\] Accounts CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BD%5D-Accounts-CoA>) |
+| 71 | [Run Country \[DA\] Staff and Budgets](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDA%5D-Staff-and-Budgets>) |
+| 72 | [Run Country \[DB\] COFOG L1,L2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDB%5D-COFOG-L1,L2>) |
+| 73 | [Run Country \[DC\] Categories](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDC%5D-Categories>) |
+| 74 | [Run Country \[DD\] Reconciliation CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDD%5D-Reconciliation-CoA>) |
+| 75 | [Run Country \[DE\] IPSAS→GFSM→CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDE%5D-IPSAS%E2%86%92GFSM%E2%86%92CoA>) |
+| 76 | [Run Country \[DF\] Govern→Public CoA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDF%5D-Govern%E2%86%92Public-CoA>) |
+| 77 | [Run Country \[DG\] Economic Sectors](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDG%5D-Economic-Sectors>) |
+| 78 | [Run Country \[DH\] Work Categories](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDH%5D-Work-Categories>) |
+| 79 | [Run Country \[E\] Law](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BE%5D-Law>) |
+| 80 | [Run Country \[EA\] Tradition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEA%5D-Tradition>) |
+| 81 | [Run Country \[EB\] Style](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEB%5D-Style>) |
+| 82 | [Run Country \[EC\] Institutions](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEC%5D-Institutions>) |
+| 83 | [Run Country \[ED\] Fiscal Rules](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BED%5D-Fiscal-Rules>) |
+| 84 | [Run Country \[EE\] Commentary](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEE%5D-Commentary>) |
+| 85 | [Run Country \[EF\] Rules and Comments](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEF%5D-Rules-and-Comments>) |
+| 86 | [Run Country \[EG\] Report Policy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEG%5D-Report-Policy>) |
+| 87 | [Run Country \[EH\] Report Articles](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEH%5D-Report-Articles>) |
+| 88 | [Run Country \[F\] Departments](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BF%5D-Departments>) |
+| 89 | [Run Country \[FA\] Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFA%5D-Countries>) |
+| 90 | [Run Country \[FB\] US](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFB%5D-US>) |
+| 91 | [Run Country \[G\] Population](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BG%5D-Population>) |
+| 92 | [Run Country \[GA\] ID Generic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGA%5D-ID-Generic>) |
+| 93 | [Run Country \[GB\] ID USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGB%5D-ID-USA>) |
+| 94 | [Run Country \[GC\] Survival](<https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGC%5D-Survival>) |
+| 95 | [Salt Bateries](<https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries>) |
+| 96 | [Salt Bateries ‐ Companies](<https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries-%E2%80%90-Companies>) |
+| 97 | [Sector: Tech Saturation ETF](<https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-ETF>) |
+| 98 | [Sector: Tech Saturation Ticker](<https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-Ticker>) |
+| 99 | [Short‐Squeeze Detection Trading](<https://github.com/RobertArtigas/RobertArtigas/wiki/Short%E2%80%90Squeeze-Detection-Trading>) |
 | 100 | [Simian Line Palmar Crease](<https://github.com/RobertArtigas/RobertArtigas/wiki/Simian-Line-Palmar-Crease>) |
 | 101 | [Six Thinking Hats](<https://github.com/RobertArtigas/RobertArtigas/wiki/Six-Thinking-Hats>) |
 | 102 | [Software Engineering](<https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Engineering>) |
@@ -206,14 +206,13 @@
 | 198 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
 
 <!--
-Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:\\\
-[https\\\\\\\\://github.com/RobertArtigas/RobertArtigas/wiki/]\\\\\\\\(https\\\\\\\\://github.com/RobertArtigas/RobertArtigas/wiki/)\\\
-Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.\\\
-Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.\\\
-Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.\\\
-At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.\\\
+Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:\
+[https\\\\://github.com/RobertArtigas/RobertArtigas/wiki/]\\\\(https\\\\://github.com/RobertArtigas/RobertArtigas/wiki/)\
+Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.\
+Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.\
+Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.\
+At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.\
 -->
-
 
 ##
 
