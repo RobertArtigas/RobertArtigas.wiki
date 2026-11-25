@@ -113,3 +113,31 @@ If the publisher moves the original image, find and verify its new URL before em
 Success is not personal; success is structural! Choose the identity you want to be!
 
 ## 
+
+A slave is he who cannot speak his thoughts. <br/>
+**- Euripides** <br/>
+
+##
+
+Maybe the moon is beautiful only because it is far.
+- Mahmoud Darwish <br/>
+
+##
+
+A man who decides to live by his own internal code must first make peace
+with being hated by those who survive on permission. <br/>
+**- Yukio Mishima** <br/>
+
+##
+
+To be ignorant of what occurred before you were born
+is to remain always a child. <br/>
+**- Cicero** <br/>
+
+##
+
+People don't hurt us, our hopes from them do. <br/>
+**- Imam Ali** <br/>
+
+
+##
