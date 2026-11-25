@@ -53,7 +53,7 @@ You can recall the New York major asking for COBOL programmers during the COVID-
 So they saved money, and when they got a disaster, they did the best they could with what they had.
 
  <BR/>
-**_Choices, actions, and consequences._** <BR/>
+**Choices, actions, and consequences.** <BR/>
 The government (_that would be every individual in existence_) failed their task of being prepared. 
 
 And the favorite statement to explain these types of events is that there was no way to predict that these unprecedented and unknown events would happen. Is this a rationalization, an excuse, or is it something else?
@@ -87,7 +87,7 @@ VERSION HISTORY
 - 1.0.0 (2026-11-25): Restored the two original diagrams using verified publisher image URLs.
 
 RECREATION PROMPT
-Use the supplied source text titled The Overton Window. Create a UTF-8 Markdown file named The-Overton-Window.md. Preserve the author's wording, section order, formatting, and existing links. Restore the original political diagram in What is Acceptable? and the original business and career diagram in What is Successful?, in the positions of the original image references. Embed the before-and-after diagram immediately below the political diagram, within What is Acceptable?. Explain that a shift can bring a previously unacceptable proposal into the politically viable range. Use descriptive alt text for all three diagrams.
+Use the supplied source text titled The Overton Window. Create a UTF-8 Markdown file named The-Overton-Window.md. Preserve the author's wording, section order, formatting, and existing links. Restore the original political diagram in What is Acceptable? and the original business and career diagram in What is successful? in the positions of the original image references. Embed the before-and-after diagram immediately below the political diagram, within What is acceptable?. Explain that a shift can bring a previously unacceptable proposal into the politically viable range. Use descriptive alt text for all three diagrams.
 
 Find both diagrams in Taylor Pearson's original article at https://taylorpearson.me/overton/. Inspect the article's image references, including lazy-loaded image URLs if needed, and verify that both image files load. The verified files for this version are:
 - Political Overton Window: https://taylorpearson.me/wp-content/uploads/2016/11/overtonwindow-1-632x1024.png
@@ -95,7 +95,7 @@ Find both diagrams in Taylor Pearson's original article at https://taylorpearson
 
 Use the before-and-after diagram by Zoysite (CC0) from Wikimedia Commons at https://commons.wikimedia.org/wiki/File:OvertonWindow.jpg. Embed the verified JPEG at https://upload.wikimedia.org/wikipedia/commons/5/55/OvertonWindow.jpg and link the credit to the Commons source page.
 
-If the publisher moves either original image, find and verify its new URL before embedding it. If an original remains unavailable, identify any substitute explicitly. Append a hidden HTML comment with the document version, actual dates, version history, and this recreation prompt. Verify that all three images appear in the intended sections and that the source text is preserved. Save the Markdown file and provide a download link.
+If the publisher moves the original image, find and verify its new URL before embedding it. If an original remains unavailable, identify any substitute explicitly. Append a hidden HTML comment with the document version, actual dates, version history, and this recreation prompt. Verify that all three images appear in the intended sections and that the source text is preserved. Save the Markdown file and provide a download link.
 -->
 
 ## 
