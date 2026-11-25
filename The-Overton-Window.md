@@ -38,23 +38,26 @@ If your business idea or career path is considered slightly radical, that’s a 
 
 If you’re in unthinkable territory, you’re either completely wrong or too far ahead. For commercial purposes, the result is the same.
 
-You don’t want to get too far outside the window though if your goal is business success. There is an ideal amount of innovation for commercial success. I think the ratio is about 90% copy, 10% radical.
+You don’t want to get too far outside the window, though, if your goal is business success. There is an ideal amount of innovation for commercial success. I think the ratio is about 90% copy, 10% radical.
 
 ## Employers and Employees
 
-When you get the general statements, there is a market "shortage" for workers of this "specific" type, the missing part of that statement is, at a "price" I want to pay for them. This is an **ROI** statement and a **value** judgement. Seems that everyone is looking to maximize the financial return on time spent, and to minimize the expenses associated with the task that brings the financial return. It is a natural dynamic brought on by "competition" behavior.
+When you get the general statements, there is a market "shortage" for workers of this "specific" type, the missing part of that statement is, at a "price" I want to pay for them. This is an **ROI** statement and a **value** judgement. Seems that everyone is looking to maximize the financial return on time spent and to minimize the expenses associated with the task that brings the financial return. It is a natural dynamic brought on by "competition" behavior.
 
-When COBOL was first invented, COBOL programmers were expensive, so IBM spent millions of dollars training COBOL programmers, until COBOL programmers became **commoditized**. At that point, the salary became so low that the COBOL programmers moved on to new languages. This is a relentless growth **ROI** behavior, based on **competition** and the **survivor** of that competition. The last gladiator standing wins the competition, and everyone else is dead.
+When COBOL was first invented, COBOL programmers were expensive, so IBM spent millions of dollars training COBOL programmers until COBOL programmers became **commoditized**. At that point, the salary became so low that the COBOL programmers moved on to new languages. This is a relentless growth **ROI** behavior, based on **competition** and the **survivor** of that competition. The last gladiator standing wins the competition, and everyone else is dead.
 
-There are millions of code lines of COBOL programs, and the programmers to maintain these COBOL programs or evolve them into new languages do not exist in large quantities. After all, the COBOL programming language is dead and not being taught as a subject in many universities. So the price for COBOL programmers is going back up. But there is a resistance to these facts, and no-one will act on them, until there is no choice. 
+There are millions of code lines of COBOL programs, and the programmers to maintain these COBOL programs or evolve them into new languages do not exist in large quantities. After all, the COBOL programming language is dead and not being taught as a subject in many universities. So the price for COBOL programmers is going back up. But there is a resistance to these facts, and no one will act on them until there is no choice. 
 
 You can recall the New York major asking for COBOL programmers during the COVID-19 pandemic when their COBOL systems could not handle the additional **stress** and volume of individuals using their ancient systems. These systems were not designed, maintained, evolved, or tested over a large period of time. Maintenance programmers were **expensive** and not in the budget. And if they were put in the budget, there would be more **taxes** needed to pay for these programmer persons. 
 
 So they saved money, and when they got a disaster, they did the best they could with what they had.
 
- <BR/>
-**Choices, actions, and consequences.** <BR/>
+
+**Choices, actions, and consequences.**
+
+
 The government (_that would be every individual in existence_) failed their task of being prepared. 
+
 
 And the favorite statement to explain these types of events is that there was no way to predict that these unprecedented and unknown events would happen. Is this a rationalization, an excuse, or is it something else?
 
