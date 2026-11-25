@@ -119,7 +119,7 @@ A slave is he who cannot speak his thoughts. <br/>
 
 ##
 
-Maybe the moon is beautiful only because it is far.
+Maybe the moon is beautiful only because it is far. <br/>
 **- Mahmoud Darwish** <br/>
 
 ##
