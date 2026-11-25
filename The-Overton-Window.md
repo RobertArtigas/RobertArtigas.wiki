@@ -11,8 +11,9 @@ That is, in order to be electable, a politician has to constrain himself to idea
 
 ![Political Overton Window showing degrees of public acceptance](https://taylorpearson.me/wp-content/uploads/2016/11/overtonwindow-1-632x1024.png)
 
+<!--
 ![Before and after a shift in the Overton Window, showing a previously unacceptable proposal entering the politically viable range](https://upload.wikimedia.org/wikipedia/commons/5/55/OvertonWindow.jpg)
-
+-->
 *When the window shifts, a proposal once outside the acceptable range can become one that politicians can plausibly support.* [Zoysite, Wikimedia Commons (CC0)](https://commons.wikimedia.org/wiki/File:OvertonWindow.jpg)
 
 ## What is Successful?
