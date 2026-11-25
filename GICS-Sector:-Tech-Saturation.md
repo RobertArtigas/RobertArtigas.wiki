@@ -22,7 +22,7 @@ The sectors run from lowest to highest by **qualifying tech and AI holdings valu
 
 ## How to read the company lists
 
-Each sector lists its **10 largest companies by IVV position value**. Position value is the dollar value of the shares IVV holds. The percentage uses IVV’s entire listed equity portfolio as the denominator, as a proxy for each company’s share of the S&P 500. Prices per share come from the same holdings snapshot. For Alphabet, position value and percentage combine both share classes, and prices are shown by class. [BlackRock IVV holdings](https://www.blackrock.com/us/individual/products/239726/ishares-core-sp-500-etf/latest-holdings.csv)
+Each sector lists its **10 largest companies by IVV position value**. Position value is the dollar value of the shares IVV holds. The percentage uses IVV’s entire listed equity portfolio as the denominator, as a proxy for each company’s share of the S&P 500. Share prices in both tables come from the same holdings snapshot. For Alphabet, position value and percentage combine both share classes, and prices are shown by class. [BlackRock IVV holdings](https://www.blackrock.com/us/individual/products/239726/ishares-core-sp-500-etf/latest-holdings.csv)
 
 The tech and AI shortlist in each sector shows up to five qualifying companies by position value. A **†** identifies a documented technology or AI example outside the screen. These examples fill the remaining shortlist slots and are excluded from the saturation calculations.
 
@@ -45,13 +45,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `XOM` | Exxon Mobil † | [$1.03](https://stockanalysis.com/stocks/xom/dividend/) | 2026 |
-| `CVX` | Chevron † | [$1.78](https://stockanalysis.com/stocks/cvx/dividend/) | 2026 |
-| `WMB` | Williams Companies † | [$0.525](https://stockanalysis.com/stocks/wmb/dividend/) | 2026 |
-| `SLB` | SLB † | [$0.295](https://stockanalysis.com/stocks/slb/dividend/) | 2026 |
-| `BKR` | Baker Hughes † | [$0.23](https://stockanalysis.com/stocks/bkr/dividend/) | 2026 |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `XOM` | Exxon Mobil † | $156.90 | [$1.03](https://stockanalysis.com/stocks/xom/dividend/) | 2026 |
+| `CVX` | Chevron † | $206.17 | [$1.78](https://stockanalysis.com/stocks/cvx/dividend/) | 2026 |
+| `WMB` | Williams Companies † | $65.43 | [$0.525](https://stockanalysis.com/stocks/wmb/dividend/) | 2026 |
+| `SLB` | SLB † | $46.16 | [$0.295](https://stockanalysis.com/stocks/slb/dividend/) | 2026 |
+| `BKR` | Baker Hughes † | $46.04 | [$0.23](https://stockanalysis.com/stocks/bkr/dividend/) | 2026 |
 
 - `XOM` **Exxon Mobil** — Gas-fired power and carbon capture offering for data centers. [Company disclosure](https://lowcarbon.exxonmobil.com/industry-solutions/power-demand-reducing-emissions-low-carbon-solutions)
 - `CVX` **Chevron** — Partnership to develop power for U.S. data centers. [Company disclosure](https://www.chevron.com/newsroom/2025/q1/power-solutions-for-us-data-centers)
@@ -76,13 +76,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `LIN` | Linde † | [$1.60](https://stockanalysis.com/stocks/lin/dividend/) | 2026 |
-| `ECL` | Ecolab † | [$0.73](https://stockanalysis.com/stocks/ecl/dividend/) | 2026 |
-| `APD` | Air Products and Chemicals † | [$1.81](https://stockanalysis.com/stocks/apd/dividend/) | 2026 |
-| `PPG` | PPG Industries † | [$0.74](https://stockanalysis.com/stocks/ppg/dividend/) | 2026 |
-| `DOW` | Dow † | [$0.35](https://stockanalysis.com/stocks/dow/dividend/) | 2026 |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `LIN` | Linde † | $517.00 | [$1.60](https://stockanalysis.com/stocks/lin/dividend/) | 2026 |
+| `ECL` | Ecolab † | $305.91 | [$0.73](https://stockanalysis.com/stocks/ecl/dividend/) | 2026 |
+| `APD` | Air Products and Chemicals † | $304.18 | [$1.81](https://stockanalysis.com/stocks/apd/dividend/) | 2026 |
+| `PPG` | PPG Industries † | $120.62 | [$0.74](https://stockanalysis.com/stocks/ppg/dividend/) | 2026 |
+| `DOW` | Dow † | $28.60 | [$0.35](https://stockanalysis.com/stocks/dow/dividend/) | 2026 |
 
 - `LIN` **Linde** — Industrial gases supplied to semiconductor manufacturers. [Company disclosure](https://www.linde.com/news-and-media/2022/linde-signs-agreement-with-leading-semiconductor-manufacturer-in-singapore)
 - `ECL` **Ecolab** — Water management systems for semiconductor fabs. [Company disclosure](https://www.ecolab.com/en-us/offerings/nwpr/water-circularity-approach/microelectronics-water-management)
@@ -107,13 +107,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `HOOD` | Robinhood Markets | [None found](https://investors.robinhood.com/static-files/1f3df930-fa3c-4218-bc66-45a0a4b5a54c) | — |
-| `PYPL` | PayPal | [$0.14](https://stockanalysis.com/stocks/pypl/dividend/) | 2026 |
-| `XYZ` | Block | [None found](https://www.sec.gov/Archives/edgar/data/1512673/000162828026012254/xyz-20251231.htm) | — |
-| `FISV` | Fiserv | [None found](https://stockanalysis.com/stocks/fisv/statistics/) | — |
-| `COIN` | Coinbase Global | [None found](https://stockanalysis.com/stocks/coin/dividend/) | — |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `HOOD` | Robinhood Markets | $67.37 | [None found](https://investors.robinhood.com/static-files/1f3df930-fa3c-4218-bc66-45a0a4b5a54c) | — |
+| `PYPL` | PayPal | $55.24 | [$0.14](https://stockanalysis.com/stocks/pypl/dividend/) | 2026 |
+| `XYZ` | Block | $73.24 | [None found](https://www.sec.gov/Archives/edgar/data/1512673/000162828026012254/xyz-20251231.htm) | — |
+| `FISV` | Fiserv | $57.02 | [None found](https://stockanalysis.com/stocks/fisv/statistics/) | — |
+| `COIN` | Coinbase Global | $108.78 | [None found](https://stockanalysis.com/stocks/coin/dividend/) | — |
 
 ## Real Estate
 
@@ -132,13 +132,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `EQIX` | Equinix | [$5.16](https://stockanalysis.com/stocks/eqix/dividend/) | 2026 |
-| `AMT` | American Tower | [$1.79](https://stockanalysis.com/stocks/amt/dividend/) | 2026 |
-| `DLR` | Digital Realty | [$1.22](https://stockanalysis.com/stocks/dlr/dividend/) | 2026 |
-| `CCI` | Crown Castle | [$1.0625](https://stockanalysis.com/stocks/cci/dividend/) | 2026 |
-| `SBAC` | SBA Communications | [$1.25](https://stockanalysis.com/stocks/sbac/dividend/) | 2026 |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `EQIX` | Equinix | $999.40 | [$5.16](https://stockanalysis.com/stocks/eqix/dividend/) | 2026 |
+| `AMT` | American Tower | $179.31 | [$1.79](https://stockanalysis.com/stocks/amt/dividend/) | 2026 |
+| `DLR` | Digital Realty | $167.41 | [$1.22](https://stockanalysis.com/stocks/dlr/dividend/) | 2026 |
+| `CCI` | Crown Castle | $81.24 | [$1.0625](https://stockanalysis.com/stocks/cci/dividend/) | 2026 |
+| `SBAC` | SBA Communications | $171.00 | [$1.25](https://stockanalysis.com/stocks/sbac/dividend/) | 2026 |
 
 ## Utilities
 
@@ -157,13 +157,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `CEG` | Constellation Energy | [$0.4265](https://stockanalysis.com/stocks/ceg/dividend/) | 2026 |
-| `D` | Dominion Energy | [$0.6675](https://stockanalysis.com/stocks/d/dividend/) | 2026 |
-| `XEL` | Xcel Energy | [$0.5925](https://stockanalysis.com/stocks/xel/dividend/) | 2026 |
-| `VST` | Vistra | [$0.23](https://stockanalysis.com/stocks/vst/dividend/) | 2026 |
-| `PEG` | Public Service Enterprise Group | [$0.67](https://stockanalysis.com/stocks/peg/dividend/) | 2026 |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `CEG` | Constellation Energy | $251.72 | [$0.4265](https://stockanalysis.com/stocks/ceg/dividend/) | 2026 |
+| `D` | Dominion Energy | $66.79 | [$0.6675](https://stockanalysis.com/stocks/d/dividend/) | 2026 |
+| `XEL` | Xcel Energy | $80.51 | [$0.5925](https://stockanalysis.com/stocks/xel/dividend/) | 2026 |
+| `VST` | Vistra | $123.87 | [$0.23](https://stockanalysis.com/stocks/vst/dividend/) | 2026 |
+| `PEG` | Public Service Enterprise Group | $74.51 | [$0.67](https://stockanalysis.com/stocks/peg/dividend/) | 2026 |
 
 ## Industrials
 
@@ -182,13 +182,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `GEV` | GE Vernova | [$0.50](https://stockanalysis.com/stocks/gev/dividend/) | 2026 |
-| `DE` | Deere & Company | [$1.62](https://stockanalysis.com/stocks/de/dividend/) | 2026 |
-| `UBER` | Uber Technologies | [None found](https://stockanalysis.com/stocks/uber/dividend/) | — |
-| `ETN` | Eaton | [$1.10](https://stockanalysis.com/stocks/etn/dividend/) | 2026 |
-| `PWR` | Quanta Services | [$0.11](https://stockanalysis.com/stocks/pwr/dividend/) | 2026 |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `GEV` | GE Vernova | $756.71 | [$0.50](https://stockanalysis.com/stocks/gev/dividend/) | 2026 |
+| `DE` | Deere & Company | $633.03 | [$1.62](https://stockanalysis.com/stocks/de/dividend/) | 2026 |
+| `UBER` | Uber Technologies | $64.07 | [None found](https://stockanalysis.com/stocks/uber/dividend/) | — |
+| `ETN` | Eaton | $336.34 | [$1.10](https://stockanalysis.com/stocks/etn/dividend/) | 2026 |
+| `PWR` | Quanta Services | $609.00 | [$0.11](https://stockanalysis.com/stocks/pwr/dividend/) | 2026 |
 
 ## Health Care
 
@@ -207,13 +207,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `ABT` | Abbott Laboratories | [$0.63](https://stockanalysis.com/stocks/abt/dividend/) | 2026 |
-| `ISRG` | Intuitive Surgical | [None found](https://stockanalysis.com/stocks/isrg/dividend/) | — |
-| `MDT` | Medtronic | [$0.72](https://stockanalysis.com/stocks/mdt/dividend/) | 2026 |
-| `SYK` | Stryker | [$0.88](https://stockanalysis.com/stocks/syk/dividend/) | 2026 |
-| `BSX` | Boston Scientific | [None found](https://stockanalysis.com/stocks/bsx/dividend/) | — |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `ABT` | Abbott Laboratories | $103.32 | [$0.63](https://stockanalysis.com/stocks/abt/dividend/) | 2026 |
+| `ISRG` | Intuitive Surgical | $416.23 | [None found](https://stockanalysis.com/stocks/isrg/dividend/) | — |
+| `MDT` | Medtronic | $100.72 | [$0.72](https://stockanalysis.com/stocks/mdt/dividend/) | 2026 |
+| `SYK` | Stryker | $316.15 | [$0.88](https://stockanalysis.com/stocks/syk/dividend/) | 2026 |
+| `BSX` | Boston Scientific | $42.33 | [None found](https://stockanalysis.com/stocks/bsx/dividend/) | — |
 
 ## Consumer Staples
 
@@ -232,13 +232,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `WMT` | Walmart | [$0.2475](https://stockanalysis.com/stocks/wmt/dividend/) | 2026 |
-| `TGT` | Target | [$1.16](https://stockanalysis.com/stocks/tgt/dividend/) | 2026 |
-| `COST` | Costco Wholesale † | [$1.47](https://stockanalysis.com/stocks/cost/dividend/) | 2026 |
-| `PG` | Procter & Gamble † | [$1.0885](https://stockanalysis.com/stocks/pg/dividend/) | 2026 |
-| `KO` | Coca-Cola † | [$0.53](https://stockanalysis.com/stocks/ko/dividend/) | 2026 |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `WMT` | Walmart | $129.58 | [$0.2475](https://stockanalysis.com/stocks/wmt/dividend/) | 2026 |
+| `TGT` | Target | $168.19 | [$1.16](https://stockanalysis.com/stocks/tgt/dividend/) | 2026 |
+| `COST` | Costco Wholesale † | $1,067.91 | [$1.47](https://stockanalysis.com/stocks/cost/dividend/) | 2026 |
+| `PG` | Procter & Gamble † | $169.60 | [$1.0885](https://stockanalysis.com/stocks/pg/dividend/) | 2026 |
+| `KO` | Coca-Cola † | $95.88 | [$0.53](https://stockanalysis.com/stocks/ko/dividend/) | 2026 |
 
 - `COST` **Costco Wholesale** — Reports digitally enabled retail sales growth. [Company disclosure](https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Operating-Results/)
 - `PG` **Procter & Gamble** — Uses analytics, AI and automation in its supply chain. [Company disclosure](https://us.pg.com/blogs/product-supply-four-priorities/)
@@ -261,13 +261,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `AMZN` | Amazon | [None found](https://stockanalysis.com/stocks/amzn/dividend/) | — |
-| `TSLA` | Tesla | [None found](https://stockanalysis.com/stocks/tsla/dividend/) | — |
-| `HD` | Home Depot | [$2.33](https://stockanalysis.com/stocks/hd/dividend/) | 2026 |
-| `BKNG` | Booking Holdings | [$0.42](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000036/q2-26bkngearningsrelease.htm) | 2026 |
-| `ABNB` | Airbnb | [None found](https://stockanalysis.com/stocks/abnb/dividend/) | — |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `AMZN` | Amazon | $255.39 | [None found](https://stockanalysis.com/stocks/amzn/dividend/) | — |
+| `TSLA` | Tesla | $385.46 | [None found](https://stockanalysis.com/stocks/tsla/dividend/) | — |
+| `HD` | Home Depot | $346.06 | [$2.33](https://stockanalysis.com/stocks/hd/dividend/) | 2026 |
+| `BKNG` | Booking Holdings | $144.94 | [$0.42](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000036/q2-26bkngearningsrelease.htm) | 2026 |
+| `ABNB` | Airbnb | $173.96 | [None found](https://stockanalysis.com/stocks/abnb/dividend/) | — |
 
 ## Communication Services
 
@@ -286,13 +286,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `GOOGL / GOOG` | Alphabet | [$0.22](https://stockanalysis.com/stocks/googl/dividend/) (GOOGL) / [$0.22](https://stockanalysis.com/stocks/goog/dividend/) (GOOG) | 2026 |
-| `META` | Meta Platforms | [$0.525](https://stockanalysis.com/stocks/meta/dividend/) | 2026 |
-| `NFLX` | Netflix | [None found](https://stockanalysis.com/stocks/nflx/dividend/) | — |
-| `APP` | AppLovin | [None found](https://stockanalysis.com/stocks/app/dividend/) | — |
-| `RDDT` | Reddit † | [None found](https://www.sec.gov/Archives/edgar/data/1713445/000171344526000022/rddt-20251231.htm) | — |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `GOOGL / GOOG` | Alphabet | $282.10 (GOOGL) / $279.53 (GOOG) | [$0.22](https://stockanalysis.com/stocks/googl/dividend/) (GOOGL) / [$0.22](https://stockanalysis.com/stocks/goog/dividend/) (GOOG) | 2026 |
+| `META` | Meta Platforms | $597.60 | [$0.525](https://stockanalysis.com/stocks/meta/dividend/) | 2026 |
+| `NFLX` | Netflix | $58.10 | [None found](https://stockanalysis.com/stocks/nflx/dividend/) | — |
+| `APP` | AppLovin | $373.92 | [None found](https://stockanalysis.com/stocks/app/dividend/) | — |
+| `RDDT` | Reddit † | $88.76 | [None found](https://www.sec.gov/Archives/edgar/data/1713445/000171344526000022/rddt-20251231.htm) | — |
 
 - `RDDT` **Reddit** — Licenses access to Reddit data through its OpenAI partnership. [Company disclosure](https://redditinc.com/news/reddit-and-oai-partner)
 
@@ -313,13 +313,13 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 **Tech and AI shortlist**
 
-| Ticker | Company | Last dividend (USD/share) | Dividend year |
-| --- | --- | ---: | ---: |
-| `AAPL` | Apple | [$0.27](https://investor.apple.com/dividend-history/default.aspx) | 2026 |
-| `NVDA` | NVIDIA | [$0.25](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx) | 2026 |
-| `MSFT` | Microsoft | [$0.91](https://stockanalysis.com/stocks/msft/dividend/) | 2026 |
-| `AVGO` | Broadcom | [$0.65](https://stockanalysis.com/stocks/avgo/dividend/) | 2026 |
-| `MU` | Micron Technology | [$0.15](https://stockanalysis.com/stocks/mu/dividend/) | 2026 |
+| Ticker | Company | Price per share | Last dividend (USD/share) | Dividend year |
+| --- | --- | ---: | ---: | ---: |
+| `AAPL` | Apple | $349.08 | [$0.27](https://investor.apple.com/dividend-history/default.aspx) | 2026 |
+| `NVDA` | NVIDIA | $165.05 | [$0.25](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx) | 2026 |
+| `MSFT` | Microsoft | $492.50 | [$0.91](https://stockanalysis.com/stocks/msft/dividend/) | 2026 |
+| `AVGO` | Broadcom | $313.55 | [$0.65](https://stockanalysis.com/stocks/avgo/dividend/) | 2026 |
+| `MU` | Micron Technology | $707.70 | [$0.15](https://stockanalysis.com/stocks/mu/dividend/) | 2026 |
 
 ## How stocks qualify
 
@@ -340,13 +340,14 @@ The tech and AI shortlist in each sector shows up to five qualifying companies b
 
 <!--
 DOCUMENT MAINTENANCE
-Version: 2.1.3
+Version: 2.1.4
 Created: 2026-11-25 (America/Chicago)
 Last verified: 2026-11-25 (America/Chicago)
 Market value and sector snapshot: 2026-11-23
 Dividend payment cutoff: 2026-11-23 (inclusive)
 Thematic membership snapshots: IBUY 2026-11-19; AIQ, BOTZ, FINX 2026-11-20; IDGT, IHI 2026-11-23; ARTY 2026-11-24; AIPO 2026-11-25.
 Change log:
+- 2.1.4 (2026-11-25): Added snapshot share prices before the dividend column in all 11 tech and AI shortlists.
 - 2.1.3 (2026-11-25): Replaced the sector overview list with a Markdown table.
 - 2.1.2 (2026-11-25): Changed the sector overview to an unordered Markdown list.
 - 2.1.1 (2026-11-25): Formatted the sector overview as a numbered list with four indented figures per sector.
@@ -366,7 +367,7 @@ Create one Markdown table for the sector overview. Use one row per sector and co
 
 Keep a tech and AI shortlist under each sector. Rank up to five screened companies by descending unrounded IVV market value and list ticker and company name. Fill remaining slots with additional sector companies with a specific, verified technology or AI tie using direct company disclosures. Mark each additional name with a dagger, keep it out of the calculations and cite its company disclosure. List screened companies first, then the additional examples by descending IVV position value. Describe the proxy, weighting, treatment of share classes, snapshot dates and normalization to all listed IVV equity value. Verify 11 sectors, 110 distinct top-ten entries, five shortlist names per sector, aggregate values, company counts, the whole-proxy weight denominator, and both sort orders. Put the version, creation and verification dates, source snapshot dates, change log and this recreation prompt inside a hidden HTML comment. Increment the version and log changes on updates.
 
-For both ticker tables in each sector, append Last dividend (USD/share) and Dividend year. For each ticker use the most recent verified cash dividend or common-share cash distribution with a payment date on or before the holdings snapshot cutoff. Exclude noncash corporate actions and future pay dates. Derive the year from the payment date. Verify against issuer disclosures when the history is missing or ambiguous, including remote historical events or possible record errors. Use Stock Analysis dividend history for routine records and issuer releases or regulatory filings to corroborate unusual or disputed entries. Link each value to its source. Use None found and a dash for the year when the sources show no verified cash payment for that share class. Check each share class separately, and preserve source precision for amounts. Verify the fields for every ticker in both tables.
+In each tech and AI shortlist, show the IVV snapshot price per share immediately before the dividend columns. Show the price separately for each ticker in a multi-class row, as in the top-ten table. For both ticker tables in each sector, append Last dividend (USD/share) and Dividend year. For each ticker use the most recent verified cash dividend or common-share cash distribution with a payment date on or before the holdings snapshot cutoff. Exclude noncash corporate actions and future pay dates. Derive the year from the payment date. Verify against issuer disclosures when the history is missing or ambiguous, including remote historical events or possible record errors. Use Stock Analysis dividend history for routine records and issuer releases or regulatory filings to corroborate unusual or disputed entries. Link each value to its source. Use None found and a dash for the year when the sources show no verified cash payment for that share class. Check each share class separately, and preserve source precision for amounts. Verify the fields for every ticker in both tables.
 
 AUDIT SNAPSHOT
 Listed IVV equity value denominator (USD cents): 83831887445875
