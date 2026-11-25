@@ -42,7 +42,11 @@ The following principles reflect practical guidance for sustained professional g
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ## 
-### 
+
+Incentives trump ethics every time. <br/>
+**- Steve Eisman** <br/>
+
+## 
 <!-- And I'm calling all angels, I'm calling all you angels. And<br/>
 I won't give up if you don't give up, I won't give up if you don't give up<br/>
 I won't give up if you don't give up, I won't give up if you don't give up -->
