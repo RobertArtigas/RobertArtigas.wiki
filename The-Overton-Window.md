@@ -5,7 +5,7 @@
 
 The Overton Window is the range of ideas that the public will accept. It’s primarily used in politics and media.
 
-The window is “primarily defined not by what politicians prefer, but rather by what they believe they can support and still win re-election.” by the term’s originator, Joseph P. Overton.
+The window is “primarily defined not by what politicians prefer, but rather by what they believe they can support and still win re-election" by the term’s originator, Joseph P. Overton.
 
 That is, in order to be electable, a politician has to constrain himself to ideas within the Overton Window.
 
@@ -18,17 +18,17 @@ That is, in order to be electable, a politician has to constrain himself to idea
 
 ## What is Successful?
 
-When it comes to business and careers, there is one tweak that needs to be made to the Overton Window chart. Policy becomes commodity.
+When it comes to business and careers, there is one tweak that needs to be made to the Overton Window chart. Policy becomes a commodity.
 
 In the words of Harvard Professor Clayton Christensen, “The basis of product choice often evolves from functionality to reliability, then to convenience, and, ultimately, to price.”
 
 Over time, the margins of any industry or career erode.
  
-![Overton Window for business and careers, with commodity in place of policy](https://taylorpearson.me/wp-content/uploads/2016/11/overtonwindow2-1.png)
+![Overton Window for business and careers, with a commodity in place of policy](https://taylorpearson.me/wp-content/uploads/2016/11/overtonwindow2-1.png)
 
 When it comes to your career, you want to try and live on the edge of the Overton Window, somewhere between radical and acceptable.
 
-If you pursue ideas and opportunities which are popular and sensible today, you are on the path to being commoditized. 
+If you pursue ideas and opportunities that are popular and sensible today, you are on the path to being commoditized. 
 
 In our quest for certainty, we guarantee failure.
 
@@ -50,30 +50,29 @@ There are millions of code lines of COBOL programs, and the programmers to maint
 
 You can recall the New York major asking for COBOL programmers during the COVID-19 pandemic when their COBOL systems could not handle the additional **stress** and volume of individuals using their ancient systems. These systems were not designed, maintained, evolved, or tested over a large period of time. Maintenance programmers were **expensive** and not in the budget. And if they were put in the budget, there would be more **taxes** needed to pay for these programmer persons. 
 
-So they saved money, and when they got a disaster, they did did the best they could with what they had. 
-<BR/>*
-*_Choices, actions, and consequences._**<BR/>
+So they saved money, and when they got a disaster, they did did the best they could with what they had. <BR/>
+**_Choices, actions, and consequences._** <BR/>
 The government (_that would be every individual in existence_) failed their task of being prepared. 
 
-And the favorite statement to explain these types of events, is that there was no way, to predict that this unprecedented and unknown events would happen. Is this a rationalization, an excuse, or is it something else?
+And the favorite statement to explain these types of events is that there was no way to predict that these unprecedented and unknown events would happen. Is this a rationalization, an excuse, or is it something else?
 
 ## Processes and Methods 
 
-So what does this mean to the **_normal_** employee programmer type person and their **_normal_** employer type person. 
+So what does this mean to the **_normal_** employee-programmer-type person and their **_normal_** employer-type person? 
 
-There are always going to be new languages being created by programmers. A better, more efficient, shinier, and easier to deal language that will have a wonderfully more productive and less cost effect on the bottom line. And the programmer that are trained in this language will be few and more _expensive_ than the normal programmers.
+There are always going to be new languages being created by programmers. A better, more efficient, shinier, and easier-to-deal language that will have a wonderfully more productive and less cost-effect on the bottom line. And the programmers that are trained in this language will be few and more _expensive_ than the normal programmers.
 
 The business individuals will work on reducing their costs, so they will _ask_ why the colleges and universities are not training these new language programmers. The learning institutions will respond. The number of these programmers for this new language will increase. The _expense_ of these new programmers will decrease. The business folks will be happy. The amount of **ROI** for the programmers will decrease to a point that they will go to the next _better_ language. 
 
-**_The cycle repeats._** You can watch it happen over time. FORTRAN, COBOL, C, PASCAL, C++, and eventually C#, PYTHON. Look at the historical timeline of all languages that have existed. What has become popular and what has not become popular? 
+**_The cycle repeats._** You can watch it happen over time. FORTRAN, COBOL, C, PASCAL, C++, and eventually C# and PYTHON. Look at the historical timeline of all languages that have existed. What has become popular and what has not become popular? 
 
-How was each language _born_, how did it _grow and mature_, how did it get _old_, and how did it finally _die_? Does this process make an "organic" like system?
+How was each language _born_, how did it _grow and mature_, how did it get _old_, and how did it finally _die_? Does this process make an "organic" system?
 
-The **processes** for code creation repeats (**patterns**), and the **methods** for code creation change (**languages**). Please take a small moment to think about this underlying principle. It is prevalent for everything you do and everything you are involved with.
+The **processes** for code creation repeat (**patterns**), and the **methods** for code creation change (**languages**). Please take a small moment to think about this underlying principle. It is prevalent for everything you do and everything you are involved with.
 
 ## 
 ### 
-Success is not personal, success is structural! Choose the identity you want to be!
+Success is not personal; success is structural! Choose the identity you want to be!
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
