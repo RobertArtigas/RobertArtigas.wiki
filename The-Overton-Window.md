@@ -9,7 +9,11 @@ The window is “primarily defined not by what politicians prefer, but rather by
 
 That is, in order to be electable, a politician has to constrain himself to ideas within the Overton Window.
 
-![A](https://taylorpearson.cdnoptimus.com/wp-content/uploads/2016/11/overtonwindow-1-632x1024.png)
+![Political Overton Window showing degrees of public acceptance](https://taylorpearson.me/wp-content/uploads/2016/11/overtonwindow-1-632x1024.png)
+
+![Before and after a shift in the Overton Window, showing a previously unacceptable proposal entering the politically viable range](https://upload.wikimedia.org/wikipedia/commons/5/55/OvertonWindow.jpg)
+
+*When the window shifts, a proposal once outside the acceptable range can become one that politicians can plausibly support.* [Zoysite, Wikimedia Commons (CC0)](https://commons.wikimedia.org/wiki/File:OvertonWindow.jpg)
 
 ## What is Successful?
 
@@ -19,7 +23,7 @@ In the words of Harvard Professor Clayton Christensen, “The basis of product c
 
 Over time, the margins of any industry or career erode.
  
-![A](https://taylorpearson.cdnoptimus.com/wp-content/uploads/2016/11/overtonwindow2-1-768x557.png)
+![Overton Window for business and careers, with commodity in place of policy](https://taylorpearson.me/wp-content/uploads/2016/11/overtonwindow2-1.png)
 
 When it comes to your career, you want to try and live on the edge of the Overton Window, somewhere between radical and acceptable.
 
@@ -71,3 +75,42 @@ Success is not personal, success is structural! Choose the identity you want to 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+<!--
+DOCUMENT MAINTENANCE
+Version: 1.2.0
+First restored edition: 2026-11-25 (America/Chicago)
+Metadata added: 2026-11-25 (America/Chicago)
+Before-and-after diagram added: 2026-11-25 (America/Chicago)
+Image sources last verified: 2026-11-25 (America/Chicago)
+
+VERSION HISTORY
+- 1.2.0 (2026-11-25): Embedded the before-and-after diagram beneath the political diagram, credited the source, and updated the recreation prompt.
+- 1.1.0 (2026-11-25): Added hidden version history, dates, and the recreation prompt.
+- 1.0.0 (2026-11-25): Restored the two original diagrams using verified publisher image URLs.
+
+RECREATION PROMPT
+Use the supplied source text titled The Overton Window. Create a UTF-8 Markdown file named The-Overton-Window.md. Preserve the author's wording, section order, formatting, and existing links. Restore the original political diagram in What is Acceptable? and the original business and career diagram in What is Successful?, in the positions of the original image references. Embed the before-and-after diagram immediately below the political diagram, within What is Acceptable?. Explain that a shift can bring a previously unacceptable proposal into the politically viable range. Use descriptive alt text for all three diagrams.
+
+Find both diagrams in Taylor Pearson's original article at https://taylorpearson.me/overton/. Inspect the article's image references, including lazy-loaded image URLs if needed, and verify that both image files load. The verified files for this version are:
+- Political Overton Window: https://taylorpearson.me/wp-content/uploads/2016/11/overtonwindow-1-632x1024.png
+- Business and career Overton Window: https://taylorpearson.me/wp-content/uploads/2016/11/overtonwindow2-1.png
+
+Use the before-and-after diagram by Zoysite (CC0) from Wikimedia Commons at https://commons.wikimedia.org/wiki/File:OvertonWindow.jpg. Embed the verified JPEG at https://upload.wikimedia.org/wikipedia/commons/5/55/OvertonWindow.jpg and link the credit to the Commons source page.
+
+If the publisher moves either original image, find and verify its new URL before embedding it. If an original remains unavailable, identify any substitute explicitly. Append a hidden HTML comment with the document version, actual dates, version history, and this recreation prompt. Verify that all three images appear in the intended sections and that the source text is preserved. Save the Markdown file and provide a download link.
+-->
+
+## 
+
+<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
+[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+## 
+
+Success is not personal; success is structural! Choose the identity you want to be!
+
+
+##
