@@ -175,3 +175,30 @@ Save as USA-Yield-Curve-Explained-with-Fed-Chart-Links-YYYY-MM-DD.md, using the 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+My heart was too soft for this world, so I let it turn to stone. <br/>
+**- Osamu Dazai** <br>
+
+##
+
+If you have a garden and a library, you have everything you need. <br/>
+**- Cicero** <br/>
+
+##
+
+Everything we hear is an opinion not fact. <br/>
+Everything we see is a perspective, not the the truth. <br/>
+**- Marcus Aurelius** <br/>
+
+##
+
+People can only paint you with the colors they have. <br/>
+**- Carl Jung** <br/>
+
+##
+
+The less talent they have, the more pride, vanity and arrogance they have. <br/>
+All these fools, however, find other fools who applaud them. <br/>
+**- Erasmus** <br/>
+
+##
