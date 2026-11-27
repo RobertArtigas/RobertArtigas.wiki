@@ -95,3 +95,31 @@ Close by asking what change leadership owns and when results will be reviewed. P
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Great men are not born great, they grow great. <br/>
+**- Don Vito Corleone** <br/>
+
+##
+
+I helped a man climb a mountain and found that I too had reached the top. <br/>
+**- Bob Proctor** <br/>
+
+##
+
+Knowledge and ego are directly related. The less knowledge, the greater ego. <br/>
+**- Albert Einstein** <br/>
+
+##
+
+Because I am nothing, I can image myself to be anything. <br/>
+If I were somebody, I wouldn't be able to. <br/>
+**- Fernado Pessoa** <br/>
+
+##
+
+The saddest aspect of life right now is that science gathers
+knowledge faster than society gathers wisdom. <br/>
+**- Isaac Asimov** <br/>
+
+
+##
