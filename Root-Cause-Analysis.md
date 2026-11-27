@@ -4,7 +4,7 @@ We like to talk about root cause analysis at work. We draw fishbone diagrams, ma
 
 An employee ran the wrong command. A team missed another deadline. People keep quitting. Each observation gives us somewhere to start. When we turn it into a verdict, we miss the conditions that made the outcome possible, predictable, or hard to recover from.
 
-The harder question belongs to whoever has the authority to change those conditions. What could we change so that the next person in the same situation has a better chance of succeeding?
+**The harder question belongs to whoever has the authority to change those conditions. What could we change so that the next person in the same situation has a better chance of succeeding?**
 
 ## How root cause analysis works
 
@@ -42,9 +42,9 @@ A city can clear a block in a morning. To learn whether its response reduced hom
 
 ## What leadership has to own
 
-An honest investigation can lead straight to decisions leaders made about staffing, priorities, permissions, or budgets. That is where the work gets uncomfortable, because the people asking the questions may also be the people who need to change a decision.
+**An honest investigation can lead straight to decisions leaders made about staffing, priorities, permissions, or budgets. That is where the work gets uncomfortable, because the people asking the questions may also be the people who need to change a decision.**
 
-At the next review, ask who owns the change, what would count as improvement, and when you will know. Then come back on that date and look at what happened.
+**At the next review, ask who owns the change, what would count as improvement, and when you will know. Then come back on that date and look at what happened.**
 
 ## References
 
