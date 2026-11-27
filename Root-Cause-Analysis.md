@@ -113,7 +113,7 @@ Knowledge and ego are directly related. The less knowledge, the greater ego. <br
 
 Because I am nothing, I can image myself to be anything. <br/>
 If I were somebody, I wouldn't be able to. <br/>
-**- Fernado Pessoa** <br/>
+**- Fernando Pessoa** <br/>
 
 ##
 
