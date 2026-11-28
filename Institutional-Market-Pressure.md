@@ -775,3 +775,30 @@ comment with document and prompt versions.
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Until the lion learns to write, every story will glorify the hunter. <br/>
+**- African Proverb** <br/>
+
+##
+
+The difference between humans and animals is that animals never allow a fool to lead the pack. <br/>
+**- Winston Churchill** <br/>
+
+##
+
+We judge others by their worst moments; ourselves by our best intentions. <br/>
+**- Pyodor Dostoevsky** <br/>
+
+##
+
+I was waiting for something extraordinary to happen,
+but as the years drifted past,
+nothing ever did unless I caused it. <br/>
+**- Charles Bukowski** <br/>
+
+##
+
+A man who fears suffering is already suffering from what he fears. <br/>
+**- Montaigne** <br/>
+
+##
