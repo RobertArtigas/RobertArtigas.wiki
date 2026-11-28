@@ -915,7 +915,7 @@ Just lightly let things happen and lightly cope with them. <br/>
 ##
 
 No one can see you exactly as you are;
-everyone understands youi only as much as their own knowledge allows. <br/>
+everyone understands you only as much as their own knowledge allows. <br/>
 **- Saadi Shirazi** <br/>
 
 ##
