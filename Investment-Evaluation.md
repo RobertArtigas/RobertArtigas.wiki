@@ -901,7 +901,7 @@ A man's first duty is to his own conscience and honor; the party and country com
 
 ##
 
-An enemy will agree, but a frined will argue. <br/>
+An enemy will agree, but a friend will argue. <br/>
 **- Russian Proverb** <br/>
 
 ##
