@@ -742,7 +742,8 @@ As you start to walk on the way, the way appears. <br/>
 
 ##
 
+**Different channels containing information** <br/>
 
-[Dark Paychology](https://www.youtube.com/playlist?list=PLiA4NIoo8Dsbgma0CxAdB0i0r42PXW57o)
+[Dark Psychology](https://www.youtube.com/playlist?list=PLiA4NIoo8Dsbgma0CxAdB0i0r42PXW57o)
 
 ##
