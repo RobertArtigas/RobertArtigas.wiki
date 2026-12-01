@@ -262,10 +262,3 @@ should not interrupt those who are doing it. <br/>
 **- George Bernard Shaw** <br/>
 
 ##
-
-Life isn't about finding yourself.
-Life is about creating yourself. <br/>
-**- George Bernard Shaw** <br/>
-
-
-##
