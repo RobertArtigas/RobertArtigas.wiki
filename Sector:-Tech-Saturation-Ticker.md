@@ -527,3 +527,30 @@ XYZ | none found | —
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+He who fears death will never do anything worthy of a living man. <br/>
+**- Seneca** <br/>
+
+##
+
+Whenever there is a human being, there is an opportunity for kindness. <br/>
+**- Seneca** <br/>
+
+##
+
+The object of life is not to be on the side of the majority,
+but to escape finding oneself in the ranks of the insane. <br/>
+**- Marcus Aurelius** <br/>
+
+##
+
+Freedom is the only worthy goal in life. <br/>
+**- Epictetus** <br/>
+
+##
+
+Never esteem anything as an advantage to you
+that will make you break your word or lose your self-respect. <br/>
+**- Marcus Aurelius** <br/>
+
+##
