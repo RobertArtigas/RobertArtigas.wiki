@@ -554,3 +554,20 @@ that will make you break your word or lose your self-respect. <br/>
 **- Marcus Aurelius** <br/>
 
 ##
+
+**About Sugar** <br/>
+<br/>
+**Sugar in your blood** is called diabetes. <br/>
+**Sugar in your brain** is called dementia. <br/>
+**Sugar in your teeth** is called cavities. <br/>
+**Sugar in your liver** is called fatty liver. <br/>
+**Sugar in your cells** is called oxidative stress. <br/>
+**Sugar in your skin** is called aging. <br/>
+**Sugar in your gut** is called inflamation. <br/>
+**Sugar in your metabolism** is called insulin spikes. <br/>
+**Sugar in your heart** is called cardiometabolic stress. <br/>
+**Sugar in your mitochondria** is called energy dysfunction. <br/>
+**Sugar in your kidneys** is called renal overload. <br/>
+**Sugar in your pancreas** is called insulin resistance. <br/>
+
+##
