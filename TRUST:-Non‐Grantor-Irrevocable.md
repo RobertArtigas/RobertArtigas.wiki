@@ -27,6 +27,36 @@ This guide assumes a **domestic U.S. trust funded by U.S. individuals**. Before 
 
 [Uniform Trust Code model act][utc] · [Internal Revenue Code, Subchapter J][income] · [Internal Revenue Code, estate and gift taxes][transfer] · [IRS EIN instructions][ein] · [IRS Form 56 instructions][56] · [IRS Form 709 instructions][709]
 
+### Worked example. You set up the trust and remain a discretionary beneficiary
+
+Suppose you fund an irrevocable trust with $500,000 in cash and keep enough outside it for your own living expenses. You and your descendants are eligible for discretionary distributions. An independent trustee administers the trust, and a separate committee of adult remainder beneficiaries must unanimously approve any distribution to you. In this example, the members have substantial interests that would be reduced by a payment to you. You have no power to demand, direct, or approve your own payments, no entitlement to occupy trust property, and no agreement that the trust will cover your expenses. The trust bars distributions of income to your spouse and bars accumulating income for either of you without the required adverse-party consent. If qualifying committee members cannot serve, payments to you are suspended unless the trust’s valid succession provisions restore the required approval. [IRC §672, adverse-party definition][672] · [IRC §677, income for benefit of grantor][677]
+
+**Why federal non-grantor status may be possible.** Section 677 generally treats you as the income-tax owner of the affected portion if its income can be paid to you or your spouse, or accumulated for either of you, without an adverse party’s approval. The availability of income can trigger the rule before any payment occurs. An independent trustee alone is insufficient if the trustee has no substantial beneficial interest at stake. In this example, counsel would verify that the required consent comes from parties who are actually adverse for the decision, that no other provision permits income to benefit you or your spouse without that consent, and that no other ownership rule under §§671–679 applies. That review includes your powers over investments, loans, trustee replacement, and beneficiary changes, as well as whether another person can unilaterally withdraw trust property. The IRS accepted a particular distribution-committee arrangement for federal income-tax purposes in Private Letter Ruling 201410004. The ruling applies to its own facts and cannot serve as precedent for your trust. [IRC §§671–679][income] · [IRC §672][672] · [IRC §677][677] · [IRS Private Letter Ruling 201410004][plr-ing]
+
+**What a distribution could look like.** You ask for $8,000 toward an unexpected expense. The trustee confirms that the trust permits the payment, the committee independently approves it, and the trustee records the decision. If the trust is a non-grantor complex trust, its only income is $20,000 of taxable interest, and the $8,000 qualifying payment carries out DNI, the trust generally reports $8,000 of interest to you on Schedule K-1. You report that interest on your return. Ignoring other deductions and adjustments, the trust retains $12,000 of interest for its own tax reporting. That tax result depends on the trust’s actual DNI and distributions for the year. [IRS Form 1041 and Schedule K-1 instructions][1041]
+
+### Estate-tax implications if you remain a beneficiary
+
+**You may be able to remain a discretionary beneficiary and keep the property out of your federal gross estate.** The result depends on whether you retained a right or practical arrangement to enjoy the assets, whether you kept powers over who benefits, and whether your creditors can reach the trust under the law that actually applies. Approval by an adverse party addresses a federal income-tax question under §677. Estate inclusion under §§2036 and 2038 requires its own analysis. [IRC §677][677] · [IRC §2036][2036] · [IRC §2038][2038]
+
+- **Section 2036 can bring transferred property back into your gross estate.** A retained lifetime right to trust income, an enforceable right to live in a trust-owned home, or an understanding that the trustee will support you can change the analysis. Have counsel check both the written terms and how the trust actually operates. State law may also let your creditors reach some trust assets. That access can be a factor in estate inclusion. The IRS identified creditor access and pre-existing arrangements as relevant in a ruling about discretionary tax reimbursement, a specific factual setting. [IRC §2036][2036] · [IRS Revenue Ruling 2004-64][rr2004] · [North Carolina’s settlor-creditor statute, as a state example][nc-creditors]
+- **Section 2038 can apply even when someone else must join in exercising a retained power.** If you can alter who benefits or change the timing or terms of enjoyment, ask counsel to review whether that power causes estate inclusion. A distribution-approval arrangement that satisfies the income-tax rules does not resolve this separate question. Have the CPA and attorney determine whether the initial transfer is a completed gift and what reporting is required. A non-grantor trust can receive a completed or incomplete gift, depending on its terms and the powers you retain. [IRC §2038][2038] · [IRS Form 709 instructions][709] · [IRS Private Letter Ruling 201410004][plr-ing]
+
+**What the IRS has addressed.** In Private Letter Ruling 200944002, the IRS concluded that the trustee’s discretionary authority to distribute income or principal to the settlor, by itself, did not cause §2036 inclusion on the facts presented. The IRS expressly left open the effect of a prior understanding about distributions and did not decide the trust’s income-tax ownership status. The letter is nonprecedential. IRS Revenue Procedure 2026-3 lists incomplete-gift determinations for purported non-grantor trusts as an area under study in which the IRS will not issue rulings until it resolves the issue. [IRS Private Letter Ruling 200944002][plr-estate] · [IRS Revenue Procedure 2026-3, §5.01(13)][rp-no-rule]
+
+### Worked example. The same $900,000 portfolio with two estate outcomes
+
+Continue the $500,000 cash-funded example. Assume the trustee buys securities with the cash, the portfolio has a $500,000 adjusted basis at your death, and its date-of-death fair market value is $900,000. Assume the earlier discretionary payment came from separate interest receipts and did not change the portfolio’s basis. Compare what happens under two different sets of facts.
+
+| Facts | Federal estate result in the example | Basis if the trust sells soon after your death |
+| --- | --- | --- |
+| **Discretion is genuine.** You can submit requests, but the adverse beneficiaries can refuse them and the independent trustee follows the governing terms. You have no agreement for ongoing support, retained right to income or use, or power to change who enjoys the assets. Counsel confirms that your creditors cannot reach the portfolio under the applicable law and that no other estate-inclusion rule applies. | **$0 of the portfolio** enters your federal gross estate under these assumptions. An occasional approved payment can fit genuine discretion. Review any money paid to you that you still own at death separately. | Assuming your death triggers no basis adjustment, a $900,000 sale with $500,000 of adjusted basis produces about **$400,000 in gain** before selling costs and other adjustments. |
+| **There was a lifetime support arrangement from the start.** The trust calls payments discretionary, but when you funded it, you and the trustee understood that the whole portfolio would be available to cover your living costs for life. The trustee routinely paid those costs under that understanding. Assume the facts establish a retained benefit over the whole fund under §2036. | **$900,000 of the portfolio** enters your federal gross estate under those assumptions. The written consent provision does not erase the retained benefit. If a right extends to only part of the fund, the includible value can differ. | If the securities qualify for §1014 and receive a $900,000 date-of-death basis, a sale at that value generally produces **little or no gain** before selling costs and other adjustments. |
+
+Gross-estate inclusion is an input to the estate-tax calculation. Whether tax is due depends on the rest of your estate, adjusted taxable gifts, deductions, credits, and available exclusion. The two outcomes also illustrate why projected estate tax and expected capital-gains tax belong in the same comparison before funding. [IRC §2036][2036] · [Treasury regulation on retained enjoyment and prior understandings][reg2036] · [IRC §1014][1014] · [IRS Form 706 instructions][706] · [IRS Publication 551, basis][basis]
+
+Before funding, have your advisers compare a trust that lets you request discretionary payments with one that excludes you and leaves your living reserves in your own name. Ask for separate conclusions about federal income-tax ownership, gift completion, federal and state estate tax, creditor access, and state trust income tax. California, for example, generally attributes the income of an incomplete-gift non-grantor trust to the grantor for state income-tax purposes, subject to an exception. [IRC §§671–679][income] · [California Franchise Tax Board, ING trusts][ca-ing]
+
 ## 3. Buy or fund specific assets
 
 When a trustee buys an asset from an unrelated seller using existing trust funds, document the purchase and the trust’s cost basis. When the settlor supplies the funds or transfers an asset already owned, classify that separate transaction as a gift, sale, loan, or mixed transaction and confirm the associated tax treatment. Have counsel and the CPA review related-party sales, debt assumptions, and bargain sales before closing. [IRS Publication 551, basis][basis] · [IRS Form 709 instructions][709]
@@ -123,6 +153,18 @@ Keep the signed instrument and amendments, deeds, gift and estate-tax filings, G
 [2041]: https://uscode.house.gov/us/usc/t26/s2041/
 [2632]: https://uscode.house.gov/us/usc/t26/s2632/
 [2642]: https://uscode.house.gov/us/usc/t26/s2642/
+[672]: https://uscode.house.gov/us/usc/t26/s672/
+[677]: https://uscode.house.gov/us/usc/t26/s677/
+[2036]: https://uscode.house.gov/us/usc/t26/s2036/
+[2038]: https://uscode.house.gov/us/usc/t26/s2038/
+[1014]: https://uscode.house.gov/us/usc/t26/s1014/
+[plr-ing]: https://www.irs.gov/pub/irs-wd/1410004.pdf
+[rr2004]: https://www.irs.gov/irb/2004-27_IRB
+[nc-creditors]: https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_36C/GS_36C-5-505.html
+[ca-ing]: https://www.ftb.ca.gov/file/personal/filing-situations/estates-and-trusts/incomplete-nongrantor-trusts.html
+[reg2036]: https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol16/pdf/CFR-2025-title26-vol16-sec20-2036-1.pdf
+[plr-estate]: https://www.irs.gov/pub/irs-wd/0944002.pdf
+[rp-no-rule]: https://www.irs.gov/irb/2026-01_IRB
 
 <!--
 DOCUMENT RECORD
