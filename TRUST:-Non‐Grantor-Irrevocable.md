@@ -1,10 +1,10 @@
 # A U.S. Guide to Non-Grantor Irrevocable Trusts
 
-*How to set up, fund, and administer a trust for several generations. Federal figures are for 2026.*
+*Alabama edition. How to set up, fund, and administer a trust for several generations. Federal figures are for 2026.*
 
-A domestic non-grantor irrevocable trust can hold assets under one plan while trustees and beneficiaries change. Assets validly transferred during life can generally pass under the trust without going through the settlor’s probate estate. A completed gift can also move future appreciation outside the donor’s federal estate if the donor keeps no rights that cause estate inclusion. The trustee takes on ongoing accounting, tax, and fiduciary duties, and retained income can face high trust tax rates. Compare those costs with the value of keeping the assets in trust. [Minnesota Attorney General, living trusts][probate] · [Internal Revenue Code, estate and gift taxes][transfer] · [IRS Form 1041 instructions][1041]
+A domestic non-grantor irrevocable trust can hold assets under one plan while trustees and beneficiaries change. Assets validly transferred during life can generally pass under the trust without going through the settlor’s probate estate. A completed gift can also move future appreciation outside the donor’s federal estate if the donor keeps no rights that cause estate inclusion. The trustee takes on ongoing accounting, tax, and fiduciary duties, and retained income can face high trust tax rates. Compare those costs with the value of keeping the assets in trust. [Alabama Cooperative Extension, living trusts and probate][probate] · [Internal Revenue Code, estate and gift taxes][transfer] · [IRS Form 1041 instructions][1041]
 
-This guide assumes a **domestic U.S. trust funded by U.S. individuals**. Before signing or transferring a material asset, have an estate-planning attorney and a fiduciary-tax CPA apply the plan to the relevant states and the actual trust terms. Real estate also calls for local title and lender review. State law can change trust duration, income taxation, homestead rights, transfer costs, and creditor protections. [Uniform Trust Code model act][utc] · [U.S. Supreme Court, *Kaestner*][kaestner]
+This guide assumes a **domestic U.S. trust funded by U.S. individuals**, with **Alabama** as the state for the trust-law, probate, and state-tax examples. Before signing or transferring a material asset, have an Alabama estate-planning attorney and a fiduciary-tax CPA apply the plan to the actual trust terms and any other states involved. Real estate also calls for local title and lender review. State law can change trust duration, income taxation, homestead rights, transfer costs, and creditor protections. [Uniform Trust Code model act][utc] · [U.S. Supreme Court, *Kaestner*][kaestner]
 
 ## 1. Decide what the trust should accomplish
 
@@ -25,7 +25,7 @@ This guide assumes a **domestic U.S. trust funded by U.S. individuals**. Before 
 4. **Execute and establish administration.** Follow applicable state signing and transfer requirements. Obtain the trustee’s acceptance, keep the signed instrument and a certification of trust where appropriate, obtain an EIN, and open trust bank and custody accounts in the approved fiduciary title. File IRS Form 56 when applicable to give notice of the fiduciary relationship.
 5. **Fund one asset at a time.** Complete and verify the required deed, assignment, account registration, bill of sale, or other transfer. Keep the valuation, consideration paid, transfer date, tax basis, and proof of acceptance or recording. Have the donor’s tax preparer review Form 709 reporting, adequate disclosure, and GST allocation for each gift. Plan for gift-tax filing even when use of available exemption means no tax payment.
 
-[Uniform Trust Code model act][utc] · [Internal Revenue Code, Subchapter J][income] · [Internal Revenue Code, estate and gift taxes][transfer] · [IRS EIN instructions][ein] · [IRS Form 56 instructions][56] · [IRS Form 709 instructions][709]
+[Alabama Code §19-3B-402, creating a trust][al-create] · [Uniform Trust Code model act][utc] · [Internal Revenue Code, Subchapter J][income] · [Internal Revenue Code, estate and gift taxes][transfer] · [IRS EIN instructions][ein] · [IRS Form 56 instructions][56] · [IRS Form 709 instructions][709]
 
 ### Worked example. You set up the trust and remain a discretionary beneficiary
 
@@ -39,7 +39,7 @@ Suppose you fund an irrevocable trust with $500,000 in cash and keep enough outs
 
 **You may be able to remain a discretionary beneficiary and keep the property out of your federal gross estate.** The result depends on whether you retained a right or practical arrangement to enjoy the assets, whether you kept powers over who benefits, and whether your creditors can reach the trust under the law that actually applies. Approval by an adverse party addresses a federal income-tax question under §677. Estate inclusion under §§2036 and 2038 requires its own analysis. [IRC §677][677] · [IRC §2036][2036] · [IRC §2038][2038]
 
-- **Section 2036 can bring transferred property back into your gross estate.** A retained lifetime right to trust income, an enforceable right to live in a trust-owned home, or an understanding that the trustee will support you can change the analysis. Have counsel check both the written terms and how the trust actually operates. State law may also let your creditors reach some trust assets. That access can be a factor in estate inclusion. The IRS identified creditor access and pre-existing arrangements as relevant in a ruling about discretionary tax reimbursement, a specific factual setting. [IRC §2036][2036] · [IRS Revenue Ruling 2004-64][rr2004] · [North Carolina’s settlor-creditor statute, as a state example][nc-creditors]
+- **Section 2036 can bring transferred property back into your gross estate.** A retained lifetime right to trust income, an enforceable right to live in a trust-owned home, or an understanding that the trustee will support you can change the analysis. Have counsel check both the written terms and how the trust actually operates. Under Alabama’s general rule, a settlor’s creditors may reach up to the maximum amount distributable to or for that settlor from an irrevocable trust, subject to applicable exceptions, including for qualifying dispositions under Chapter 3E. Creditor access can be a factor in federal estate inclusion. The IRS identified creditor access and pre-existing arrangements as relevant in a ruling about discretionary tax reimbursement, a specific factual setting. [IRC §2036][2036] · [IRS Revenue Ruling 2004-64][rr2004] · [Alabama Code §19-3B-505][al-creditors] · [Alabama’s 2026 amendment to the creditor rule][al-amendment]
 - **Section 2038 can apply even when someone else must join in exercising a retained power.** If you can alter who benefits or change the timing or terms of enjoyment, ask counsel to review whether that power causes estate inclusion. A distribution-approval arrangement that satisfies the income-tax rules does not resolve this separate question. Have the CPA and attorney determine whether the initial transfer is a completed gift and what reporting is required. A non-grantor trust can receive a completed or incomplete gift, depending on its terms and the powers you retain. [IRC §2038][2038] · [IRS Form 709 instructions][709] · [IRS Private Letter Ruling 201410004][plr-ing]
 
 **What the IRS has addressed.** In Private Letter Ruling 200944002, the IRS concluded that the trustee’s discretionary authority to distribute income or principal to the settlor, by itself, did not cause §2036 inclusion on the facts presented. The IRS expressly left open the effect of a prior understanding about distributions and did not decide the trust’s income-tax ownership status. The letter is nonprecedential. IRS Revenue Procedure 2026-3 lists incomplete-gift determinations for purported non-grantor trusts as an area under study in which the IRS will not issue rulings until it resolves the issue. [IRS Private Letter Ruling 200944002][plr-estate] · [IRS Revenue Procedure 2026-3, §5.01(13)][rp-no-rule]
@@ -55,7 +55,7 @@ Continue the $500,000 cash-funded example. Assume the trustee buys securities wi
 
 Gross-estate inclusion is an input to the estate-tax calculation. Whether tax is due depends on the rest of your estate, adjusted taxable gifts, deductions, credits, and available exclusion. The two outcomes also illustrate why projected estate tax and expected capital-gains tax belong in the same comparison before funding. [IRC §2036][2036] · [Treasury regulation on retained enjoyment and prior understandings][reg2036] · [IRC §1014][1014] · [IRS Form 706 instructions][706] · [IRS Publication 551, basis][basis]
 
-Before funding, have your advisers compare a trust that lets you request discretionary payments with one that excludes you and leaves your living reserves in your own name. Ask for separate conclusions about federal income-tax ownership, gift completion, federal and state estate tax, creditor access, and state trust income tax. California, for example, generally attributes the income of an incomplete-gift non-grantor trust to the grantor for state income-tax purposes, subject to an exception. [IRC §§671–679][income] · [California Franchise Tax Board, ING trusts][ca-ing]
+Before funding, have your advisers compare a trust that lets you request discretionary payments with one that excludes you and leaves your living reserves in your own name. Ask for separate conclusions about federal income-tax ownership, gift completion, federal and state estate tax, creditor access, and state trust income tax. For Alabama, confirm whether the trust is a resident trust or has Alabama-source income and whether Form 41 is required. [IRC §§671–679][income] · [Alabama Department of Revenue, fiduciary income tax][al-tax]
 
 ## 3. Buy or fund specific assets
 
@@ -121,7 +121,7 @@ There is no automatic safe result based on the amount, frequency, or number of d
 3. **Coordinate assets outside the trust.** Where available and appropriate, confirm primary and contingent beneficiary designations or transfer-on-death registrations with the custodian. For assets meant to stay under trust management, have counsel check that the designation actually directs them to the intended trust or share. Review retirement accounts separately.
 4. **Keep a backup will and repeat the audit.** A pour-over will can direct residual probate assets to the trust after probate. Check titles and designations after major purchases, refinances, deaths, marriages, divorces, and trustee changes. Keep a successor trustee’s file with the signed trust, asset register, contacts, deed and account confirmations, and evidence of authority.
 
-An asset can avoid probate and still be included in a taxable estate. Probate depends on the legal transfer path. Estate tax depends on ownership, retained rights, and federal and state tax law. [Minnesota Attorney General, living trusts][probate] · [California Superior Court, probate FAQ][court] · [Internal Revenue Code, estate and gift taxes][transfer]
+An asset can avoid probate and still be included in a taxable estate. Probate depends on the legal transfer path. Estate tax depends on ownership, retained rights, and federal and state tax law. [Alabama Cooperative Extension, living trusts and probate][probate] · [Alabama Code §43-8-140, testamentary additions to trusts][al-pour-over] · [Internal Revenue Code, estate and gift taxes][transfer]
 
 ## 5. Minimize taxes lawfully over the life of the trust
 
@@ -129,6 +129,10 @@ An asset can avoid probate and still be included in a taxable estate. Probate de
 
 - **Compare gift and inheritance basis.** Gifts usually carry over the donor’s basis for gain, and a special loss-basis rule can apply when market value is below donor basis. Inherited property generally has a date-of-death value basis, subject to exceptions. A later death alone does not reset basis on assets already gifted outside the estate. Compare the expected gains tax for the trust and beneficiaries with the projected estate-tax savings before gifting low-basis assets. Maintain the lot-level basis ledger. [IRS Publication 551, basis][basis] · [IRS Revenue Ruling 2023-2][rr]
 - **Budget gift tax and GST separately.** In 2026, the federal basic gift-and-estate exclusion is $15 million per individual, the separate federal GST exemption is $15 million per transferor, and the annual gift-tax exclusion is $19,000 per recipient for qualifying present-interest gifts. Prior use can reduce available exemptions. Gifts to a trust can be future interests, and the GST annual-exclusion rules for transfers in trust are narrower. Have counsel review any withdrawal rights, including notice and lapse administration, and have the donor’s preparer check the applicable exclusions and elections. [IRS estate and gift tax updates][annual] · [IRS Revenue Procedure 2026-25][gst2026] · [IRS Form 709 instructions][709]
+
+### Alabama tax filings
+
+Alabama separately tests whether the trustee must file **Form 41**. The Department of Revenue lists resident trusts with net income over **$1,500** and nonresident trusts with any Alabama-derived net income after deductions among the trusts that must file. It also lists a filing rule for trusts claiming a qualifying net operating loss. The Department says Alabama estate-tax filing is not required for deaths after December 31, 2004. Federal estate-tax rules and any filing duties in other states still need review. [Alabama Department of Revenue, fiduciary and estate tax][al-tax] · [IRS Form 706 instructions][706]
 
 ### During administration
 
@@ -170,8 +174,9 @@ Common Form 1041 filing triggers for a domestic trust taxed under §641 include 
 
 Keep the signed instrument and amendments, deeds, gift and estate-tax filings, GST allocation workpapers, basis records, and successor documentation accessible for the life of the trust. Store beneficiary data securely and give the successor trustee a way to obtain the records. [IRS Form 1041 instructions][1041] · [IRS Form 709 instructions][709] · [Uniform Trust Code model act][utc]
 
-[probate]: https://www.ag.state.mn.us/Consumer/Handbooks/Probate/CH3.asp
-[court]: https://santaclara.courts.ca.gov/divisions/probate-division/probate-faqs
+[probate]: https://www.aces.edu/blog/topics/farm-management/trusts/
+[al-pour-over]: https://alison.legislature.state.al.us/code-of-alabama?section=43-8-140
+[al-create]: https://alison.legislature.state.al.us/code-of-alabama?section=19-3B-402
 [utc]: https://www.uniformlaws.org/viewdocument/final-act-132?CommunityKey=193ff839-7955-4846-8f3c-ce74ac23938d
 [utc-list]: https://www.uniformlaws.org/acts/catalog/current/t
 [kaestner]: https://www.supremecourt.gov/opinions/18pdf/18-457_2034.pdf
@@ -204,8 +209,9 @@ Keep the signed instrument and amendments, deeds, gift and estate-tax filings, G
 [1014]: https://uscode.house.gov/us/usc/t26/s1014/
 [plr-ing]: https://www.irs.gov/pub/irs-wd/1410004.pdf
 [rr2004]: https://www.irs.gov/irb/2004-27_IRB
-[nc-creditors]: https://ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_36C/GS_36C-5-505.html
-[ca-ing]: https://www.ftb.ca.gov/file/personal/filing-situations/estates-and-trusts/incomplete-nongrantor-trusts.html
+[al-creditors]: https://alison.legislature.state.al.us/code-of-alabama?section=19-3B-505&version=2026-10-01
+[al-amendment]: https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB179-enr.pdf
+[al-tax]: https://www.revenue.alabama.gov/individual-corporate/alabama-estate-and-inheritance-tax/
 [reg2036]: https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol16/pdf/CFR-2025-title26-vol16-sec20-2036-1.pdf
 [plr-estate]: https://www.irs.gov/pub/irs-wd/0944002.pdf
 [rp-no-rule]: https://www.irs.gov/irb/2026-01_IRB
@@ -215,10 +221,11 @@ Keep the signed instrument and amendments, deeds, gift and estate-tax filings, G
 
 <!--
 DOCUMENT RECORD
-Version: 1.5.0
+Version: 1.6.0
 Created: 2026-12-01 (America/Chicago)
 Last revised: 2026-12-01 (America/Chicago)
 Federal rules and sources checked: 2026-12-01
+Alabama sources checked: 2026-12-01
 Revision history:
 - 1.0.0 | 2026-12-01 | Initial U.S. guide covering trust design, funding, administration, probate, income tax, gift and estate tax, and multigenerational GST planning.
 - 1.1.0 | 2026-12-01 | Added a hypothetical settlor-beneficiary example with adverse-party consent, a Schedule K-1 illustration, and a separate estate-inclusion, gift, basis, creditor-access, and state-tax analysis.
@@ -226,16 +233,17 @@ Revision history:
 - 1.3.0 | 2026-12-01 | Added a two-outcome home example comparing genuine fair-market rent with a rent-free lifetime occupancy arrangement. Added lease documentation, estate-inclusion analysis, and case references.
 - 1.4.0 | 2026-12-01 | Added a direct-purchase example in which the settlor funds the trust with cash and rents the home from the trustee. Compared a genuine tenancy with a prearranged purchase and rent reimbursement, and added gift, rental, and estate review steps.
 - 1.5.0 | 2026-12-01 | Added a worked example comparing an occasional discretionary distribution used for rent with routine matching distributions from the trust that owns the home. Explained estate inclusion, payment records, and separate income-tax treatment.
+- 1.6.0 | 2026-12-01 | Changed the state context to Alabama, replaced prior state examples and citations with Alabama sources, added Alabama tax filing guidance, and appended the version to the filename.
 
 COMPLETE PROMPT TO RECREATE THIS GUIDE FROM SCRATCH
 
-Create a standalone downloadable UTF-8 Markdown guide titled “A U.S. Guide to Non-Grantor Irrevocable Trusts.” Assume a domestic U.S. trust funded by U.S. individuals and a general reader working with an estate attorney and fiduciary-tax CPA. Research the federal rules and current-year numerical thresholds using the IRS, U.S. Code, Treasury regulations, and other primary government sources. Use the applicable state law or an official court or attorney-general example for probate and explain that state-specific results depend on actual facts. Include descriptive links next to the statements they support.
+Create a standalone downloadable UTF-8 Markdown guide titled “A U.S. Guide to Non-Grantor Irrevocable Trusts.” Assume a domestic U.S. trust funded by U.S. individuals and a general reader working with an estate attorney and fiduciary-tax CPA. Research the federal rules and current-year numerical thresholds using the IRS, U.S. Code, Treasury regulations, and other primary government sources. Use Alabama as the state context. Cite the Alabama Uniform Trust Code, Alabama Cooperative Extension probate guidance, Alabama’s pour-over statute, and Alabama Department of Revenue guidance. Explain that state-specific results depend on the facts and any other states involved. Append the version to the filename before the .md extension, using non-grantor-irrevocable-trust-guide-v1.6.0.md for this edition. Include descriptive links next to the statements they support.
 
 Explain when to consider a non-grantor irrevocable trust and when a funded revocable trust or a beneficiary designation may accomplish the probate objective with less administration. Distinguish irrevocability, federal income-tax ownership under IRC §§671–679, completed gifts, and estate inclusion. Cover inventory, trustee selection and independence, succession, governing law and administration, drafting and execution, EIN and fiduciary notices, title and funding, valuation, basis, gift reporting, and documentation. Explain that signing a trust instrument or using a pour-over will does not itself avoid probate for individually held property.
 
 After the setup steps, add a hypothetical example in which a settlor contributes $500,000 in cash and remains eligible for discretionary distributions. Describe an independent trustee and a committee of genuinely adverse remainder beneficiaries who must unanimously consent to a payment to the settlor. Explain that the settlor has no unilateral or guaranteed access, that the trust must address income available to the settlor or spouse and committee vacancies, and that legal review must cover all the income-tax ownership rules in §§671–679. Define adversity under §672 and distinguish it from trustee independence. Use IRS Private Letter Ruling 201410004 as a fact-specific illustration and explain its nonprecedential status. Show how a qualifying $8,000 distribution from $20,000 of taxable interest could reach the settlor on Schedule K-1.
 
-Analyze estate inclusion independently. Explain how a retained use or income right, an understanding about distributions, creditor reach under applicable state law, or a retained power to change enjoyment could matter under §§2036 and 2038. Cite Treasury Regulation §20.2036-1 on express or implied understandings and Revenue Ruling 2004-64 within its tax-reimbursement context. Explain the narrow, nonprecedential result in Private Letter Ruling 200944002, including the questions it expressly leaves open about other facts and grantor-trust status. Verify and identify the limitations in the current IRS no-rule procedure for incomplete-gift determinations for purported non-grantor trusts. Explain gift-completion and state income-tax differences, using California’s incomplete-gift non-grantor rules as one example and North Carolina’s creditor statute as a separate example.
+Analyze estate inclusion independently. Explain how a retained use or income right, an understanding about distributions, creditor reach under applicable state law, or a retained power to change enjoyment could matter under §§2036 and 2038. Cite Treasury Regulation §20.2036-1 on express or implied understandings and Revenue Ruling 2004-64 within its tax-reimbursement context. Explain the narrow, nonprecedential result in Private Letter Ruling 200944002, including the questions it expressly leaves open about other facts and grantor-trust status. Verify and identify the limitations in the current IRS no-rule procedure for incomplete-gift determinations for purported non-grantor trusts. Explain that federal gift completion and state income tax require separate review. Use Alabama Code §19-3B-505 and its current exceptions for creditor access. Verify Alabama Form 41 requirements and Alabama’s estate-tax filing rule using the Department of Revenue.
 
 Add a two-outcome worked example using the same $500,000 funded trust. Assume a securities portfolio with a $500,000 adjusted basis and a $900,000 date-of-death value. Compare genuine trustee and adverse-party discretion, with no retained use or control, creditor reach, or other inclusion trigger, against a lifetime support understanding covering the whole portfolio that triggers full §2036 inclusion. For the first case, illustrate $0 added to the federal gross estate and approximately $400,000 in gain on a $900,000 sale if the basis carries over. For the second, illustrate $900,000 added to the federal gross estate and little or no gain on a sale at that value if the securities qualify for a same-value §1014 adjustment. Explain that estate inclusion is distinct from estate tax actually owed, that funds already distributed and still personally owned require separate review, and that partial retention can change the amount included. Compare the settlor-beneficiary arrangement with a trust that excludes the settlor. Avoid offering sample legal clauses or presenting either outcome as a guarantee.
 
@@ -253,7 +261,6 @@ Provide a multigenerational rule table covering continuing beneficiary shares, l
 
 End with one hidden HTML comment in the raw Markdown that records the version, creation and revision dates, date sources were checked, revision history, and this complete recreation prompt. Use actual dates and update any annual thresholds before publishing. Validate the Markdown structure and source links before delivery.
 -->
-
 
 ## 
 
