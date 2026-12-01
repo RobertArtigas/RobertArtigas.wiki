@@ -1,6 +1,6 @@
 # RobertArtigas Wiki — Document Index
 
-[Source wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 1, 2026 · **200 documents**
+[Source wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 1, 2026 · **202 documents**
 
 | # | Document title |
 | ---: | --- |
@@ -153,64 +153,67 @@
 | 147 | [The Overton Window](<https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window>) |
 | 148 | [Theory: Complex Systems Science](<https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science>) |
 | 149 | [TRUST: Generational Wealth Protection](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection>) |
-| 150 | [TRUST: Non‐Grantor Irrevocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Non%E2%80%90Grantor-Irrevocable>) |
-| 151 | [UBO for Product \[Software\] Teams](<https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams>) |
-| 152 | [US FY24 \[Z24‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial>) |
-| 153 | [US FY24 \[Z24‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet>) |
-| 154 | [US FY24 \[Z24‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90B%5D-Income-Statement>) |
-| 155 | [US FY24 \[Z24‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90C%5D-Cash-Flow>) |
-| 156 | [US FY24 \[Z24‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90D%5D-Expenses>) |
-| 157 | [US FY24 \[Z24‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90E%5D-Reconcile-2way>) |
-| 158 | [US FY24 \[Z24‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90F%5D-Reconcile-4way>) |
-| 159 | [US FY24 \[Z24‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90G%5D-National-KPIs>) |
-| 160 | [US FY25 \[Z25‐0\] Acronyms](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%900%5D-Acronyms>) |
-| 161 | [US FY25 \[Z25‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%909%5D-Financial>) |
-| 162 | [US FY25 \[Z25‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90A%5D-Balance-Sheet>) |
-| 163 | [US FY25 \[Z25‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90B%5D-Income-Statement>) |
-| 164 | [US FY25 \[Z25‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90C%5D-Cash-Flow>) |
-| 165 | [US FY25 \[Z25‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90D%5D-Expenses>) |
-| 166 | [US FY25 \[Z25‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90E%5D-Reconcile-2way>) |
-| 167 | [US FY25 \[Z25‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90F%5D-Reconcile-4way>) |
-| 168 | [US FY25 \[Z25‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90G%5D-National-KPIs>) |
-| 169 | [US FY26 \[Z26‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%909%5D-Financial>) |
-| 170 | [US FY26 \[Z26‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90A%5D-Balance-Sheet>) |
-| 171 | [US FY26 \[Z26‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90B%5D-Income-Statement>) |
-| 172 | [US FY26 \[Z26‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90C%5D-Cash-Flow>) |
-| 173 | [US FY26 \[Z26‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90D%5D-Expenses>) |
-| 174 | [US FY26 \[Z26‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90E%5D-Reconcile-2way>) |
-| 175 | [US FY26 \[Z26‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90F%5D-Reconcile-4way>) |
-| 176 | [US FY26 \[Z26‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs>) |
-| 177 | [V ‐ Market Architecture](<https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture>) |
-| 178 | [Valuation Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market>) |
-| 179 | [Valuation Market Historical](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical>) |
-| 180 | [What is your brand?](<https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F>) |
-| 181 | [Who Wants What](<https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What>) |
-| 182 | [Women, Men, and Communication](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication>) |
-| 183 | [Women, Men, and Competition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition>) |
-| 184 | [Women, Men, and Competition 2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2>) |
-| 185 | [Women, Men, and Competition 3](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3>) |
-| 186 | [Women, Men, and Hierarchy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy>) |
-| 187 | [Women, Men, and Relationships](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships>) |
-| 188 | [World Cycle A: Definition](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition>) |
-| 189 | [World Cycle B: Metrics](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics>) |
-| 190 | [World Cycle C: Model PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI>) |
-| 191 | [World Cycle D: United States](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States>) |
-| 192 | [World Cycle E: Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries>) |
-| 193 | [Y ‐ Lords Prayer ‐ Aramaic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic>) |
-| 194 | [Y0 ‐ Angels and Archangels](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels>) |
-| 195 | [Y1 ‐ Language ‐ Tower of Babel](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel>) |
-| 196 | [Y2: Lifespans: 900  to 120 Years](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years>) |
-| 197 | [Y3: God Within, God Beyond](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond>) |
-| 198 | [Yield Curve Analysis: USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA>) |
-| 199 | [Your Mission in Life](<https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life>) |
-| 200 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
+| 150 | [TRUST: Irrevocable vs Revocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Irrevocable-vs-Revocable>) |
+| 151 | [TRUST: Non‐Grantor Irrevocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Non%E2%80%90Grantor-Irrevocable>) |
+| 152 | [TRUST: Revocable Living](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Revocable-Living>) |
+| 153 | [UBO for Product \[Software\] Teams](<https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams>) |
+| 154 | [US FY24 \[Z24‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial>) |
+| 155 | [US FY24 \[Z24‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet>) |
+| 156 | [US FY24 \[Z24‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90B%5D-Income-Statement>) |
+| 157 | [US FY24 \[Z24‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90C%5D-Cash-Flow>) |
+| 158 | [US FY24 \[Z24‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90D%5D-Expenses>) |
+| 159 | [US FY24 \[Z24‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90E%5D-Reconcile-2way>) |
+| 160 | [US FY24 \[Z24‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90F%5D-Reconcile-4way>) |
+| 161 | [US FY24 \[Z24‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90G%5D-National-KPIs>) |
+| 162 | [US FY25 \[Z25‐0\] Acronyms](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%900%5D-Acronyms>) |
+| 163 | [US FY25 \[Z25‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%909%5D-Financial>) |
+| 164 | [US FY25 \[Z25‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90A%5D-Balance-Sheet>) |
+| 165 | [US FY25 \[Z25‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90B%5D-Income-Statement>) |
+| 166 | [US FY25 \[Z25‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90C%5D-Cash-Flow>) |
+| 167 | [US FY25 \[Z25‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90D%5D-Expenses>) |
+| 168 | [US FY25 \[Z25‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90E%5D-Reconcile-2way>) |
+| 169 | [US FY25 \[Z25‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90F%5D-Reconcile-4way>) |
+| 170 | [US FY25 \[Z25‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90G%5D-National-KPIs>) |
+| 171 | [US FY26 \[Z26‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%909%5D-Financial>) |
+| 172 | [US FY26 \[Z26‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90A%5D-Balance-Sheet>) |
+| 173 | [US FY26 \[Z26‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90B%5D-Income-Statement>) |
+| 174 | [US FY26 \[Z26‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90C%5D-Cash-Flow>) |
+| 175 | [US FY26 \[Z26‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90D%5D-Expenses>) |
+| 176 | [US FY26 \[Z26‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90E%5D-Reconcile-2way>) |
+| 177 | [US FY26 \[Z26‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90F%5D-Reconcile-4way>) |
+| 178 | [US FY26 \[Z26‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs>) |
+| 179 | [V ‐ Market Architecture](<https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture>) |
+| 180 | [Valuation Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market>) |
+| 181 | [Valuation Market Historical](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical>) |
+| 182 | [What is your brand?](<https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F>) |
+| 183 | [Who Wants What](<https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What>) |
+| 184 | [Women, Men, and Communication](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication>) |
+| 185 | [Women, Men, and Competition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition>) |
+| 186 | [Women, Men, and Competition 2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2>) |
+| 187 | [Women, Men, and Competition 3](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3>) |
+| 188 | [Women, Men, and Hierarchy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy>) |
+| 189 | [Women, Men, and Relationships](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships>) |
+| 190 | [World Cycle A: Definition](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition>) |
+| 191 | [World Cycle B: Metrics](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics>) |
+| 192 | [World Cycle C: Model PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI>) |
+| 193 | [World Cycle D: United States](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States>) |
+| 194 | [World Cycle E: Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries>) |
+| 195 | [Y ‐ Lords Prayer ‐ Aramaic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic>) |
+| 196 | [Y0 ‐ Angels and Archangels](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels>) |
+| 197 | [Y1 ‐ Language ‐ Tower of Babel](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel>) |
+| 198 | [Y2: Lifespans: 900  to 120 Years](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years>) |
+| 199 | [Y3: God Within, God Beyond](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond>) |
+| 200 | [Yield Curve Analysis: USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA>) |
+| 201 | [Your Mission in Life](<https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life>) |
+| 202 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
+
 <!--
-Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:\
-[https\\\\://github.com/RobertArtigas/RobertArtigas/wiki/]\\\\(https\\\\://github.com/RobertArtigas/RobertArtigas/wiki/)\
-Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.\
-Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.\
-Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.\
-At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.\
+Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:
+[https://github.com/RobertArtigas/RobertArtigas/wiki/](https://github.com/RobertArtigas/RobertArtigas/wiki/)
+Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.
+Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.
+Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.
+At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.
 -->
 
 ##
