@@ -70,6 +70,23 @@ When a trustee buys an asset from an unrelated seller using existing trust funds
 
 **Mortgaged property.** Before deeding an existing home to the trustee, check the mortgage and obtain the lender’s position as needed. The federal due-on-sale exception for qualifying transfers into an inter vivos trust applies to covered residential loans and has specific conditions, including that the borrower remains a beneficiary and the transfer does not change occupancy rights. A transfer meant to cut off settlor benefits may fall outside it. For a new financed purchase, confirm who can borrow, how title must vest, and what the lender and insurer require before signing a purchase contract. [12 U.S.C. §1701j-3][mortgage] · [Treasury regulation on the home-sale exclusion][home] · [IRS Publication 551, basis][basis] · [IRS Publication 590-B, retirement beneficiaries][ira] · [IRS Schedule D instructions for trusts][cap]
 
+### Worked example. Living in a trust-owned home
+
+**You may be able to live there and keep the home outside your federal gross estate if you occupy it under a genuine market-rate lease and did not retain occupancy as a benefit of the transfer.** Section 2036 looks at whether you retained possession or enjoyment when you transferred the property, including through an express or implied understanding. A deed to the trust and a lease on paper alone are insufficient to establish the result. [IRC §2036][2036] · [Treasury regulation on retained enjoyment][reg2036] · [*Estate of Maxwell v. Commissioner*][maxwell]
+
+Suppose you own a debt-free home worth $400,000 and deed it to the trustee. Comparable rentals support **$2,500 per month**. Assume the home is worth **$650,000 at your death** and date-of-death valuation applies. Compare the two arrangements below.
+
+| Arrangement | What happens in practice | Potential federal estate result |
+| --- | --- | --- |
+| **Genuine fair-market lease** | The trustee obtains an independent rent opinion, approves a written one-year lease on terms a third-party tenant could receive, and keeps authority to enforce the lease or decline renewal. You pay **$2,500 each month from personal funds**, or **$30,000 per full year**, into the trust account. There is no promised lifetime occupancy, discount, reimbursement, or side agreement. | If those facts establish a genuine tenancy with no retained enjoyment or other inclusion trigger, **$0 of the home’s value** is added to your federal gross estate in this example. The lease and actual payments support that conclusion. |
+| **Rent-free use under a lifetime understanding** | When you transfer the home, the trustee agrees, even informally, that you can live there free for life. You remain there until death. You pay utilities and routine upkeep, but you never pay the trustee the **$30,000 annual market rent**. | Assuming the facts establish retained lifetime enjoyment of the whole home under §2036, **$650,000** is added to your federal gross estate. That is the included property value, and the estate’s actual tax depends on its full circumstances. |
+
+The courts look at who actually receives the economic benefit. In *Estate of Maxwell*, the court found retained enjoyment in a home transaction where rent was effectively offset by payments back to the transferor. The court distinguished *Estate of Barlow*, where the occupants of transferred farm property paid fair and customary rent with no comparable offset. The existence of a lease did not decide either result by itself. [*Estate of Maxwell v. Commissioner*, discussing *Barlow*][maxwell] · [IRS Form 706 instructions][706]
+
+If you plan to rent from your trust, document comparable rent and lease terms **before the transfer**, keep the trustee’s approval and bank records, and review rent at renewal. Have counsel evaluate any credits for taxes, repairs, or improvements, and any distribution that effectively pays your rent back to you. If the trustee grants rent-free use later, the key estate question is whether that permission implements an understanding that existed when you transferred the property. If the trust buys the home directly from an unrelated seller, have counsel review who supplied the purchase funds and whether the funding and your occupancy were linked. [IRC §2036][2036] · [Treasury regulation on retained enjoyment][reg2036] · [*Estate of Maxwell v. Commissioner*][maxwell]
+
+The trustee should have the CPA confirm how to report rent, expenses, and any rent-free or below-market benefit. Personal rent is generally a nondeductible living expense. Review income-tax ownership and state homestead, insurance, property-tax, and lender requirements separately. If estate exclusion is a priority, ask your attorney to evaluate the funding and occupancy documents together before you sign. [IRS Form 1041 instructions][1041] · [IRC §262][262] · [Federal grantor-trust rules][income] · [12 U.S.C. §1701j-3][mortgage]
+
 ## 4. Avoid probate by confirming title and beneficiary designations
 
 1. **Create a probate map.** For each asset, record who owns it today, how it passes on death, who receives it, and what proves the transfer. Check personally held assets and property in other states.
@@ -165,15 +182,20 @@ Keep the signed instrument and amendments, deeds, gift and estate-tax filings, G
 [reg2036]: https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol16/pdf/CFR-2025-title26-vol16-sec20-2036-1.pdf
 [plr-estate]: https://www.irs.gov/pub/irs-wd/0944002.pdf
 [rp-no-rule]: https://www.irs.gov/irb/2026-01_IRB
+[maxwell]: https://law.justia.com/cases/federal/appellate-courts/F3/3/591/539529/
+[262]: https://uscode.house.gov/us/usc/t26/s262/
 
 <!--
 DOCUMENT RECORD
-Version: 1.0.0
+Version: 1.3.0
 Created: 2026-12-01 (America/Chicago)
 Last revised: 2026-12-01 (America/Chicago)
 Federal rules and sources checked: 2026-12-01
 Revision history:
 - 1.0.0 | 2026-12-01 | Initial U.S. guide covering trust design, funding, administration, probate, income tax, gift and estate tax, and multigenerational GST planning.
+- 1.1.0 | 2026-12-01 | Added a hypothetical settlor-beneficiary example with adverse-party consent, a Schedule K-1 illustration, and a separate estate-inclusion, gift, basis, creditor-access, and state-tax analysis.
+- 1.2.0 | 2026-12-01 | Added a two-outcome example showing when a discretionary settlor-beneficiary’s portfolio can stay outside the federal gross estate and when an understanding about lifetime support can cause inclusion. Added the basis comparison, estate-tax ruling limits, and source links.
+- 1.3.0 | 2026-12-01 | Added a two-outcome home example comparing genuine fair-market rent with a rent-free lifetime occupancy arrangement. Added lease documentation, estate-inclusion analysis, and case references.
 
 COMPLETE PROMPT TO RECREATE THIS GUIDE FROM SCRATCH
 
@@ -181,7 +203,15 @@ Create a standalone downloadable UTF-8 Markdown guide titled “A U.S. Guide to 
 
 Explain when to consider a non-grantor irrevocable trust and when a funded revocable trust or a beneficiary designation may accomplish the probate objective with less administration. Distinguish irrevocability, federal income-tax ownership under IRC §§671–679, completed gifts, and estate inclusion. Cover inventory, trustee selection and independence, succession, governing law and administration, drafting and execution, EIN and fiduciary notices, title and funding, valuation, basis, gift reporting, and documentation. Explain that signing a trust instrument or using a pour-over will does not itself avoid probate for individually held property.
 
+After the setup steps, add a hypothetical example in which a settlor contributes $500,000 in cash and remains eligible for discretionary distributions. Describe an independent trustee and a committee of genuinely adverse remainder beneficiaries who must unanimously consent to a payment to the settlor. Explain that the settlor has no unilateral or guaranteed access, that the trust must address income available to the settlor or spouse and committee vacancies, and that legal review must cover all the income-tax ownership rules in §§671–679. Define adversity under §672 and distinguish it from trustee independence. Use IRS Private Letter Ruling 201410004 as a fact-specific illustration and explain its nonprecedential status. Show how a qualifying $8,000 distribution from $20,000 of taxable interest could reach the settlor on Schedule K-1.
+
+Analyze estate inclusion independently. Explain how a retained use or income right, an understanding about distributions, creditor reach under applicable state law, or a retained power to change enjoyment could matter under §§2036 and 2038. Cite Treasury Regulation §20.2036-1 on express or implied understandings and Revenue Ruling 2004-64 within its tax-reimbursement context. Explain the narrow, nonprecedential result in Private Letter Ruling 200944002, including the questions it expressly leaves open about other facts and grantor-trust status. Verify and identify the limitations in the current IRS no-rule procedure for incomplete-gift determinations for purported non-grantor trusts. Explain gift-completion and state income-tax differences, using California’s incomplete-gift non-grantor rules as one example and North Carolina’s creditor statute as a separate example.
+
+Add a two-outcome worked example using the same $500,000 funded trust. Assume a securities portfolio with a $500,000 adjusted basis and a $900,000 date-of-death value. Compare genuine trustee and adverse-party discretion, with no retained use or control, creditor reach, or other inclusion trigger, against a lifetime support understanding covering the whole portfolio that triggers full §2036 inclusion. For the first case, illustrate $0 added to the federal gross estate and approximately $400,000 in gain on a $900,000 sale if the basis carries over. For the second, illustrate $900,000 added to the federal gross estate and little or no gain on a sale at that value if the securities qualify for a same-value §1014 adjustment. Explain that estate inclusion is distinct from estate tax actually owed, that funds already distributed and still personally owned require separate review, and that partial retention can change the amount included. Compare the settlor-beneficiary arrangement with a trust that excludes the settlor. Avoid offering sample legal clauses or presenting either outcome as a guarantee.
+
 Give four worked examples using practical trustee actions, closing documents, and pre-transfer tax or legal checks. Use a $400,000 home purchased by the trustee for a permitted beneficiary, $150,000 of land leased to a farmer, a taxable brokerage transfer of $100,000 of shares with $30,000 basis and a subsequent $110,000 sale, and durable assets such as farm equipment, bullion, or collections. Cover lender consent or the precise federal due-on-sale exception, occupancy and retained enjoyment, §121 limits, title and insurance, out-of-state land income, retirement beneficiary rules, and physical custody of tangible assets. Provide a probate map and a repeatable post-closing title and beneficiary verification checklist.
+
+Add a home-occupancy comparison under the asset section. Use a donor’s $400,000 debt-free home transferred to the trustee, independent market rent of $2,500 monthly ($30,000 annually), and a $650,000 date-of-death value. Contrast an actual one-year market lease, enforced by an independent trustee with personal funds paying the rent and no retained lifetime arrangement, against rent-free occupancy under a prior lifetime understanding. Illustrate conditional federal gross-estate inclusion of $0 versus $650,000 and distinguish inclusion from the tax owed. Use IRC §2036, Treasury Regulation §20.2036-1, and the court’s discussion of actual payments and offsets in Estate of Maxwell and Estate of Barlow. Cover independent rent evidence, payment records, lease enforcement, costs and offsets, and why a trustee purchase from an unrelated seller still calls for review of the source of funds and any occupancy understanding. Address separate trust income-tax ownership, reporting, and state property and lender checks without promising exclusion.
 
 Explain lawful tax minimization by comparing estate tax savings against loss of a possible basis adjustment, comparing retaining income against authorized distributions carrying DNI, reviewing capital-gain treatment and §663(b), and considering state and federal fiduciary returns and the net investment income tax. Verify and date the annual gift exclusion, estate and gift basic exclusion, separate GST exemption, and top ordinary-income bracket threshold for trusts. Include one simplified DNI example using $40,000 interest, $30,000 gains excluded from DNI, and a $25,000 qualifying distribution. Address present-interest gifts, carryover basis, record retention, and why personal expenses do not become deductible.
 
@@ -189,7 +219,6 @@ Provide a multigenerational rule table covering continuing beneficiary shares, l
 
 End with one hidden HTML comment in the raw Markdown that records the version, creation and revision dates, date sources were checked, revision history, and this complete recreation prompt. Use actual dates and update any annual thresholds before publishing. Validate the Markdown structure and source links before delivery.
 -->
-
 
 ## 
 
