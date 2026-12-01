@@ -177,7 +177,15 @@ An army of sheep led by a lion can defeat an army of lions led by a sheep. <br/>
 
 ##
 
-Maybe the reward our work is not what we get, but what we become. <br/>
+Maybe the reward of our work is not what we get, but what we become. <br/>
 **_ Paulo Coelho** <br/>
+
+##
+
+
+Life isn't about finding yourself.
+Life is about creating yourself. <br/>
+**- George Bernard Shaw** <br/>
+
 
 ##
