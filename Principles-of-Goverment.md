@@ -234,3 +234,38 @@ Originality is the sum of your responses to your constraints. Originality, like 
 A less nuanced version: If you chase originality as a goal, you may get gimmicks. If you solve a real problem under real constraints, originality is often what emerges from the solution. <br/>
 
 ##
+
+Where your fear is, there your task is. <br/>
+**- Carl Jung** <br/>
+
+##
+
+The day a blind mind sees, the first thing he throws away
+is the stick that has helped him all his life. <br/>
+**- Unknown** <br/>
+
+##
+
+How long are you going to wait before you demand the best for yourself? <br/>
+**- Epictetus** <br/>
+
+##
+
+The man who loves walking will walk further
+than the man who loves the destination. <br/>
+**- Unknown** <br/>
+
+##
+
+People who say it cannot be done,
+should not interrupt those who are doing it. <br/>
+**- George Bernard Shaw** <br/>
+
+##
+
+Life isn't about finding yourself.
+Life is about creating yourself. <br/>
+**- George Bernard Shaw** <br/>
+
+
+##
