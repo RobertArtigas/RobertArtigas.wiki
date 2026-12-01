@@ -159,3 +159,25 @@ It’s easier to braid our legs like pretzels than to brave uncharted waters. Th
 and why we search within our comfort zone for what lies far beyond it.<br/>
 _-Jedvaita: The Way the World Unfolds_
 
+##
+
+Such wounds to the heart will probably never heal.
+But we cannot simply sit and stare at our wounds forever. <br/>
+**- Haruki Murakami** <br/>
+
+##
+
+The purpose of knowledge is action, not knowledge. <br/>
+**- Aristotle** <br/>
+
+##
+
+An army of sheep led by a lion can defeat an army of lions led by a sheep. <br/>
+**- Ghanaian Proverb** <br/>
+
+##
+
+Maybe the reward our work is not what we get, but what we become. <br/>
+**_ Paulo Coelho** <br/>
+
+##
