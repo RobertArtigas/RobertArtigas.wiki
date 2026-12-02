@@ -746,5 +746,7 @@ As you start to walk on the way, the way appears. <br/>
 
 [Dark Psychology](https://www.youtube.com/playlist?list=PLiA4NIoo8Dsbgma0CxAdB0i0r42PXW57o) <br/>
 [The Hidden Code](https://www.youtube.com/@thehiddencode29) <br/>
+[Heart Theory](https://www.youtube.com/@HeartTheory_YT)
+
 
 ##
