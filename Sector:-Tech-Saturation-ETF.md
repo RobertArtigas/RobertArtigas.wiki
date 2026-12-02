@@ -211,7 +211,6 @@ XLY | 116.93 | $0.24409 | 2026-09-23
 ##
 
 **About your Brain** <br/>
- <br/>
 1) Your brain has **deleted memories** of people you have met before without telling you. <br/>
 2) If someone is in your **dream** that you've never seen before, you **HAVE seen them**.
 Your brain cannot **create new faces**. <br/>
