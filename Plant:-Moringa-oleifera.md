@@ -554,7 +554,9 @@ The art of knowing is knowing what to ignore. <br/>
 
 ##
 
-Asorted Interesting Areas <br/>
-[Lost Methods Archive](https://www.youtube.com/@LostMethodsArchive)
+**Asorted Interesting Areas** <br/>
+[Lost Methods Archive](https://www.youtube.com/@LostMethodsArchive) <br/>
+
+
 
 ##
