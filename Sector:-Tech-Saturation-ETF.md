@@ -209,3 +209,16 @@ XLY | 116.93 | $0.24409 | 2026-09-23
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+**About your Brain** <br/>
+ <br/>
+1) Your brain has **deleted memories** of people you have met before without telling you. <br/>
+2) If someone is in your **dream** that you've never seen before, you **HAVE seen them**.
+Your brain cannot **create new faces**. <br/>
+3) The moment before you **fall asleep**, your brain shows you things that are not really there. <br/>
+4) You can be **awake** but your brain can still be **sleeping**. That's why **deja vu** happens. <br/>
+5) If you think of someone right before sleeping, there is a **70% chance** they are **thinking of you too**. <br/>
+6) Your brain will always **wake you up if** someone is staring at you while you sleep. <br/>
+7) The **voices** in your head when you read silently are **not your voice**. Your brain borrowed it. <br/>
+
+##
