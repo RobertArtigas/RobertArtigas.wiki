@@ -14,6 +14,7 @@ the underlying concepts related to that area of artificial intelligence.
 
 * [Grok Build - Grok](https://github.com/xai-org/grok-build)
 * [Google - Deepmind](https://github.com/google-deepmind)
+* [Ergo](https://github.com/ergoplatform)
 
 ##
 
