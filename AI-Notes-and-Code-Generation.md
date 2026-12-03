@@ -12,9 +12,9 @@ the underlying concepts related to that area of artificial intelligence.
 
 ## Interesting Builds
 
-* [Grok Build - Grok](https://github.com/xai-org/grok-build) [Grok Product Build](https://grok.com/product/build)
-* [Google - Deepmind](https://github.com/google-deepmind) [Google Deemind](https://deepmind.google/)
-* [Ergo](https://github.com/ergoplatform) [Amazon Ergo](https://aws.amazon.com/products/ergo/}
+* [Grok Build](https://github.com/xai-org/grok-build) [Grok Product Build](https://grok.com/product/build)
+* [Google DeepMind](https://github.com/google-deepmind) [Google DeepMind Home](https://deepmind.google/)
+* [Ergo](https://github.com/ergoplatform) [Amazon Ergo](https://aws.amazon.com/products/ergo/)
 
 ##
 
