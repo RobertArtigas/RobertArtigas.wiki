@@ -8,13 +8,13 @@ the underlying concepts related to that area of artificial intelligence.
 
 * [Code Generation](https://github.com/RobertArtigas/DCT2CLASS_Docs/wiki/%5BA%5D-Steps-of-Code-Generation)
 * [AI Notes and Articles](https://github.com/RobertArtigas/Installers/wiki)
-* [GitHub - Free AI Modules](https://github.com/RobertArtigas/RobertArtigas/wiki/GitHub:-Free-AI-models) <br/>
+* [GitHub—Free AI Modules](https://github.com/RobertArtigas/RobertArtigas/wiki/GitHub:-Free-AI-models) <br/>
 
 ## Interesting Builds
 
-* [Grok Build](https://github.com/xai-org/grok-build) [Grok Product Build](https://grok.com/product/build)
-* [Google DeepMind](https://github.com/google-deepmind) [Google DeepMind Home](https://deepmind.google/)
-* [Ergo](https://github.com/ergoplatform) [Amazon Ergo](https://aws.amazon.com/products/ergo/)
+* [Grok Build GitHub](https://github.com/xai-org/grok-build), [Grok Build Home](https://grok.com/product/build)
+* [Google DeepMind GitHub](https://github.com/google-deepmind), [Google DeepMind Home](https://deepmind.google/)
+* [Ergo GitHub](https://github.com/ergoplatform), [Amazon Ergo Home](https://aws.amazon.com/products/ergo/)
 
 ##
 
