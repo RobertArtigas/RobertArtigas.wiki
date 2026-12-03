@@ -12,7 +12,8 @@ the underlying concepts related to that area of artificial intelligence.
 
 ## Interesting Builds
 
-* [Grok Build—Grok](https://github.com/xai-org/grok-build)
+* [Grok Build - Grok](https://github.com/xai-org/grok-build)
+* [Google - Deepmind](https://github.com/google-deepmind)
 
 ##
 
