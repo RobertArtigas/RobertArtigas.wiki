@@ -202,3 +202,10 @@ All these fools, however, find other fools who applaud them. <br/>
 **- Erasmus** <br/>
 
 ##
+
+**Unusual and Unknown Subjects** <br/>
+[Quanta](https://www.youtube.com/@Quantaaaaa-v6e)
+
+
+
+##
