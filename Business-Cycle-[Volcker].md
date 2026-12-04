@@ -365,7 +365,9 @@ who seek to empower people rather than try to make them obsolete. <br/>
 ##
 
 Economy and Other Subjects <br/>
-[Impact Theory](https://www.youtube.com/@TomBilyeu)
-
+[Impact Theory](https://www.youtube.com/@TomBilyeu) <BR/>
+[The Economic Times](https://www.youtube.com/@TheEconomicTimes) <br/>
+[Capital Decode](https://www.youtube.com/@CapitalDecode45)
+ <br/>
 
 ##
