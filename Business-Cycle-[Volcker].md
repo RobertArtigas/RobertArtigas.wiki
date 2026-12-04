@@ -358,10 +358,14 @@ _"This or something better in harmony for everyone under grace in a perfect way.
 
 ##
 
-The most valuable business of coming decades will be built by entrepreneurs
+The most valuable business of the coming decades will be built by entrepreneurs
 who seek to empower people rather than try to make them obsolete. <br/>
-**Zero to one - Peter Thiel, Blake Masters** <br/>
+**Zero to One: Peter Thiel, Blake Masters** <br/>
 
 ##
+
+Economy and Other Subjects <br/>
+[Impact Theory](https://www.youtube.com/@TomBilyeu)
+
 
 ##
