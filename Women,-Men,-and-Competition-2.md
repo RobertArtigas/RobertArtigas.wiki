@@ -1032,3 +1032,9 @@ it means the sun is about to set. <br/>
 
 ##
 
+**Relationships and Competition** <br/>
+[Taylor The Fiend](https://www.youtube.com/@taylorthefiend973/featured) <br/>
+
+
+
+##
