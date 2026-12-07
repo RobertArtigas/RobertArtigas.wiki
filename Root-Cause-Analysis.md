@@ -121,5 +121,10 @@ The saddest aspect of life right now is that science gathers
 knowledge faster than society gathers wisdom. <br/>
 **- Isaac Asimov** <br/>
 
+##
+
+Building Wealth <br/>
+[Tom - Lazy Investor](https://www.youtube.com/@1MillionWithin5Years)
+
 
 ##
