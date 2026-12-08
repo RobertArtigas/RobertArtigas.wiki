@@ -937,3 +937,15 @@ Once you understand its pain, your hand will begin to weaken. <br/>
 **- Friedrich Nietzsche** <br/>
 
 ##
+
+**Assorted Perspectives** <br/>
+[Rebel Capitalist](https://www.youtube.com/@RebelCapitalistChannel) <br/>
+
+
+
+
+
+
+
+
+##
