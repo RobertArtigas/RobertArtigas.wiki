@@ -93,3 +93,18 @@ At the end of the raw Markdown, place a single hidden HTML comment containing th
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+**Some Understanding** <br/>
+
+Laziness Kills **Ambition**. <br/>
+Anger Kills **Wisdom**. <br/>
+Fear Kills **Dreams**. <br/>
+Ego Kills **Growth**. <br/>
+Jealousy Kills **Peace**. <br/>
+Doubt Kills **Confidence**. <br/>
+ <br/>
+Now read that right to **left**. <br/>
+
+##
+
+
