@@ -1,7 +1,7 @@
 # RobertArtigas Wiki — Document Index
 
 **Source** [RobertArtigas Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/)  
-**Capture date** December 7, 2026  
+**Capture date** December 8, 2026  
 **Total documents** 204
 
 | # | Document title |
@@ -155,10 +155,10 @@
 | 147 | [Technical Docs Checklist](<https://github.com/RobertArtigas/RobertArtigas/wiki/Technical-Docs-Checklist>) |
 | 148 | [The Overton Window](<https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window>) |
 | 149 | [Theory: Complex Systems Science](<https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science>) |
-| 150 | [TRUST: Generational Wealth Protection](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection>) |
-| 151 | [TRUST: Irrevocable vs Revocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Irrevocable-vs-Revocable>) |
-| 152 | [TRUST: Non‐Grantor Irrevocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Non%E2%80%90Grantor-Irrevocable>) |
-| 153 | [TRUST: Revocable Living](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Revocable-Living>) |
+| 150 | [TRUST AL: Irrevocable vs Revocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-vs-Revocable>) |
+| 151 | [TRUST AL: Non‐Grantor Irrevocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Non%E2%80%90Grantor-Irrevocable>) |
+| 152 | [TRUST AL: Revocable Living](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living>) |
+| 153 | [TRUST: Generational Wealth Protection](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection>) |
 | 154 | [UBO for Product \[Software\] Teams](<https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams>) |
 | 155 | [US FY24 \[Z24‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial>) |
 | 156 | [US FY24 \[Z24‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet>) |
@@ -212,12 +212,16 @@
 | 204 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
 
 <!--
-Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:\\\
-[https\\://github.com/RobertArtigas/RobertArtigas/wiki/]\\(https\://github.com/RobertArtigas/RobertArtigas/wiki/)\\\
-Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.\\\
-Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.\\\
-Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.\\\
-At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.\\\
+Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:
+[https\\://github.com/RobertArtigas/RobertArtigas/wiki/]\\(https\://github.com/RobertArtigas/RobertArtigas/wiki/)
+Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.
+
+Use the heading “RobertArtigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly two columns: “#” and “Document title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not include an Entry location column or display the raw document URLs. Escape Markdown characters in titles as needed and preserve URL encoding.
+
+Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.
+
+At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.
+
 -->
 
 ##
