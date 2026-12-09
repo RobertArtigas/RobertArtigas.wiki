@@ -270,3 +270,21 @@ End with one hidden HTML comment in the raw Markdown that records the version, c
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+The best time to plant a tree was 20 years ago.
+The second best time is now. <br/>
+**- Chinese proverb** <br/>
+
+##
+
+A goal without a plan is just a wish. <br/>
+**- Antoine de Saint-Exupery** <br/>
+
+
+##
+
+Plans are nothing; planning is everything. <br/>
+**- Dwigth D. Eisenhower** <br/>
+
+
+##
