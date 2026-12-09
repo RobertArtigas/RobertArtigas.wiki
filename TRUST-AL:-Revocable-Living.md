@@ -159,3 +159,18 @@ End with one hidden HTML comment containing the version, creation and revision d
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+Someone's sitting in the shade today because someone planted a tree a long time ago. <br/>
+**- Warren Buffett** <br/>
+
+##
+
+Planning is bringing the future inot the present so that you can do something about in now. <br/>
+**- Alan Lakein** <br/>
+
+##
+
+The only thing that you absolutely have to know is the location of the library. <br/>
+**- Albert Einstein** <br/>
+
+##
