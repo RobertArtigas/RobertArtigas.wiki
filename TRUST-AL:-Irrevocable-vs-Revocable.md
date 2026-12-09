@@ -94,6 +94,23 @@ At the end of the raw Markdown, place a single hidden HTML comment containing th
 
 ##
 
+Surplus wealth is a sacred trust which its possessor is bound to administer
+in his lieftime for the good of the community. <br/>
+**- Andrew Carnegie** <br/>
+
+##
+
+The only difference between death and taxes is that 
+death doesn't get worse every time Congress meets. <br/>
+**- Will Rogers** <br/>
+
+##
+
+We make a living by what we get, but we make a life by what we give. <br/>
+**- Winston Churchill** <br/>
+
+##
+
 **Some Understanding** <br/>
 
 Laziness Kills **Ambition**. <br/>
