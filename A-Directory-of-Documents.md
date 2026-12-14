@@ -2,7 +2,7 @@
 
 **Source** [RobertArtigas Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/)  
 **Capture date** December 14, 2026  
-**Total documents** 207
+**Total documents** 208
 
 | # | Document title |
 | ---: | --- |
@@ -158,61 +158,62 @@
 | 150 | [Theory: Complex Systems Science](<https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science>) |
 | 151 | [TRUST AL: Irrevocable vs Revocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-vs-Revocable>) |
 | 152 | [TRUST AL: Lawyers & Firms](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Firms>) |
-| 153 | [TRUST AL: Non‐Grantor Irrevocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Non%E2%80%90Grantor-Irrevocable>) |
-| 154 | [TRUST AL: Revocable Living](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living>) |
-| 155 | [TRUST: Generational Rockefeller](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Rockefeller>) |
-| 156 | [TRUST: Generational Wealth Protection](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection>) |
-| 157 | [UBO for Product \[Software\] Teams](<https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams>) |
-| 158 | [US FY24 \[Z24‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial>) |
-| 159 | [US FY24 \[Z24‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet>) |
-| 160 | [US FY24 \[Z24‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90B%5D-Income-Statement>) |
-| 161 | [US FY24 \[Z24‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90C%5D-Cash-Flow>) |
-| 162 | [US FY24 \[Z24‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90D%5D-Expenses>) |
-| 163 | [US FY24 \[Z24‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90E%5D-Reconcile-2way>) |
-| 164 | [US FY24 \[Z24‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90F%5D-Reconcile-4way>) |
-| 165 | [US FY24 \[Z24‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90G%5D-National-KPIs>) |
-| 166 | [US FY25 \[Z25‐0\] Acronyms](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%900%5D-Acronyms>) |
-| 167 | [US FY25 \[Z25‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%909%5D-Financial>) |
-| 168 | [US FY25 \[Z25‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90A%5D-Balance-Sheet>) |
-| 169 | [US FY25 \[Z25‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90B%5D-Income-Statement>) |
-| 170 | [US FY25 \[Z25‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90C%5D-Cash-Flow>) |
-| 171 | [US FY25 \[Z25‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90D%5D-Expenses>) |
-| 172 | [US FY25 \[Z25‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90E%5D-Reconcile-2way>) |
-| 173 | [US FY25 \[Z25‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90F%5D-Reconcile-4way>) |
-| 174 | [US FY25 \[Z25‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90G%5D-National-KPIs>) |
-| 175 | [US FY26 \[Z26‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%909%5D-Financial>) |
-| 176 | [US FY26 \[Z26‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90A%5D-Balance-Sheet>) |
-| 177 | [US FY26 \[Z26‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90B%5D-Income-Statement>) |
-| 178 | [US FY26 \[Z26‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90C%5D-Cash-Flow>) |
-| 179 | [US FY26 \[Z26‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90D%5D-Expenses>) |
-| 180 | [US FY26 \[Z26‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90E%5D-Reconcile-2way>) |
-| 181 | [US FY26 \[Z26‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90F%5D-Reconcile-4way>) |
-| 182 | [US FY26 \[Z26‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs>) |
-| 183 | [V ‐ Market Architecture](<https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture>) |
-| 184 | [V0 ‐ Market Emotions](<https://github.com/RobertArtigas/RobertArtigas/wiki/V0-%E2%80%90-Market-Emotions>) |
-| 185 | [Valuation Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market>) |
-| 186 | [Valuation Market Historical](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical>) |
-| 187 | [What is your brand?](<https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F>) |
-| 188 | [Who Wants What](<https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What>) |
-| 189 | [Women, Men, and Communication](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication>) |
-| 190 | [Women, Men, and Competition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition>) |
-| 191 | [Women, Men, and Competition 2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2>) |
-| 192 | [Women, Men, and Competition 3](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3>) |
-| 193 | [Women, Men, and Hierarchy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy>) |
-| 194 | [Women, Men, and Relationships](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships>) |
-| 195 | [World Cycle A: Definition](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition>) |
-| 196 | [World Cycle B: Metrics](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics>) |
-| 197 | [World Cycle C: Model PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI>) |
-| 198 | [World Cycle D: United States](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States>) |
-| 199 | [World Cycle E: Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries>) |
-| 200 | [Y ‐ Lords Prayer ‐ Aramaic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic>) |
-| 201 | [Y0 ‐ Angels and Archangels](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels>) |
-| 202 | [Y1 ‐ Language ‐ Tower of Babel](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel>) |
-| 203 | [Y2: Lifespans: 900  to 120 Years](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years>) |
-| 204 | [Y3: God Within, God Beyond](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond>) |
-| 205 | [Yield Curve Analysis: USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA>) |
-| 206 | [Your Mission in Life](<https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life>) |
-| 207 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
+| 153 | [TRUST AL: Lawyers & Forms](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Forms>) |
+| 154 | [TRUST AL: Non‐Grantor Irrevocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Non%E2%80%90Grantor-Irrevocable>) |
+| 155 | [TRUST AL: Revocable Living](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living>) |
+| 156 | [TRUST: Generational Rockefeller](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Rockefeller>) |
+| 157 | [TRUST: Generational Wealth Protection](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection>) |
+| 158 | [UBO for Product \[Software\] Teams](<https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams>) |
+| 159 | [US FY24 \[Z24‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial>) |
+| 160 | [US FY24 \[Z24‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet>) |
+| 161 | [US FY24 \[Z24‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90B%5D-Income-Statement>) |
+| 162 | [US FY24 \[Z24‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90C%5D-Cash-Flow>) |
+| 163 | [US FY24 \[Z24‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90D%5D-Expenses>) |
+| 164 | [US FY24 \[Z24‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90E%5D-Reconcile-2way>) |
+| 165 | [US FY24 \[Z24‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90F%5D-Reconcile-4way>) |
+| 166 | [US FY24 \[Z24‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90G%5D-National-KPIs>) |
+| 167 | [US FY25 \[Z25‐0\] Acronyms](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%900%5D-Acronyms>) |
+| 168 | [US FY25 \[Z25‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%909%5D-Financial>) |
+| 169 | [US FY25 \[Z25‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90A%5D-Balance-Sheet>) |
+| 170 | [US FY25 \[Z25‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90B%5D-Income-Statement>) |
+| 171 | [US FY25 \[Z25‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90C%5D-Cash-Flow>) |
+| 172 | [US FY25 \[Z25‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90D%5D-Expenses>) |
+| 173 | [US FY25 \[Z25‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90E%5D-Reconcile-2way>) |
+| 174 | [US FY25 \[Z25‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90F%5D-Reconcile-4way>) |
+| 175 | [US FY25 \[Z25‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90G%5D-National-KPIs>) |
+| 176 | [US FY26 \[Z26‐9\] Financial](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%909%5D-Financial>) |
+| 177 | [US FY26 \[Z26‐A\] Balance Sheet](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90A%5D-Balance-Sheet>) |
+| 178 | [US FY26 \[Z26‐B\] Income Statement](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90B%5D-Income-Statement>) |
+| 179 | [US FY26 \[Z26‐C\] Cash Flow](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90C%5D-Cash-Flow>) |
+| 180 | [US FY26 \[Z26‐D\] Expenses](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90D%5D-Expenses>) |
+| 181 | [US FY26 \[Z26‐E\] Reconcile 2way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90E%5D-Reconcile-2way>) |
+| 182 | [US FY26 \[Z26‐F\] Reconcile 4way](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90F%5D-Reconcile-4way>) |
+| 183 | [US FY26 \[Z26‐G\] National KPIs](<https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs>) |
+| 184 | [V ‐ Market Architecture](<https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture>) |
+| 185 | [V0 ‐ Market Emotions](<https://github.com/RobertArtigas/RobertArtigas/wiki/V0-%E2%80%90-Market-Emotions>) |
+| 186 | [Valuation Market](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market>) |
+| 187 | [Valuation Market Historical](<https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical>) |
+| 188 | [What is your brand?](<https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F>) |
+| 189 | [Who Wants What](<https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What>) |
+| 190 | [Women, Men, and Communication](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication>) |
+| 191 | [Women, Men, and Competition](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition>) |
+| 192 | [Women, Men, and Competition 2](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2>) |
+| 193 | [Women, Men, and Competition 3](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3>) |
+| 194 | [Women, Men, and Hierarchy](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy>) |
+| 195 | [Women, Men, and Relationships](<https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships>) |
+| 196 | [World Cycle A: Definition](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition>) |
+| 197 | [World Cycle B: Metrics](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics>) |
+| 198 | [World Cycle C: Model PEM‐CPI](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI>) |
+| 199 | [World Cycle D: United States](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States>) |
+| 200 | [World Cycle E: Countries](<https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries>) |
+| 201 | [Y ‐ Lords Prayer ‐ Aramaic](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic>) |
+| 202 | [Y0 ‐ Angels and Archangels](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels>) |
+| 203 | [Y1 ‐ Language ‐ Tower of Babel](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel>) |
+| 204 | [Y2: Lifespans: 900  to 120 Years](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years>) |
+| 205 | [Y3: God Within, God Beyond](<https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond>) |
+| 206 | [Yield Curve Analysis: USA](<https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA>) |
+| 207 | [Your Mission in Life](<https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life>) |
+| 208 | [zRole: Business Analyst](<https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst>) |
 
 <!--
 Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:
