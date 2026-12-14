@@ -156,9 +156,9 @@
 | 148 | [Technical Docs Checklist](<https://github.com/RobertArtigas/RobertArtigas/wiki/Technical-Docs-Checklist>) |
 | 149 | [The Overton Window](<https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window>) |
 | 150 | [Theory: Complex Systems Science](<https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science>) |
-| 151 | [TRUST AL: Irrevocable vs Revocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-vs-Revocable>) |
-| 152 | [TRUST AL: Lawyers & Firms](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Firms>) |
-| 153 | [TRUST AL: Lawyers & Forms](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Forms>) |
+| 151 | [TRUST AL: Automation & Forms](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Automation-&-Forms>) |
+| 152 | [TRUST AL: Irrevocable vs Revocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-vs-Revocable>) |
+| 153 | [TRUST AL: Lawyers & Firms](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Firms>) |
 | 154 | [TRUST AL: Non‐Grantor Irrevocable](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Non%E2%80%90Grantor-Irrevocable>) |
 | 155 | [TRUST AL: Revocable Living](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living>) |
 | 156 | [TRUST: Generational Rockefeller](<https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Rockefeller>) |
