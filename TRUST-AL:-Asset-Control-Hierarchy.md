@@ -1,6 +1,6 @@
 # Who Gets the Asset? Alabama’s Order of Control at Death
 
-**Version 1.2 · December 14, 2026 · Alabama law with federal retirement-plan rules**
+**Version 1.3 · December 14, 2026 · Alabama law with federal retirement-plan rules**
 
 ## Your bank account example
 
@@ -95,6 +95,41 @@ The personal representative incurs **$5,000 in administration expenses** and ver
 
 **If Taylor had no surviving TOD substitute.** If Riley had not been named on the brokerage account and no other beneficiary or substitute took under the registration, the $140,000 brokerage account would pass to the estate under Alabama’s securities TOD law. With the same values and obligations, the gross probate pool would then be **$190,000**. It would cover the **$60,000** due without a POD recovery, leaving **$130,000** to pour into the trust. Morgan would administer **$410,000** for Jordan including the house. Riley would keep the **$25,000** allowance payment in this variation and receive no brokerage payout. [Alabama Code §§ 8-6-146 and 8-6-149, failed designations and substitutes](https://asc.alabama.gov/for-industry/statutes/alabama-securities-act-title-8-chapter-6-article-6/)
 
+### If Riley files for the elective share
+
+Replace the elective-share waiver in the preceding variation with a **timely, valid election**. Riley and Hannah were already married when Hannah signed the will. Assume Riley owns **$100,000 of separate property** that counts under Alabama law, has no other relevant separate interests except the brokerage where noted, and takes none of Hannah’s probate assets under the will. Keep Hannah’s seven assets, the $25,000 approved allowances, the $30,000 in allowed creditor claims, and the $5,000 in administration expenses. No valuation dispute, additional claim, or court-ordered inclusion of a separate nonprobate asset is assumed.
+
+**Alabama’s calculation.** Determine the net estate for this purpose after allowable deductions, including the statutory allowances and allowed claims. Compare **net estate minus the surviving spouse’s statutory separate estate** with **one-third of the net estate**. The lesser figure controls, with no positive award when the result is zero or negative. The separate estate includes qualifying property Riley already owns and qualifying interests acquired by surviving Hannah. If any property included in the estate already passes to Riley or would have passed but was renounced, apply the statutory credit under § 43-8-75 before ordering the remaining payment. The **$25,000 in allowances** is a separate payment and is already deducted in calculating the net estate below. [Alabama Code §§ 43-8-70](https://law.justia.com/codes/alabama/title-43/chapter-8/article-4/section-43-8-70/), [43-8-74](https://law.justia.com/codes/alabama/title-43/chapter-8/article-4/section-43-8-74/), and [43-8-75](https://law.justia.com/codes/alabama/title-43/chapter-8/article-4/section-43-8-75/) · [Brakefield v. Hocutt](https://law.justia.com/cases/alabama/supreme-court/2000/1982009-1.html) · [Reynolds v. Reynolds](https://law.justia.com/cases/alabama/court-of-appeals-civil/2002/2000622-0.html)
+
+| Calculation | A. Riley is the surviving contingent TOD beneficiary | B. No TOD beneficiary or substitute survives |
+| --- | ---: | ---: |
+| Gross probate assets | $50,000 | $190,000 |
+| POD amount recovered solely to fund obligations | $10,000 | $0 |
+| Total probate funds available in this worked example | $60,000 | $190,000 |
+| Less allowances, allowed claims and expenses | ($60,000) | ($60,000) |
+| Net estate available in the example | **$0** | **$130,000** |
+| Riley’s statutory separate estate | **$240,000** ($100,000 owned separately + $140,000 TOD) | **$100,000** |
+| Net estate less separate estate | −$240,000 | $30,000 |
+| One-third of the net estate | $0 | $43,333.33 |
+| Elective share payable after any applicable credit | **$0** | **$30,000** |
+| Net cash or proceeds available to pour into the trust | **$0** | **$100,000** |
+
+In **A**, the $10,000 POD repayment covers the shortfall for existing obligations and creates no residue for the election. Riley’s brokerage payout is part of Riley’s separate estate for the illustrative statutory calculation, outside Hannah’s probate pool. In **B**, the brokerage falls into Hannah’s estate and Riley receives no TOD payout. Riley takes no other included estate property that would be credited against the $30,000 share, so the representative pays it from the net probate assets before pouring the balance into the trust. Riley’s own $100,000 enters only the elective-share calculation and is excluded from Hannah’s $790,000 reconciliation. The example values the brokerage at $140,000 through administration and assumes no separate transaction or tax adjustment. [Alabama securities TOD fallback, § 8-6-146](https://asc.alabama.gov/for-industry/statutes/alabama-securities-act-title-8-chapter-6-article-6/) · [Alabama Code § 5-24-15, POD recovery](https://law.justia.com/codes/alabama/title-5/chapter-24/article-2/section-5-24-15/)
+
+| Same asset | A. Riley inherits the brokerage directly | B. Brokerage passes into probate |
+| --- | --- | --- |
+| **House — $280,000** | Morgan continues to hold the house in trust for Jordan. | Morgan continues to hold the house in trust for Jordan. The election is paid from probate assets. |
+| **Checking — $60,000** | Jordan receives the POD and retains **$50,000** after the **$10,000** repayment. | Jordan retains **$60,000**. The probate pool covers the obligations without recovering POD funds. |
+| **Brokerage — $140,000** | Riley receives **$140,000** directly as the contingent TOD beneficiary. | The personal representative administers **$140,000** as part of the probate pool. That pool funds the obligations, Riley’s **$30,000** elective share, and the **$100,000** pour-over. |
+| **Life insurance — $150,000** | Jordan receives **$150,000** under the policy. | Jordan receives **$150,000** under the policy. |
+| **Traditional IRA — $110,000** | Casey receives the IRA, valued at **$110,000** before distribution taxes. | Casey receives the IRA, valued at **$110,000** before distribution taxes. |
+| **Savings — $30,000** | The representative uses it in the probate pool. The pour-over is **$0**. | The representative combines it with the brokerage and car proceeds in the probate pool. |
+| **Car — $20,000** | Taylor’s gift lapses. The representative sells the car and applies **$20,000** to the probate pool. | Taylor’s gift lapses. The representative sells the car and adds **$20,000** to the probate pool. |
+
+**Final reconciliation.** In **A**, Riley receives **$165,000** from Hannah ($140,000 TOD and $25,000 in allowances), Jordan receives **$200,000 outright**, Morgan holds **$280,000 in trust for Jordan**, and Casey receives the **$110,000 IRA**. In **B**, Riley receives **$55,000** ($25,000 in allowances and $30,000 elective share), Jordan receives **$210,000 outright**, Morgan administers **$380,000 for Jordan** ($280,000 house and $100,000 pour-over), and Casey receives the **$110,000 IRA**. In both scenarios, creditors receive **$30,000**, expenses are **$5,000**, and all uses add to **$790,000**.
+
+**Filing in Alabama.** Section 43-8-73 generally requires filing the petition with the court and mailing or delivering it to the personal representative, if any, within six months after death or six months after the will is admitted to probate, whichever period ends later. The statute allows an extension for cause shown before the deadline and requires notice to interested people whose interests would be adversely affected. [Alabama Code § 43-8-73](https://law.justia.com/codes/alabama/title-43/chapter-8/article-4/section-43-8-73/)
+
 ## Probate avoidance, control, and creditor protection
 
 - **A beneficiary designation can avoid probate for an asset and still leave legal claims.** Alabama has a specific mechanism for POD and survivorship deposit recipients when other estate assets are insufficient. The Alabama securities TOD statute also preserves creditor rights under other laws. [Bank claims and allowances](https://law.justia.com/codes/alabama/title-5/chapter-24/article-2/section-5-24-15/) · [Securities TOD, § 8-6-148](https://asc.alabama.gov/for-industry/statutes/alabama-securities-act-title-8-chapter-6-article-6/)
@@ -118,6 +153,8 @@ v1.1 | Updated 2026-12-14 | Sources checked 2026-12-14 | Added a reconciled seve
 
 v1.2 | Updated 2026-12-14 | Legal sources checked 2026-12-14 | Extended the worked estate with a surviving spouse, allowed claims, a predeceased TOD beneficiary and a reconciliation of estate payments.
 
+v1.3 | Updated 2026-12-14 | Legal sources checked 2026-12-14 | Calculated Riley’s elective share with and without a surviving TOD beneficiary and reconciled the resulting asset distributions.
+
 Recreation prompt
 Create a new downloadable Markdown guide that explains which asset-transfer document controls at death. Use Alabama as the state reference and verify current official law, with federal plan rules where applicable. Answer the concrete example first: a will names one person for a bank account and the bank has an effective POD naming someone else. Explain the recipient, what must be true for the designation to control, and the creditor and allowance limits.
 
@@ -128,8 +165,9 @@ Use primary Alabama and federal sources near each claim. Check the current statu
 For v1.1 and later, retain a single fictional Alabama estate with a will, a funded revocable trust, bank POD, brokerage TOD, insurance and IRA beneficiary forms, and probate property that actually passes under the will. Show each asset’s value, competing instructions, controlling record, recipient and the person who administers it. Include a specific gift and a pour-over of the residue after stated expenses. State who survives and any assumptions about valid execution, ownership, designations, expenses and claims. Reconcile direct transfers, assets already held in trust, gross probate assets, expenses, net probate distributions, and the final amounts by recipient. Distinguish trust assets held for a beneficiary from assets that person owns outright. Cite the Alabama and federal authorities that drive the example.
 
 For v1.2 and later, extend the same seven-asset baseline with a surviving spouse, timely allowed creditor claims and a beneficiary who predeceases the owner. Identify whether an elective share is exercised or waived and distinguish it from allowances. Specify the contract’s contingent beneficiary and the will’s alternate gift or anti-lapse analysis. Show the result for each asset, the gross probate pool, any recoveries from nonprobate transfers, the expenses and obligations paid, the net pour-over and amounts ultimately retained. State assumptions behind any negotiated or court-approved recovery and avoid implying that there is a universal priority between a POD recipient and a revocable trust. Include a no-surviving-TOD-beneficiary sensitivity and verify the reconciliations without counting recoveries twice.
--->
 
+For v1.3 and later, replace the example’s elective-share waiver with a timely election. Compare the original surviving contingent TOD scenario with the fallback in which no TOD beneficiary survives. Verify §§ 43-8-70, 43-8-73, 43-8-74 and 43-8-75 and Alabama decisions on deduction of allowed claims and allowances. Show the gross probate pool, any limited POD recovery, allowed deductions, net estate, spouse’s statutory separate estate, both statutory comparison amounts, credits if applicable, elective share paid and revised pour-over. State assumptions about which transfers are included and keep the spouse’s own property outside the decedent’s reconciliation. Show both scenarios for every asset and reconcile both to the original total.
+-->
 
 ## 
 
