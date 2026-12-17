@@ -404,5 +404,6 @@ today was what you prayed for years ago. <br/>
 [Darksky IX](https://www.youtube.com/@DarkskyIX) <br/>
 [Jack Neel](https://www.youtube.com/@jackneelpodcast) <br/>
 [**How Men Quietly DESTROYED Feminism**](https://www.youtube.com/watch?v=q-E27qkGJ6A)
+[The Modern Man's Equation](https://www.youtube.com/@themordernmansequation)
 
 ##
