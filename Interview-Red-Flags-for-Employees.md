@@ -1,3 +1,5 @@
+# Interview Red Flags for Employees
+
 When companies create a job posting, they hope to attract the best talent. However, sometimes it backfires. For example, if a job listing uses misleading language or overly lengthy descriptions, it could end up repelling highly qualified candidates. As a result, jobseekers across the country shared their current standards for evaluating an open position and what constitutes a potential warning sign.
 
 Let’s look at what most applicants considered to be some top job posting red flags and how they impact the application process.
