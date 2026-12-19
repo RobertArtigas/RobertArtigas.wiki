@@ -1,5 +1,5 @@
 
-# Disorder and Frequency Table
+# Rife Frequencies: Disorder and Frequency Table
 
 Transcribed from the supplied text in its original order. The table contains **457 entries**, with **288 ICD-10-CM matches** and **169 entries without a code**. A dash in the frequency column indicates that the source supplied no frequency. Units appear where the source specifies them. The **Date** column gives December 8, 2003, the date printed on the experimental frequency compilation. The site gives a single date for the list as a whole. Each **Source** link uses a browser text fragment to jump to and highlight its disorder in the RoyalRife.com list, which matches all 457 entries in the supplied text. Browsers and Markdown viewers that ignore text fragments open the list at the top. The page credits Richard Loyd and describes the list as a compilation from several sources. [RoyalRife.com, List of Research Frequencies for use with Royal Rife Equipment](https://www.royalrife.com/freq.html)
 
