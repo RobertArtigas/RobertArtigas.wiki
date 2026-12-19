@@ -1,4 +1,4 @@
-<!-- # SOLID Mapped to DDD and Event-Driven Architectures -->
+# SOLID Mapped to DDD and Event-Driven Architectures
 ## Applying SOLID at Service and Boundary Level
 
 This document maps **SOLID** to two common modern approaches:
