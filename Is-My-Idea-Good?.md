@@ -1,4 +1,4 @@
-# Is My Idea Good? Everyone wants an Opinion
+# Is My Idea Good? Everyone has an Opinion
 
 Is **your idea** good? 
 
