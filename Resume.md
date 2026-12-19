@@ -1,4 +1,4 @@
-# Roberto Artigas y Soler Resume
+# Roberto Artigas y Soler
 
 | Roberto Artigas | | Birmingham, AL |
 |:-----|:-----:|-----:|
