@@ -1,4 +1,4 @@
-# EMITEE
+# EMITEE (Everything is More Important)
 
 Everything Is More Important Than Everything Else (**EMITEE**) is better known in popular conversation as "multitasking," and there is plenty of evidence in both psychological and neuroscientific journals that categorically state that "human brains don't work that way."
 
