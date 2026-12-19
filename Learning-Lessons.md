@@ -1,4 +1,4 @@
-<!-- ## Learning Lessons -->
+## Learning Lessons 
 
 The following principles reflect practical guidance for sustained professional growth, sound judgment, and long-term effectiveness.
 
