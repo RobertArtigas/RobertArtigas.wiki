@@ -1,3 +1,5 @@
+# Interview Red Flags for Employers
+
 Can you fully understand your candidate’s work style, attitude and personality (essentially, all the things that matter in an employee) from just a few documents, phone calls and meetings?
 
 Not likely.
