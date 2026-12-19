@@ -1,13 +1,11 @@
 # Robert Artigas Wiki — Document Index
 
-[Robert&nbsp;Artigas&nbsp;on&nbsp;GitHub&nbsp;·&nbsp;Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 19, 2026 · **209 documents**
-
-Links follow the expanded Pages sidebar. Titles use the first hash-mark heading in the source, including commented headings. “**Not available**” indicates a missing or empty first heading.
+[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 19, 2026 · **209 documents**
 
 | # | Document link | Document Title |
 | ---: | --- | --- |
 | 1 | [Home](https://github.com/RobertArtigas/RobertArtigas/wiki) | Roberto Artigas y Soler |
-| 2 | [A&nbsp;Directory&nbsp;of&nbsp;Documents](https://github.com/RobertArtigas/RobertArtigas/wiki/A-Directory-of-Documents) | RobertArtigas Wiki — Document Index |
+| 2 | [A&nbsp;Directory&nbsp;of&nbsp;Documents](https://github.com/RobertArtigas/RobertArtigas/wiki/A-Directory-of-Documents) | Robert Artigas Wiki — Document Index |
 | 3 | [AI&nbsp;Notes&nbsp;and&nbsp;Code&nbsp;Generation](https://github.com/RobertArtigas/RobertArtigas/wiki/AI-Notes-and-Code-Generation) | A.I. Notes and Code Generation |
 | 4 | [Alabama&nbsp;Homestead&nbsp;Exemption](https://github.com/RobertArtigas/RobertArtigas/wiki/Alabama-Homestead-Exemption) | Alabama Property Tax Rules for Seniors and Retired Homeowners |
 | 5 | [An&nbsp;Idea&nbsp;Becomes&nbsp;Alive](https://github.com/RobertArtigas/RobertArtigas/wiki/An-Idea-Becomes-Alive) | An Idea Becomes Alive |
@@ -24,9 +22,9 @@ Links follow the expanded Pages sidebar. Titles use the first hash-mark heading 
 | 16 | [Destroy&nbsp;Resistance](https://github.com/RobertArtigas/RobertArtigas/wiki/Destroy-Resistance) | Destroy Your Resistance |
 | 17 | [Destroy&nbsp;Resistance&nbsp;&#8288;‐&#8288;&nbsp;Software](https://github.com/RobertArtigas/RobertArtigas/wiki/Destroy-Resistance-%E2%80%90-Software) | Destroy Your Resistance in Software Development |
 | 18 | [Engineering&nbsp;Software](https://github.com/RobertArtigas/RobertArtigas/wiki/Engineering-Software) | The most important aspects of engineering software |
-| 19 | [Essentialism&nbsp;(The&nbsp;Book)](https://github.com/RobertArtigas/RobertArtigas/wiki/Essentialism-(The-Book)) | Essence |
+| 19 | [Essentialism&nbsp;(The&nbsp;Book)](https://github.com/RobertArtigas/RobertArtigas/wiki/Essentialism-(The-Book)) | Essentialism: The disciplined Pursuit of Less by Greg McKeown |
 | 20 | [Everything&nbsp;is&nbsp;Manufacturing](https://github.com/RobertArtigas/RobertArtigas/wiki/Everything-is-Manufacturing) | Everything is Manufacturing |
-| 21 | [Everything&nbsp;is&nbsp;More&nbsp;Important](https://github.com/RobertArtigas/RobertArtigas/wiki/Everything-is-More-Important) | EMITEE |
+| 21 | [Everything&nbsp;is&nbsp;More&nbsp;Important](https://github.com/RobertArtigas/RobertArtigas/wiki/Everything-is-More-Important) | EMITEE (Everything is More Important) |
 | 22 | [Federal&nbsp;Reserve&nbsp;Beige&nbsp;Book](https://github.com/RobertArtigas/RobertArtigas/wiki/Federal-Reserve-Beige-Book) | What Data Drives the Federal Reserve Beige Book? |
 | 23 | [Federal&nbsp;Reserve&nbsp;Beige&nbsp;Book&nbsp;Check](https://github.com/RobertArtigas/RobertArtigas/wiki/Federal-Reserve-Beige-Book-Check) | Framework for Comparing Federal Reserve Beige Book Early Warnings to Subsequent Official Economic Data |
 | 24 | [Geothermal&nbsp;and&nbsp;Turbines](https://github.com/RobertArtigas/RobertArtigas/wiki/Geothermal-and-Turbines) | Geothermal and Turbines: Technology, Economics, and Development |
@@ -38,15 +36,15 @@ Links follow the expanded Pages sidebar. Titles use the first hash-mark heading 
 | 30 | [GitHub:&nbsp;Free&nbsp;AI&nbsp;models](https://github.com/RobertArtigas/RobertArtigas/wiki/GitHub:-Free-AI-models) | Free AI Models — GitHub Directory |
 | 31 | [Good&nbsp;Product&nbsp;Owner&nbsp;Questions](https://github.com/RobertArtigas/RobertArtigas/wiki/Good-Product-Owner-Questions) | Good Product Owner Questions |
 | 32 | [How&nbsp;to&nbsp;End&nbsp;a&nbsp;Meeting](https://github.com/RobertArtigas/RobertArtigas/wiki/How-to-End-a-Meeting) | How to End a Meeting |
-| 33 | [I'm&nbsp;Overqualified](https://github.com/RobertArtigas/RobertArtigas/wiki/I'm-Overqualified) | Introduction |
+| 33 | [I'm&nbsp;Overqualified](https://github.com/RobertArtigas/RobertArtigas/wiki/I'm-Overqualified) | I'm Overqualified for This Job |
 | 34 | [Institutional&nbsp;Market&nbsp;Pressure](https://github.com/RobertArtigas/RobertArtigas/wiki/Institutional-Market-Pressure) | Ghost Prints and Institutional Market Pressure |
-| 35 | [Interesting&nbsp;Times](https://github.com/RobertArtigas/RobertArtigas/wiki/Interesting-Times) | Introduction |
+| 35 | [Interesting&nbsp;Times](https://github.com/RobertArtigas/RobertArtigas/wiki/Interesting-Times) | Interesting Times (Life is Changing) |
 | 36 | [Interesting&nbsp;Times&nbsp;Aligning&nbsp;Orders](https://github.com/RobertArtigas/RobertArtigas/wiki/Interesting-Times-Aligning-Orders) | Aligning Leverage Points with Monetary, Political, and World Orders |
-| 37 | [Interview&nbsp;Questions](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Questions) | Question Categories |
-| 38 | [Interview&nbsp;Red&nbsp;Flags&nbsp;for&nbsp;Employees](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Red-Flags-for-Employees) | No salary range specified |
-| 39 | [Interview&nbsp;Red&nbsp;Flags&nbsp;for&nbsp;Employers](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Red-Flags-for-Employers) | Lack of eye contact |
+| 37 | [Interview&nbsp;Questions](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Questions) | Question Categories for Job Interviews |
+| 38 | [Interview&nbsp;Red&nbsp;Flags&nbsp;for&nbsp;Employees](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Red-Flags-for-Employees) | Interview Red Flags for Employees |
+| 39 | [Interview&nbsp;Red&nbsp;Flags&nbsp;for&nbsp;Employers](https://github.com/RobertArtigas/RobertArtigas/wiki/Interview-Red-Flags-for-Employers) | Interview Red Flags for Employers |
 | 40 | [Investment&nbsp;Evaluation](https://github.com/RobertArtigas/RobertArtigas/wiki/Investment-Evaluation) | Corporate Investment Evaluation Framework (Using SEC 10-K and Annual Reports) |
-| 41 | [Is&nbsp;My&nbsp;Idea&nbsp;Good?](https://github.com/RobertArtigas/RobertArtigas/wiki/Is-My-Idea-Good%3F) | Evaluation |
+| 41 | [Is&nbsp;My&nbsp;Idea&nbsp;Good?](https://github.com/RobertArtigas/RobertArtigas/wiki/Is-My-Idea-Good%3F) | Is My Idea Good? Everyone has an Opinion |
 | 42 | [Karma&nbsp;&#8288;‐&#8288;&nbsp;12&nbsp;Laws](https://github.com/RobertArtigas/RobertArtigas/wiki/Karma-%E2%80%90-12-Laws) | The 12 Laws of Karma |
 | 43 | [Learning&nbsp;Lessons](https://github.com/RobertArtigas/RobertArtigas/wiki/Learning-Lessons) | Learning Lessons |
 | 44 | [Male&nbsp;and&nbsp;Female&nbsp;Archetypes](https://github.com/RobertArtigas/RobertArtigas/wiki/Male-and-Female-Archetypes) | The 12 Male Archetypes |
@@ -57,11 +55,11 @@ Links follow the expanded Pages sidebar. Titles use the first hash-mark heading 
 | 49 | [Microcap&nbsp;Market&nbsp;Strategy](https://github.com/RobertArtigas/RobertArtigas/wiki/Microcap-Market-Strategy) | Alexander Green’s microcap strategy: rules, investment ideas, returns, and cycles |
 | 50 | [Microservices](https://github.com/RobertArtigas/RobertArtigas/wiki/Microservices) | Microservices Best Practices and Anti-Patterns |
 | 51 | [Natural&nbsp;Hydrogen&nbsp;and&nbsp;Helium](https://github.com/RobertArtigas/RobertArtigas/wiki/Natural-Hydrogen-and-Helium) | Natural Hydrogen Companies and Stock Tickers |
-| 52 | [Organization&nbsp;Health](https://github.com/RobertArtigas/RobertArtigas/wiki/Organization-Health) | Organizations |
+| 52 | [Organization&nbsp;Health](https://github.com/RobertArtigas/RobertArtigas/wiki/Organization-Health) | Organizations: Aligning Purpose, Strategy, and Execution |
 | 53 | [OSINT&nbsp;Handbook](https://github.com/RobertArtigas/RobertArtigas/wiki/OSINT-Handbook) | OSINT Practitioner Handbook v2.0 |
 | 54 | [Physical&#8288;–&#8288;Paper&nbsp;Metals&nbsp;Nexus](https://github.com/RobertArtigas/RobertArtigas/wiki/Physical%E2%80%93Paper-Metals-Nexus) | Fractional Banking, Layered Financial Claims, and the Physical–Paper Metals Nexus |
 | 55 | [Plant:&nbsp;Moringa&nbsp;oleifera](https://github.com/RobertArtigas/RobertArtigas/wiki/Plant:-Moringa-oleifera) | Moringa oleifera: Growing, Care, Food, Water Treatment, Oil, and Other Uses |
-| 56 | [Politics](https://github.com/RobertArtigas/RobertArtigas/wiki/Politics) | https://www.brainyquote.com/topics/politics-quotes |
+| 56 | [Politics](https://github.com/RobertArtigas/RobertArtigas/wiki/Politics) | Politics: Please Quote Me! |
 | 57 | [Polymath&nbsp;Individual&nbsp;Identification](https://github.com/RobertArtigas/RobertArtigas/wiki/Polymath-Individual-Identification) | How to Identify a Polymath |
 | 58 | [Portfolio&nbsp;Strategy](https://github.com/RobertArtigas/RobertArtigas/wiki/Portfolio-Strategy) | Five-Sector Essential-Needs Portfolio Strategy |
 | 59 | [Pressure&#8288;–&#8288;Price&nbsp;Institutional&nbsp;Analysis](https://github.com/RobertArtigas/RobertArtigas/wiki/Pressure%E2%80%93Price-Institutional-Analysis) | Pressure–Price Institutional Analysis Framework |
@@ -70,10 +68,10 @@ Links follow the expanded Pages sidebar. Titles use the first hash-mark heading 
 | 62 | [Quantum&nbsp;Computing&nbsp;Stocks](https://github.com/RobertArtigas/RobertArtigas/wiki/Quantum-Computing-Stocks) | Quantum Computing Stocks and ETF — Financial Snapshot |
 | 63 | [Questions&nbsp;&#8288;‐&#8288;&nbsp;Increasing&nbsp;Closeness](https://github.com/RobertArtigas/RobertArtigas/wiki/Questions-%E2%80%90-Increasing-Closeness) | Arthur Aron's 36 Questions |
 | 64 | [Rates:&nbsp;Federal&nbsp;and&nbsp;Market](https://github.com/RobertArtigas/RobertArtigas/wiki/Rates:-Federal-and-Market) | U.S. Market Rates, Federal Reserve Policy, and Precious Metals |
-| 65 | [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume) | **Not available** |
+| 65 | [Resume](https://github.com/RobertArtigas/RobertArtigas/wiki/Resume) | Roberto Artigas y Soler |
 | 66 | [Root&nbsp;Cause&nbsp;Analysis](https://github.com/RobertArtigas/RobertArtigas/wiki/Root-Cause-Analysis) | When Root Cause Analysis Stops at Blame |
 | 67 | [RRR&#8288;‐&#8288;0:&nbsp;Royal&nbsp;Raymond&nbsp;Rife](https://github.com/RobertArtigas/RobertArtigas/wiki/RRR%E2%80%900:-Royal-Raymond-Rife) | Rife Frequencies: History, Claims, and Scientific Evidence |
-| 68 | [RRR&#8288;‐&#8288;1:&nbsp;Medical&nbsp;Diagnosis&nbsp;Codes](https://github.com/RobertArtigas/RobertArtigas/wiki/RRR%E2%80%901:-Medical-Diagnosis-Codes) | Disorder and Frequency Table |
+| 68 | [RRR&#8288;‐&#8288;1:&nbsp;Medical&nbsp;Diagnosis&nbsp;Codes](https://github.com/RobertArtigas/RobertArtigas/wiki/RRR%E2%80%901:-Medical-Diagnosis-Codes) | Rife Frequencies: Disorder and Frequency Table |
 | 69 | [Run&nbsp;Country&nbsp;\[A\]&nbsp;Definitions](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BA%5D-Definitions) | Running a Country Like a Well-Managed Enterprise |
 | 70 | [Run&nbsp;Country&nbsp;\[B\]&nbsp;Health](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BB%5D-Health) | National Health Management Framework |
 | 71 | [Run&nbsp;Country&nbsp;\[C\]&nbsp;Framework](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BC%5D-Framework) | Constitutional & Institutional Design Framework |
@@ -108,7 +106,7 @@ Links follow the expanded Pages sidebar. Titles use the first hash-mark heading 
 | 100 | [Sector:&nbsp;Tech&nbsp;Saturation&nbsp;Ticker](https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-Ticker) | Tech and AI stock exposure across the S&P 500 |
 | 101 | [Short&#8288;‐&#8288;Squeeze&nbsp;Detection&nbsp;Trading](https://github.com/RobertArtigas/RobertArtigas/wiki/Short%E2%80%90Squeeze-Detection-Trading) | Short-Squeeze Pattern Detection and Trading Framework |
 | 102 | [Simian&nbsp;Line&nbsp;Palmar&nbsp;Crease](https://github.com/RobertArtigas/RobertArtigas/wiki/Simian-Line-Palmar-Crease) | The Single Transverse Palmar Crease / Simian Line in Palm Reading |
-| 103 | [Six&nbsp;Thinking&nbsp;Hats](https://github.com/RobertArtigas/RobertArtigas/wiki/Six-Thinking-Hats) | The White Hat |
+| 103 | [Six&nbsp;Thinking&nbsp;Hats](https://github.com/RobertArtigas/RobertArtigas/wiki/Six-Thinking-Hats) | Six Thinking Hats by Edward de Bono |
 | 104 | [Software&nbsp;Engineering](https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Engineering) | Software Engineering: More Than Writing Code |
 | 105 | [Software&nbsp;Product&nbsp;Quality](https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Product-Quality) | Software Product Quality |
 | 106 | [SOLID&nbsp;Principles](https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles) | SOLID Principles |
@@ -194,7 +192,7 @@ Links follow the expanded Pages sidebar. Titles use the first hash-mark heading 
 | 186 | [V0&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Emotions](https://github.com/RobertArtigas/RobertArtigas/wiki/V0-%E2%80%90-Market-Emotions) | Country emotion and markets framework |
 | 187 | [Valuation&nbsp;Market](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market) | Six Valuation Methods: A Unified Guide for One Ticker and the Broader Market |
 | 188 | [Valuation&nbsp;Market&nbsp;Historical](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical) | Six Common Valuation Methods: Historical Context, Statistical Ranges, and Market Interpretation |
-| 189 | [What&nbsp;is&nbsp;your&nbsp;brand?](https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F) | **Not available** |
+| 189 | [What&nbsp;is&nbsp;your&nbsp;brand?](https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F) | What is your brand? |
 | 190 | [Who&nbsp;Wants&nbsp;What](https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What) | Who? wants What? |
 | 191 | [Women,&nbsp;Men,&nbsp;and&nbsp;Communication](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication) | Women, Men, and Relationship Communication |
 | 192 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition) | Women, Men, Competition, and Conflict |
@@ -206,7 +204,7 @@ Links follow the expanded Pages sidebar. Titles use the first hash-mark heading 
 | 198 | [World&nbsp;Cycle&nbsp;B:&nbsp;Metrics](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics) | Metrics Defining the National Power Cycle |
 | 199 | [World&nbsp;Cycle&nbsp;C:&nbsp;Model&nbsp;PEM&#8288;‐&#8288;CPI](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI) | National Power Cycle Scoring Model (Mapped to PEM + CPI) |
 | 200 | [World&nbsp;Cycle&nbsp;D:&nbsp;United&nbsp;States](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States) | Worked Example: United States (PEM + CPI National Power-Cycle Scoring) |
-| 201 | [World&nbsp;Cycle&nbsp;E:&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries) | Systems Define Countries |
+| 201 | [World&nbsp;Cycle&nbsp;E:&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries) | Systems Define Countries' Framework |
 | 202 | [Y&nbsp;&#8288;‐&#8288;&nbsp;Lords&nbsp;Prayer&nbsp;&#8288;‐&#8288;&nbsp;Aramaic](https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic) | The Lord's Prayer: Historical and Gnostic-Aramaic Context |
 | 203 | [Y0&nbsp;&#8288;‐&#8288;&nbsp;Angels&nbsp;and&nbsp;Archangels](https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels) | Angels and Archangels |
 | 204 | [Y1&nbsp;&#8288;‐&#8288;&nbsp;Language&nbsp;&#8288;‐&#8288;&nbsp;Tower&nbsp;of&nbsp;Babel](https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel) | Languages Before and After the Tower of Babel |
@@ -214,16 +212,17 @@ Links follow the expanded Pages sidebar. Titles use the first hash-mark heading 
 | 206 | [Y3:&nbsp;God&nbsp;Within,&nbsp;God&nbsp;Beyond](https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond) | God Within, God Beyond: Direct and Mediated Access Across Religions and Philosophies |
 | 207 | [Yield&nbsp;Curve&nbsp;Analysis:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA) | U.S. Treasury Yield Curve — Latest Yields, Economic Signals, and Federal Reserve Chart |
 | 208 | [Your&nbsp;Mission&nbsp;in&nbsp;Life](https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life) | 1. Discover Your Mission |
-| 209 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst |
+| 209 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst Systems Role |
 
 <!--
-Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:\
-[https\://github.com/RobertArtigas/RobertArtigas/wiki/]\(https\://github.com/RobertArtigas/RobertArtigas/wiki/)\
-Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.\
-Use the heading “Robert Artigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly 3 columns: “#”, “Document link”, and “Document Title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not look up or include file dates. For Document Title, use the first hash-mark heading in the source, including commented headings, without the leading hash marks. If it is missing or empty, use “**Not available**” in bold. Do not include an Entry location column or display the raw document URLs. Keep each link label on one horizontal line. Use &nbsp; for spaces within link labels and word joiners (&#8288;) around hyphens, dashes and slashes in labels. Leave the link destinations unchanged. Bold every occurrence of **Not available** in the rendered document. Escape Markdown characters in titles as needed and preserve URL encoding.\
-Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.\
+Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:
+[https\\://github.com/RobertArtigas/RobertArtigas/wiki/]\\(https\\://github.com/RobertArtigas/RobertArtigas/wiki/)
+Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.
+Use the heading “Robert Artigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly 3 columns: “#”, “Document link”, and “Document Title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not look up or include file dates. For Document Title, use the first hash-mark heading in the source, including commented headings, without the leading hash marks. If it is missing or empty, use “\*\*Not available\*\*” in bold. Do not include an Entry location column or display the raw document URLs. Keep each link label on one horizontal line. Use \&nbsp; for spaces within link labels and word joiners (\&#8288;) around hyphens, dashes and slashes in labels. Leave the link destinations unchanged. Bold every occurrence of \*\*Not available\*\* in the rendered document. Escape Markdown characters in titles as needed and preserve URL encoding.
+Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.
 At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.
 -->
+
 
 ##
 
