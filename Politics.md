@@ -1,4 +1,4 @@
-# Politics, please quote me
+# Politics: Please Quote Me!
 
 ## https://www.brainyquote.com/topics/politics-quotes
 
