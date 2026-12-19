@@ -1,6 +1,6 @@
 # Law Firm Automation for Trusts, Estate Planning, and Elder Law
 
-**Alabama practice reference · Version 1.0 · Researched December 14, 2026**
+**Alabama practice reference · Version 1.1 · Original research December 14, 2026 · Updated December 19, 2026**
 
 ## What law firms can standardize
 
@@ -27,6 +27,65 @@ Alabama prescribes wording for some documents, including a financial power-of-at
 | Probate and trust administration | Generate first drafts of pleadings and letters. Track notices, receipts, assets, claims and deadlines. Export transaction data for fiduciary accountings and tax work. | Confirm venue, deadline rules, recipients, creditor treatment, distribution authority and tax allocation. Approve filings and retain the court's receipt or acceptance. [Shelby County wills and estates](https://www.shelbyal.com/700/Wills-and-Estates) · [Alabama e-filing](https://efile.alacourt.gov/) |
 | Elder-law matters | Assemble applications, request financial records, index documents by date, and track requests for verification, interviews and appeal notices. | Determine the applicable benefits program, analyze eligibility and transfers, review trust provisions, and confirm which representative may act. [Alabama Medicaid nursing-home eligibility](https://www.medicaid.alabama.gov/content/3.0_Apply/3.2_Qualifying/3.2.4_Medicaid_Nursing_Home.aspx) |
 | Ongoing service and office operations | Automate review invitations, calendar and billing entries, matter reports, correspondence filing and retention reminders. Track fee entries by drafting, signing, funding and administration if separately scoped. | Recheck plans after a death, relocation, family change, beneficiary change, asset change or law change. Review bills, retention, legal holds, and original-document release. [Alabama Rules of Professional Conduct](https://judicial.alabama.gov/library/RulesBarConduct/) |
+
+## Document guide for preparation, filing and delivery
+
+**For a bank asking whether a trust exists, start with a certification of trust.** The trustee provides it directly to the bank. The bank handles the account paperwork. For a house, the closing attorney prepares a deed for county recording. Each step serves a different purpose, and the firm should track it separately.
+
+### Certification of trust for banks and other third parties
+
+Under [Ala. Code § 19-3B-1013](https://alaleg.gov/code-of-alabama?section=19-3B-1013) ([readable text](https://law.justia.com/codes/alabama/title-19/chapter-3b/section-19-3b-1013/)), a trustee may give a nonbeneficiary proof of the trust and the trustee’s authority without disclosing who inherits what. Examples include a bank opening an account, a brokerage changing ownership, a title company reviewing a sale or an individual buying property from the trustee.
+
+1. **Prepare it at the law firm.** Obtain the executed trust, amendments, restatements and any trustee succession records. Ask the recipient what transaction it is reviewing, whether it has its own form and how it accepts sensitive documents. Use the certification template in the form library below or review the recipient’s form against the statute.
+2. **Verify the contents.** Check each item below against the current trust records. Have the attorney resolve conflicting dates, names or powers before signing.
+3. **Have a trustee authenticate it.** Any trustee may sign or otherwise authenticate the certification. Check separately which trustees must sign the underlying transaction. For example, a trustee who signs the certification alone may still need a co-trustee to sign the deed.
+4. **Deliver it privately.** The trustee or authorized firm sends a signed copy through a secure channel to the named recipient. Keep a signed copy with the trustee’s records and a restricted copy in the firm file. Section 1013 requires no routine public registration for this use. Because the certification includes a taxpayer ID, refer any request to record it to counsel before release.
+5. **Confirm the result.** Log the recipient, date, version and response. For a bank transfer, get written confirmation of the new account title. For a sale, retain the closing or recording evidence. Recheck the certification after a trustee change, amendment, restatement or death before using it again.
+
+#### Alabama certification checklist
+
+- [ ] Confirm that the trust exists and give the date the instrument was executed.
+- [ ] Identify the settlor or settlors who created it.
+- [ ] Give the name and address of each currently acting trustee.
+- [ ] Describe the trustee powers relevant to this request or transaction.
+- [ ] Specify whether the trust is revocable and identify anyone who can revoke it.
+- [ ] Explain co-trustee signing authority, including whether fewer than all may act.
+- [ ] Include the trust’s applicable taxpayer identification number. Verify which number applies before release.
+- [ ] State the exact name in which trust property may be titled.
+- [ ] Affirm that no revocation, modification or amendment has made any statement in the certification inaccurate.
+
+**If the recipient asks for more**, it may require excerpts from the original instrument and later amendments showing the trustee’s appointment and authority for this transaction. Have counsel review a request for the entire agreement before sharing it. Handle beneficiary requests and required notices separately under [§ 19-3B-813](https://law.justia.com/codes/alabama/title-19/chapter-3b/section-19-3b-813/). The bank certification does not replace those duties.
+
+### Trust creation, changes and funding
+
+These are typical routes for Alabama matters. Confirm the trust terms, property location and recipient’s current requirements. The form library below links to source documents. A private record stays with its custodian unless a transaction, court order or other duty requires disclosure.
+
+| Document and purpose | Where to obtain or prepare it | Where to file or register it | Who receives it and what to keep |
+| --- | --- | --- | --- |
+| Living trust agreement — establishes terms and trustee powers | Estate-planning attorney drafts it with the settlor and coordinates execution. | Ordinarily kept privately. See [trust creation](https://alaleg.gov/code-of-alabama?section=19-3B-401) and [requirements](https://alaleg.gov/code-of-alabama?section=19-3B-402). | Agree who holds the original. Give the settlor and acting trustee access to the signed instrument. Track beneficiary disclosures separately. |
+| Certification of trust — proves existence and authority | Firm prepares it from signed records. A trustee authenticates it. | Deliver directly for the transaction. No routine filing with the state or county. | Bank, brokerage, lender, title company or other nonbeneficiary dealing with the trustee. Retain acceptance or follow-up requests. |
+| Amendment or restatement — changes trust terms | Attorney follows the trust’s amendment procedure and verifies authority. | Keep privately with the trust history. Review related titles and filings for changes. | Provide the current text to the settlor and acting trustee. Replace outdated certifications where needed. |
+| Resignation, appointment and acceptance — document a change of trustee | Counsel and trustees follow the succession provisions. Obtain required proof of the triggering event. | Keep with trust records. File in court if judicial action is needed. | Notify required parties. Give affected institutions updated proof and confirm former signing access is removed. |
+| Funding letter, inventory and personal property assignment — identify assets and transfer eligible items | Firm prepares an asset list and assignment with the owner. | Keep privately. Use separate transfer procedures for assets with title or registration records. | Owner and trustee retain the signed assignment and mark each asset complete only after obtaining transfer evidence. |
+| Account opening or retitling forms — change account ownership | Obtain current forms from each bank or brokerage. Confirm the proposed title with counsel. | Submit to the institution’s account services team with the certification and requested identification. | Trustee retains confirmation showing the final account title. Check retirement accounts separately before making any change. |
+| Beneficiary designation — directs payment at death | Obtain the plan administrator’s, insurer’s or custodian’s form. Counsel checks the beneficiary choice. | Return to the provider using its required channel. | Owner keeps acceptance showing primary and contingent beneficiaries. This step leaves lifetime ownership unchanged. |
+| Deed and applicable RT-1 — transfer land and report required transaction details | Alabama real estate counsel checks title, legal description and signing requirements. Obtain RT-1 from the Department of Revenue. | Record the deed with the judge of probate’s recording office in each county where the land lies. Confirm the correct district and RT-1 requirements. [§ 35-4-62](https://alaleg.gov/code-of-alabama?section=35-4-62) · [Recording forms](https://www.montgomeryprobatecourtal.gov/divisions/records-recording/records-recording-forms) | Return recorded deed to the designated custodian. Give the trustee a copy and retain the instrument number for each county. |
+
+### Personal planning, elder care and administration
+
+| Document and purpose | Where to obtain or prepare it | Where to file or register it | Who receives it and what to keep |
+| --- | --- | --- | --- |
+| Will or pour-over will and self-proving affidavit — direct the estate and document execution | Attorney prepares the will and coordinates signing with witnesses and an authorized officer for the affidavit. | Keep the original secure during life. After death, follow the [custodian’s delivery duty](https://law.justia.com/codes/alabama/title-43/chapter-8/article-10/section-43-8-270/) and lodge the original with the proper probate court when seeking probate. | Tell the nominated executor where the original is held and how to obtain it. Keep delivery and filing receipts. |
+| Financial power of attorney and agent’s certification — establish agency and confirm relevant facts | Attorney prepares the POA. Agent supplies the separate certification when requested. | Present directly to the institution. Ask closing counsel about recording for a land transaction. | Principal keeps the original or designates a custodian. Give the agent access and send authorized copies to institutions relying on the POA. |
+| Advance directive and HIPAA authorization — communicate care choices and permit specified disclosures | Obtain the Alabama directive and the provider’s release form or a lawyer-prepared authorization. | Deliver to treating providers for the medical record. Give the authorization to the records office releasing information. | Give the proxy a directive copy. Identify who may receive records under the authorization and keep signed copies. [§ 22-8A-4](https://alaleg.gov/code-of-alabama?section=22-8A-4) |
+| Portable DNAR order — communicate a physician’s resuscitation order | Ask the treating physician to complete the current Alabama form when appropriate. | Follow the clinical form and facility procedure. | Give the care team access and ensure the order is available to emergency responders during transfers. |
+| Medicaid application and qualifying income trust (QIT) — support an eligibility review | Use [Alabama Medicaid’s forms](https://medicaid.alabama.gov/content/9.0_Resources/9.4_Forms_Library.aspx) 204/205 and, when indicated, 262. Counsel reviews the agreement and the trustee opens the account at the bank. | Submit the application, required agreement and account evidence to the responsible Medicaid office under current packet instructions. | Medicaid receives eligibility evidence. Trustee keeps the agreement, deposit records and statements. Retain submission confirmation. |
+| Special-needs, pooled or other irrevocable trust — manage gifts or support a beneficiary | Specialist counsel drafts the agreement or reviews the pooled trust sponsor’s enrollment packet. | Follow applicable sponsor, benefits agency and court requirements for the source of funds and beneficiary. | Trustee or sponsor retains executed records. Send required materials to reviewing agencies and document approvals before funding where required. |
+| Probate petitions, orders and letters — appoint and establish authority of a personal representative | Petitioner and attorney prepare pleadings. Court issues orders and letters. | File with the probate court having venue. Use its inventory and notice procedures. | Serve required parties. Representative obtains certified letters for banks and asset holders. Preserve receipts and proof of service. |
+| Guardianship and conservatorship records — authorize care or financial decisions | Counsel prepares petitions. Court issues orders and any letters. Fiduciary prepares required reports. | File in the court handling the proceeding and calendar inventory, accounting and notice dates. | Give required notice, then provide proof of authority to providers or banks within the order’s scope. Retain filed copies. |
+| Tax identification, returns and authorizations — identify the taxpayer and meet reporting duties | Fiduciary and tax adviser use the current IRS and Alabama forms listed below. | Submit SS-4 when an EIN is needed. Send applicable federal filings to the IRS and Alabama Form 41 to the state Department of Revenue. | Give W-9 to the requester and applicable Schedule K-1 copies to beneficiaries. Fiduciary keeps agency confirmations and returns securely. |
+
+**Example of a completed bank transfer.** The trustee gives the bank a certification and completes its ownership forms. Staff check the new title against the trust’s titling instructions and save the bank’s confirmation in the secure client file. If the bank has only acknowledged receiving the certification, the transfer stays open.
 
 ## Form library
 
@@ -128,9 +187,11 @@ A **document management system** stores, organizes, searches and versions files 
 
 <!--
 Version history
+v1.1 | Updated 2026-12-19 | Added certification checklist, preparation, filing, delivery and transfer confirmation guidance.
 v1.0 | Created 2026-12-14 | Sources researched 2026-12-14 | Initial Alabama law firm automation, individual forms and legal technology guide.
 
 Manual recreation prompt
+Include the Alabama certification of trust checklist and a routing guide covering document purpose, preparer, filing or registration, recipients and proof of completion.
 Create a new downloadable Markdown guide about automation for Alabama law firms that handle trusts, estate planning, probate and elder care. Show each major task, what software can automate and where human or attorney review is necessary. Explain whether standard forms exist for wills, trusts and ancillary documents, how firms can buy or license precedents, and how to customize a plan from a coordinated set of templates.
 
 Build an individual-form inventory covering private trust and will instruments, financial and health care powers, execution and funding, elder law and Medicaid, probate and guardianship, and state and federal fiduciary administration. For each form, identify the issuer, controlling legal authority or private publisher. Link directly to the full public PDF, statutory form, a complete sample, or the publisher's authorized template access. Label court models, program-specific forms, vendor samples, licensed access, and offices that supply case-specific documents. Where no public full form can be verified, state what is unavailable and give the nearest legitimate access point. Check Alabama statutes, court websites, Department of Public Health, Medicaid, Department of Revenue, IRS, professional bodies and primary vendor documentation. Verify that each form link opens the intended complete document when public access allows. Check revision dates and tax-year or county limits. Avoid copying licensed form text.
