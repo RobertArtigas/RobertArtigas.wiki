@@ -681,10 +681,8 @@ When from the ashes shall arise <br/>
 Guilty humanity, to be judged. <br/>  
 Spare them, therefore, O God. <br/>
  <br/>
-Merciful Lord Jesus, <br/>  
-Grant them eternal rest. <br/>
+Merciful Lord Jesus,
+Grant them eternal rest.
 **Amen.** <br/>
-
-
 
 ##
