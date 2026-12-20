@@ -683,8 +683,8 @@ Spare them, therefore, O God. <br/>
  <br/>
 Merciful Lord Jesus, <br/>  
 Grant them eternal rest. <br/>
- <br/>  
 **Amen.** <br/>
- <br/>
+
+
 
 ##
