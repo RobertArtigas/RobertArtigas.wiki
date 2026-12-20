@@ -687,6 +687,8 @@ Grant them eternal rest.
 
 ##
 
+## Side by side translation
+
 <!--StartFragment-->
 | Original Latin | English Translation |
 | :--- | :--- |
