@@ -548,8 +548,7 @@ No one plans a _**murder**_ out loud. <br/>
 ##
 
 [Dies Irae - Day of Wrath](https://www.youtube.com/watch?v=Vj7R9LeiJPE) <br/>
-Gregorian Chant <br/>
- <br/>
+**Gregorian Chant** <br/>
 | Original Latin | English Translation |
 | :--- | :--- |
 | Dies iræ, dies illa,<br />Solvet sæclum in favilla,<br />Teste David cum Sibylla. | Day of wrath, that day<br />Shall turn the world to ashes,<br />As David and the Sibyl bear witness. |
