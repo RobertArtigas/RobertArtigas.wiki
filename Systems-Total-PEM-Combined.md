@@ -1,4 +1,4 @@
-<!-- # Country Profile Framework -->
+# Country Profile Framework  (PEM Framework)
 
 ## Integrated Political + Economic + Monetary Scoring Models (PEM Framework)
 
