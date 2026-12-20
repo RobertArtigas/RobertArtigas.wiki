@@ -547,7 +547,7 @@ No one plans a _**murder**_ out loud. <br/>
 
 ##
 
-[Dies Irae - Day of Wrath, a Gregorian Chant](https://www.youtube.com/watch?v=Vj7R9LeiJPE) <br/>
+[Dies Irae - Day of Wrath; A Gregorian Chant](https://www.youtube.com/watch?v=Vj7R9LeiJPE) <br/>
 | Original Latin | English Translation |
 | :--- | :--- |
 | Mors stupebit et natura<br />Cum resurget creatura<br />Judicanti responsura | Death and nature shall stand amazed,<br />When all creation rises again,<br />To answer before the Judge. |
