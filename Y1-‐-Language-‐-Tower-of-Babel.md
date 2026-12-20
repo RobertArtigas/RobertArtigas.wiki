@@ -104,8 +104,9 @@ In the traditional Roman **Requiem Mass**, the Mass offered for the dead, *Dies 
 
 The poem opens with a trumpet summoning all humanity to the Last Judgment. Then the voice becomes personal. “What shall I, poor wretch, then say?” the speaker asks. The final lines turn that plea for mercy into a prayer for the departed.
 
-## Latin text and English translation
+##
 
+[Dies Irae - Day of Wrath Gregorian Chant](https://www.youtube.com/watch?v=Vj7R9LeiJPE)
 | Original Latin | English Translation |
 | :--- | :--- |
 | Dies iræ, dies illa,<br>Solvet sæclum in favilla,<br>Teste David cum Sibylla. | Day of wrath, that day<br>Shall turn the world to ashes,<br>As David and the Sibyl bear witness. |
