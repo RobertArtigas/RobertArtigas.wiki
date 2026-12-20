@@ -617,7 +617,7 @@ Dona eis requiem.  <br/>
 
 ##
 
-## Side by side English translation
+## Side by side Latin to English translation
 
 <!--StartFragment-->
 | Original Latin | English Translation |
