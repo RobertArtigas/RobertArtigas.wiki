@@ -616,3 +616,75 @@ Dona eis requiem.  <br/>
 Amen <br/>
  <br/>
 ##
+
+Dies Irae — Day of Wrath <br/>
+*English translation from the Latin* <br/>
+ <br/>
+Death and nature shall stand amazed, <br/>
+When all creation rises again, <br/>  
+To answer before the Judge. <br/>
+ <br/>
+A written book shall be brought forth, <br/>  
+In which everything is contained, <br/>  
+By which the world shall be judged. <br/>
+ <br/>
+When therefore the Judge takes His seat, <br/>  
+Whatever is hidden shall be revealed, <br/>  
+Nothing shall remain unpunished. <br/>
+ <br/>
+What shall I, poor wretch, then say? <br/>  
+Whom shall I ask to plead for me, <br/>  
+When even the righteous are scarcely safe? <br/>
+ <br/>
+King of tremendous majesty, <br/>  
+Who freely saves those to be saved, <br/>  
+Save me, O fountain of mercy. <br/>
+ <br/>
+Remember, merciful Jesus, <br/>  
+That I am the reason for Your journey; <br/>  
+Do not forsake me on that day <br/>.
+ <br/>
+Seeking me, You sat down weary; <br/>
+You redeemed me by suffering on the Cross; <br/>  
+Let such great labor not be in vain. <br/>
+ <br/>
+Righteous Judge of retribution, <br/>  
+Grant me the gift of forgiveness <br/>  
+Before the day of reckoning. <br/>
+ <br/>
+I groan as one who stands accused; <br/>  
+My face reddens with guilt; <br/>  
+Spare me, O God, as I plead before You. <br/>
+ <br/>
+You who absolved Mary <br/>  
+And heard the plea of the thief, <br/> 
+To me also You have given hope. <br/>
+ <br/>
+My prayers are unworthy; <br/>  
+But You, in Your goodness, show me mercy, <br/>  
+That I may not burn in everlasting fire. <br/>
+ <br/>
+Grant me a place among the sheep, <br/>  
+And separate me from the goats,  <br/> 
+Placing me at Your right hand. <br/>
+ <br/>
+When the accursed have been condemned <br/>  
+And consigned to the bitter flames, <br/>  
+Call me among the blessed. <br/>
+ <br/>
+I pray, kneeling and bowed down, <br/>  
+My heart contrite and humbled to ashes; <br/>  
+Watch over me at my final hour. <br/>
+ <br/>
+How tearful shall that day be, <br/>  
+When from the ashes shall arise <br/>  
+Guilty humanity, to be judged. <br/>  
+Spare them, therefore, O God. <br/>
+ <br/>
+Merciful Lord Jesus, <br/>  
+Grant them eternal rest. <br/>
+ <br/>  
+**Amen.** <br/>
+ <br/>
+
+##
