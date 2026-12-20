@@ -551,9 +551,6 @@ No one plans a _**murder**_ out loud. <br/>
 **Gregorian Chant** <br/>
 | Original Latin | English Translation |
 | :--- | :--- |
-| Dies iræ, dies illa,<br />Solvet sæclum in favilla,<br />Teste David cum Sibylla. | Day of wrath, that day<br />Shall turn the world to ashes,<br />As David and the Sibyl bear witness. |
-| Quantus tremor est futurus,<br />Quando Judex est venturus,<br />Cuncta stricte discussurus! | How great the trembling shall be<br />When the Judge comes<br />To weigh all things with utmost care! |
-| Tuba mirum spargens sonum<br />Per sepulcra regionum,<br />Coget omnes ante thronum. | The trumpet, sounding its wondrous call<br />Through the tombs of every land,<br />Shall summon all before the throne. |
 | Mors stupebit et natura<br />Cum resurget creatura<br />Judicanti responsura | Death and nature shall stand amazed,<br />When all creation rises again,<br />To answer before the Judge. |
 | Liber scriptus proferetur<br />In quo totum continetur<br />Unde mundus judicetur | A written book shall be brought forth,<br />In which everything is contained,<br />By which the world shall be judged. |
 | Judex ergo cum sedebit<br />Quidquid latet apparebit:<br />Nil inultum remanebit | When therefore the Judge takes His seat,<br />Whatever is hidden shall be revealed,<br />Nothing shall remain unpunished. |
