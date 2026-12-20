@@ -690,9 +690,6 @@ Grant them eternal rest.
 <!--StartFragment-->
 Original Latin | English Translation
 -- | --
-Dies iræ, dies illa,Solvet sæclum in favilla,Teste David cum Sibylla. | Day of wrath, that dayShall turn the world to ashes,As David and the Sibyl bear witness.
-Quantus tremor est futurus,Quando Judex est venturus,Cuncta stricte discussurus! | How great the trembling shall beWhen the Judge comesTo weigh all things with utmost care!
-Tuba mirum spargens sonumPer sepulcra regionum,Coget omnes ante thronum. | The trumpet, sounding its wondrous callThrough the tombs of every land,Shall summon all before the throne.
 Mors stupebit et naturaCum resurget creaturaJudicanti responsura | Death and nature shall stand amazed,When all creation rises again,To answer before the Judge.
 Liber scriptus profereturIn quo totum contineturUnde mundus judicetur | A written book shall be brought forth,In which everything is contained,By which the world shall be judged.
 Judex ergo cum sedebitQuidquid latet apparebit:Nil inultum remanebit | When therefore the Judge takes His seat,Whatever is hidden shall be revealed,Nothing shall remain unpunished.
