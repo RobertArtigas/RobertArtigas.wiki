@@ -95,9 +95,16 @@ Major language families (selection)
 [Main](https://github.com/RobertArtigas) 
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
-##
 
-# Dies Irae — Day of Wrath
+## A brief history of Dies iræ
+
+*Dies iræ* takes its name from its opening words, “Day of wrath.” The Latin poem survives in **13th-century manuscripts** and may have roots in the 12th century. Tradition credits **Thomas of Celano**, an Italian Franciscan friar, but the attribution dates from the late 14th century. The author and exact date of composition remain uncertain.
+
+In the traditional Roman **Requiem Mass**, the Mass offered for the dead, *Dies iræ* served as the *sequence*, a chant sung before the Gospel. Worshippers heard it at funeral Masses and on All Souls’ Day. The modern Roman Missal omits the sequence from Masses for the Dead.
+
+The poem opens with a trumpet summoning all humanity to the Last Judgment. Then the voice becomes personal. “What shall I, poor wretch, then say?” the speaker asks. The final lines turn that plea for mercy into a prayer for the departed.
+
+## Latin text and English translation
 
 | Original Latin | English Translation |
 | :--- | :--- |
@@ -120,6 +127,13 @@ Major language families (selection)
 | Oro supplex et acclinis<br>Cor contritum quasi cinis<br>Gere curam mei finis | I pray, kneeling and bowed down,<br>My heart contrite and humbled to ashes;<br>Watch over me at my final hour. |
 | Lacrimosa dies illa<br>Qua resurget ex favilla<br>Judicandus homo reus<br>Huic ergo parce, Deus: | How tearful shall that day be,<br>When from the ashes shall arise<br>Guilty humanity, to be judged.<br>Spare them, therefore, O God. |
 | Pie Jesu Domine<br>Dona eis requiem.<br>**Amen** | Merciful Lord Jesus,<br>Grant them eternal rest.<br>**Amen.** |
+
+### Historical sources
+
+- [New Catholic Encyclopedia, “Dies Irae”](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/dies-irae) — manuscript evidence and attribution.
+- [An American Requiem](https://archive.ccwatershed.org/media/pdfs/15/10/27/15-31-33_0.pdf#page=38) — the chant’s place before the Gospel.
+- [Roman Missal rubrics of 1960](https://cdn.restorethe54.com/media/pdf/the-new-rubrics-of-the-roman-missal-and-breviary-1960.pdf#page=101) — funeral Masses and All Souls’ Day.
+- [Diocese of Manchester, music at funerals](https://www.catholicnh.org/assets/Documents/Parishes/Burials/Guidelines-MusicAtFunerals.pdf#page=8) — current Roman Rite practice.
 
 
 
