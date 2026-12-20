@@ -617,7 +617,7 @@ Amen <br/>
  <br/>
 ##
 
-**Dies Irae — Day of Wrath**
+**Dies Irae — Day of Wrath** <br/>
 *English translation from the Latin*
 
 Death and nature shall stand amazed,  
