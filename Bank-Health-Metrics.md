@@ -531,8 +531,7 @@ At minimum, calculate:
 
 *Prepared as an educational and due-diligence reference. Ratios must be recalculated using the instructions and regulatory definitions applicable to the specific institution and reporting period.*
 
-## 
-### 
+##  
 
 <!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
 [Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
