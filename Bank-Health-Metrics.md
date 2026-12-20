@@ -617,77 +617,7 @@ Dona eis requiem.  <br/>
 
 ##
 
-**Dies Irae — Day of Wrath** <br/>
-*English translation from the Latin*
-
-Death and nature shall stand amazed,  
-When all creation rises again,  
-To answer before the Judge.
-
-A written book shall be brought forth,  
-In which everything is contained,  
-By which the world shall be judged.
-
-When therefore the Judge takes His seat,  
-Whatever is hidden shall be revealed,  
-Nothing shall remain unpunished.
-
-What shall I, poor wretch, then say?  
-Whom shall I ask to plead for me,  
-When even the righteous are scarcely safe?
-
-King of tremendous majesty,  
-Who freely saves those to be saved,  
-Save me, O fountain of mercy.
-
-Remember, merciful Jesus,  
-That I am the reason for Your journey;  
-Do not forsake me on that day.
-
-Seeking me, You sat down weary;  
-You redeemed me by suffering on the Cross;  
-Let such great labor not be in vain.
-
-Righteous Judge of retribution,  
-Grant me the gift of forgiveness  
-Before the day of reckoning.
-
-I groan as one who stands accused;  
-My face reddens with guilt;  
-Spare me, O God, as I plead before You.
-
-You who absolved Mary  
-And heard the plea of the thief,  
-To me also You have given hope.
-
-My prayers are unworthy;  
-But You, in Your goodness, show me mercy,  
-That I may not burn in everlasting fire.
-
-Grant me a place among the sheep,  
-And separate me from the goats,  
-Placing me at Your right hand.
-
-When the accursed have been condemned  
-And consigned to the bitter flames,  
-Call me among the blessed.
-
-I pray, kneeling and bowed down,  
-My heart contrite and humbled to ashes;  
-Watch over me at my final hour.
-
-How tearful shall that day be,  
-When from the ashes shall arise  
-Guilty humanity, to be judged.  
-Spare them, therefore, O God.
-
-Merciful Lord Jesus,  
-Grant them eternal rest.  
-**Amen.**
-
-##
-
-## Side by side translation
+## Side by side English translation
 
 <!--StartFragment-->
 | Original Latin | English Translation |
