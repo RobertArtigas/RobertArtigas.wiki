@@ -686,3 +686,34 @@ Grant them eternal rest.
 **Amen.**
 
 ##
+
+<html>
+<body>
+<!--StartFragment-->
+Original Latin | English Translation
+-- | --
+Dies iræ, dies illa,Solvet sæclum in favilla,Teste David cum Sibylla. | Day of wrath, that dayShall turn the world to ashes,As David and the Sibyl bear witness.
+Quantus tremor est futurus,Quando Judex est venturus,Cuncta stricte discussurus! | How great the trembling shall beWhen the Judge comesTo weigh all things with utmost care!
+Tuba mirum spargens sonumPer sepulcra regionum,Coget omnes ante thronum. | The trumpet, sounding its wondrous callThrough the tombs of every land,Shall summon all before the throne.
+Mors stupebit et naturaCum resurget creaturaJudicanti responsura | Death and nature shall stand amazed,When all creation rises again,To answer before the Judge.
+Liber scriptus profereturIn quo totum contineturUnde mundus judicetur | A written book shall be brought forth,In which everything is contained,By which the world shall be judged.
+Judex ergo cum sedebitQuidquid latet apparebit:Nil inultum remanebit | When therefore the Judge takes His seat,Whatever is hidden shall be revealed,Nothing shall remain unpunished.
+Quid sum miser tunc dicturus?Quem patronum rogaturusCum vix justus sit securus? | What shall I, poor wretch, then say?Whom shall I ask to plead for me,When even the righteous are scarcely safe?
+Rex tremendæ majestatisQui salvandos salvas gratisSalva me, fons pietatis | King of tremendous majesty,Who freely saves those to be saved,Save me, O fountain of mercy.
+Recordare, Jesu pieQuod sum causa tuæ viæ:Ne me perdas illa die | Remember, merciful Jesus,That I am the reason for Your journey;Do not forsake me on that day.
+Quærens me, sedisti lassus:Redemisti Crucem passus:Tantus labor non sit cassus | Seeking me, You sat down weary;You redeemed me by suffering on the Cross;Let such great labor not be in vain.
+Juste Judex ultionisDonum fac remissionisAnte diem rationis | Righteous Judge of retribution,Grant me the gift of forgivenessBefore the day of reckoning.
+Ingemisco, tamquam reus:Culpa rubet vultus meus:Supplicanti parce, Deus | I groan as one who stands accused;My face reddens with guilt;Spare me, O God, as I plead before You.
+Qui Mariam absolvistiEt latronem exaudistiMihi quoque spem dedisti | You who absolved MaryAnd heard the plea of the thief,To me also You have given hope.
+Preces meæ non sunt dignæ;Sed tu bonus fac benigneNe perenni cremer igne | My prayers are unworthy;But You, in Your goodness, show me mercy,That I may not burn in everlasting fire.
+Inter oves locum præstaEt ab hædis me sequestraStatuens in parte dextra | Grant me a place among the sheep,And separate me from the goats,Placing me at Your right hand.
+Confutatis maledictisFlammis acribus addictisVoca me cum benedictis | When the accursed have been condemnedAnd consigned to the bitter flames,Call me among the blessed.
+Oro supplex et acclinisCor contritum quasi cinisGere curam mei finis | I pray, kneeling and bowed down,My heart contrite and humbled to ashes;Watch over me at my final hour.
+Lacrimosa dies illaQua resurget ex favillaJudicandus homo reusHuic ergo parce, Deus: | How tearful shall that day be,When from the ashes shall ariseGuilty humanity, to be judged.Spare them, therefore, O God.
+Pie Jesu DomineDona eis requiem.Amen | Merciful Lord Jesus,Grant them eternal rest.Amen.
+
+<!--EndFragment-->
+</body>
+</html>
+
+##
