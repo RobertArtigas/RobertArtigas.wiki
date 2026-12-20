@@ -617,72 +617,72 @@ Amen <br/>
  <br/>
 ##
 
-Dies Irae — Day of Wrath <br/>
-*English translation from the Latin* <br/>
- <br/>
-Death and nature shall stand amazed, <br/>
-When all creation rises again, <br/>  
-To answer before the Judge. <br/>
- <br/>
-A written book shall be brought forth, <br/>  
-In which everything is contained, <br/>  
-By which the world shall be judged. <br/>
- <br/>
-When therefore the Judge takes His seat, <br/>  
-Whatever is hidden shall be revealed, <br/>  
-Nothing shall remain unpunished. <br/>
- <br/>
-What shall I, poor wretch, then say? <br/>  
-Whom shall I ask to plead for me, <br/>  
-When even the righteous are scarcely safe? <br/>
- <br/>
-King of tremendous majesty, <br/>  
-Who freely saves those to be saved, <br/>  
-Save me, O fountain of mercy. <br/>
- <br/>
-Remember, merciful Jesus, <br/>  
-That I am the reason for Your journey; <br/>  
-Do not forsake me on that day <br/>.
- <br/>
-Seeking me, You sat down weary; <br/>
-You redeemed me by suffering on the Cross; <br/>  
-Let such great labor not be in vain. <br/>
- <br/>
-Righteous Judge of retribution, <br/>  
-Grant me the gift of forgiveness <br/>  
-Before the day of reckoning. <br/>
- <br/>
-I groan as one who stands accused; <br/>  
-My face reddens with guilt; <br/>  
-Spare me, O God, as I plead before You. <br/>
- <br/>
-You who absolved Mary <br/>  
-And heard the plea of the thief, <br/> 
-To me also You have given hope. <br/>
- <br/>
-My prayers are unworthy; <br/>  
-But You, in Your goodness, show me mercy, <br/>  
-That I may not burn in everlasting fire. <br/>
- <br/>
-Grant me a place among the sheep, <br/>  
-And separate me from the goats,  <br/> 
-Placing me at Your right hand. <br/>
- <br/>
-When the accursed have been condemned <br/>  
-And consigned to the bitter flames, <br/>  
-Call me among the blessed. <br/>
- <br/>
-I pray, kneeling and bowed down, <br/>  
-My heart contrite and humbled to ashes; <br/>  
-Watch over me at my final hour. <br/>
- <br/>
-How tearful shall that day be, <br/>  
-When from the ashes shall arise <br/>  
-Guilty humanity, to be judged. <br/>  
-Spare them, therefore, O God. <br/>
- <br/>
-Merciful Lord Jesus,
-Grant them eternal rest.
-**Amen.** <br/>
+**Dies Irae — Day of Wrath**
+*English translation from the Latin*
+
+Death and nature shall stand amazed,  
+When all creation rises again,  
+To answer before the Judge.
+
+A written book shall be brought forth,  
+In which everything is contained,  
+By which the world shall be judged.
+
+When therefore the Judge takes His seat,  
+Whatever is hidden shall be revealed,  
+Nothing shall remain unpunished.
+
+What shall I, poor wretch, then say?  
+Whom shall I ask to plead for me,  
+When even the righteous are scarcely safe?
+
+King of tremendous majesty,  
+Who freely saves those to be saved,  
+Save me, O fountain of mercy.
+
+Remember, merciful Jesus,  
+That I am the reason for Your journey;  
+Do not forsake me on that day.
+
+Seeking me, You sat down weary;  
+You redeemed me by suffering on the Cross;  
+Let such great labor not be in vain.
+
+Righteous Judge of retribution,  
+Grant me the gift of forgiveness  
+Before the day of reckoning.
+
+I groan as one who stands accused;  
+My face reddens with guilt;  
+Spare me, O God, as I plead before You.
+
+You who absolved Mary  
+And heard the plea of the thief,  
+To me also You have given hope.
+
+My prayers are unworthy;  
+But You, in Your goodness, show me mercy,  
+That I may not burn in everlasting fire.
+
+Grant me a place among the sheep,  
+And separate me from the goats,  
+Placing me at Your right hand.
+
+When the accursed have been condemned  
+And consigned to the bitter flames,  
+Call me among the blessed.
+
+I pray, kneeling and bowed down,  
+My heart contrite and humbled to ashes;  
+Watch over me at my final hour.
+
+How tearful shall that day be,  
+When from the ashes shall arise  
+Guilty humanity, to be judged.  
+Spare them, therefore, O God.
+
+Merciful Lord Jesus,  
+Grant them eternal rest.  
+**Amen.**
 
 ##
