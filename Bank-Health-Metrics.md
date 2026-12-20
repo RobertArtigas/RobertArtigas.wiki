@@ -687,8 +687,6 @@ Grant them eternal rest.
 
 ##
 
-<html>
-<body>
 <!--StartFragment-->
 Original Latin | English Translation
 -- | --
@@ -713,7 +711,5 @@ Lacrimosa dies illaQua resurget ex favillaJudicandus homo reusHuic ergo parce, D
 Pie Jesu DomineDona eis requiem.Amen | Merciful Lord Jesus,Grant them eternal rest.Amen.
 
 <!--EndFragment-->
-</body>
-</html>
 
 ##
