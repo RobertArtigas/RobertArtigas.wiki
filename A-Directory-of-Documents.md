@@ -1,6 +1,6 @@
 # Robert Artigas Wiki — Document Index
 
-[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 19, 2026 · **209 documents**
+[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 20, 2026 · **209 documents**
 
 | # | Document link | Document Title |
 | ---: | --- | --- |
@@ -137,7 +137,7 @@
 | 131 | [Systems&nbsp;Scoring&nbsp;Economic](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Economic) | Quantitative Scoring Model: Classifying a Country's Actual Economic System |
 | 132 | [Systems&nbsp;Scoring&nbsp;Monetary](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Monetary) | Quantitative Scoring Model: Monetary Order Indicators |
 | 133 | [Systems&nbsp;Scoring&nbsp;Political](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Political) | Quantitative Scoring Model: Classifying a Country’s Actual Political System |
-| 134 | [Systems&nbsp;Total&nbsp;PEM&nbsp;Combined](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Combined) | Country Profile Framework |
+| 134 | [Systems&nbsp;Total&nbsp;PEM&nbsp;Combined](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Combined) | Country Profile Framework  (PEM Framework) |
 | 135 | [Systems&nbsp;Total&nbsp;PEM&nbsp;Failure&#8288;‐&#8288;Risk](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Failure%E2%80%90Risk) | Composite Stability & Failure-Risk Index (PEM-Risk) |
 | 136 | [Systems&nbsp;Total&nbsp;PEM&nbsp;Transition](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Transition) | Mapping PEM Scores to Historical Transition Patterns |
 | 137 | [Systems2&nbsp;Country&nbsp;Concentrated&nbsp;Power](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Concentrated-Power) | Concentrated Power Index (CPI) |
@@ -215,12 +215,11 @@
 | 209 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst Systems Role |
 
 <!--
-Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:\\\
-[https\\://github.com/RobertArtigas/RobertArtigas/wiki/]\\(https\\://github.com/RobertArtigas/RobertArtigas/wiki/)\\\
-Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.\\\
-Use the heading “Robert Artigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly 3 columns: “#”, “Document link”, and “Document Title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not look up or include file dates. For Document Title, use the first hash-mark heading in the source, including commented headings, without the leading hash marks. If it is missing or empty, use “\*\*Not available\*\*” in bold. Do not include an Entry location column or display the raw document URLs. Keep each link label on one horizontal line. Use \&nbsp; for spaces within link labels and word joiners (\&#8288;) around hyphens, dashes and slashes in labels. Leave the link destinations unchanged. Bold every occurrence of \*\*Not available\*\* in the rendered document. Escape Markdown characters in titles as needed and preserve URL encoding.\\\
-Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link.\\\
-At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.\
+Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:
+[https\\://github.com/RobertArtigas/RobertArtigas/wiki/] (https\\://github.com/RobertArtigas/RobertArtigas/wiki/)
+Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links.
+Use the heading “Robert Artigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly 3 columns: “#”, “Document link”, and “Document Title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not look up or include file dates. For Document Title, use the first hash-mark heading in the source, including commented headings, without the leading hash marks. If it is missing or empty, use “\*\*Not available\*\*” in bold. Do not include an Entry location column or display the raw document URLs. Keep each link label on one horizontal line. Use \&nbsp; for spaces within link labels and word joiners (\&#8288;) around hyphens, dashes and slashes in labels. Leave the link destinations unchanged. Bold every occurrence of \*\*Not available\*\* in the rendered document. Escape Markdown characters in titles as needed and preserve URL encoding.
+Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link. At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains 157 documents.
 -->
 
 ##
