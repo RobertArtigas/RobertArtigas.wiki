@@ -111,3 +111,6 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+**Looking from a Perspective** <br/>
+[Sean Clayton](https://www.youtube.com/@Abundance10000/shorts) <br/>
