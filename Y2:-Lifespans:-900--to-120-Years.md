@@ -122,7 +122,7 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 [Neuroscientist Manifesting Wishes](https://www.youtube.com/shorts/jaPARQdSMpo) <br/>
 [Manifestation Rituals](https://www.youtube.com/@Manifestation-rituals/shorts) <br/>
 [You are Reality](https://www.youtube.com/shorts/LVcsNbqR_PQ)
-[Quantum Leap 24HR])(https://www.youtube.com/shorts/BJlJHUVMQjE) <br/>
+[Quantum Leap 24HR](https://www.youtube.com/shorts/BJlJHUVMQjE) <br/>
 [Mind Mantrasphere](https://www.youtube.com/@mindmantrasphere/shorts) <br/>
 
 ##
