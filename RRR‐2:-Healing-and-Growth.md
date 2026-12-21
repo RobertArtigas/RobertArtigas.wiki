@@ -16,25 +16,27 @@ The descriptions summarize claims in YouTube titles. The frequencies are creator
 | **432 Hz** | **Video 5.** Humming and exhaling with a 432 Hz tone for a claimed vagus nerve “reset.”<br>**Video 6.** A separate Short promotes the tone for rapid anxiety relief. | [5](https://www.youtube.com/shorts/O2b5_g_ypbU)<br>[6](https://www.youtube.com/shorts/TN7Ey7kJuGE) |
 | **528 Hz** | **Video 7.** The creator associates bilateral and binaural audio with vagus nerve activation and healing.<br>**Video 3.** The combined 528, 136.1 and 6 Hz track is promoted for nervous system recovery.<br>**Video 8.** A sleep track claims DNA repair, a vagus nerve “reset” and anxiety relief. | [7](https://www.youtube.com/watch?v=OlKG4Um8RUA)<br>[3](https://www.youtube.com/watch?v=s_Qrtxr4994)<br>[8](https://www.youtube.com/shorts/GwqslWqf7Y0) |
 
-## What the sources establish
-
-The 528 Hz sleep video explicitly mentions DNA repair. None of these titles identifies a frequency associated with Casbiel or a “14th-dimensional DNA code.” The titles provide no evidence that listening repairs DNA or directly stimulates the vagus nerve. [Cleveland Clinic’s overview of the vagus nerve](https://my.clevelandclinic.org/health/body/22279-vagus-nerve) describes clinical stimulation using electrical impulses.
-
 ## YouTube video index
 
-| Video number | Full YouTube video title | Frequencies |
-| ---: | --- | --- |
-| 1 | [Discover the Benefits of Vagus Nerve Activation with 2 Hz + 90 Hz Frequency Music](https://www.youtube.com/watch?v=RB_HuRPa39c) | 2 Hz, 90 Hz |
-| 2 | [Discover the Benefits of Vagus Nerve Activation with 2 Hz + 90 Hz Frequency Music](https://www.youtube.com/shorts/yxM0VkifPys) | 2 Hz, 90 Hz |
-| 3 | [Vagus Nerve Reset \| 528Hz + 136.1Hz Earth Frequency + 6Hz Theta \| Nervous System Recovery & Healing](https://www.youtube.com/watch?v=s_Qrtxr4994) | 6 Hz, 136.1 Hz, 528 Hz |
-| 4 | [234 Hz Pure Tone Bee Frequency \| Vagus Nerve Calm, Grounding & Nervous System Reset 🐝](https://www.youtube.com/shorts/4_gSf-c3C7Q) | 234 Hz |
-| 5 | [Vagus Nerve Reset in 60 Seconds — Hum, Exhale, 432 Hz (3 Steps) #Shorts](https://www.youtube.com/shorts/O2b5_g_ypbU) | 432 Hz |
-| 6 | [Calm Anxiety Fast \| 432 Hz Vagus Nerve Reset #Shorts](https://www.youtube.com/shorts/TN7Ey7kJuGE) | 432 Hz |
-| 7 | [Whatever's Damaged WILL be Healed via Vagus Nerve Activation (528Hz EMDR Bilateral & Binaural Waves)](https://www.youtube.com/watch?v=OlKG4Um8RUA) | 528 Hz |
-| 8 | [528Hz Miracle Tone \| DNA Repair & Vagus Nerve Reset \| Deep Healing Sleep Music for Anxiety](https://www.youtube.com/shorts/GwqslWqf7Y0) | 528 Hz |
+Durations use YouTube’s published metadata and are shown as hours:minutes:seconds.
+
+| Video number | Full YouTube video title | Frequencies | Duration | YouTube channel |
+| ---: | --- | --- | ---: | --- |
+| 1 | [Discover the Benefits of Vagus Nerve Activation with 2 Hz + 90 Hz Frequency Music](https://www.youtube.com/watch?v=RB_HuRPa39c) | 2 Hz, 90 Hz | 01:11:12 | [Inner Healing](https://www.youtube.com/channel/UCPr71H9bJ7oLBUQoUn9mPbQ) |
+| 2 | [Discover the Benefits of Vagus Nerve Activation with 2 Hz + 90 Hz Frequency Music](https://www.youtube.com/shorts/yxM0VkifPys) | 2 Hz, 90 Hz | 00:01:00 | [Inner Healing](https://www.youtube.com/channel/UCPr71H9bJ7oLBUQoUn9mPbQ) |
+| 3 | [Vagus Nerve Reset \| 528Hz + 136.1Hz Earth Frequency + 6Hz Theta \| Nervous System Recovery & Healing](https://www.youtube.com/watch?v=s_Qrtxr4994) | 6 Hz, 136.1 Hz, 528 Hz | 03:33:33 | [Inner Lotus Music](https://www.youtube.com/channel/UC-hVOGj2apTeEvc49CrjQlg) |
+| 4 | [234 Hz Pure Tone Bee Frequency \| Vagus Nerve Calm, Grounding & Nervous System Reset 🐝](https://www.youtube.com/shorts/4_gSf-c3C7Q) | 234 Hz | 00:00:14 | [TreeMoon](https://www.youtube.com/channel/UCuBygwaZieAC8Jdg3GHBY4A) |
+| 5 | [Vagus Nerve Reset in 60 Seconds — Hum, Exhale, 432 Hz (3 Steps) #Shorts](https://www.youtube.com/shorts/O2b5_g_ypbU) | 432 Hz | 00:00:23 | [Healing Miracle Frequencies](https://www.youtube.com/channel/UCtdZgXrAAMYI5vWSpYt9-8Q) |
+| 6 | [Calm Anxiety Fast \| 432 Hz Vagus Nerve Reset #Shorts](https://www.youtube.com/shorts/TN7Ey7kJuGE) | 432 Hz | 00:00:53 | [NOERA](https://www.youtube.com/channel/UCct9ppR2ywdniRQikGXjU8A) |
+| 7 | [Whatever's Damaged WILL be Healed via Vagus Nerve Activation (528Hz EMDR Bilateral & Binaural Waves)](https://www.youtube.com/watch?v=OlKG4Um8RUA) | 528 Hz | 10:00:00 | [Meditational State • Healing Music](https://www.youtube.com/channel/UCakcbmpdEhEYNcM0WBmYtJQ) |
+| 8 | [528Hz Miracle Tone \| DNA Repair & Vagus Nerve Reset \| Deep Healing Sleep Music for Anxiety](https://www.youtube.com/shorts/GwqslWqf7Y0) | 528 Hz | 00:01:00 | [Pure Music Lab](https://www.youtube.com/channel/UCXuOUwbWCn09K8lM3IhjCAA) |
 
 <!--
 Version history
+Version 1.5 (2026-12-20) - Linked each channel in the video index and removed the source discussion.
+Channel names and IDs checked 2026-12-20
+Version 1.4 (2026-12-20) - Added durations for all eight videos.
+Durations verified 2026-12-20
 Version 1.3 (2026-12-20) - Added all associated frequencies to each video in the index.
 Version 1.2 (2026-12-20) - Added the linked video title index and matched all eight numbers and URLs to the frequency table.
 Version 1.1 (2026-12-20) - Matched the heading to the filename and numbered videos after sorting by frequency.
@@ -48,5 +50,5 @@ Initial index of seven frequencies and eight distinct YouTube video IDs.
 Recreation prompt
 Recreate Frequencies for Healing and Growth.md from scratch. Use the heading "# Frequencies for Healing and Growth". Show the counts and verification date. Explain that repeated numbers open the same video. Start with these YouTube IDs: RB_HuRPa39c, yxM0VkifPys, s_Qrtxr4994, 4_gSf-c3C7Q, O2b5_g_ypbU, TN7Ey7kJuGE, OlKG4Um8RUA, GwqslWqf7Y0. Include additional videos supplied by the user. Verify current YouTube titles and direct URLs. Identify existing entries by video ID, ignoring tracking parameters. Update the description and URL everywhere the video occurs. Flag unavailable sources and never guess links.
 Create a three-column Markdown table headed Frequency, Effects description, YouTube video. Sort frequencies numerically in Hz. Extract every explicitly named frequency, preserving decimals. Give each distinct frequency one row. Repeat a multi-frequency video under every applicable frequency and say that the claims refer to the mix. Merge different descriptions for the same frequency in its effects cell. After sorting in ascending order, number distinct videos consecutively from 1 in order of first appearance. Reuse each number for the same video throughout. Match separate claims to their video numbers. Use numbered Markdown links such as [1](direct YouTube URL) without title labels, escape table pipes and separate multiple links with <br>. Keep separate video IDs even when titles match. Never duplicate a URL within a row.
-Attribute claims to creators. Distinguish advertised frequencies from audio measurements and clinical evidence. Report whether a source explicitly links a frequency to Casbiel and the 14th-dimensional DNA claim without implying that a claim proves an effect. End the visible document with a YouTube video index table with three columns in this order: Video number, Full YouTube video title, Frequencies. For each video ID, collect every distinct frequency from the first table where that video appears. List them in ascending numeric order, separated by commas, with Hz after each value. Preserve decimals and verify that both tables contain exactly the same video and frequency associations. List each video ID once in ascending video number order. Link the complete title to the same URL as its numbered link in the frequency table. Escape pipes in titles and preserve punctuation and emoji. Verify all rows, links, counts and dates. Add a hidden HTML comment preserving the version history, creation date, current revision and verification dates, source IDs and this full recreation prompt. Save as Markdown and return a download link.
+Attribute claims to creators. Distinguish advertised frequencies from audio measurements and clinical evidence. Place the video index directly after the frequency table. Omit the separate source discussion. End the visible document with a YouTube video index table with five columns in this order: Video number, Full YouTube video title, Frequencies, Duration, YouTube channel. For every video and Short, use YouTube watch page videoDetails.author as the full channel label and link it to https://www.youtube.com/channel/ followed by videoDetails.channelId. Match by video ID and record the channel verification date in the hidden history. For each ID, read the YouTube watch page itemprop="duration" metadata, including for Shorts. Convert ISO 8601 durations to HH:MM:SS, explain the format above the table and record the verification date in the hidden history. Mark unverified durations as unavailable. Never infer runtime from a title. For each video ID, collect every distinct frequency from the first table where that video appears. List them in ascending numeric order, separated by commas, with Hz after each value. Preserve decimals and verify that both tables contain exactly the same video and frequency associations. List each video ID once in ascending video number order. Link the complete title to the same URL as its numbered link in the frequency table. Escape pipes in titles and preserve punctuation and emoji. Verify all rows, links, counts and dates. Add a hidden HTML comment preserving the version history, creation date, current revision and verification dates, source IDs and this full recreation prompt. Save as Markdown and return a download link.
 -->
