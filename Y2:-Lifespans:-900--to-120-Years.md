@@ -119,7 +119,7 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 [Nephilim Override Code](https://www.youtube.com/shorts/Nr3zv5yQBAs) <br/>
 [Sean Clayton](https://www.youtube.com/@Abundance10000/shorts) <br/>
 [11 Laws of Manifestation Reality](https://www.youtube.com/shorts/pEbZNlyzjr8)
-[Neuro ScientistManifesting Wishes](https://www.youtube.com/shorts/jaPARQdSMpo) <br/>
+[Neuroscientist Manifesting Wishes](https://www.youtube.com/shorts/jaPARQdSMpo) <br/>
 [Manifestation Rituals](https://www.youtube.com/@Manifestation-rituals/shorts) <br/>
 
 
