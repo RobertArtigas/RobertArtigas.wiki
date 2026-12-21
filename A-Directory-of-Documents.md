@@ -1,6 +1,6 @@
 # Robert Artigas Wiki — Document Index
 
-[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 20, 2026 · **210 documents**
+[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 20, 2026 · **211 documents**
 
 | # | Document link | Document Title |
 | ---: | --- | --- |
@@ -73,147 +73,148 @@
 | 67 | [Root&nbsp;Cause&nbsp;Analysis](https://github.com/RobertArtigas/RobertArtigas/wiki/Root-Cause-Analysis) | When Root Cause Analysis Stops at Blame |
 | 68 | [RRR&#8288;‐&#8288;0:&nbsp;Royal&nbsp;Raymond&nbsp;Rife](https://github.com/RobertArtigas/RobertArtigas/wiki/RRR%E2%80%900:-Royal-Raymond-Rife) | Rife Frequencies: History, Claims, and Scientific Evidence |
 | 69 | [RRR&#8288;‐&#8288;1:&nbsp;Medical&nbsp;Diagnosis&nbsp;Codes](https://github.com/RobertArtigas/RobertArtigas/wiki/RRR%E2%80%901:-Medical-Diagnosis-Codes) | Rife Frequencies: Disorder and Frequency Table |
-| 70 | [Run&nbsp;Country&nbsp;\[A\]&nbsp;Definitions](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BA%5D-Definitions) | Running a Country Like a Well-Managed Enterprise |
-| 71 | [Run&nbsp;Country&nbsp;\[B\]&nbsp;Health](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BB%5D-Health) | National Health Management Framework |
-| 72 | [Run&nbsp;Country&nbsp;\[C\]&nbsp;Framework](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BC%5D-Framework) | Constitutional & Institutional Design Framework |
-| 73 | [Run&nbsp;Country&nbsp;\[D\]&nbsp;Accounts&nbsp;CoA](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BD%5D-Accounts-CoA) | National Chart of Accounts (Model Template) |
-| 74 | [Run&nbsp;Country&nbsp;\[DA\]&nbsp;Staff&nbsp;and&nbsp;Budgets](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDA%5D-Staff-and-Budgets) | Staffing and Budget Envelope Model by Chart of Accounts (CoA) Bucket |
-| 75 | [Run&nbsp;Country&nbsp;\[DB\]&nbsp;COFOG&nbsp;L1,L2](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDB%5D-COFOG-L1,L2) | Staffing and Budget Envelope Model |
-| 76 | [Run&nbsp;Country&nbsp;\[DC\]&nbsp;Categories](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDC%5D-Categories) | Program Budgeting Taxonomy |
-| 77 | [Run&nbsp;Country&nbsp;\[DD\]&nbsp;Reconciliation&nbsp;CoA](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDD%5D-Reconciliation-CoA) | IPSAS → GFSM Reconciliation (Worked, CoA-Linked) |
-| 78 | [Run&nbsp;Country&nbsp;\[DE\]&nbsp;IPSAS→GFSM→CoA](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDE%5D-IPSAS%E2%86%92GFSM%E2%86%92CoA) | Extended Chart of Accounts (CoA) Range Framework |
-| 79 | [Run&nbsp;Country&nbsp;\[DF\]&nbsp;Govern→Public&nbsp;CoA](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDF%5D-Govern%E2%86%92Public-CoA) | Appendix — Conversion from Government CoA |
-| 80 | [Run&nbsp;Country&nbsp;\[DG\]&nbsp;Economic&nbsp;Sectors](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDG%5D-Economic-Sectors) | US Economic Sectors Tracked by the US Government and Core Tracking Statistics |
-| 81 | [Run&nbsp;Country&nbsp;\[DH\]&nbsp;Work&nbsp;Categories](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDH%5D-Work-Categories) | Employment Categories and Federal Dataset Mapping |
-| 82 | [Run&nbsp;Country&nbsp;\[E\]&nbsp;Law](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BE%5D-Law) | Public Financial Management Framework |
-| 83 | [Run&nbsp;Country&nbsp;\[EA\]&nbsp;Tradition](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEA%5D-Tradition) | Legal Tradition and Jurisdiction Explained |
-| 84 | [Run&nbsp;Country&nbsp;\[EB\]&nbsp;Style](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEB%5D-Style) | Public Financial Management Framework |
-| 85 | [Run&nbsp;Country&nbsp;\[EC\]&nbsp;Institutions](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEC%5D-Institutions) | Model Constitution — Executive and Independent Institutions |
-| 86 | [Run&nbsp;Country&nbsp;\[ED\]&nbsp;Fiscal&nbsp;Rules](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BED%5D-Fiscal-Rules) | Model Constitution — Fiscal Rules Articles |
-| 87 | [Run&nbsp;Country&nbsp;\[EE\]&nbsp;Commentary](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEE%5D-Commentary) | Commentary on Constitutional Fiscal Rules |
-| 88 | [Run&nbsp;Country&nbsp;\[EF\]&nbsp;Rules&nbsp;and&nbsp;Comments](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEF%5D-Rules-and-Comments) | Model Constitution — Fiscal Rules |
-| 89 | [Run&nbsp;Country&nbsp;\[EG\]&nbsp;Report&nbsp;Policy](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEG%5D-Report-Policy) | Whole-of-Government Financial Reporting Policy |
-| 90 | [Run&nbsp;Country&nbsp;\[EH\]&nbsp;Report&nbsp;Articles](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEH%5D-Report-Articles) | Constitutional Articles on Whole-of-Government Financial Reporting and Fiscal Discipline |
-| 91 | [Run&nbsp;Country&nbsp;\[F\]&nbsp;Departments](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BF%5D-Departments) | Model Constitution — Government Departments |
-| 92 | [Run&nbsp;Country&nbsp;\[FA\]&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFA%5D-Countries) | Constitutional Institutions Mapping |
-| 93 | [Run&nbsp;Country&nbsp;\[FB\]&nbsp;US](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFB%5D-US) | Constitutional Institutions Mapping — United States |
-| 94 | [Run&nbsp;Country&nbsp;\[G\]&nbsp;Population](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BG%5D-Population) | Population in a Generic Nation: Analytical Framework |
-| 95 | [Run&nbsp;Country&nbsp;\[GA\]&nbsp;ID&nbsp;Generic](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGA%5D-ID-Generic) | National Population Identification Framework |
-| 96 | [Run&nbsp;Country&nbsp;\[GB\]&nbsp;ID&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGB%5D-ID-USA) | United States National Population Identification Framework |
-| 97 | [Run&nbsp;Country&nbsp;\[GC\]&nbsp;Survival](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGC%5D-Survival) | Human Survival Needs Ranked by Physiological Inelasticity |
-| 98 | [Salt&nbsp;Bateries](https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries) | Salt Battery Technologies, Companies, and Home-Power Products |
-| 99 | [Salt&nbsp;Bateries&nbsp;&#8288;‐&#8288;&nbsp;Companies](https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries-%E2%80%90-Companies) | Salt-Battery Public Companies: U.S. Tickers, Financials, and Commercial Status |
-| 100 | [Sector:&nbsp;Tech&nbsp;Saturation&nbsp;ETF](https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-ETF) | S&P 500 sector ETFs and tech and AI exposure |
-| 101 | [Sector:&nbsp;Tech&nbsp;Saturation&nbsp;Ticker](https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-Ticker) | Tech and AI stock exposure across the S&P 500 |
-| 102 | [Short&#8288;‐&#8288;Squeeze&nbsp;Detection&nbsp;Trading](https://github.com/RobertArtigas/RobertArtigas/wiki/Short%E2%80%90Squeeze-Detection-Trading) | Short-Squeeze Pattern Detection and Trading Framework |
-| 103 | [Simian&nbsp;Line&nbsp;Palmar&nbsp;Crease](https://github.com/RobertArtigas/RobertArtigas/wiki/Simian-Line-Palmar-Crease) | The Single Transverse Palmar Crease / Simian Line in Palm Reading |
-| 104 | [Six&nbsp;Thinking&nbsp;Hats](https://github.com/RobertArtigas/RobertArtigas/wiki/Six-Thinking-Hats) | Six Thinking Hats by Edward de Bono |
-| 105 | [Software&nbsp;Engineering](https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Engineering) | Software Engineering: More Than Writing Code |
-| 106 | [Software&nbsp;Product&nbsp;Quality](https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Product-Quality) | Software Product Quality |
-| 107 | [SOLID&nbsp;Principles](https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles) | SOLID Principles |
-| 108 | [SOLID&nbsp;Principles&nbsp;&#8288;‐&#8288;&nbsp;DDD&nbsp;&&nbsp;EDA](https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-DDD-&-EDA) | SOLID Mapped to DDD and Event-Driven Architectures |
-| 109 | [SOLID&nbsp;Principles&nbsp;&#8288;‐&#8288;&nbsp;Non&#8288;‐&#8288;OOP](https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-Non%E2%80%90OOP) | SOLID Principles Adapted for Microservices and Functional Architectures |
-| 110 | [Space,&nbsp;Electric,&nbsp;and&nbsp;Metal&nbsp;Markets](https://github.com/RobertArtigas/RobertArtigas/wiki/Space,-Electric,-and-Metal-Markets) | Electrification, Precious Metals, Space, and a Possible Metals Supercycle |
-| 111 | [Standards&nbsp;and&nbsp;Conventions](https://github.com/RobertArtigas/RobertArtigas/wiki/Standards-and-Conventions) | Standards and Conventions |
-| 112 | [STAR&nbsp;Interview&nbsp;Guide](https://github.com/RobertArtigas/RobertArtigas/wiki/STAR-Interview-Guide) | STAR Interview Guide for New Candidates and Existing Employees |
-| 113 | [Stoicism](https://github.com/RobertArtigas/RobertArtigas/wiki/Stoicism) | Stoicism |
-| 114 | [Structure&nbsp;A&nbsp;&#8288;‐&#8288;&nbsp;Fate&nbsp;of&nbsp;Empires](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-A-%E2%80%90-Fate-of-Empires) | The Fate of Empires Handbook — Proposed Structure |
-| 115 | [Structure&nbsp;B&nbsp;&#8288;‐&#8288;&nbsp;Ray&nbsp;Dalio](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-B-%E2%80%90-Ray-Dalio) | Ray Dalio's Economic Cycles |
-| 116 | [Structure&nbsp;C&nbsp;&#8288;‐&#8288;&nbsp;Samuel&nbsp;Benner](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-C-%E2%80%90-Samuel-Benner) | Samuel Benner's Structural Market Cycle |
-| 117 | [Structure&nbsp;D&nbsp;&#8288;‐&#8288;&nbsp;Robert&nbsp;Brenner](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-D-%E2%80%90-Robert-Brenner) | Robert Benner's Structural Cycle of Capitalist Development |
-| 118 | [Structure&nbsp;E&nbsp;&#8288;‐&#8288;&nbsp;Kondratiev&nbsp;K&#8288;‐&#8288;Wave](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-E-%E2%80%90-Kondratiev-K%E2%80%90Wave) | The Kondratiev K-Wave Structural Cycle |
-| 119 | [Structure&nbsp;F&nbsp;&#8288;‐&#8288;&nbsp;World&nbsp;Order](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-F-%E2%80%90-World-Order) | The World Order Structural Cycle |
-| 120 | [Structure&nbsp;G&nbsp;&#8288;‐&#8288;&nbsp;Long&#8288;‐&#8288;Term&nbsp;Debt](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-G-%E2%80%90-Long%E2%80%90Term-Debt) | The Long-Term Debt Structural Cycle |
-| 121 | [Structure&nbsp;H&nbsp;&#8288;‐&#8288;&nbsp;Real&nbsp;Estate](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-H-%E2%80%90-Real-Estate) | The 18.6-Year Real Estate Structural Cycle |
-| 122 | [Structure&nbsp;I&nbsp;&#8288;‐&#8288;&nbsp;Glubb&nbsp;Revisited](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-I-%E2%80%90-Glubb-Revisited) | The Glubb Structural Cycle |
-| 123 | [Structure&nbsp;J&nbsp;&#8288;‐&#8288;&nbsp;Pocorobba](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-J-%E2%80%90-Pocorobba) | The 25–26-Year Stock-Market Supercycle: Evidence, Stages, and Scenarios |
-| 124 | [Structure&nbsp;K&nbsp;&#8288;‐&#8288;&nbsp;Strauss&nbsp;and&nbsp;Howe](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-K-%E2%80%90-Strauss-and-Howe) | The Fourth Turning: Cycles, Turning Dates, and Historical Examples |
-| 125 | [Success&nbsp;Long&nbsp;Term&nbsp;Achievement](https://github.com/RobertArtigas/RobertArtigas/wiki/Success-Long-Term-Achievement) | The Success Framework: Core Traits That Drive Long-Term Achievement |
-| 126 | [Supplement:&nbsp;Magnesium](https://github.com/RobertArtigas/RobertArtigas/wiki/Supplement:-Magnesium) | Magnesium Forms and Their Common Uses |
-| 127 | [Surveillance,&nbsp;Cameras,&nbsp;and&nbsp;Defense](https://github.com/RobertArtigas/RobertArtigas/wiki/Surveillance,-Cameras,-and-Defense) | AI Surveillance, Body Cameras, and Defense Stocks |
-| 128 | [System&nbsp;Places&nbsp;to&nbsp;Intervene](https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene) | Leverage Points for Intervening in Systems |
-| 129 | [Systems&nbsp;Define&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Countries) | Global Reference: Countries by Political and Economic Systems |
-| 130 | [Systems&nbsp;Define&nbsp;Economic](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Economic) | Reference Guide: Economic Systems |
-| 131 | [Systems&nbsp;Define&nbsp;Political](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Political) | Reference Guide: Political Systems |
-| 132 | [Systems&nbsp;Scoring&nbsp;Economic](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Economic) | Quantitative Scoring Model: Classifying a Country's Actual Economic System |
-| 133 | [Systems&nbsp;Scoring&nbsp;Monetary](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Monetary) | Quantitative Scoring Model: Monetary Order Indicators |
-| 134 | [Systems&nbsp;Scoring&nbsp;Political](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Political) | Quantitative Scoring Model: Classifying a Country’s Actual Political System |
-| 135 | [Systems&nbsp;Total&nbsp;PEM&nbsp;Combined](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Combined) | Country Profile Framework  (PEM Framework) |
-| 136 | [Systems&nbsp;Total&nbsp;PEM&nbsp;Failure&#8288;‐&#8288;Risk](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Failure%E2%80%90Risk) | Composite Stability & Failure-Risk Index (PEM-Risk) |
-| 137 | [Systems&nbsp;Total&nbsp;PEM&nbsp;Transition](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Transition) | Mapping PEM Scores to Historical Transition Patterns |
-| 138 | [Systems2&nbsp;Country&nbsp;Concentrated&nbsp;Power](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Concentrated-Power) | Concentrated Power Index (CPI) |
-| 139 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI) | Country Profile Framework (PEM+CPI) |
-| 140 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI&nbsp;Policy](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Policy) | Policy Lever Mapping for PEM+CPI |
-| 141 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI&nbsp;Risk](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Risk) | Integrated PEM + CPI Risk Index |
-| 142 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI&nbsp;Score](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Score) | Mapping PEM + CPI Scores to Historical Transition Patterns |
-| 143 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI&nbsp;Trends](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Trends) | Time-Series Change Model for PEM+CPI |
-| 144 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI:-USA) | Worked Example — United States (PEM+CPI) |
-| 145 | [Systems2&nbsp;Country&nbsp;Valuation&nbsp;ETFs](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Valuation-ETFs) | U.S.-Listed Country ETFs |
-| 146 | [Take&nbsp;a&nbsp;Pill](https://github.com/RobertArtigas/RobertArtigas/wiki/Take-a-Pill) | Pill Terminology Framework |
-| 147 | [Tax&nbsp;aware&nbsp;short&#8288;‐&#8288;long&nbsp;investing](https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-aware-short%E2%80%90long-investing) | Cliff Asness and AQR: tax-aware long-short investing |
-| 148 | [Tax&nbsp;loss&nbsp;harvesting](https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-loss-harvesting) | Simple tax-loss harvesting: a practical guide |
-| 149 | [Technical&nbsp;Docs&nbsp;Checklist](https://github.com/RobertArtigas/RobertArtigas/wiki/Technical-Docs-Checklist) | Technical Documentation Checklist |
-| 150 | [The&nbsp;Overton&nbsp;Window](https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window) | The Overton Window |
-| 151 | [Theory:&nbsp;Complex&nbsp;Systems&nbsp;Science](https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science) | Complexity Theory: Explanation, Implemented Examples, and Worldwide Applications |
-| 152 | [TRUST&nbsp;AL:&nbsp;Asset&nbsp;Control&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Asset-Control-Hierarchy) | Who Gets the Asset? Alabama’s Order of Control at Death |
-| 153 | [TRUST&nbsp;AL:&nbsp;Automation&nbsp;&&nbsp;Forms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Automation-&-Forms) | Law Firm Automation for Trusts, Estate Planning, and Elder Law |
-| 154 | [TRUST&nbsp;AL:&nbsp;Irrevocable&nbsp;vs&nbsp;Revocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-vs-Revocable) | Buying and Living in a Trust-Owned Home in Alabama |
-| 155 | [TRUST&nbsp;AL:&nbsp;Lawyers&nbsp;&&nbsp;Firms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Firms) | Alabama Law Firms for Trusts, Estate Planning, and Elder Law |
-| 156 | [TRUST&nbsp;AL:&nbsp;Non&#8288;‐&#8288;Grantor&nbsp;Irrevocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Non%E2%80%90Grantor-Irrevocable) | A U.S. Guide to Non-Grantor Irrevocable Trusts |
-| 157 | [TRUST&nbsp;AL:&nbsp;Revocable&nbsp;Living](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living) | A U.S. Guide to Revocable Living Trusts |
-| 158 | [TRUST:&nbsp;Generational&nbsp;Rockefeller](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Rockefeller) | Rockefeller Family Trust Architecture and an Alabama Implementation Guide |
-| 159 | [TRUST:&nbsp;Generational&nbsp;Wealth&nbsp;Protection](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection) | Offshore Trusts, Private Foundations, and Family Offices for Generational Wealth Protection |
-| 160 | [UBO&nbsp;for&nbsp;Product&nbsp;\[Software\]&nbsp;Teams](https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams) | Universal Business Objectives (UBO) for Product Teams |
-| 161 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial) | U.S. Government Fiscal Year 2024 Financial Report |
-| 162 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet) | U.S. Government Balance Sheet (Mapped to Model National Chart of Accounts) |
-| 163 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90B%5D-Income-Statement) | U.S. Government Income Statement (Statement of Operations) |
-| 164 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90C%5D-Cash-Flow) | U.S. Government Cash-Flow Statement (Mapped to Model National Chart of Accounts) |
-| 165 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90D%5D-Expenses) | U.S. Government Program-Level Expense Breakdown (Budget Outlays) |
-| 166 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90E%5D-Reconcile-2way) | Reconciliation of Income Statement to Change in Net Position |
-| 167 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90F%5D-Reconcile-4way) | U.S. Government FY 2024 — Quadruple Reconciliation + Sectoral SNA Presentation + Policy Appendix |
-| 168 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90G%5D-National-KPIs) | U.S. Government FY 2024 — Option A National Health KPIs (Computed Where In-Scope) |
-| 169 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;0\]&nbsp;Acronyms](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%900%5D-Acronyms) | U.S. Government FY 2025: Glossary of Acronyms |
-| 170 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%909%5D-Financial) | U.S. Government Fiscal Year 2025 Financial Report |
-| 171 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90A%5D-Balance-Sheet) | U.S. Government Balance Sheet (Mapped to Model National Chart of Accounts) |
-| 172 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90B%5D-Income-Statement) | U.S. Government Income Statement (Statement of Operations) |
-| 173 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90C%5D-Cash-Flow) | U.S. Government Cash-Flow Statement (Mapped to Model National Chart of Accounts) |
-| 174 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90D%5D-Expenses) | U.S. Government Program-Level Expense Breakdown (Budget Outlays) |
-| 175 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90E%5D-Reconcile-2way) | Reconciliation of Income Statement to Change in Net Position |
-| 176 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90F%5D-Reconcile-4way) | U.S. Government FY 2025 — Quadruple Reconciliation + Sectoral SNA Presentation + Policy Appendix |
-| 177 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90G%5D-National-KPIs) | U.S. Government FY 2025 — Option A National Health KPIs (Computed Where In-Scope) |
-| 178 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%909%5D-Financial) | **Not available** |
-| 179 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90A%5D-Balance-Sheet) | **Not available** |
-| 180 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90B%5D-Income-Statement) | **Not available** |
-| 181 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90C%5D-Cash-Flow) | **Not available** |
-| 182 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90D%5D-Expenses) | **Not available** |
-| 183 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90E%5D-Reconcile-2way) | **Not available** |
-| 184 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90F%5D-Reconcile-4way) | **Not available** |
-| 185 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs) | **Not available** |
-| 186 | [V&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Architecture](https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture) | World Market Economics Modeling Platform Architecture |
-| 187 | [V0&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Emotions](https://github.com/RobertArtigas/RobertArtigas/wiki/V0-%E2%80%90-Market-Emotions) | Country emotion and markets framework |
-| 188 | [Valuation&nbsp;Market](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market) | Six Valuation Methods: A Unified Guide for One Ticker and the Broader Market |
-| 189 | [Valuation&nbsp;Market&nbsp;Historical](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical) | Six Common Valuation Methods: Historical Context, Statistical Ranges, and Market Interpretation |
-| 190 | [What&nbsp;is&nbsp;your&nbsp;brand?](https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F) | What is your brand? |
-| 191 | [Who&nbsp;Wants&nbsp;What](https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What) | Who? wants What? |
-| 192 | [Women,&nbsp;Men,&nbsp;and&nbsp;Communication](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication) | Women, Men, and Relationship Communication |
-| 193 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition) | Women, Men, Competition, and Conflict |
-| 194 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;2](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2) | Men and Women in Competition |
-| 195 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;3](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3) | Women, Men, Competition, and Power: Researching Two Infographics |
-| 196 | [Women,&nbsp;Men,&nbsp;and&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy) | Women, Men, Hierarchy, and Equality |
-| 197 | [Women,&nbsp;Men,&nbsp;and&nbsp;Relationships](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships) | Women, Men, and Relationships |
-| 198 | [World&nbsp;Cycle&nbsp;A:&nbsp;Definition](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition) | World Cycles of National and Imperial Power |
-| 199 | [World&nbsp;Cycle&nbsp;B:&nbsp;Metrics](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics) | Metrics Defining the National Power Cycle |
-| 200 | [World&nbsp;Cycle&nbsp;C:&nbsp;Model&nbsp;PEM&#8288;‐&#8288;CPI](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI) | National Power Cycle Scoring Model (Mapped to PEM + CPI) |
-| 201 | [World&nbsp;Cycle&nbsp;D:&nbsp;United&nbsp;States](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States) | Worked Example: United States (PEM + CPI National Power-Cycle Scoring) |
-| 202 | [World&nbsp;Cycle&nbsp;E:&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries) | Systems Define Countries' Framework |
-| 203 | [Y&nbsp;&#8288;‐&#8288;&nbsp;Lords&nbsp;Prayer&nbsp;&#8288;‐&#8288;&nbsp;Aramaic](https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic) | The Lord's Prayer: Historical and Gnostic-Aramaic Context |
-| 204 | [Y0&nbsp;&#8288;‐&#8288;&nbsp;Angels&nbsp;and&nbsp;Archangels](https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels) | Angels and Archangels |
-| 205 | [Y1&nbsp;&#8288;‐&#8288;&nbsp;Language&nbsp;&#8288;‐&#8288;&nbsp;Tower&nbsp;of&nbsp;Babel](https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel) | Languages Before and After the Tower of Babel |
-| 206 | [Y2:&nbsp;Lifespans:&nbsp;900&nbsp;to&nbsp;120&nbsp;Years](https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years) | Biblical Lifespans: From 900+ Years to 120 Years |
-| 207 | [Y3:&nbsp;God&nbsp;Within,&nbsp;God&nbsp;Beyond](https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond) | God Within, God Beyond: Direct and Mediated Access Across Religions and Philosophies |
-| 208 | [Yield&nbsp;Curve&nbsp;Analysis:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA) | U.S. Treasury Yield Curve — Latest Yields, Economic Signals, and Federal Reserve Chart |
-| 209 | [Your&nbsp;Mission&nbsp;in&nbsp;Life](https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life) | Your Mission in Life |
-| 210 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst Systems Role |
+| 70 | [RRR&#8288;‐&#8288;2:&nbsp;Healing&nbsp;and&nbsp;Growth](https://github.com/RobertArtigas/RobertArtigas/wiki/RRR%E2%80%902:-Healing-and-Growth) | Frequencies for Healing and Growth |
+| 71 | [Run&nbsp;Country&nbsp;\[A\]&nbsp;Definitions](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BA%5D-Definitions) | Running a Country Like a Well-Managed Enterprise |
+| 72 | [Run&nbsp;Country&nbsp;\[B\]&nbsp;Health](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BB%5D-Health) | National Health Management Framework |
+| 73 | [Run&nbsp;Country&nbsp;\[C\]&nbsp;Framework](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BC%5D-Framework) | Constitutional & Institutional Design Framework |
+| 74 | [Run&nbsp;Country&nbsp;\[D\]&nbsp;Accounts&nbsp;CoA](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BD%5D-Accounts-CoA) | National Chart of Accounts (Model Template) |
+| 75 | [Run&nbsp;Country&nbsp;\[DA\]&nbsp;Staff&nbsp;and&nbsp;Budgets](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDA%5D-Staff-and-Budgets) | Staffing and Budget Envelope Model by Chart of Accounts (CoA) Bucket |
+| 76 | [Run&nbsp;Country&nbsp;\[DB\]&nbsp;COFOG&nbsp;L1,L2](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDB%5D-COFOG-L1,L2) | Staffing and Budget Envelope Model |
+| 77 | [Run&nbsp;Country&nbsp;\[DC\]&nbsp;Categories](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDC%5D-Categories) | Program Budgeting Taxonomy |
+| 78 | [Run&nbsp;Country&nbsp;\[DD\]&nbsp;Reconciliation&nbsp;CoA](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDD%5D-Reconciliation-CoA) | IPSAS → GFSM Reconciliation (Worked, CoA-Linked) |
+| 79 | [Run&nbsp;Country&nbsp;\[DE\]&nbsp;IPSAS→GFSM→CoA](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDE%5D-IPSAS%E2%86%92GFSM%E2%86%92CoA) | Extended Chart of Accounts (CoA) Range Framework |
+| 80 | [Run&nbsp;Country&nbsp;\[DF\]&nbsp;Govern→Public&nbsp;CoA](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDF%5D-Govern%E2%86%92Public-CoA) | Appendix — Conversion from Government CoA |
+| 81 | [Run&nbsp;Country&nbsp;\[DG\]&nbsp;Economic&nbsp;Sectors](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDG%5D-Economic-Sectors) | US Economic Sectors Tracked by the US Government and Core Tracking Statistics |
+| 82 | [Run&nbsp;Country&nbsp;\[DH\]&nbsp;Work&nbsp;Categories](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BDH%5D-Work-Categories) | Employment Categories and Federal Dataset Mapping |
+| 83 | [Run&nbsp;Country&nbsp;\[E\]&nbsp;Law](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BE%5D-Law) | Public Financial Management Framework |
+| 84 | [Run&nbsp;Country&nbsp;\[EA\]&nbsp;Tradition](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEA%5D-Tradition) | Legal Tradition and Jurisdiction Explained |
+| 85 | [Run&nbsp;Country&nbsp;\[EB\]&nbsp;Style](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEB%5D-Style) | Public Financial Management Framework |
+| 86 | [Run&nbsp;Country&nbsp;\[EC\]&nbsp;Institutions](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEC%5D-Institutions) | Model Constitution — Executive and Independent Institutions |
+| 87 | [Run&nbsp;Country&nbsp;\[ED\]&nbsp;Fiscal&nbsp;Rules](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BED%5D-Fiscal-Rules) | Model Constitution — Fiscal Rules Articles |
+| 88 | [Run&nbsp;Country&nbsp;\[EE\]&nbsp;Commentary](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEE%5D-Commentary) | Commentary on Constitutional Fiscal Rules |
+| 89 | [Run&nbsp;Country&nbsp;\[EF\]&nbsp;Rules&nbsp;and&nbsp;Comments](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEF%5D-Rules-and-Comments) | Model Constitution — Fiscal Rules |
+| 90 | [Run&nbsp;Country&nbsp;\[EG\]&nbsp;Report&nbsp;Policy](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEG%5D-Report-Policy) | Whole-of-Government Financial Reporting Policy |
+| 91 | [Run&nbsp;Country&nbsp;\[EH\]&nbsp;Report&nbsp;Articles](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BEH%5D-Report-Articles) | Constitutional Articles on Whole-of-Government Financial Reporting and Fiscal Discipline |
+| 92 | [Run&nbsp;Country&nbsp;\[F\]&nbsp;Departments](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BF%5D-Departments) | Model Constitution — Government Departments |
+| 93 | [Run&nbsp;Country&nbsp;\[FA\]&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFA%5D-Countries) | Constitutional Institutions Mapping |
+| 94 | [Run&nbsp;Country&nbsp;\[FB\]&nbsp;US](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BFB%5D-US) | Constitutional Institutions Mapping — United States |
+| 95 | [Run&nbsp;Country&nbsp;\[G\]&nbsp;Population](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BG%5D-Population) | Population in a Generic Nation: Analytical Framework |
+| 96 | [Run&nbsp;Country&nbsp;\[GA\]&nbsp;ID&nbsp;Generic](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGA%5D-ID-Generic) | National Population Identification Framework |
+| 97 | [Run&nbsp;Country&nbsp;\[GB\]&nbsp;ID&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGB%5D-ID-USA) | United States National Population Identification Framework |
+| 98 | [Run&nbsp;Country&nbsp;\[GC\]&nbsp;Survival](https://github.com/RobertArtigas/RobertArtigas/wiki/Run-Country-%5BGC%5D-Survival) | Human Survival Needs Ranked by Physiological Inelasticity |
+| 99 | [Salt&nbsp;Bateries](https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries) | Salt Battery Technologies, Companies, and Home-Power Products |
+| 100 | [Salt&nbsp;Bateries&nbsp;&#8288;‐&#8288;&nbsp;Companies](https://github.com/RobertArtigas/RobertArtigas/wiki/Salt-Bateries-%E2%80%90-Companies) | Salt-Battery Public Companies: U.S. Tickers, Financials, and Commercial Status |
+| 101 | [Sector:&nbsp;Tech&nbsp;Saturation&nbsp;ETF](https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-ETF) | S&P 500 sector ETFs and tech and AI exposure |
+| 102 | [Sector:&nbsp;Tech&nbsp;Saturation&nbsp;Ticker](https://github.com/RobertArtigas/RobertArtigas/wiki/Sector:-Tech-Saturation-Ticker) | Tech and AI stock exposure across the S&P 500 |
+| 103 | [Short&#8288;‐&#8288;Squeeze&nbsp;Detection&nbsp;Trading](https://github.com/RobertArtigas/RobertArtigas/wiki/Short%E2%80%90Squeeze-Detection-Trading) | Short-Squeeze Pattern Detection and Trading Framework |
+| 104 | [Simian&nbsp;Line&nbsp;Palmar&nbsp;Crease](https://github.com/RobertArtigas/RobertArtigas/wiki/Simian-Line-Palmar-Crease) | The Single Transverse Palmar Crease / Simian Line in Palm Reading |
+| 105 | [Six&nbsp;Thinking&nbsp;Hats](https://github.com/RobertArtigas/RobertArtigas/wiki/Six-Thinking-Hats) | Six Thinking Hats by Edward de Bono |
+| 106 | [Software&nbsp;Engineering](https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Engineering) | Software Engineering: More Than Writing Code |
+| 107 | [Software&nbsp;Product&nbsp;Quality](https://github.com/RobertArtigas/RobertArtigas/wiki/Software-Product-Quality) | Software Product Quality |
+| 108 | [SOLID&nbsp;Principles](https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles) | SOLID Principles |
+| 109 | [SOLID&nbsp;Principles&nbsp;&#8288;‐&#8288;&nbsp;DDD&nbsp;&&nbsp;EDA](https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-DDD-&-EDA) | SOLID Mapped to DDD and Event-Driven Architectures |
+| 110 | [SOLID&nbsp;Principles&nbsp;&#8288;‐&#8288;&nbsp;Non&#8288;‐&#8288;OOP](https://github.com/RobertArtigas/RobertArtigas/wiki/SOLID-Principles-%E2%80%90-Non%E2%80%90OOP) | SOLID Principles Adapted for Microservices and Functional Architectures |
+| 111 | [Space,&nbsp;Electric,&nbsp;and&nbsp;Metal&nbsp;Markets](https://github.com/RobertArtigas/RobertArtigas/wiki/Space,-Electric,-and-Metal-Markets) | Electrification, Precious Metals, Space, and a Possible Metals Supercycle |
+| 112 | [Standards&nbsp;and&nbsp;Conventions](https://github.com/RobertArtigas/RobertArtigas/wiki/Standards-and-Conventions) | Standards and Conventions |
+| 113 | [STAR&nbsp;Interview&nbsp;Guide](https://github.com/RobertArtigas/RobertArtigas/wiki/STAR-Interview-Guide) | STAR Interview Guide for New Candidates and Existing Employees |
+| 114 | [Stoicism](https://github.com/RobertArtigas/RobertArtigas/wiki/Stoicism) | Stoicism |
+| 115 | [Structure&nbsp;A&nbsp;&#8288;‐&#8288;&nbsp;Fate&nbsp;of&nbsp;Empires](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-A-%E2%80%90-Fate-of-Empires) | The Fate of Empires Handbook — Proposed Structure |
+| 116 | [Structure&nbsp;B&nbsp;&#8288;‐&#8288;&nbsp;Ray&nbsp;Dalio](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-B-%E2%80%90-Ray-Dalio) | Ray Dalio's Economic Cycles |
+| 117 | [Structure&nbsp;C&nbsp;&#8288;‐&#8288;&nbsp;Samuel&nbsp;Benner](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-C-%E2%80%90-Samuel-Benner) | Samuel Benner's Structural Market Cycle |
+| 118 | [Structure&nbsp;D&nbsp;&#8288;‐&#8288;&nbsp;Robert&nbsp;Brenner](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-D-%E2%80%90-Robert-Brenner) | Robert Benner's Structural Cycle of Capitalist Development |
+| 119 | [Structure&nbsp;E&nbsp;&#8288;‐&#8288;&nbsp;Kondratiev&nbsp;K&#8288;‐&#8288;Wave](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-E-%E2%80%90-Kondratiev-K%E2%80%90Wave) | The Kondratiev K-Wave Structural Cycle |
+| 120 | [Structure&nbsp;F&nbsp;&#8288;‐&#8288;&nbsp;World&nbsp;Order](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-F-%E2%80%90-World-Order) | The World Order Structural Cycle |
+| 121 | [Structure&nbsp;G&nbsp;&#8288;‐&#8288;&nbsp;Long&#8288;‐&#8288;Term&nbsp;Debt](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-G-%E2%80%90-Long%E2%80%90Term-Debt) | The Long-Term Debt Structural Cycle |
+| 122 | [Structure&nbsp;H&nbsp;&#8288;‐&#8288;&nbsp;Real&nbsp;Estate](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-H-%E2%80%90-Real-Estate) | The 18.6-Year Real Estate Structural Cycle |
+| 123 | [Structure&nbsp;I&nbsp;&#8288;‐&#8288;&nbsp;Glubb&nbsp;Revisited](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-I-%E2%80%90-Glubb-Revisited) | The Glubb Structural Cycle |
+| 124 | [Structure&nbsp;J&nbsp;&#8288;‐&#8288;&nbsp;Pocorobba](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-J-%E2%80%90-Pocorobba) | The 25–26-Year Stock-Market Supercycle: Evidence, Stages, and Scenarios |
+| 125 | [Structure&nbsp;K&nbsp;&#8288;‐&#8288;&nbsp;Strauss&nbsp;and&nbsp;Howe](https://github.com/RobertArtigas/RobertArtigas/wiki/Structure-K-%E2%80%90-Strauss-and-Howe) | The Fourth Turning: Cycles, Turning Dates, and Historical Examples |
+| 126 | [Success&nbsp;Long&nbsp;Term&nbsp;Achievement](https://github.com/RobertArtigas/RobertArtigas/wiki/Success-Long-Term-Achievement) | The Success Framework: Core Traits That Drive Long-Term Achievement |
+| 127 | [Supplement:&nbsp;Magnesium](https://github.com/RobertArtigas/RobertArtigas/wiki/Supplement:-Magnesium) | Magnesium Forms and Their Common Uses |
+| 128 | [Surveillance,&nbsp;Cameras,&nbsp;and&nbsp;Defense](https://github.com/RobertArtigas/RobertArtigas/wiki/Surveillance,-Cameras,-and-Defense) | AI Surveillance, Body Cameras, and Defense Stocks |
+| 129 | [System&nbsp;Places&nbsp;to&nbsp;Intervene](https://github.com/RobertArtigas/RobertArtigas/wiki/System-Places-to-Intervene) | Leverage Points for Intervening in Systems |
+| 130 | [Systems&nbsp;Define&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Countries) | Global Reference: Countries by Political and Economic Systems |
+| 131 | [Systems&nbsp;Define&nbsp;Economic](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Economic) | Reference Guide: Economic Systems |
+| 132 | [Systems&nbsp;Define&nbsp;Political](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Define-Political) | Reference Guide: Political Systems |
+| 133 | [Systems&nbsp;Scoring&nbsp;Economic](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Economic) | Quantitative Scoring Model: Classifying a Country's Actual Economic System |
+| 134 | [Systems&nbsp;Scoring&nbsp;Monetary](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Monetary) | Quantitative Scoring Model: Monetary Order Indicators |
+| 135 | [Systems&nbsp;Scoring&nbsp;Political](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Scoring-Political) | Quantitative Scoring Model: Classifying a Country’s Actual Political System |
+| 136 | [Systems&nbsp;Total&nbsp;PEM&nbsp;Combined](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Combined) | Country Profile Framework  (PEM Framework) |
+| 137 | [Systems&nbsp;Total&nbsp;PEM&nbsp;Failure&#8288;‐&#8288;Risk](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Failure%E2%80%90Risk) | Composite Stability & Failure-Risk Index (PEM-Risk) |
+| 138 | [Systems&nbsp;Total&nbsp;PEM&nbsp;Transition](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems-Total-PEM-Transition) | Mapping PEM Scores to Historical Transition Patterns |
+| 139 | [Systems2&nbsp;Country&nbsp;Concentrated&nbsp;Power](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Concentrated-Power) | Concentrated Power Index (CPI) |
+| 140 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI) | Country Profile Framework (PEM+CPI) |
+| 141 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI&nbsp;Policy](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Policy) | Policy Lever Mapping for PEM+CPI |
+| 142 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI&nbsp;Risk](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Risk) | Integrated PEM + CPI Risk Index |
+| 143 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI&nbsp;Score](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Score) | Mapping PEM + CPI Scores to Historical Transition Patterns |
+| 144 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI&nbsp;Trends](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI-Trends) | Time-Series Change Model for PEM+CPI |
+| 145 | [Systems2&nbsp;Country&nbsp;PEM&#8288;‐&#8288;CPI:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-PEM%E2%80%90CPI:-USA) | Worked Example — United States (PEM+CPI) |
+| 146 | [Systems2&nbsp;Country&nbsp;Valuation&nbsp;ETFs](https://github.com/RobertArtigas/RobertArtigas/wiki/Systems2-Country-Valuation-ETFs) | U.S.-Listed Country ETFs |
+| 147 | [Take&nbsp;a&nbsp;Pill](https://github.com/RobertArtigas/RobertArtigas/wiki/Take-a-Pill) | Pill Terminology Framework |
+| 148 | [Tax&nbsp;aware&nbsp;short&#8288;‐&#8288;long&nbsp;investing](https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-aware-short%E2%80%90long-investing) | Cliff Asness and AQR: tax-aware long-short investing |
+| 149 | [Tax&nbsp;loss&nbsp;harvesting](https://github.com/RobertArtigas/RobertArtigas/wiki/Tax-loss-harvesting) | Simple tax-loss harvesting: a practical guide |
+| 150 | [Technical&nbsp;Docs&nbsp;Checklist](https://github.com/RobertArtigas/RobertArtigas/wiki/Technical-Docs-Checklist) | Technical Documentation Checklist |
+| 151 | [The&nbsp;Overton&nbsp;Window](https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window) | The Overton Window |
+| 152 | [Theory:&nbsp;Complex&nbsp;Systems&nbsp;Science](https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science) | Complexity Theory: Explanation, Implemented Examples, and Worldwide Applications |
+| 153 | [TRUST&nbsp;AL:&nbsp;Asset&nbsp;Control&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Asset-Control-Hierarchy) | Who Gets the Asset? Alabama’s Order of Control at Death |
+| 154 | [TRUST&nbsp;AL:&nbsp;Automation&nbsp;&&nbsp;Forms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Automation-&-Forms) | Law Firm Automation for Trusts, Estate Planning, and Elder Law |
+| 155 | [TRUST&nbsp;AL:&nbsp;Irrevocable&nbsp;vs&nbsp;Revocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-vs-Revocable) | Buying and Living in a Trust-Owned Home in Alabama |
+| 156 | [TRUST&nbsp;AL:&nbsp;Lawyers&nbsp;&&nbsp;Firms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Firms) | Alabama Law Firms for Trusts, Estate Planning, and Elder Law |
+| 157 | [TRUST&nbsp;AL:&nbsp;Non&#8288;‐&#8288;Grantor&nbsp;Irrevocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Non%E2%80%90Grantor-Irrevocable) | A U.S. Guide to Non-Grantor Irrevocable Trusts |
+| 158 | [TRUST&nbsp;AL:&nbsp;Revocable&nbsp;Living](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living) | A U.S. Guide to Revocable Living Trusts |
+| 159 | [TRUST:&nbsp;Generational&nbsp;Rockefeller](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Rockefeller) | Rockefeller Family Trust Architecture and an Alabama Implementation Guide |
+| 160 | [TRUST:&nbsp;Generational&nbsp;Wealth&nbsp;Protection](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection) | Offshore Trusts, Private Foundations, and Family Offices for Generational Wealth Protection |
+| 161 | [UBO&nbsp;for&nbsp;Product&nbsp;\[Software\]&nbsp;Teams](https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams) | Universal Business Objectives (UBO) for Product Teams |
+| 162 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial) | U.S. Government Fiscal Year 2024 Financial Report |
+| 163 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet) | U.S. Government Balance Sheet (Mapped to Model National Chart of Accounts) |
+| 164 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90B%5D-Income-Statement) | U.S. Government Income Statement (Statement of Operations) |
+| 165 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90C%5D-Cash-Flow) | U.S. Government Cash-Flow Statement (Mapped to Model National Chart of Accounts) |
+| 166 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90D%5D-Expenses) | U.S. Government Program-Level Expense Breakdown (Budget Outlays) |
+| 167 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90E%5D-Reconcile-2way) | Reconciliation of Income Statement to Change in Net Position |
+| 168 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90F%5D-Reconcile-4way) | U.S. Government FY 2024 — Quadruple Reconciliation + Sectoral SNA Presentation + Policy Appendix |
+| 169 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90G%5D-National-KPIs) | U.S. Government FY 2024 — Option A National Health KPIs (Computed Where In-Scope) |
+| 170 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;0\]&nbsp;Acronyms](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%900%5D-Acronyms) | U.S. Government FY 2025: Glossary of Acronyms |
+| 171 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%909%5D-Financial) | U.S. Government Fiscal Year 2025 Financial Report |
+| 172 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90A%5D-Balance-Sheet) | U.S. Government Balance Sheet (Mapped to Model National Chart of Accounts) |
+| 173 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90B%5D-Income-Statement) | U.S. Government Income Statement (Statement of Operations) |
+| 174 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90C%5D-Cash-Flow) | U.S. Government Cash-Flow Statement (Mapped to Model National Chart of Accounts) |
+| 175 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90D%5D-Expenses) | U.S. Government Program-Level Expense Breakdown (Budget Outlays) |
+| 176 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90E%5D-Reconcile-2way) | Reconciliation of Income Statement to Change in Net Position |
+| 177 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90F%5D-Reconcile-4way) | U.S. Government FY 2025 — Quadruple Reconciliation + Sectoral SNA Presentation + Policy Appendix |
+| 178 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90G%5D-National-KPIs) | U.S. Government FY 2025 — Option A National Health KPIs (Computed Where In-Scope) |
+| 179 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%909%5D-Financial) | **Not available** |
+| 180 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90A%5D-Balance-Sheet) | **Not available** |
+| 181 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90B%5D-Income-Statement) | **Not available** |
+| 182 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90C%5D-Cash-Flow) | **Not available** |
+| 183 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90D%5D-Expenses) | **Not available** |
+| 184 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90E%5D-Reconcile-2way) | **Not available** |
+| 185 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90F%5D-Reconcile-4way) | **Not available** |
+| 186 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs) | **Not available** |
+| 187 | [V&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Architecture](https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture) | World Market Economics Modeling Platform Architecture |
+| 188 | [V0&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Emotions](https://github.com/RobertArtigas/RobertArtigas/wiki/V0-%E2%80%90-Market-Emotions) | Country emotion and markets framework |
+| 189 | [Valuation&nbsp;Market](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market) | Six Valuation Methods: A Unified Guide for One Ticker and the Broader Market |
+| 190 | [Valuation&nbsp;Market&nbsp;Historical](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical) | Six Common Valuation Methods: Historical Context, Statistical Ranges, and Market Interpretation |
+| 191 | [What&nbsp;is&nbsp;your&nbsp;brand?](https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F) | What is your brand? |
+| 192 | [Who&nbsp;Wants&nbsp;What](https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What) | Who? wants What? |
+| 193 | [Women,&nbsp;Men,&nbsp;and&nbsp;Communication](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication) | Women, Men, and Relationship Communication |
+| 194 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition) | Women, Men, Competition, and Conflict |
+| 195 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;2](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2) | Men and Women in Competition |
+| 196 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;3](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3) | Women, Men, Competition, and Power: Researching Two Infographics |
+| 197 | [Women,&nbsp;Men,&nbsp;and&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy) | Women, Men, Hierarchy, and Equality |
+| 198 | [Women,&nbsp;Men,&nbsp;and&nbsp;Relationships](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships) | Women, Men, and Relationships |
+| 199 | [World&nbsp;Cycle&nbsp;A:&nbsp;Definition](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition) | World Cycles of National and Imperial Power |
+| 200 | [World&nbsp;Cycle&nbsp;B:&nbsp;Metrics](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics) | Metrics Defining the National Power Cycle |
+| 201 | [World&nbsp;Cycle&nbsp;C:&nbsp;Model&nbsp;PEM&#8288;‐&#8288;CPI](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI) | National Power Cycle Scoring Model (Mapped to PEM + CPI) |
+| 202 | [World&nbsp;Cycle&nbsp;D:&nbsp;United&nbsp;States](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States) | Worked Example: United States (PEM + CPI National Power-Cycle Scoring) |
+| 203 | [World&nbsp;Cycle&nbsp;E:&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries) | Systems Define Countries' Framework |
+| 204 | [Y&nbsp;&#8288;‐&#8288;&nbsp;Lords&nbsp;Prayer&nbsp;&#8288;‐&#8288;&nbsp;Aramaic](https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic) | The Lord's Prayer: Historical and Gnostic-Aramaic Context |
+| 205 | [Y0&nbsp;&#8288;‐&#8288;&nbsp;Angels&nbsp;and&nbsp;Archangels](https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels) | Angels and Archangels |
+| 206 | [Y1&nbsp;&#8288;‐&#8288;&nbsp;Language&nbsp;&#8288;‐&#8288;&nbsp;Tower&nbsp;of&nbsp;Babel](https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel) | Languages Before and After the Tower of Babel |
+| 207 | [Y2:&nbsp;Lifespans:&nbsp;900&nbsp;to&nbsp;120&nbsp;Years](https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years) | Biblical Lifespans: From 900+ Years to 120 Years |
+| 208 | [Y3:&nbsp;God&nbsp;Within,&nbsp;God&nbsp;Beyond](https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond) | God Within, God Beyond: Direct and Mediated Access Across Religions and Philosophies |
+| 209 | [Yield&nbsp;Curve&nbsp;Analysis:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA) | U.S. Treasury Yield Curve — Latest Yields, Economic Signals, and Federal Reserve Chart |
+| 210 | [Your&nbsp;Mission&nbsp;in&nbsp;Life](https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life) | Your Mission in Life |
+| 211 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst Systems Role |
 
 <!--
 Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:
