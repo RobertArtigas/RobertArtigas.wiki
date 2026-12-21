@@ -113,6 +113,7 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 ##
 
 **Looking from a Perspective** <br/>
+[Hermetic Laws](https://www.youtube.com/shorts/-QTrG8dERKM)
 [Manifesting](https://www.youtube.com/shorts/lkGF9qbyv9o)
 [Code of 14](https://www.youtube.com/shorts/VhjKNnwqBy0)
 [Nephilim Override Code](https://www.youtube.com/shorts/Nr3zv5yQBAs) <br/>
