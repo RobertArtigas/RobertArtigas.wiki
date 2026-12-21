@@ -121,6 +121,6 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 [11 Laws of Manifestation Reality](https://www.youtube.com/shorts/pEbZNlyzjr8)
 [Neuroscientist Manifesting Wishes](https://www.youtube.com/shorts/jaPARQdSMpo) <br/>
 [Manifestation Rituals](https://www.youtube.com/@Manifestation-rituals/shorts) <br/>
-[Mind Mantrasphere]((https://www.youtube.com/@mindmantrasphere/shorts)
+[Mind Mantrasphere](https://www.youtube.com/@mindmantrasphere/shorts)
 
 ##
