@@ -1,6 +1,6 @@
 # Robert Artigas Wiki — Document Index
 
-[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 21, 2026 · **212 documents**
+[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 22, 2026 · **214 documents**
 
 | # | Document link | Document Title |
 | ---: | --- | --- |
@@ -156,66 +156,69 @@
 | 150 | [Technical&nbsp;Docs&nbsp;Checklist](https://github.com/RobertArtigas/RobertArtigas/wiki/Technical-Docs-Checklist) | Technical Documentation Checklist |
 | 151 | [The&nbsp;Overton&nbsp;Window](https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window) | The Overton Window |
 | 152 | [Theory:&nbsp;Complex&nbsp;Systems&nbsp;Science](https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science) | Complexity Theory: Explanation, Implemented Examples, and Worldwide Applications |
-| 153 | [TRUST&nbsp;AL:&nbsp;Asset&nbsp;Control&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Asset-Control-Hierarchy) | Who Gets the Asset? Alabama’s Order of Control at Death |
-| 154 | [TRUST&nbsp;AL:&nbsp;Automation&nbsp;&&nbsp;Forms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Automation-&-Forms) | Law Firm Automation for Trusts, Estate Planning, and Elder Law |
-| 155 | [TRUST&nbsp;AL:&nbsp;Domestic&nbsp;Asset&nbsp;Protection](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Domestic-Asset-Protection) | A U.S. Guide to Domestic Asset Protection Trusts |
-| 156 | [TRUST&nbsp;AL:&nbsp;Irrevocable&nbsp;vs&nbsp;Revocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-vs-Revocable) | Buying and Living in a Trust-Owned Home in Alabama |
-| 157 | [TRUST&nbsp;AL:&nbsp;Lawyers&nbsp;&&nbsp;Firms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Firms) | Alabama Law Firms for Trusts, Estate Planning, and Elder Law |
-| 158 | [TRUST&nbsp;AL:&nbsp;Non&#8288;‐&#8288;Grantor&nbsp;Irrevocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Non%E2%80%90Grantor-Irrevocable) | A U.S. Guide to Non-Grantor Irrevocable Trusts |
-| 159 | [TRUST&nbsp;AL:&nbsp;Revocable&nbsp;Living](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living) | A U.S. Guide to Revocable Living Trusts |
-| 160 | [TRUST:&nbsp;Generational&nbsp;Rockefeller](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Rockefeller) | Rockefeller Family Trust Architecture and an Alabama Implementation Guide |
-| 161 | [TRUST:&nbsp;Generational&nbsp;Wealth&nbsp;Protection](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection) | Offshore Trusts, Private Foundations, and Family Offices for Generational Wealth Protection |
-| 162 | [UBO&nbsp;for&nbsp;Product&nbsp;\[Software\]&nbsp;Teams](https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams) | Universal Business Objectives (UBO) for Product Teams |
-| 163 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial) | U.S. Government Fiscal Year 2024 Financial Report |
-| 164 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet) | U.S. Government Balance Sheet (Mapped to Model National Chart of Accounts) |
-| 165 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90B%5D-Income-Statement) | U.S. Government Income Statement (Statement of Operations) |
-| 166 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90C%5D-Cash-Flow) | U.S. Government Cash-Flow Statement (Mapped to Model National Chart of Accounts) |
-| 167 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90D%5D-Expenses) | U.S. Government Program-Level Expense Breakdown (Budget Outlays) |
-| 168 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90E%5D-Reconcile-2way) | Reconciliation of Income Statement to Change in Net Position |
-| 169 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90F%5D-Reconcile-4way) | U.S. Government FY 2024 — Quadruple Reconciliation + Sectoral SNA Presentation + Policy Appendix |
-| 170 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90G%5D-National-KPIs) | U.S. Government FY 2024 — Option A National Health KPIs (Computed Where In-Scope) |
-| 171 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;0\]&nbsp;Acronyms](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%900%5D-Acronyms) | U.S. Government FY 2025: Glossary of Acronyms |
-| 172 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%909%5D-Financial) | U.S. Government Fiscal Year 2025 Financial Report |
-| 173 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90A%5D-Balance-Sheet) | U.S. Government Balance Sheet (Mapped to Model National Chart of Accounts) |
-| 174 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90B%5D-Income-Statement) | U.S. Government Income Statement (Statement of Operations) |
-| 175 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90C%5D-Cash-Flow) | U.S. Government Cash-Flow Statement (Mapped to Model National Chart of Accounts) |
-| 176 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90D%5D-Expenses) | U.S. Government Program-Level Expense Breakdown (Budget Outlays) |
-| 177 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90E%5D-Reconcile-2way) | Reconciliation of Income Statement to Change in Net Position |
-| 178 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90F%5D-Reconcile-4way) | U.S. Government FY 2025 — Quadruple Reconciliation + Sectoral SNA Presentation + Policy Appendix |
-| 179 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90G%5D-National-KPIs) | U.S. Government FY 2025 — Option A National Health KPIs (Computed Where In-Scope) |
-| 180 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%909%5D-Financial) | **Not available** |
-| 181 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90A%5D-Balance-Sheet) | **Not available** |
-| 182 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90B%5D-Income-Statement) | **Not available** |
-| 183 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90C%5D-Cash-Flow) | **Not available** |
-| 184 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90D%5D-Expenses) | **Not available** |
-| 185 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90E%5D-Reconcile-2way) | **Not available** |
-| 186 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90F%5D-Reconcile-4way) | **Not available** |
-| 187 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs) | **Not available** |
-| 188 | [V&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Architecture](https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture) | World Market Economics Modeling Platform Architecture |
-| 189 | [V0&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Emotions](https://github.com/RobertArtigas/RobertArtigas/wiki/V0-%E2%80%90-Market-Emotions) | Country emotion and markets framework |
-| 190 | [Valuation&nbsp;Market](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market) | Six Valuation Methods: A Unified Guide for One Ticker and the Broader Market |
-| 191 | [Valuation&nbsp;Market&nbsp;Historical](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical) | Six Common Valuation Methods: Historical Context, Statistical Ranges, and Market Interpretation |
-| 192 | [What&nbsp;is&nbsp;your&nbsp;brand?](https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F) | What is your brand? |
-| 193 | [Who&nbsp;Wants&nbsp;What](https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What) | Who? wants What? |
-| 194 | [Women,&nbsp;Men,&nbsp;and&nbsp;Communication](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication) | Women, Men, and Relationship Communication |
-| 195 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition) | Women, Men, Competition, and Conflict |
-| 196 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;2](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2) | Men and Women in Competition |
-| 197 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;3](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3) | Women, Men, Competition, and Power: Researching Two Infographics |
-| 198 | [Women,&nbsp;Men,&nbsp;and&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy) | Women, Men, Hierarchy, and Equality |
-| 199 | [Women,&nbsp;Men,&nbsp;and&nbsp;Relationships](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships) | Women, Men, and Relationships |
-| 200 | [World&nbsp;Cycle&nbsp;A:&nbsp;Definition](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition) | World Cycles of National and Imperial Power |
-| 201 | [World&nbsp;Cycle&nbsp;B:&nbsp;Metrics](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics) | Metrics Defining the National Power Cycle |
-| 202 | [World&nbsp;Cycle&nbsp;C:&nbsp;Model&nbsp;PEM&#8288;‐&#8288;CPI](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI) | National Power Cycle Scoring Model (Mapped to PEM + CPI) |
-| 203 | [World&nbsp;Cycle&nbsp;D:&nbsp;United&nbsp;States](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States) | Worked Example: United States (PEM + CPI National Power-Cycle Scoring) |
-| 204 | [World&nbsp;Cycle&nbsp;E:&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries) | Systems Define Countries' Framework |
-| 205 | [Y&nbsp;&#8288;‐&#8288;&nbsp;Lords&nbsp;Prayer&nbsp;&#8288;‐&#8288;&nbsp;Aramaic](https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic) | The Lord's Prayer: Historical and Gnostic-Aramaic Context |
-| 206 | [Y0&nbsp;&#8288;‐&#8288;&nbsp;Angels&nbsp;and&nbsp;Archangels](https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels) | Angels and Archangels |
-| 207 | [Y1&nbsp;&#8288;‐&#8288;&nbsp;Language&nbsp;&#8288;‐&#8288;&nbsp;Tower&nbsp;of&nbsp;Babel](https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel) | Languages Before and After the Tower of Babel |
-| 208 | [Y2:&nbsp;Lifespans:&nbsp;900&nbsp;to&nbsp;120&nbsp;Years](https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years) | Biblical Lifespans: From 900+ Years to 120 Years |
-| 209 | [Y3:&nbsp;God&nbsp;Within,&nbsp;God&nbsp;Beyond](https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond) | God Within, God Beyond: Direct and Mediated Access Across Religions and Philosophies |
-| 210 | [Yield&nbsp;Curve&nbsp;Analysis:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA) | U.S. Treasury Yield Curve — Latest Yields, Economic Signals, and Federal Reserve Chart |
-| 211 | [Your&nbsp;Mission&nbsp;in&nbsp;Life](https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life) | Your Mission in Life |
-| 212 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst Systems Role |
+| 153 | [TRUST&nbsp;AL2:&nbsp;Revocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL2:-Revocable-RENT) | Alabama Revocable Grantor Trust and Creditor Protection Planning |
+| 154 | [TRUST&nbsp;AL:&nbsp;Asset&nbsp;Control&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Asset-Control-Hierarchy) | Who Gets the Asset? Alabama’s Order of Control at Death |
+| 155 | [TRUST&nbsp;AL:&nbsp;Automation&nbsp;&&nbsp;Forms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Automation-&-Forms) | Law Firm Automation for Trusts, Estate Planning, and Elder Law |
+| 156 | [TRUST&nbsp;AL:&nbsp;Domestic&nbsp;Asset&nbsp;Protection](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Domestic-Asset-Protection) | A U.S. Guide to Domestic Asset Protection Trusts |
+| 157 | [TRUST&nbsp;AL:&nbsp;Irrevocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-RENT) | Alabama Irrevocable Non-Grantor Asset Protection Trust |
+| 158 | [TRUST&nbsp;AL:&nbsp;Irrevocable&nbsp;vs&nbsp;Revocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-vs-Revocable) | Buying and Living in a Trust-Owned Home in Alabama |
+| 159 | [TRUST&nbsp;AL:&nbsp;Lawyers&nbsp;&&nbsp;Firms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Firms) | Alabama Law Firms for Trusts, Estate Planning, and Elder Law |
+| 160 | [TRUST&nbsp;AL:&nbsp;Non&#8288;‐&#8288;Grantor&nbsp;Irrevocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Non%E2%80%90Grantor-Irrevocable) | A U.S. Guide to Non-Grantor Irrevocable Trusts |
+| 161 | [TRUST&nbsp;AL:&nbsp;Revocable&nbsp;Living](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living) | A U.S. Guide to Revocable Living Trusts |
+| 162 | [TRUST:&nbsp;Generational&nbsp;Rockefeller](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Rockefeller) | Rockefeller Family Trust Architecture and an Alabama Implementation Guide |
+| 163 | [TRUST:&nbsp;Generational&nbsp;Wealth&nbsp;Protection](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection) | Offshore Trusts, Private Foundations, and Family Offices for Generational Wealth Protection |
+| 164 | [UBO&nbsp;for&nbsp;Product&nbsp;\[Software\]&nbsp;Teams](https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams) | Universal Business Objectives (UBO) for Product Teams |
+| 165 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%909%5D-Financial) | U.S. Government Fiscal Year 2024 Financial Report |
+| 166 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90A%5D-Balance-Sheet) | U.S. Government Balance Sheet (Mapped to Model National Chart of Accounts) |
+| 167 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90B%5D-Income-Statement) | U.S. Government Income Statement (Statement of Operations) |
+| 168 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90C%5D-Cash-Flow) | U.S. Government Cash-Flow Statement (Mapped to Model National Chart of Accounts) |
+| 169 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90D%5D-Expenses) | U.S. Government Program-Level Expense Breakdown (Budget Outlays) |
+| 170 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90E%5D-Reconcile-2way) | Reconciliation of Income Statement to Change in Net Position |
+| 171 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90F%5D-Reconcile-4way) | U.S. Government FY 2024 — Quadruple Reconciliation + Sectoral SNA Presentation + Policy Appendix |
+| 172 | [US&nbsp;FY24&nbsp;\[Z24&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY24-%5BZ24%E2%80%90G%5D-National-KPIs) | U.S. Government FY 2024 — Option A National Health KPIs (Computed Where In-Scope) |
+| 173 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;0\]&nbsp;Acronyms](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%900%5D-Acronyms) | U.S. Government FY 2025: Glossary of Acronyms |
+| 174 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%909%5D-Financial) | U.S. Government Fiscal Year 2025 Financial Report |
+| 175 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90A%5D-Balance-Sheet) | U.S. Government Balance Sheet (Mapped to Model National Chart of Accounts) |
+| 176 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90B%5D-Income-Statement) | U.S. Government Income Statement (Statement of Operations) |
+| 177 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90C%5D-Cash-Flow) | U.S. Government Cash-Flow Statement (Mapped to Model National Chart of Accounts) |
+| 178 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90D%5D-Expenses) | U.S. Government Program-Level Expense Breakdown (Budget Outlays) |
+| 179 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90E%5D-Reconcile-2way) | Reconciliation of Income Statement to Change in Net Position |
+| 180 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90F%5D-Reconcile-4way) | U.S. Government FY 2025 — Quadruple Reconciliation + Sectoral SNA Presentation + Policy Appendix |
+| 181 | [US&nbsp;FY25&nbsp;\[Z25&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY25-%5BZ25%E2%80%90G%5D-National-KPIs) | U.S. Government FY 2025 — Option A National Health KPIs (Computed Where In-Scope) |
+| 182 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;9\]&nbsp;Financial](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%909%5D-Financial) | **Not available** |
+| 183 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;A\]&nbsp;Balance&nbsp;Sheet](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90A%5D-Balance-Sheet) | **Not available** |
+| 184 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;B\]&nbsp;Income&nbsp;Statement](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90B%5D-Income-Statement) | **Not available** |
+| 185 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;C\]&nbsp;Cash&nbsp;Flow](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90C%5D-Cash-Flow) | **Not available** |
+| 186 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;D\]&nbsp;Expenses](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90D%5D-Expenses) | **Not available** |
+| 187 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;E\]&nbsp;Reconcile&nbsp;2way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90E%5D-Reconcile-2way) | **Not available** |
+| 188 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;F\]&nbsp;Reconcile&nbsp;4way](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90F%5D-Reconcile-4way) | **Not available** |
+| 189 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs) | **Not available** |
+| 190 | [V&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Architecture](https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture) | World Market Economics Modeling Platform Architecture |
+| 191 | [V0&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Emotions](https://github.com/RobertArtigas/RobertArtigas/wiki/V0-%E2%80%90-Market-Emotions) | Country emotion and markets framework |
+| 192 | [Valuation&nbsp;Market](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market) | Six Valuation Methods: A Unified Guide for One Ticker and the Broader Market |
+| 193 | [Valuation&nbsp;Market&nbsp;Historical](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical) | Six Common Valuation Methods: Historical Context, Statistical Ranges, and Market Interpretation |
+| 194 | [What&nbsp;is&nbsp;your&nbsp;brand?](https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F) | What is your brand? |
+| 195 | [Who&nbsp;Wants&nbsp;What](https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What) | Who? wants What? |
+| 196 | [Women,&nbsp;Men,&nbsp;and&nbsp;Communication](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication) | Women, Men, and Relationship Communication |
+| 197 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition) | Women, Men, Competition, and Conflict |
+| 198 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;2](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2) | Men and Women in Competition |
+| 199 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;3](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3) | Women, Men, Competition, and Power: Researching Two Infographics |
+| 200 | [Women,&nbsp;Men,&nbsp;and&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy) | Women, Men, Hierarchy, and Equality |
+| 201 | [Women,&nbsp;Men,&nbsp;and&nbsp;Relationships](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships) | Women, Men, and Relationships |
+| 202 | [World&nbsp;Cycle&nbsp;A:&nbsp;Definition](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition) | World Cycles of National and Imperial Power |
+| 203 | [World&nbsp;Cycle&nbsp;B:&nbsp;Metrics](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics) | Metrics Defining the National Power Cycle |
+| 204 | [World&nbsp;Cycle&nbsp;C:&nbsp;Model&nbsp;PEM&#8288;‐&#8288;CPI](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI) | National Power Cycle Scoring Model (Mapped to PEM + CPI) |
+| 205 | [World&nbsp;Cycle&nbsp;D:&nbsp;United&nbsp;States](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States) | Worked Example: United States (PEM + CPI National Power-Cycle Scoring) |
+| 206 | [World&nbsp;Cycle&nbsp;E:&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries) | Systems Define Countries' Framework |
+| 207 | [Y&nbsp;&#8288;‐&#8288;&nbsp;Lords&nbsp;Prayer&nbsp;&#8288;‐&#8288;&nbsp;Aramaic](https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic) | The Lord's Prayer: Historical and Gnostic-Aramaic Context |
+| 208 | [Y0&nbsp;&#8288;‐&#8288;&nbsp;Angels&nbsp;and&nbsp;Archangels](https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels) | Angels and Archangels |
+| 209 | [Y1&nbsp;&#8288;‐&#8288;&nbsp;Language&nbsp;&#8288;‐&#8288;&nbsp;Tower&nbsp;of&nbsp;Babel](https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel) | Languages Before and After the Tower of Babel |
+| 210 | [Y2:&nbsp;Lifespans:&nbsp;900&nbsp;to&nbsp;120&nbsp;Years](https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years) | Biblical Lifespans: From 900+ Years to 120 Years |
+| 211 | [Y3:&nbsp;God&nbsp;Within,&nbsp;God&nbsp;Beyond](https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond) | God Within, God Beyond: Direct and Mediated Access Across Religions and Philosophies |
+| 212 | [Yield&nbsp;Curve&nbsp;Analysis:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA) | U.S. Treasury Yield Curve — Latest Yields, Economic Signals, and Federal Reserve Chart |
+| 213 | [Your&nbsp;Mission&nbsp;in&nbsp;Life](https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life) | Your Mission in Life |
+| 214 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst Systems Role |
+|
 
 <!--
 Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:
