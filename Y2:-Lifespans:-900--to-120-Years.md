@@ -113,6 +113,7 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 ##
 
 **Looking from a Perspective** <br/>
+[369 Key to Divine Time](https://www.youtube.com/shorts/a-mALPPQWnE)
 [Hermetic Laws](https://www.youtube.com/shorts/-QTrG8dERKM)
 [Code of 14](https://www.youtube.com/shorts/VhjKNnwqBy0)
 [Manifesting](https://www.youtube.com/shorts/lkGF9qbyv9o)
