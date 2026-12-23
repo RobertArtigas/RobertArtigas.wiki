@@ -363,7 +363,7 @@ Include direct, working links next to claims and a reference map. Check every Ma
 ##
 
 **Useful TRUST Information** <br/>
-[What Is a Domestic Asset Protection Trust (DAPT)?](https://www.youtube.com/watch?v=IKGbEVM7Cj8) <br/>
+[What Is a Domestic Asset Protection Trust (DAPT)?](https://www.youtube.com/watch?v=IKGbEVM7Cj8) **The Business Guy** <br/>
 [The Business Guy | Asset Protection Planners](https://www.youtube.com/@TheBusinessGuy) **All the videos in this channel.** <br/>
 
 
