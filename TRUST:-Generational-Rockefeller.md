@@ -363,7 +363,7 @@ Include direct, working links next to claims and a reference map. Check every Ma
 ##
 
 **Useful TRUST Information** <br/>
-[Alabama Qualified Dispositions in Trust (QDIT) Act](https://www.bmss.com/alabama-qualified-dispositions-in-trust-qdit-act/) <br/>
+[Alabama Qualified Dispositions in Trust (QDIT) Act](https://www.bmss.com/alabama-qualified-dispositions-in-trust-qdit-act/) **On April 24, 2021, Alabama signed into law the Alabama Qualified Dispositions in Trust Act (the “Act”).** <br/>
 [What Is a Domestic Asset Protection Trust (DAPT)?](https://www.youtube.com/watch?v=IKGbEVM7Cj8) **The Business Guy** <br/>
 [The Business Guy | Asset Protection Planners](https://www.youtube.com/@TheBusinessGuy) **All the videos in this channel.** <br/>
 
