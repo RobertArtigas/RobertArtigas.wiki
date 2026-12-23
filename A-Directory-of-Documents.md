@@ -1,9 +1,11 @@
-[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 22, 2026 · **214 documents**
+# Robert Artigas Wiki — Document Index
+
+[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 23, 2026 · **214 documents**
 
 | # | Document link | Document Title |
 | ---: | --- | --- |
 | 1 | [Home](https://github.com/RobertArtigas/RobertArtigas/wiki) | Roberto Artigas y Soler |
-| 2 | [A&nbsp;Directory&nbsp;of&nbsp;Documents](https://github.com/RobertArtigas/RobertArtigas/wiki/A-Directory-of-Documents) | Robert Artigas Wiki — Document Index |
+| 2 | [A&nbsp;Directory&nbsp;of&nbsp;Documents](https://github.com/RobertArtigas/RobertArtigas/wiki/A-Directory-of-Documents) | **Not available** |
 | 3 | [AI&nbsp;Notes&nbsp;and&nbsp;Code&nbsp;Generation](https://github.com/RobertArtigas/RobertArtigas/wiki/AI-Notes-and-Code-Generation) | A.I. Notes and Code Generation |
 | 4 | [Alabama&nbsp;Homestead&nbsp;Exemption](https://github.com/RobertArtigas/RobertArtigas/wiki/Alabama-Homestead-Exemption) | Alabama Property Tax Rules for Seniors and Retired Homeowners |
 | 5 | [An&nbsp;Idea&nbsp;Becomes&nbsp;Alive](https://github.com/RobertArtigas/RobertArtigas/wiki/An-Idea-Becomes-Alive) | An Idea Becomes Alive |
@@ -154,15 +156,15 @@
 | 150 | [Technical&nbsp;Docs&nbsp;Checklist](https://github.com/RobertArtigas/RobertArtigas/wiki/Technical-Docs-Checklist) | Technical Documentation Checklist |
 | 151 | [The&nbsp;Overton&nbsp;Window](https://github.com/RobertArtigas/RobertArtigas/wiki/The-Overton-Window) | The Overton Window |
 | 152 | [Theory:&nbsp;Complex&nbsp;Systems&nbsp;Science](https://github.com/RobertArtigas/RobertArtigas/wiki/Theory:-Complex-Systems-Science) | Complexity Theory: Explanation, Implemented Examples, and Worldwide Applications |
-| 153 | [TRUST&nbsp;AL2:&nbsp;Irrevocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL2:-Irrevocable-RENT) | Alabama Irrevocable Non-Grantor Asset Protection Trust |
-| 154 | [TRUST&nbsp;AL2:&nbsp;Revocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL2:-Revocable-RENT) | Alabama Revocable Grantor Trust and Creditor Protection Planning |
-| 155 | [TRUST&nbsp;AL:&nbsp;Asset&nbsp;Control&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Asset-Control-Hierarchy) | Who Gets the Asset? Alabama’s Order of Control at Death |
-| 156 | [TRUST&nbsp;AL:&nbsp;Automation&nbsp;&&nbsp;Forms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Automation-&-Forms) | Law Firm Automation for Trusts, Estate Planning, and Elder Law |
-| 157 | [TRUST&nbsp;AL:&nbsp;Domestic&nbsp;Asset&nbsp;Protection](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Domestic-Asset-Protection) | A U.S. Guide to Domestic Asset Protection Trusts |
-| 158 | [TRUST&nbsp;AL:&nbsp;Irrevocable&nbsp;vs&nbsp;Revocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-vs-Revocable) | Buying and Living in a Trust-Owned Home in Alabama |
-| 159 | [TRUST&nbsp;AL:&nbsp;Lawyers&nbsp;&&nbsp;Firms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Firms) | Alabama Law Firms for Trusts, Estate Planning, and Elder Law |
-| 160 | [TRUST&nbsp;AL:&nbsp;Non&#8288;‐&#8288;Grantor&nbsp;Irrevocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Non%E2%80%90Grantor-Irrevocable) | A U.S. Guide to Non-Grantor Irrevocable Trusts |
-| 161 | [TRUST&nbsp;AL:&nbsp;Revocable&nbsp;Living](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living) | A U.S. Guide to Revocable Living Trusts |
+| 153 | [TRUST&nbsp;AL:&nbsp;Asset&nbsp;Control&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Asset-Control-Hierarchy) | Who Gets the Asset? Alabama’s Order of Control at Death |
+| 154 | [TRUST&nbsp;AL:&nbsp;Automation&nbsp;&&nbsp;Forms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Automation-&-Forms) | Law Firm Automation for Trusts, Estate Planning, and Elder Law |
+| 155 | [TRUST&nbsp;AL:&nbsp;Domestic&nbsp;Asset&nbsp;Protection](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Domestic-Asset-Protection) | A U.S. Guide to Domestic Asset Protection Trusts |
+| 156 | [TRUST&nbsp;AL:&nbsp;Irrevocable&nbsp;vs&nbsp;Revocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Irrevocable-vs-Revocable) | Buying and Living in a Trust-Owned Home in Alabama |
+| 157 | [TRUST&nbsp;AL:&nbsp;Lawyers&nbsp;&&nbsp;Firms](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Lawyers-&-Firms) | Alabama Law Firms for Trusts, Estate Planning, and Elder Law |
+| 158 | [TRUST&nbsp;AL:&nbsp;Non&#8288;‐&#8288;Grantor&nbsp;Irrevocable](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Non%E2%80%90Grantor-Irrevocable) | A U.S. Guide to Non-Grantor Irrevocable Trusts |
+| 159 | [TRUST&nbsp;AL:&nbsp;Revocable&nbsp;Living](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living) | A U.S. Guide to Revocable Living Trusts |
+| 160 | [TRUST2&nbsp;AL:&nbsp;Irrevocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST2-AL:-Irrevocable-RENT) | Alabama Irrevocable Non-Grantor Asset Protection Trust |
+| 161 | [TRUST2&nbsp;AL:&nbsp;Revocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST2-AL:-Revocable-RENT) | Alabama Revocable Grantor Trust and Creditor Protection Planning |
 | 162 | [TRUST:&nbsp;Generational&nbsp;Rockefeller](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Rockefeller) | Rockefeller Family Trust Architecture and an Alabama Implementation Guide |
 | 163 | [TRUST:&nbsp;Generational&nbsp;Wealth&nbsp;Protection](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection) | Offshore Trusts, Private Foundations, and Family Offices for Generational Wealth Protection |
 | 164 | [UBO&nbsp;for&nbsp;Product&nbsp;\[Software\]&nbsp;Teams](https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams) | Universal Business Objectives (UBO) for Product Teams |
@@ -215,7 +217,7 @@
 | 211 | [Y3:&nbsp;God&nbsp;Within,&nbsp;God&nbsp;Beyond](https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond) | God Within, God Beyond: Direct and Mediated Access Across Religions and Philosophies |
 | 212 | [Yield&nbsp;Curve&nbsp;Analysis:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA) | U.S. Treasury Yield Curve — Latest Yields, Economic Signals, and Federal Reserve Chart |
 | 213 | [Your&nbsp;Mission&nbsp;in&nbsp;Life](https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life) | Your Mission in Life |
-| 214 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRo
+| 214 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst Systems Role |
 
 <!--
 Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki:
