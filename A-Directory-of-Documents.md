@@ -240,7 +240,6 @@ Verify that the number of table rows matches the wiki's Pages count and that tit
 ##
 
 **How can you make someone else happy, when you are not happy yourself?** <br/>
- <br/>
 **Happy Spouse, Happy House!** <br/>
 
 ##
