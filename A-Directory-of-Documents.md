@@ -256,6 +256,7 @@ The final thing he does is destroy the nation. <Br/>
 
 **Additional Subjects** <br/>
 
+[More than one Price](https://www.youtube.com/shorts/rmmc3JTMz5Y)
 [Sales is not manipulation](https://www.youtube.com/shorts/gmfiyO7e5Bg)
 [I need it tomorrow](https://www.youtube.com/shorts/4geH7lWhSO8) <br/>
 [Bussiness with Benja](https://www.youtube.com/@businesswithbenja/shorts) **All shorts in this Channel**
