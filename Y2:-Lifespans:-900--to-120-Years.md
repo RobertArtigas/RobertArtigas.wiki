@@ -138,6 +138,7 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 [You are a Frequency](https://www.youtube.com/shorts/qmuCe1ve04Y)
 [Cleve Backster Cell Study](https://www.youtube.com/shorts/yVbAR90UgP0)
 [Removing Financial Blocks](https://www.youtube.com/shorts/braHdZZjjIk) <br/>
+[Creating your Future](https://www.youtube.com/shorts/TpB0xcY7Xus)
 [Spinning Frequency](https://www.youtube.com/shorts/fPxOvNODoW4)
 [Performing Miracles](https://www.youtube.com/shorts/jJVm3YCREQo) <br/>
 [Quantum Manifestation](https://www.youtube.com/@Quantum-manifestationlaw/shorts) <br/>
