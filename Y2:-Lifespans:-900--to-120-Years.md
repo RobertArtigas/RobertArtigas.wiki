@@ -133,6 +133,7 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 [They Cannot Judge You](https://www.youtube.com/shorts/70iCzrOmZ5w)
 [Pineal Gland Activation](https://www.youtube.com/shorts/sAcmMK2XH2w)
 [Extraterrestrials in 2027](https://www.youtube.com/shorts/rHBQraIF3zk)
-[NLP Manifestations Techniques](https://www.youtube.com/shorts/PTZBEN3TL3Q) <br/>
+[NLP Manifestations Techniques](https://www.youtube.com/shorts/PTZBEN3TL3Q)
+[Removing Financial Blocks](https://www.youtube.com/shorts/braHdZZjjIk) <br/>
 [Quantum Manifestation](https://www.youtube.com/@Quantum-manifestationlaw/shorts) <br/>
 ##
