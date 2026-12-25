@@ -165,11 +165,11 @@
 | 159 | [TRUST&nbsp;AL:&nbsp;Revocable&nbsp;Living](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST-AL:-Revocable-Living) | A U.S. Guide to Revocable Living Trusts |
 | 160 | [TRUST2&nbsp;AL:&nbsp;Irrevocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST2-AL:-Irrevocable-RENT) | Alabama Irrevocable Non-Grantor Asset Protection Trust |
 | 161 | [TRUST2&nbsp;AL:&nbsp;Revocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST2-AL:-Revocable-RENT) | Alabama Revocable Grantor Trust and Creditor Protection Planning |
-| 162 | [TRUST3&nbsp;AL:&nbsp;Irrevocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST3-AL:-Irrevocable-RENT) | Alabama irrevocable trust for a leased residence — RENT3 |
-| 163 | [TRUST3&nbsp;AL:&nbsp;Revocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST3-AL:-Revocable-RENT) | Alabama Revocable Grantor Trust for a Leased Residence — RENT3 |
-| 164 | [TRUST4&nbsp;AL:&nbsp;Irrevocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST4-AL:-Irrevocable-RENT) | Alabama Irrevocable Asset Protection Trust — RENT4 |
-| 165 | [TRUST4&nbsp;AL:&nbsp;Revocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST4-AL:-Revocable-RENT) | Alabama Revocable Living Trust — RENT4 |
-| 166 | [TRUST4:&nbsp;Resident&nbsp;and&nbsp;Investmest](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST4:-Resident-and-Investmest) | Alabama Combined RENT4 — Residence and Investment Trusts |
+| 162 | [TRUST3&nbsp;AL:&nbsp;Irrevocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST3-AL:-Irrevocable-RENT) | Alabama irrevocable trust for a leased residence |
+| 163 | [TRUST3&nbsp;AL:&nbsp;Revocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST3-AL:-Revocable-RENT) | Alabama Revocable Grantor Trust for a Leased Residence |
+| 164 | [TRUST4&nbsp;AL:&nbsp;Combined&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST4-AL:-Combined-RENT) | Alabama Combined RENT4 — Residence and Investment Trusts |
+| 165 | [TRUST4&nbsp;AL:&nbsp;Irrevocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST4-AL:-Irrevocable-RENT) | Alabama Irrevocable Asset Protection Trust — RENT4 |
+| 166 | [TRUST4&nbsp;AL:&nbsp;Revocable&nbsp;RENT](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST4-AL:-Revocable-RENT) | Alabama Revocable Living Trust — RENT4 |
 | 167 | [TRUST:&nbsp;Generational&nbsp;Rockefeller](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Rockefeller) | Rockefeller Family Trust Architecture and an Alabama Implementation Guide |
 | 168 | [TRUST:&nbsp;Generational&nbsp;Wealth&nbsp;Protection](https://github.com/RobertArtigas/RobertArtigas/wiki/TRUST:-Generational-Wealth-Protection) | Offshore Trusts, Private Foundations, and Family Offices for Generational Wealth Protection |
 | 169 | [UBO&nbsp;for&nbsp;Product&nbsp;\[Software\]&nbsp;Teams](https://github.com/RobertArtigas/RobertArtigas/wiki/UBO-for-Product-%5BSoftware%5D-Teams) | Universal Business Objectives (UBO) for Product Teams |
