@@ -1,8 +1,10 @@
 # Alabama Irrevocable Asset Protection Trust — RENT4
 
-*Planning guide and draft forms · Alabama · December 25, 2026 · Version 1.1*
+*Planning guide and draft forms · Alabama · December 25, 2026 · Version 1.4*
 
-**You fund the trust, may receive discretionary benefits and rent the residence. Someone else holds title as trustee, decides whether to distribute money and enforces the lease.** You keep defined investment and trustee replacement powers. You give up the right to reclaim the property on demand.
+**For the two-trust plan, start with section 2B and Appendix I.** Put the residence and its operating funds in Revocable RENT4. Use Irrevocable RENT4 for selected surplus assets you can afford to give up access to. You are the settlor and lifetime beneficiary of both and sign the residential lease personally. The home remains exposed to your personal creditors, subject to applicable exemptions.
+
+Sections 1–2 and 3–5 and Appendices A–H retain the original option of using the irrevocable trust by itself. In the two-trust plan, references there to the irrevocable trustee as landlord do not apply. Use the separate **AL-Revocable-RENT4-v1.2.md** for the residence and the changes in Appendix I for the investment agreement.
 
 This is a draft for an Alabama trust attorney, real estate attorney, tax adviser and insurer to review together. It assumes you are unmarried, have no children and need no guaranteed annual payments. It does not establish a trust, convey land, guarantee creditor protection or determine your tax status. **Do not sign, deed the house or move funds using these forms alone.** If a claim, accident, demand, threatened suit, insolvency or bankruptcy is in view, pause transfers and give your attorney the full facts.
 
@@ -32,6 +34,98 @@ The [ordinary Alabama rule][settlor] exposes revocable trust assets to your cred
 | A creditor challenges funding | A court may undo a transfer to the extent allowed by law. | Document solvency, disclosures, fair values and dates for each contribution. |
 
 [Section 19-3E-5][claims] generally sets two years from each qualified disposition for covered actions. Earlier claims can have a different deadline when the claim or liable person was fraudulently concealed. For later claims the statute requires actual intent to hinder, delay or defraud that creditor. Review [available remedies][remedies], [voidable transfers][void] and any marital claims separately. The two years do not guarantee immunity. [Federal bankruptcy law §548(e)][bankruptcy] can reach qualifying self-settled transfers within ten years before filing where the required actual intent exists. Federal claims and disputes outside Alabama need separate advice.
+
+## 2A. Revocable and irrevocable RENT4 compared
+
+This comparison uses the separate **Revocable RENT4 v1.2** agreement and the irrevocable agreement in Appendix D of this guide. In both, you fund the trust, benefit during life and rent the residence from a separate trustee. The left column describes the revocable alternative. Its withdrawal and revocation powers do not apply to this trust.
+
+| Decision | Revocable RENT4 v1.2 | Irrevocable RENT4 v1.4 |
+| --- | --- | --- |
+| **Protection from your personal creditors** | Creditors can generally reach trust assets during your life, subject to exemptions. Naming another trustee does not prevent collection. | A transfer that qualifies under Alabama Chapter 3E may resist personal creditor claims. If the exception fails, a creditor can generally reach the maximum available for your benefit, potentially the entire fund. See [§19-3B-505][settlor] and the [2026 amendment][update]. |
+| What protection requires | No waiting period turns this trust into a creditor shield. Use insurance, exemptions and risk management. | Verify [trustee and transfer requirements][definitions], the [pre-transfer affidavit][aff] and [claim deadlines][claims] for each contribution. The usual two-year period has exceptions. [Federal bankruptcy rules][bankruptcy] can reach certain transfers made with actual intent within ten years before filing. |
+| Injury on the premises | A claim against the trustee as landlord may expose trust property. You remain responsible for your own negligence. | The same exposure can arise. Protection from your personal debts does not isolate the house from claims arising out of its operation. See [§19-3B-1010][fault]. |
+| **Control over the agreement** | While capable, you can change beneficiaries, restate or revoke by following Article 2. | You cannot unilaterally revoke, rewrite the agreement or reclaim the house. Any later restructuring needs a separate legal basis. |
+| Access to cash | Give the trustee a lawful written payment or withdrawal direction under Article 3. Respect existing obligations. | Request a distribution. The trustee can refuse. Your written veto can stop a proposed distribution but cannot force one. Money distributed to you generally faces your personal creditors. |
+| Investments and trustee replacement | You may direct investments and replace the trustee while capable. The trustee signs transfers. | Both powers are reserved, but the replacement must remain independent and qualified. No private promise can enlarge the [permitted powers][powers]. |
+| **Federal income tax** | The revocation power generally makes you the tax owner under [IRC §676][grant]. | Grantor taxation is also likely if a nonadverse trustee can distribute or accumulate income for you under [IRC §677][income]. You could owe tax even if no cash is distributed. |
+| Rent, repairs and upgrades | Rent paid to a trust you wholly own for federal tax purposes generally creates no separate federal rental income or personal deduction. Keep the ledger. | The same treatment generally applies if wholly grantor-owned. If ownership differs, ask a CPA to determine rental reporting, deductible expenses and capital improvements. |
+| Gift and estate taxes | Retaining revocation generally leaves the transfer incomplete as a gift and the assets in your gross estate under [IRC §2038][estate]. | Review gift completion and filing at funding. Retained use or an implied agreement to stay could cause [estate inclusion under §2036][2036]. Market rent alone does not settle that question. |
+| Alabama property taxes | Ask the county assessor to confirm senior and homestead eligibility with trustee title and your tenant status. | Obtain a separate determination for the irrevocable deed and lease. Do not budget for either exemption until confirmed. |
+| **Lifetime occupancy** | The proposed term ends at death, 99 years or earlier lawful termination, whichever comes first. No annual renewal is needed. | Same proposed term. Before transferring the house, obtain written advice on whether this long lease preserves Chapter 3E eligibility. The statutory provision for a qualified personal residence trust does not automatically cover this lease. |
+| Sale, withdrawal or change of trustee | A new trustee honors the lease. Returning title to you may combine the landlord and tenant interests. Coordinate title review and any recorded release. | A new trustee also honors the lease. You cannot demand that the trustee deed the home back. Any sale must account for the lease, lender rights and fiduciary obligations. |
+| Maintenance and upgrades | Rent funds operating costs, repairs, reserves and approved improvements. Reconcile the account, deposit and open contracts on revocation. | The same priorities apply. The trustee controls the reserve and projects. You cannot take the balance or require an optional upgrade. |
+
+### What this means for your home
+
+- **If you must be able to take the house back**, the revocable agreement fits that priority better. Section 3 of the revocable guide explains how to withdraw the house without ending management of your other assets.
+- **If exposure to future personal creditors is the main concern**, evaluate the irrevocable version only if you can afford rent and taxes without distributions. Ask Alabama counsel to assess the house and financial assets separately before you transfer either.
+- **If staying in the home is essential**, make enforceability and lender protection conditions of closing under either plan. Confirm the recorded term under [§35-4-6][long] and Appendix H. A prior mortgage, lawful termination, condemnation or destruction can interrupt occupancy. No trust label guarantees a home for life.
+
+**Example — a roof replacement.** If the roof needs $18,000 of work and the property reserve holds $10,000, both trustees must address necessary repairs and arrange lawful funding for the $8,000 gap. Under the revocable agreement you can direct the trustee to use available unrestricted cash. Under the irrevocable agreement the trustee decides how to meet the landlord’s obligation. You can report the defect and enforce tenant rights without requesting a personal distribution.
+
+### Final recommendation if you use only one RENT4 trust
+
+**I would choose Irrevocable RENT4 for the best overall balance, provided the house and lease pass legal review and you can afford to stay without relying on trust distributions.** This recommendation gives creditor protection, control and occupancy equal weight. It assumes you still want a separate trustee and do not need guaranteed annual payments.
+
+| Goal | Which draft has the advantage? | What that means for you |
+| --- | --- | --- |
+| Personal creditor protection | Irrevocable, if the transfer qualifies | Only this draft seeks the [Chapter 3E exception][update]. The revocable trust leaves the house available to your personal creditors, subject to exemptions. |
+| Grantor control | Revocable | You can recover the house or direct a withdrawal. The irrevocable draft still lets you direct investments, replace the trustee with another qualified trustee and veto a proposed distribution under [§19-3E-4][powers]. You cannot force a payout or demand the deed back. |
+| Lifetime occupancy | Neither lease has an inherent advantage | Both propose the same term and rent reviews. The revocable draft gives you more flexibility if the lease becomes impractical. The irrevocable draft requires particular scrutiny of the occupancy rights you retain. |
+
+The deciding factor is how much control you need. If directing investments and choosing the trustee are enough, the irrevocable draft preserves those powers while offering a possible protection that the revocable draft cannot provide. If you must be able to reclaim the house, **choose Revocable RENT4** and plan for the resulting creditor exposure.
+
+#### Before transferring the residence
+
+1. **Confirm the arrangement as a whole.** Ask Alabama trust and title counsel for a written assessment of the deed, trustee qualifications, retained powers and proposed lease together. In particular, ask whether the enforceable right to stay could jeopardize qualified-disposition treatment or itself be reached by creditors. The statute’s reference to a qualified personal residence trust does not resolve that question for this lease.
+2. **Test whether you can afford to stay.** Prepare a budget assuming no distributions, an increase in market rent and a year in which you owe tax on trust income you never receive. Include personal insurance and a plan for paying rent during incapacity. The maintenance reserve belongs to the property account and cannot serve as your personal rent fund.
+3. **Protect occupancy independently.** Before closing, resolve mortgage priority and obtain any needed written lender protection. Arrange timely recording under [§35-4-6][long] using Appendix H. Confirm insurance for the actual occupancy and landlord arrangement. Neither draft guarantees occupancy after foreclosure or lawful termination.
+
+**If these checks leave the house at risk, pause the deed transfer.** Consider Revocable RENT4 for the residence and ask counsel whether a separate irrevocable trust suits surplus investments. That alternative preserves flexibility over the home but leaves it exposed to personal creditors. Maintain liability coverage under either plan.
+
+The forms below implement the irrevocable plan. If you choose the revocable alternative, use its separately reviewed agreement and funding documents. Do not use the revocable guide’s withdrawal or revocation forms for this trust.
+
+## 2B. Using both RENT4 trusts together
+
+**Keep control of the home and give up unrestricted access only to the investments you choose to transfer.** This approach avoids making your ability to stay in the residence depend on whether a long lease to you is compatible with Alabama’s qualified-disposition rules. The lease still needs its own legal and title review. The trade-off is that the residence receives no special creditor protection from either trust.
+
+### Which assets go where?
+
+| Asset or obligation | Where it belongs | Who controls it |
+| --- | --- | --- |
+| Land, building and permanent improvements | Revocable RENT4, titled to its trustee by deed | The residence trustee signs as landlord. You retain the revocable agreement’s powers. |
+| Rent, owner expenses and replacement reserve | Dedicated residence account in Revocable RENT4 | The residence trustee collects rent, insures the property and pays vendors. Track deposits and unearned rent separately. |
+| Selected taxable securities, CDs or surplus cash | Irrevocable RENT4 after transfer review and acceptance | The qualified investment trustee holds custody and decides distributions. You retain the written investment and replacement powers in Appendix D. |
+| Living costs, rent payments, taxes and emergency funds | Your personal accounts or accessible revocable funds, with a reliable personal payment arrangement | You or an authorized agent manage personal bills. Keep enough available for a period with no discretionary payouts. |
+| Retirement accounts, insurance, jointly owned or pledged assets | Leave current ownership in place pending individual review | Check beneficiary designations, co-owner rights, lender restrictions and tax consequences before making changes. |
+
+**What a creditor could reach.** A personal judgment can expose revocable assets, including home equity and property cash, subject to exemptions. A premises claim may also reach the landlord’s trust assets. A separate investment trust is not automatically responsible for the landlord’s bills. Its protection depends on whether each transfer qualifies, applicable creditor remedies and whether that trust incurred liability of its own. Avoid pledging its portfolio for the home loan, guaranteeing repair contracts or treating the accounts as interchangeable. Review [§19-3B-505][settlor], the [2026 amendment][update] and [§19-3E-5][claims]. Maintain liability and umbrella insurance for the actual exposures.
+
+### Set up and fund the two trusts
+
+1. **Confirm current title first.** If an irrevocable trust already owns the home, stop before preparing another deed. You cannot use a revocation form or simply change the asset schedule to retrieve it. Have counsel review actual transfer authority, beneficiaries, lender consent, taxes, the lease and any resulting creditor exposure.
+2. **Use distinct names and records.** For example, use “Oak Lane Revocable Residence Trust” and “Oak Lane Irrevocable Investment Trust,” each with its own execution date, signed agreement, certification, trustee acceptance, successors and asset schedule. Appoint a trustee other than yourself for each. Separate people can reduce conflicts. If the same individual serves both, confirm eligibility for each office, including [qualified trustee requirements][definitions], and sign separately in each capacity. Obtain conflict advice before any transaction between the trusts.
+3. **Fund the residence plan.** After title, insurance, lender and county tax review, have counsel record the deed to the revocable trustee. Execute one lease between that trustee and you personally. Use only the revocable edition’s A and H. Arrange proper acknowledgment and timely recording of the lease or memorandum under [§35-4-6][long]. Check mortgage priority and lender protection. Do not record a second lease for the investment trust.
+4. **Calculate what is truly surplus.** Budget for rent increases, personal taxes on trust income, health needs, debt payments and a substantial repair without investment distributions. Reserve enough accessible money before transferring any surplus. If little remains, defer the investment trust rather than relying on regular payouts.
+5. **Fund the investment trust separately.** Have counsel review solvency, existing or threatened claims and proposed transfers. Complete the required [qualified affidavit][aff] before each covered disposition unless counsel documents an exception. Transfer selected assets to an account titled to the qualified trustee. Save values, basis, confirmations and dates for each contribution. Signing the trust alone does not transfer the assets.
+6. **Keep separate books.** Use different accounts, statements, authorizations and ledgers. See [Alabama’s trustee recordkeeping rules][records]. Ask a CPA to determine the proper taxpayer identification and reporting method for each trust. Both may be grantor trusts even though only one is revocable. Separate accounts do not necessarily require separate tax identification numbers. Track actual rent payments even if disregarded for federal tax purposes.
+
+### How the money moves
+
+**Normal month.** You pay rent from your personal account to the residence trustee. The trustee pays property obligations, keeps the repair reserve and approves upgrades. Investment income and sale proceeds remain in the irrevocable trust unless its trustee approves a distribution. There is no automatic transfer between the two accounts.
+
+**Example — an $18,000 roof and a $10,000 property reserve.** The residence trustee documents the $8,000 shortfall and checks available revocable funds, insurance and lawful financing. You may separately request a discretionary payment from the investment trustee using E-2. The trustee may decline. If approved, record the benefit and obtain tax advice about any subsequent contribution to the residence account. A personal distribution generally loses trust-level protection. Do not delay required repairs while awaiting a decision or treat the request as a standing right to reimbursement.
+
+### Incapacity, revocation and death
+
+| Event | Residence trustee | Investment trustee |
+| --- | --- | --- |
+| You become incapacitated | Follow the revocable agreement, coordinate personal rent payments with the authorized agent and preserve safe occupancy. | Follow this agreement’s capacity provisions, manage investments and consider documented care requests independently. |
+| You revoke the revocable trust | Implement the written direction, resolve title, possible lease merger, deposits, reserve and recorded memorandum. | Continue unchanged. Revocation of the residence trust grants no right to withdraw investments. |
+| A trustee resigns or dies | Transfer landlord records and title authority to the duly appointed successor. | Verify the replacement’s Alabama qualifications and transfer custody and records. One appointment does not fill both offices. |
+| You die | Address lease termination, home insurance, estate claims and disposition of the home under the revocable agreement. | Settle its own obligations and distribute under its own Article 8. Coordinate tax and estate matters without pooling the accounts. |
+
+**Recommendation for this arrangement.** Use both when control of the home matters and you have enough surplus investments to justify separate administration. If protecting the home itself from personal creditors is essential, this arrangement leaves that goal unmet. If investments must regularly support rent, first test whether a smaller transfer or keeping more liquid assets accessible would be sustainable. Compare annual trustee, tax and legal costs with the value of the assets that may actually qualify.
 
 ## 3. Keeping control without promising yourself money
 
@@ -97,7 +191,7 @@ Landlord shall deliver lawful possession at commencement. Both parties shall sig
 
 A change of trustee, Tenant’s incapacity, hospitalization or temporary stay in a care facility does not by itself end this agreement. Tenant or an authorized agent shall arrange rent, give required absence notices, maintain insurance and coordinate access for safety. Reasonable caregiver arrangements remain subject to lawful occupancy requirements and accommodation rights. This right is personal to Tenant. It gives no purchase option or inheritable renewal right.
 
-**Recording and priority.** Under [Ala. Code §35-4-6][long], the portion beyond 20 years is void unless the lease or a compliant memorandum is properly acknowledged or approved and recorded within one year after execution in the county probate office. Landlord shall arrange compliant acknowledgment and recording at closing in every applicable county and give Tenant the recording receipt. A private signature alone is insufficient. Obtain a title review and seek a signed lender agreement preserving occupancy after foreclosure before closing. Recording by itself does not overcome a superior mortgage.
+**Recording and priority.** Under [Ala. Code §35-4-6][long], the portion beyond 20 years is void unless the lease or a compliant memorandum is properly acknowledged or approved and recorded within one year after execution in the county probate office. Landlord shall arrange compliant acknowledgment and recording at closing in every applicable county and give Tenant the recording receipt. See Appendix H for the sample memorandum and filing instructions. A private signature alone is insufficient. Obtain a title review and seek a signed lender agreement preserving occupancy after foreclosure before closing. Recording by itself does not overcome a superior mortgage.
 
 Landlord shall require a voluntary purchaser to take subject to this lease, assume landlord obligations in writing and acknowledge the deposit. Landlord shall not voluntarily grant a superior interest that defeats occupancy. An incoming trustee shall honor the remaining term. Obtain binding lender protections separately. These promises alone do not bind a prior lienholder.
 
@@ -371,7 +465,7 @@ Investment ______ Action and amount ______ Account suffix ______ Liquidity remai
 ### E-4. Long-term lease closing and annual property budget
 
 - [ ] Confirm dated term, legal description, signing authority, acknowledgment, title priority, lender nondisturbance instrument and title coverage. Resolve exceptions before releasing the deed.
-- [ ] Execution date ______. Recording deadline ______. County ______. Instrument number ______. Recording date ______. Copies delivered to both parties ______.
+- [ ] Execution date ______. Recording deadline ______. Complete the Appendix H-3 log for each county. County ______. Instrument number ______. Recording date ______. Copies delivered to both parties ______.
 - [ ] Obtain a condition survey and replacement estimates. Set the reserve target from expected costs, service lives and insurance deductibles. Review annually. Keep a ledger for each major project.
 
 | Annual property account | Example | Actual |
@@ -439,10 +533,197 @@ Signature ______ Date ______ Outgoing fiduciary or representative and transfer r
 
 Completed by ______ Date ______ Open matters, responsible person and deadline ______
 
+## Appendix H. Sample Alabama Memorandum of Lease
+
+### H-1. Before recording — private instructions
+
+Use H-2 to give public notice of the lease in Appendix A without filing the entire lease. Under [Alabama Code §35-4-51.1][memo], recording has the effect of recording the lease **only for provisions included in the memorandum**. Ask title counsel whether additional lease terms should appear. Keep the trust agreement, affidavit, bank details, rent ledger and project budget out of this filing.
+
+**Deadline.** Arrange recording at closing. Under [§35-4-6][long], the term beyond 20 years is void unless the lease or a compliant memorandum is properly acknowledged or approved and recorded within one year after lease execution. Use the lease execution date, not the move-in or memorandum date. Both parties must execute and acknowledge this memorandum. Obtain confirmation of actual recording in the office of the judge of probate in each county where the leased land lies.
+
+1. Copy the acting trustee’s name and capacity from the deed and lease. Use the tenant’s legal name. Match the execution, commencement and outside expiration dates to Appendix A. Confirm the dates do not exceed 99 years. Resolve any discrepancy before signing.
+2. Have title counsel prepare Exhibit H-A. If only a building, part of a building or part of a larger tract is leased, identify its exact boundaries and included areas. Where §35-4-51.1(c) permits a survey or plot plan, include the required specific legal description of the underlying land or larger tract and identify any additional affected land as required. The informal Appendix E sketch alone is insufficient.
+3. Ask the county recording office about page size, first-page space, fees, tax documentation, originals and return arrangements. Print the individual preparer’s name and address on the instrument under [§35-4-110][preparer]. Have the closing attorney adapt the [§35-4-29 acknowledgment forms][ack] to the signers and place of execution. This sample assumes an individual trustee.
+4. Prepare a clean, separate copy of H-2 with its completed exhibit. Remove guidance, fill blanks, check pagination and attach the exhibit before signing. Record only the completed instrument and required attachments. Coordinate recording order with the deed and lender documents. Recording alone gives no assurance against foreclosure or creditor claims.
+
+### H-2. Recording instrument
+
+**MEMORANDUM OF LEASE**
+
+**State of Alabama · County of ____________________**
+
+Prepared by (individual’s full name) ________________________________________
+
+Preparer’s mailing address, city, state and ZIP ________________________________________
+
+After recording return to (name and full mailing address) ________________________________________
+
+**1. Parties and underlying lease**
+
+This memorandum dated ____________________ gives notice of a written residential lease executed on ____________________ between the following parties.
+
+**Lessor** ________________________________________, solely as Trustee of the ________________________________________ Trust dated ____________________, in that fiduciary capacity.
+
+Lessor’s mailing address ________________________________________
+
+**Lessee** ________________________________________, individually.
+
+Lessee’s mailing address ________________________________________
+
+**2. Leased premises**
+
+The premises are located in ____________________ County, Alabama, and are specifically described in **Exhibit H-A**, attached to and incorporated into this memorandum. The lease covers only the premises and associated use rights described in that exhibit.
+
+Street address ________________________________________ Parcel identification ____________________
+
+Source deed recording reference, county and instrument number or book and page ________________________________________
+
+**3. Term and earlier termination**
+
+The lease commences on ____________________ at __________ and has a maximum term of 99 years, with an outside expiration on ____________________ at __________. It ends on the earliest of that expiration, the death of the named Lessee or a lawful earlier termination under the lease or controlling law. The right of occupancy is personal to the named Lessee. No remaining term passes to the Lessee’s heirs or estate. Monthly rent installments do not create a month-to-month tenancy.
+
+**4. Renewal or extension options**
+
+None. The Lessee has no option to renew or extend the term. No annual renewal is required during the existing term. Periodic rent reviews do not restart or extend the term.
+
+**5. Continued occupancy**
+
+A change of trustee, the Lessee’s incapacity or temporary medical absence alone does not terminate the lease. The Lessor has no contractual right to terminate for convenience. The lease requires the Lessor to condition any voluntary sale on the purchaser taking subject to the lease and assuming the landlord’s obligations in writing. This memorandum does not subordinate any prior lien.
+
+**6. Purpose**
+
+This memorandum gives notice under Alabama Code §35-4-51.1. It does not amend the lease, create a separate tenancy or convey a life estate. The parties retain their rights and duties under the lease and applicable law.
+
+**Lessor signature** ________________________________________ Date ____________________
+
+Printed name ________________________________________, as Trustee of ________________________________________ Trust dated ____________________
+
+**Lessee signature** ________________________________________ Date ____________________
+
+Printed name ________________________________________, individually
+
+#### Acknowledgment of Lessor in representative capacity
+
+State of ____________________  
+County of ____________________
+
+I, ____________________, a notary public in and for said county and state, certify that ____________________, whose name as Trustee of the ____________________ Trust dated ____________________ is signed to the foregoing instrument and who is known to me, acknowledged before me on this day that, being informed of its contents, the signer, in the capacity of Trustee, executed the instrument voluntarily on the day it bears date.
+
+Given under my hand this ______ day of ____________________, 20______.
+
+Notary public signature ________________________________________  
+Printed name ____________________ Commission expires ____________________  
+Official seal ____________________
+
+#### Acknowledgment of Lessee individually
+
+State of ____________________  
+County of ____________________
+
+I, ____________________, a notary public in and for said county and state, certify that ____________________, whose name is signed to the foregoing instrument and who is known to me, acknowledged before me on this day that, being informed of its contents, the signer executed the instrument voluntarily on the day it bears date.
+
+Given under my hand this ______ day of ____________________, 20______.
+
+Notary public signature ________________________________________  
+Printed name ____________________ Commission expires ____________________  
+Official seal ____________________
+
+#### Exhibit H-A — Legal description of leased premises
+
+Attached to the Memorandum of Lease dated ____________________ between ____________________ as Trustee, Lessor, and ____________________, Lessee.
+
+County ____________________, Alabama. Exhibit page ______ of ______.
+
+**Specific legal description of leased premises or required underlying tract description with qualifying attached survey or plot plan**
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+**Building, leased portion, access, parking, shared areas and exclusions consistent with the lease**
+
+________________________________________________________________________________
+
+________________________________________________________________________________
+
+**Incorporated survey or plot plan, if applicable** — Title ____________________ Prepared by ____________________ Date ____________________ Sheet numbers ____________________
+
+---
+
+### H-3. Trustee’s recording log — keep private
+
+| Verification | Record |
+| --- | --- |
+| Lease execution date and statutory deadline | ______ |
+| County and recording office | ______ |
+| Date submitted and receipt | ______ |
+| Actual recording date and time | ______ |
+| Instrument number or book and page | ______ |
+| Both parties indexed correctly, exhibit visible and complete | ______ |
+| Recorded copy delivered to tenant and filed with successor records | ______ |
+
+Repeat for each county. Reconcile with E-4. If rejected, resolve the defect immediately with counsel and verify timely recording. After any amendment, surrender, death or other termination, ask title counsel what evidence or release should be recorded to keep the title record accurate. A change of trustee alone does not start a new lease.
+
+## Appendix I. Two-trust implementation worksheet and alternative clauses
+
+*For Alabama counsel to integrate into the final agreements before signing. This worksheet does not amend an existing trust. Do not execute both versions of a conflicting clause.*
+
+### I-1. Which forms to use
+
+| Work | Revocable residence file | Irrevocable investment file |
+| --- | --- | --- |
+| Agreement and certification | Revocable D and C | This D as adapted below and this C. Show only actual investment powers and the correct trust name. |
+| Funding | Revocable B-1 and a separately prepared deed | This B and the investment-only schedule below. Never use the revocable withdrawal form here. |
+| Lease and recording | Revocable A, E-1, E-4 and H | Omit this A, H, E-1 and E-4. The investment trustee is not the landlord. |
+| Requests and directions | Revocable E-2 and E-3 | This E-2 for discretionary benefits and E-3 for investments. |
+| Insurance and succession | Revocable F and G, including property coverage and the rent ledger | Adapt this F and G to custody, fiduciary coverage, claims, investments, taxes and successor qualification. Omit tenant, deposit, repair and landlord duties. |
+
+### I-2. Investment-only drafting changes to Appendix D
+
+**Article 1 and Schedule D-1.** Identify the investment trust by its own name. Exclude the residence, land, lease, security deposit, rent receivable and property reserve. Replace the original D-1 with this schedule.
+
+| Accepted asset and account suffix | Value and basis record | Transfer date and affidavit or exception | Custodian receipt |
+| --- | --- | --- | --- |
+| Taxable securities ______ | ______ | ______ | ______ |
+| Surplus cash or deposits ______ | ______ | ______ | ______ |
+| Other approved asset ______ | ______ | ______ | ______ |
+
+**Article 5.** Retain the general fiduciary administration paragraph. Replace the two residence-specific paragraphs with the following proposed text.
+
+> The Trustee shall administer this trust separately from the Settlor’s residence trust. The Trustee shall not accept the residence, collect residential rent, act as landlord in this capacity, guarantee the residence trust’s obligations or pledge this portfolio for them. No beneficiary or other trust has a right to recurring payments for rent, repairs or improvements. The Trustee may consider individual requests under Article 3 without a prior commitment and shall document each decision.
+
+**Articles 6–8.** Retain qualified succession, incapacity, tax and remainder terms. Remove any residence-specific handoff, lease closeout and property reserve duties. In Article 8 replace the first sentence with the following proposed text.
+
+> At the Settlor’s death the reserved powers end. The Trustee shall secure the investment accounts, reconcile transfers, coordinate with the personal representative and tax advisers, determine enforceable obligations of this trust and retain reasonable reserves before distribution.
+
+Complete D-2 independently. A beneficiary who should receive both the home and the portfolio must be identified under both plans. Review alternate recipients and the result if one trust ends first.
+
+### I-3. Annual reconciliation and successor handoff
+
+| Verify separately | Residence trust | Investment trust |
+| --- | --- | --- |
+| Exact name and date | ______ | ______ |
+| Trustee, successor and contact | ______ | ______ |
+| Asset title evidence and account suffix | ______ | ______ |
+| Available reserve or liquidity | ______ | ______ |
+| Insurance review and tax preparer | ______ | ______ |
+| Primary and alternate recipients | ______ | ______ |
+| Last reconciliation and next review | ______ | ______ |
+
+- [ ] Confirm each asset appears in only the intended ownership schedule. Trace rent and investment distributions to separate records.
+- [ ] Confirm no automatic sweep, cross-guarantee or undocumented payment links the accounts.
+- [ ] Review lease recording, coverage, repairs and affordability separately from trustee qualification and investment performance.
+- [ ] Give each successor secure access instructions for the correct file. Review both plans after incapacity, a move, major sale, death or trustee change.
+
 ## Legal sources and review
 
 The links above identify the provisions used for each decision. Review the [Alabama Legislature’s current code](https://alison.legislature.state.al.us/code-of-alabama) and any later amendments before signing. The linked Alabama statutory reproductions are dated 2025. Local recording, tax and insurance decisions remain open until confirmed for the specific property.
 
+[memo]: https://law.justia.com/codes/alabama/title-35/chapter-4/article-3/division-1/section-35-4-51-1/
+[preparer]: https://law.justia.com/codes/alabama/title-35/chapter-4/article-3/division-3/section-35-4-110/
+[ack]: https://law.justia.com/codes/alabama/title-35/chapter-4/article-2/section-35-4-29/
 [long]: https://law.justia.com/codes/alabama/title-35/chapter-4/article-1/section-35-4-6/
 [casualty]: https://law.justia.com/codes/alabama/title-35/chapter-9a/article-4/division-1/section-35-9a-406/
 [1041]: https://www.irs.gov/instructions/i1041
@@ -473,25 +754,27 @@ The links above identify the provisions used for each decision. Review the [Alab
 [vacancy]: https://law.justia.com/codes/alabama/title-19/chapter-3b/section-19-3b-704/
 [void]: https://law.justia.com/codes/alabama/title-8/chapter-9b/section-8-9b-5/
 
+[estate]: https://www.law.cornell.edu/uscode/text/26/2038
+[grant]: https://www.law.cornell.edu/uscode/text/26/676
+[update]: https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB179-enr.pdf
+
+[records]: https://law.justia.com/codes/alabama/title-19/chapter-3b/section-19-3b-810/
+
 <!--
-Document: AL-Irrevocable-RENT4.md
-Version: 1.1
+Document: AL-Irrevocable-RENT4-v1.4.md
+Version: 1.4
 Created: 2026-12-25
 Updated: 2026-12-25
 History: 2026-12-25 | 1.0 | New RENT4 edition derived from RENT3 v2.0. Reassigned fiduciary and beneficiary roles, revised A through G and added qualified disposition analysis.
 Revision: 2026-12-25 | 1.1 | Long-term occupancy through death subject to statutory limits, rent-funded maintenance and upgrades, recording and successor continuity.
 Revision request: Improve this document by adjusting the lease to make sure the grantor can live in that structure until death allowing for the rent payments to be used for the maintenance and upgrade of the property.
+Revision: 2026-12-25 | 1.2 | Added Appendix H, acknowledgment forms, legal description exhibit, county recording checklist and log.
+Revision request: Improve this document by adding Appendix H with a sample Alabama Memorandum of Lease for recording the 99-year lease with the county probate office. Update the hidden version, dates and prompt. Save as a versioned MD file.
+Revision: 2026-12-25 | 1.3 | Added section 2A from AL-Revocable-RENT4-v1.2.md with the comparison, final recommendation and references adapted for this irrevocable edition.
+Revision request: Improve AL-Irrevocable-RENT4-v1.2.md by adding the same side-by-side comparison and final recommendation from the revocable RENT4 document. Update the hidden version, dates and prompt. Save as a versioned MD file.
+Revision: 2026-12-25 | 1.4 | Added section 2B and Appendix I for separate residence and investment trusts. Preserved the single-trust forms as an alternative.
+Revision request: Improve this document by explaining how to use both RENT4 trusts, the revocable trust for the residence and the irrevocable trust for other assets. Update the hidden version, dates and prompt. Save as a versioned MD file.
 Original request: Create a new MD document named AL-Irrevocable-RENT4.md based on the above structure with me as grantor and beneficiary and someone else as trustee. Update all the appendices and the hidden version, dates and prompt. Save as an MD file.
 Recreation prompt:
-Write a standalone Alabama irrevocable domestic asset protection trust planning guide in Markdown named AL-Irrevocable-RENT4.md. The unmarried settlor has no children, needs no fixed income and is the lifetime discretionary beneficiary, investment director and market-rate tenant of a residence on trust land. Use an independent Alabama qualified trustee as landlord and distribution decision maker, a separate qualified successor and named primary and alternate remainder recipients. Discuss permitted investment, replacement and limited veto rights, incapacity, no right of revocation, trustee independence, personal versus premises claims, exceptions, timing, solvency, bankruptcy, insurance, homestead, deed, loan, tax and succession risks. Anticipate grantor taxation subject to CPA review. Verify current Alabama and federal law with linked sources and distinguish design choices from statutory requirements. Include a closing sequence and seven consistent fillable attorney-review appendices. A residential lease and rent comparables, B solvency worksheet and qualified affidavit with schedules and jurat, C certification of trust, D sample trust agreement with schedules and signatures, E site, lease, distribution and investment records, F insurance and administration, G successor acceptance and separate vacancy, incapacity and death checklists. Do not invent names or guarantee outcomes. Draft for occupancy through death using a dated 99-year outside term, no annual renewal, annual independent market pricing and dispute procedure, death proration, lawful default, casualty, incapacity, recording and lender safeguards. Explain limits on enforceability and creditor protection, retained enjoyment and alternatives before funding. Dedicate rent to property obligations, maintenance, reserves and approved upgrades. Include a worked budget and consistent successor instructions. Check links and role consistency. Preserve the creation date, increment the version on revisions and update the history, actual revision date and this prompt inside a final HTML comment.
+Write a standalone Alabama irrevocable domestic asset protection trust planning guide in Markdown using the filename AL-Irrevocable-RENT4-vX.Y.md. Add a prominent two-trust reading guide, section 2B and Appendix I in addition to the original eight appendices. Coordinate AL-Revocable-RENT4-v1.2.md for the house, landlord duties, rent reserve and one lease with a separate Alabama qualified irrevocable trust for surplus investments. Distinguish both from personal liquidity. Include setup, existing-title warnings, claims, tax treatment, separate custody, annual costs, an $8,000 repair shortfall, succession and revocation. Provide a form crosswalk, investment-only changes to Articles 1, 5 and 8, a replacement funding schedule and annual handoff worksheet. Retain the original one-trust alternative and qualify its recommendation accordingly. Insert section 2A between sections 2 and 3. Mirror the comparison and final recommendation in AL-Revocable-RENT4-v1.2.md, adapting the edition names, form references and source links. Compare creditor and premises liability, access, investment and replacement powers, income and transfer taxes, exemptions, lifetime occupancy, lender risk and rent-funded upkeep. Include the roof example. Weigh creditor protection, control and occupancy equally. Explain the conditional preference for the irrevocable plan, when to choose the revocable plan, affordability without distributions, pre-transfer lease and title checks, and a separate approach for the residence if needed. Verify against current law and identify the irrevocable forms as operative. The unmarried settlor has no children, needs no fixed income and is the lifetime discretionary beneficiary, investment director and market-rate tenant of a residence on trust land. Use an independent Alabama qualified trustee as landlord and distribution decision maker, a separate qualified successor and named primary and alternate remainder recipients. Discuss permitted investment, replacement and limited veto rights, incapacity, no right of revocation, trustee independence, personal versus premises claims, exceptions, timing, solvency, bankruptcy, insurance, homestead, deed, loan, tax and succession risks. Anticipate grantor taxation subject to CPA review. Verify current Alabama and federal law with linked sources and distinguish design choices from statutory requirements. Include a closing sequence and eight consistent fillable attorney-review appendices. A residential lease and rent comparables, B solvency worksheet and qualified affidavit with schedules and jurat, C certification of trust, D sample trust agreement with schedules and signatures, E site, lease, distribution and investment records, F insurance and administration, G successor acceptance and separate vacancy, incapacity and death checklists, H Alabama Memorandum of Lease for the county probate office. In H separate private filing instructions and recording log from the recordable form. Verify Alabama Code §§35-4-6, 35-4-51.1, 35-4-29 and 35-4-110. Include party names and capacities, preparer and return fields, lease dates, maximum 99 years ending earlier upon death or lawful termination, no renewal or extension option, successor obligations, signatures, separate acknowledgments and a legal description exhibit. Coordinate A, E and H. Save a versioned AL-Irrevocable-RENT4-vX.Y.md without overwriting earlier editions. Do not invent names or guarantee outcomes. Draft for occupancy through death using a dated 99-year outside term, no annual renewal, annual independent market pricing and dispute procedure, death proration, lawful default, casualty, incapacity, recording and lender safeguards. Explain limits on enforceability and creditor protection, retained enjoyment and alternatives before funding. Dedicate rent to property obligations, maintenance, reserves and approved upgrades. Include a worked budget and consistent successor instructions. Check links and role consistency. Preserve the creation date, increment the version on revisions and update the history, actual revision date and this prompt inside a final HTML comment.
 -->
-
-
-## 
-
-<!-- [Code](https://github.com/RobertArtigas/RobertArtigas) --> 
-[Wiki](https://github.com/RobertArtigas/RobertArtigas/wiki) 
-[Main](https://github.com/RobertArtigas) 
-[Repositories](https://github.com/RobertArtigas?tab=repositories)
-
-##
