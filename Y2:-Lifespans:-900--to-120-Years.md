@@ -112,7 +112,8 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 
 ##
 
-**Looking from a Perspective** <br/>
+**Looking from a Different Perspective** <br/>
+
 [369 Key to Divine Time](https://www.youtube.com/shorts/a-mALPPQWnE)
 [Hermetic Laws](https://www.youtube.com/shorts/-QTrG8dERKM)
 [Code of 14](https://www.youtube.com/shorts/VhjKNnwqBy0)
@@ -129,7 +130,9 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 [Quantum Leap 24HR](https://www.youtube.com/shorts/BJlJHUVMQjE) <br/>
 [Mind Mantrasphere](https://www.youtube.com/@mindmantrasphere/shorts) <br/>
 
+[They Cannot Judge You](https://www.youtube.com/shorts/70iCzrOmZ5w)
 [Pineal Gland Activation](https://www.youtube.com/shorts/sAcmMK2XH2w)
+[Extraterrestrials in 2027](https://www.youtube.com/shorts/rHBQraIF3zk)
 [NLP Manifestations Techniques](https://www.youtube.com/shorts/PTZBEN3TL3Q) <br/>
 [Quantum Manifestation](https://www.youtube.com/@Quantum-manifestationlaw/shorts) <br/>
 ##
