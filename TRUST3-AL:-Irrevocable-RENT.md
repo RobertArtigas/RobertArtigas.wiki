@@ -1,4 +1,4 @@
-# Alabama irrevocable trust for a leased residence - RENT3
+# Alabama irrevocable trust for a leased residence
 
 *Three-person planning guide · Version 2.0 · December 24, 2026*
 
