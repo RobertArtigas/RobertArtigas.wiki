@@ -129,6 +129,7 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 [Quantum Leap 24HR](https://www.youtube.com/shorts/BJlJHUVMQjE) <br/>
 [Mind Mantrasphere](https://www.youtube.com/@mindmantrasphere/shorts) <br/>
 
-[NLP Manifestations Techniques](https://www.youtube.com/shorts/PTZBEN3TL3Q)
+[Pineal Gland Activation](https://www.youtube.com/shorts/sAcmMK2XH2w)
+[NLP Manifestations Techniques](https://www.youtube.com/shorts/PTZBEN3TL3Q) <br/>
 [Quantum Manifestation](https://www.youtube.com/@Quantum-manifestationlaw/shorts) <br/>
 ##
