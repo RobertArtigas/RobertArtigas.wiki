@@ -119,12 +119,16 @@ Context: User requested the preceding explanation of Genesis 6:3, biblical longe
 [Manifesting](https://www.youtube.com/shorts/lkGF9qbyv9o)
 [Nephilim Override Code](https://www.youtube.com/shorts/Nr3zv5yQBAs) <br/>
 [Sean Clayton](https://www.youtube.com/@Abundance10000/shorts) <br/>
+
 [11 Laws of Manifestation Reality](https://www.youtube.com/shorts/pEbZNlyzjr8)
 [Neuroscientist Manifesting Wishes](https://www.youtube.com/shorts/jaPARQdSMpo) <br/>
 [Manifestation Rituals](https://www.youtube.com/@Manifestation-rituals/shorts) <br/>
+
 [Change your Energy](https://www.youtube.com/shorts/HXQZ5rSJwlc)
 [You are Reality](https://www.youtube.com/shorts/LVcsNbqR_PQ)
 [Quantum Leap 24HR](https://www.youtube.com/shorts/BJlJHUVMQjE) <br/>
 [Mind Mantrasphere](https://www.youtube.com/@mindmantrasphere/shorts) <br/>
 
+[NLP Manifestations Techniques](https://www.youtube.com/shorts/PTZBEN3TL3Q)
+[Quantum Manifestation](https://www.youtube.com/@Quantum-manifestationlaw/shorts) <br/>
 ##
