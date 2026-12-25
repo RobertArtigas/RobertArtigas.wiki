@@ -1,4 +1,4 @@
-# Alabama Revocable Grantor Trust for a Leased Residence — RENT3
+# Alabama Revocable Grantor Trust for a Leased Residence
 
 *Three-person planning guide and sample forms · Version 1.0 · December 24, 2026*
 
