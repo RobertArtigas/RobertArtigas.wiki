@@ -1,6 +1,6 @@
 # Robert Artigas Wiki — Document Index
 
-[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 25, 2026 · **219 documents**
+[GitHub&nbsp;wiki](https://github.com/RobertArtigas/RobertArtigas/wiki/) · Captured December 25, 2026 · **223 documents**
 
 | # | Document link | Document Title |
 | ---: | --- | --- |
@@ -200,33 +200,33 @@
 | 194 | [US&nbsp;FY26&nbsp;\[Z26&#8288;‐&#8288;G\]&nbsp;National&nbsp;KPIs](https://github.com/RobertArtigas/RobertArtigas/wiki/US-FY26-%5BZ26%E2%80%90G%5D-National-KPIs) | **Not available** |
 | 195 | [V&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Architecture](https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture) | World Market Economics Modeling Platform Architecture |
 | 196 | [V0&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Emotions](https://github.com/RobertArtigas/RobertArtigas/wiki/V0-%E2%80%90-Market-Emotions) | Country emotion and markets framework |
-| 197 | [Valuation&nbsp;Market](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market) | Six Valuation Methods: A Unified Guide for One Ticker and the Broader Market |
-| 198 | [Valuation&nbsp;Market&nbsp;Historical](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical) | Six Common Valuation Methods: Historical Context, Statistical Ranges, and Market Interpretation |
-| 199 | [What&nbsp;is&nbsp;your&nbsp;brand?](https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F) | What is your brand? |
-| 200 | [Who&nbsp;Wants&nbsp;What](https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What) | Who? wants What? |
-| 201 | [Women,&nbsp;Men,&nbsp;and&nbsp;Communication](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication) | Women, Men, and Relationship Communication |
-| 202 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition) | Women, Men, Competition, and Conflict |
-| 203 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;2](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2) | Men and Women in Competition |
-| 204 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;3](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3) | Women, Men, Competition, and Power: Researching Two Infographics |
-| 205 | [Women,&nbsp;Men,&nbsp;and&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy) | Women, Men, Hierarchy, and Equality |
-| 206 | [Women,&nbsp;Men,&nbsp;and&nbsp;Relationships](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships) | Women, Men, and Relationships |
-| 207 | [World&nbsp;Cycle&nbsp;A:&nbsp;Definition](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition) | World Cycles of National and Imperial Power |
-| 208 | [World&nbsp;Cycle&nbsp;B:&nbsp;Metrics](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics) | Metrics Defining the National Power Cycle |
-| 209 | [World&nbsp;Cycle&nbsp;C:&nbsp;Model&nbsp;PEM&#8288;‐&#8288;CPI](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI) | National Power Cycle Scoring Model (Mapped to PEM + CPI) |
-| 210 | [World&nbsp;Cycle&nbsp;D:&nbsp;United&nbsp;States](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States) | Worked Example: United States (PEM + CPI National Power-Cycle Scoring) |
-| 211 | [World&nbsp;Cycle&nbsp;E:&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries) | Systems Define Countries' Framework |
-| 212 | [Y&nbsp;&#8288;‐&#8288;&nbsp;Lords&nbsp;Prayer&nbsp;&#8288;‐&#8288;&nbsp;Aramaic](https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic) | The Lord's Prayer: Historical and Gnostic-Aramaic Context |
-| 213 | [Y0&nbsp;&#8288;‐&#8288;&nbsp;Angels&nbsp;and&nbsp;Archangels](https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels) | Angels and Archangels |
-| 214 | [Y1&nbsp;&#8288;‐&#8288;&nbsp;Language&nbsp;&#8288;‐&#8288;&nbsp;Tower&nbsp;of&nbsp;Babel](https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel) | Languages Before and After the Tower of Babel |
-| 215 | [Y2:&nbsp;Lifespans:&nbsp;900&nbsp;to&nbsp;120&nbsp;Years](https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years) | Biblical Lifespans: From 900+ Years to 120 Years |
-| 216 | [Y3:&nbsp;God&nbsp;Within,&nbsp;God&nbsp;Beyond](https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond) | God Within, God Beyond: Direct and Mediated Access Across Religions and Philosophies |
-| 217 | [Yield&nbsp;Curve&nbsp;Analysis:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA) | U.S. Treasury Yield Curve — Latest Yields, Economic Signals, and Federal Reserve Chart |
-| 218 | [Your&nbsp;Mission&nbsp;in&nbsp;Life](https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life) | Your Mission in Life |
-| 219 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst Systems Role |
-
-<!--
-Create a Markdown document named RobertArtigas-Wiki-Document-Index.md from this GitHub wiki: [https\://github.com/RobertArtigas/RobertArtigas/wiki/] (https\://github.com/RobertArtigas/RobertArtigas/wiki/) Read the right-side Pages list and expand the “Show more pages” control until all documents are listed. Extract every document title and its actual destination URL from the sidebar, including Home. Preserve the sidebar order and exact title spelling, punctuation, and capitalization. Include each document once; exclude section-anchor links, navigation controls, and error/reload links. Use the heading “Robert Artigas Wiki — Document Index”, a clickable source link, and the actual capture date. State the total number of documents. Create a Markdown table with exactly 3 columns: “#”, “Document link”, and “Document Title”. Number the rows starting at 1 and make each title a clickable link to its actual wiki URL. Do not look up or include file dates. For Document Title, use the first hash-mark heading in the source, including commented headings, without the leading hash marks. If it is missing or empty, use “\*\*Not available\*\*” in bold. Do not include an Entry location column or display the raw document URLs. Keep each link label on one horizontal line. Use \&nbsp; for spaces within link labels and word joiners (\&#8288;) around hyphens, dashes and slashes in labels. Leave the link destinations unchanged. Bold every occurrence of \*\*Not available\*\* in the rendered document. Escape Markdown characters in titles as needed and preserve URL encoding. Verify that the number of table rows matches the wiki's Pages count and that titles and URLs match the sidebar. If the full list cannot be retrieved, state the limitation rather than claiming completeness. Save the document and provide a download link. At the end of the Markdown source, include this entire recreation prompt in an HTML comment so it stays hidden in the rendered document and remains available for future updates. Use the current wiki contents and count when recreating the list; do not assume it still contains '219' documents. Replace the '219' with the correct number of documents.
--->
+| 197 | [V1&nbsp;&#8288;‐&#8288;&nbsp;Human&nbsp;Values](https://github.com/RobertArtigas/RobertArtigas/wiki/V1-%E2%80%90-Human-Values) | Country human values and markets framework |
+| 198 | [V2&#8288;‐&#8288;&nbsp;Human&nbsp;Emotions](https://github.com/RobertArtigas/RobertArtigas/wiki/V2%E2%80%90-Human-Emotions) | Country human emotions and markets framework |
+| 199 | [V3&nbsp;&#8288;‐&#8288;&nbsp;Human&nbsp;Beliefs](https://github.com/RobertArtigas/RobertArtigas/wiki/V3-%E2%80%90-Human-Beliefs) | Country human beliefs and markets framework |
+| 200 | [V4&nbsp;&#8288;‐&#8288;&nbsp;Human&nbsp;Comparison](https://github.com/RobertArtigas/RobertArtigas/wiki/V4-%E2%80%90-Human-Comparison) | Human values, beliefs and emotions across the 11 stock market sectors |
+| 201 | [Valuation&nbsp;Market](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market) | Six Valuation Methods: A Unified Guide for One Ticker and the Broader Market |
+| 202 | [Valuation&nbsp;Market&nbsp;Historical](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market-Historical) | Six Common Valuation Methods: Historical Context, Statistical Ranges, and Market Interpretation |
+| 203 | [What&nbsp;is&nbsp;your&nbsp;brand?](https://github.com/RobertArtigas/RobertArtigas/wiki/What-is-your-brand%3F) | What is your brand? |
+| 204 | [Who&nbsp;Wants&nbsp;What](https://github.com/RobertArtigas/RobertArtigas/wiki/Who-Wants-What) | Who? wants What? |
+| 205 | [Women,&nbsp;Men,&nbsp;and&nbsp;Communication](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Communication) | Women, Men, and Relationship Communication |
+| 206 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition) | Women, Men, Competition, and Conflict |
+| 207 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;2](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-2) | Men and Women in Competition |
+| 208 | [Women,&nbsp;Men,&nbsp;and&nbsp;Competition&nbsp;3](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Competition-3) | Women, Men, Competition, and Power: Researching Two Infographics |
+| 209 | [Women,&nbsp;Men,&nbsp;and&nbsp;Hierarchy](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Hierarchy) | Women, Men, Hierarchy, and Equality |
+| 210 | [Women,&nbsp;Men,&nbsp;and&nbsp;Relationships](https://github.com/RobertArtigas/RobertArtigas/wiki/Women,-Men,-and-Relationships) | Women, Men, and Relationships |
+| 211 | [World&nbsp;Cycle&nbsp;A:&nbsp;Definition](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-A:-Definition) | World Cycles of National and Imperial Power |
+| 212 | [World&nbsp;Cycle&nbsp;B:&nbsp;Metrics](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-B:-Metrics) | Metrics Defining the National Power Cycle |
+| 213 | [World&nbsp;Cycle&nbsp;C:&nbsp;Model&nbsp;PEM&#8288;‐&#8288;CPI](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-C:-Model-PEM%E2%80%90CPI) | National Power Cycle Scoring Model (Mapped to PEM + CPI) |
+| 214 | [World&nbsp;Cycle&nbsp;D:&nbsp;United&nbsp;States](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-D:-United-States) | Worked Example: United States (PEM + CPI National Power-Cycle Scoring) |
+| 215 | [World&nbsp;Cycle&nbsp;E:&nbsp;Countries](https://github.com/RobertArtigas/RobertArtigas/wiki/World-Cycle-E:-Countries) | Systems Define Countries' Framework |
+| 216 | [Y&nbsp;&#8288;‐&#8288;&nbsp;Lords&nbsp;Prayer&nbsp;&#8288;‐&#8288;&nbsp;Aramaic](https://github.com/RobertArtigas/RobertArtigas/wiki/Y-%E2%80%90-Lords-Prayer-%E2%80%90-Aramaic) | The Lord's Prayer: Historical and Gnostic-Aramaic Context |
+| 217 | [Y0&nbsp;&#8288;‐&#8288;&nbsp;Angels&nbsp;and&nbsp;Archangels](https://github.com/RobertArtigas/RobertArtigas/wiki/Y0-%E2%80%90-Angels-and-Archangels) | Angels and Archangels |
+| 218 | [Y1&nbsp;&#8288;‐&#8288;&nbsp;Language&nbsp;&#8288;‐&#8288;&nbsp;Tower&nbsp;of&nbsp;Babel](https://github.com/RobertArtigas/RobertArtigas/wiki/Y1-%E2%80%90-Language-%E2%80%90-Tower-of-Babel) | Languages Before and After the Tower of Babel |
+| 219 | [Y2:&nbsp;Lifespans:&nbsp;900&nbsp;to&nbsp;120&nbsp;Years](https://github.com/RobertArtigas/RobertArtigas/wiki/Y2:-Lifespans:-900--to-120-Years) | Biblical Lifespans: From 900+ Years to 120 Years |
+| 220 | [Y3:&nbsp;God&nbsp;Within,&nbsp;God&nbsp;Beyond](https://github.com/RobertArtigas/RobertArtigas/wiki/Y3:-God-Within,-God-Beyond) | God Within, God Beyond: Direct and Mediated Access Across Religions and Philosophies |
+| 221 | [Yield&nbsp;Curve&nbsp;Analysis:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA) | U.S. Treasury Yield Curve — Latest Yields, Economic Signals, and Federal Reserve Chart |
+| 222 | [Your&nbsp;Mission&nbsp;in&nbsp;Life](https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life) | Your Mission in Life |
+| 223 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst Systems Role |
 
 ##
 
