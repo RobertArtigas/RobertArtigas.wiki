@@ -201,7 +201,7 @@
 | 195 | [V&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Architecture](https://github.com/RobertArtigas/RobertArtigas/wiki/V-%E2%80%90-Market-Architecture) | World Market Economics Modeling Platform Architecture |
 | 196 | [V0&nbsp;&#8288;‐&#8288;&nbsp;Market&nbsp;Emotions](https://github.com/RobertArtigas/RobertArtigas/wiki/V0-%E2%80%90-Market-Emotions) | Country emotion and markets framework |
 | 197 | [V1&nbsp;&#8288;‐&#8288;&nbsp;Human&nbsp;Values](https://github.com/RobertArtigas/RobertArtigas/wiki/V1-%E2%80%90-Human-Values) | Country human values and markets framework |
-| 198 | [V2&#8288;‐&#8288;&nbsp;Human&nbsp;Emotions](https://github.com/RobertArtigas/RobertArtigas/wiki/V2%E2%80%90-Human-Emotions) | Country human emotions and markets framework |
+| 198 | [V2&nbsp;&#8288;‐&#8288;&nbsp;Human&nbsp;Emotions](https://github.com/RobertArtigas/RobertArtigas/wiki/V2-%E2%80%90-Human-Emotions) | Country human emotions and markets framework |
 | 199 | [V3&nbsp;&#8288;‐&#8288;&nbsp;Human&nbsp;Beliefs](https://github.com/RobertArtigas/RobertArtigas/wiki/V3-%E2%80%90-Human-Beliefs) | Country human beliefs and markets framework |
 | 200 | [V4&nbsp;&#8288;‐&#8288;&nbsp;Human&nbsp;Comparison](https://github.com/RobertArtigas/RobertArtigas/wiki/V4-%E2%80%90-Human-Comparison) | Human values, beliefs and emotions across the 11 stock market sectors |
 | 201 | [Valuation&nbsp;Market](https://github.com/RobertArtigas/RobertArtigas/wiki/Valuation-Market) | Six Valuation Methods: A Unified Guide for One Ticker and the Broader Market |
@@ -227,6 +227,7 @@
 | 221 | [Yield&nbsp;Curve&nbsp;Analysis:&nbsp;USA](https://github.com/RobertArtigas/RobertArtigas/wiki/Yield-Curve-Analysis:-USA) | U.S. Treasury Yield Curve — Latest Yields, Economic Signals, and Federal Reserve Chart |
 | 222 | [Your&nbsp;Mission&nbsp;in&nbsp;Life](https://github.com/RobertArtigas/RobertArtigas/wiki/Your-Mission-in-Life) | Your Mission in Life |
 | 223 | [zRole:&nbsp;Business&nbsp;Analyst](https://github.com/RobertArtigas/RobertArtigas/wiki/zRole:-Business-Analyst) | Business Analyst Systems Role |
+
 
 ##
 
